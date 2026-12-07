@@ -26,12 +26,12 @@ Most talk about genius and belief leans on anecdotes or summary labels. Here the
 | Item | Status |
 |---|---|
 | Roster people | 1,380: 441 core, 33 provisional, 17 review, 889 new names still need a status |
-| People coded (of core) | 215 / 441 (draft, unreviewed) |
+| People coded (of core) | 217 / 441 (draft, unreviewed) |
 | Belief systems sourced | 77 / 77 (P46; plus 0 sourced, unscored; 0 stubs) |
 | Decisions settled | 65 / 65 |
 | Audits | Early work: 9 blind lens runs on four claim packets — see [reports/audit_2026-10-02.md](reports/audit_2026-10-02.md). Stage 3 person batches and belief-system batches S1–S12 were each blind-audited with fixes applied. Rulings live in [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md); batch-by-batch history is in [CHANGELOG.md](CHANGELOG.md). |
 | Latest tag | `v8.0-alpha` (prerelease) |
-| Next steps | Deepening of all 228 coded person files is done; P47–P50 darkness/hollow cues are applied; charts refreshed (89 plotted, 139 not scorable). Systems pass complete (77 sourced, 0 sourced but unscored, 0 stubs). Roster frozen — no new people. Open for Jason (not blocking): Augustine mid_basin under P4. Revised rubric has not started. Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md). |
+| Next steps | Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. It supersedes open PRs #6, #7, and #8, which are not merged. Carson and Tchaikovsky now pass the validator on the existing shape rules. Two core records were added (Marcus Aurelius, Benjamin Franklin). Both would plot. The chart images were not redrawn. P50 had frozen the roster at 215 coded core people. That freeze is open for Jason. Augustine mid_basin under P4 remains open. Revised rubric has not started. Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md). |
 
 <!-- END GENERATED: progress -->
 
@@ -50,8 +50,10 @@ python3 scripts/make_figures.py --fullweight # sensitivity view only
 
 ![Draft person scores: where coded people fall on where God is against how things happen, with no region marked](figures/people_cause_locus.png)
 
+The PNG files in this section are still the 26 Oct 2026 drawings (89 people, commit 15afac2). They were not regenerated. Marcus Aurelius and Benjamin Franklin are in the file counts below and are not drawn on the images.
+
 <!-- BEGIN GENERATED: people_chart_caption -->
-*Draft person scores: where God is (up the chart) against how things happen (across the chart). No region is marked. Plotted: the 89 coded people with both axes scored; every plotted person is B_cause 2, 3 or 4. Nobody plotted scores in the left two columns (miracles or intervention, or mostly intervention). **Interview voice (P43):** Igor Stravinsky (A 0, B 2) rests on interview statements of disputed wording (for Stravinsky, the Craft books), capped at 0.5 and drawn faded; 6 plotted people score left of B 3 (Augustine, Hegel, Ibn Khaldun, James, Pascal, Stravinsky). **Not scorable yet:** 139 coded people lack a score on at least one axis (40 with no A_locus score, 30 with no B_cause score, 69 with neither; the value is UNKNOWN or BELOW_THRESHOLD). They are not plotted and are left out of every count here. These are unreviewed, hand-picked drafts, not a sample, and there is no base rate for any era, so the chart shows only where these people fall, not a pattern or a rate. Each surname sits next to its dot. A faded dot is a less certain score (below 0.7 on at least one axis).*
+*Draft person scores: where God is (up the chart) against how things happen (across the chart). No region is marked. Plotted: the 91 coded people with both axes scored; every plotted person is B_cause 2, 3 or 4. Nobody plotted scores in the left two columns (miracles or intervention, or mostly intervention). **Interview voice (P43):** Igor Stravinsky (A 0, B 2) rests on interview statements of disputed wording (for Stravinsky, the Craft books), capped at 0.5 and drawn faded; 6 plotted people score left of B 3 (Augustine, Hegel, Ibn Khaldun, James, Pascal, Stravinsky). **Not scorable yet:** 139 coded people lack a score on at least one axis (40 with no A_locus score, 30 with no B_cause score, 69 with neither; the value is UNKNOWN or BELOW_THRESHOLD). They are not plotted and are left out of every count here. These are unreviewed, hand-picked drafts, not a sample, and there is no base rate for any era, so the chart shows only where these people fall, not a pattern or a rate. Each surname sits next to its dot. A faded dot is a less certain score (below 0.7 on at least one axis).*
 <!-- END GENERATED: people_chart_caption -->
 
 #### Including weaker scores (sensitivity view)
@@ -239,7 +241,7 @@ The 139 coded people below are not on the chart because at least one axis has no
 
 ## Religion conformity
 
-This is a count of the public record for the 228 people who already have files. It does not add anyone. It does not change the LIO scores or the charts above.
+This is a count of the public record on the person files. It does not change the LIO scores. The chart images above were not redrawn.
 
 The question is narrow. Many people on the chart have a public religious affiliation or stance. Do the words and acts in the file match that affiliation, and does the file document a risk for dissent in their place and time?
 
@@ -253,13 +255,13 @@ Three fields sit on each person, under `religion_conformity`. Rules and threshol
 
 Lane B holds a separate hypothesis, and it can fail: people stated a public affiliation because violence or ostracism made dissent costly, and documented words or acts diverged from that affiliation where the cost was high. The counts below do not test it. It would fail if, among people with documented high or severe pressure, mixed or divergent gaps were not more common than among people with documented low pressure; or if the gaps sat mainly where dissent was safe; or if people under severe pressure were aligned, with no contrary document. A thin record (`unknown`) counts neither for nor against it. On this pass, low pressure is 0 and severe pressure is one person (Socrates, whose affiliation is unknown), so the comparison cannot be run.
 
-`unknown` on this pass: stated affiliation 72 of 228; conformity pressure 218 of 228; practice gap 99 of 228. A further 27 stated affiliations are `none_stated` (checked, and nothing stated), which is not the same as `unknown`.
+`unknown` in the files: stated affiliation 72 of 230; conformity pressure 220 of 230; practice gap 99 of 230. A further 27 stated affiliations are `none_stated` (checked, and nothing stated), which is not the same as `unknown`.
 
 ### Stated affiliation
 
 | label | n | % |
 |---|---:|---:|
-| christian_catholic | 17 | 7.5 |
+| christian_catholic | 17 | 7.4 |
 | christian_protestant | 16 | 7.0 |
 | christian_orthodox | 2 | 0.9 |
 | christian_other | 9 | 3.9 |
@@ -269,23 +271,23 @@ Lane B holds a separate hypothesis, and it can fail: people stated a public affi
 | buddhist | 0 | 0 |
 | confucian | 0 | 0 |
 | daoist | 0 | 0 |
-| other_stated | 30 | 13.2 |
-| secular | 31 | 13.6 |
+| other_stated | 32 | 13.9 |
+| secular | 31 | 13.5 |
 | mixed | 8 | 3.5 |
-| none_stated | 27 | 11.8 |
-| unknown | 72 | 31.6 |
-| **total** | **228** | **100** |
+| none_stated | 27 | 11.7 |
+| unknown | 72 | 31.3 |
+| **total** | **230** | **100** |
 
 ### Conformity pressure
 
 | level | n | % |
 |---|---:|---:|
 | low | 0 | 0 |
-| moderate | 7 | 3.1 |
+| moderate | 7 | 3.0 |
 | high | 2 | 0.9 |
 | severe | 1 | 0.4 |
-| unknown | 218 | 95.6 |
-| **total** | **228** | **100** |
+| unknown | 220 | 95.7 |
+| **total** | **230** | **100** |
 
 The ten documented pressures are Galileo and William of Ockham (high), Socrates (severe), and Hume, Kepler, Noether, Rousseau, Spinoza, Tolstoy, and van Gogh (moderate).
 
@@ -293,15 +295,15 @@ The ten documented pressures are Galileo and William of Ockham (high), Socrates 
 
 | gap | n | % |
 |---|---:|---:|
-| aligned | 106 | 46.5 |
-| mixed | 23 | 10.1 |
+| aligned | 107 | 46.5 |
+| mixed | 24 | 10.4 |
 | divergent | 0 | 0 |
-| unknown | 99 | 43.4 |
-| **total** | **228** | **100** |
+| unknown | 99 | 43.0 |
+| **total** | **230** | **100** |
 
 ![Stated affiliation by practice gap](figures/religion_conformity_stated_x_gap.png)
 
-*Counts only. Made by `scripts/religion_conformity_figure.py`. The other figures are unchanged.*
+*The drawing is the 228-person draft and was not regenerated. The tables above count the 230 files. Made by `scripts/religion_conformity_figure.py`. The other figures were not regenerated.*
 
 ### Needs a second reading
 

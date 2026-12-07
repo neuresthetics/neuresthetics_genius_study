@@ -1,6 +1,11 @@
 # Changelog
 
 
+## 2026-12-07 — Marcus Aurelius and Benjamin Franklin (Grok Bot)
+
+- Two core records, both with their own words on God and on how the world runs. Marcus Aurelius: STOIC, A 3 and B 4, both at 0.5, from Casaubon's Meditations. Benjamin Franklin: primary system below the bar, A 0 and B 3, both at 0.5, from the autobiography and Pine's introduction. Both would plot faded. The chart images were not redrawn.
+- P50 had frozen the roster. These files were added because this run was asked to code uncoded core people. Whether the freeze is lifted is open for Jason.
+
 ## 2026-12-07 — one schema for primary_domain, era_bucket, and religion_conformity (Grok Bot)
 
 - Schema 1.4 requires all three. Open PR #6 added `contribution.primary_domain` and called it schema 1.4. Open PR #7 added `contribution.era_bucket` and also called it schema 1.4. Open PR #8 added `religion_conformity` as schema 1.5 and left 1.4 unused. This branch supersedes those drafts with one version. It does not merge them.

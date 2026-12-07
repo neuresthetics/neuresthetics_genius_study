@@ -43,12 +43,13 @@ AUDITS = (
     "batch-by-batch history is in [CHANGELOG.md](CHANGELOG.md)."
 )
 NEXT_STEPS = (
-    "Deepening of all 228 coded person files is done; P47–P50 darkness/hollow cues are applied; "
-    "charts refreshed (89 plotted, 139 not scorable). "
-    "Systems pass complete (77 sourced, 0 sourced but unscored, 0 stubs). "
-    "Roster frozen — no new people. "
-    "Open for Jason (not blocking): Augustine mid_basin under P4. "
-    "Revised rubric has not started. "
+    "Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. "
+    "It supersedes open PRs #6, #7, and #8, which are not merged. "
+    "Carson and Tchaikovsky now pass the validator on the existing shape rules. "
+    "Two core records were added (Marcus Aurelius, Benjamin Franklin). Both would plot. "
+    "The chart images were not redrawn. "
+    "P50 had frozen the roster at 215 coded core people. That freeze is open for Jason. "
+    "Augustine mid_basin under P4 remains open. Revised rubric has not started. "
     "Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md)."
 )
 
