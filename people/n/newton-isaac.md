@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 14
+  schema_version: "1.4"
+  record_version: 15
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (overnight agent run for Jason, first pool)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages and transcriptions"
   collected_on: 2026-10-02
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #42). P47 source_quality on S1–S16. P48 support: corroborated written on A–E (already computed). Re-verified General Scholium A/B quotes on Newton Project NATP00056. Baptism 1642/3-01-01 (OS) at St John the Baptist, Colsterworth (S15 parish; S16 College of Arms pedigree via Research Well). family_religious_practice filled from Iliffe Newton Project essay (S17): Colsterworth parish worship; CoE clergy stepfather/uncle; Puritan contacts. Schooling run_by added (schema 1.3). A 1 @1.0 / B 3 @0.7 unchanged; already dark filled — not chart-moving. No fallacy_catalog (Jason). Draft, not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created. Basics, contribution, childhood, worldview (CHRIST at 0.7), all five LIO axes and mid_basin (true) filled from his published works (General Scholium, Opticks Query 31, Rules of Reasoning), letters to Bentley, three private theological manuscripts and four reference sources. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "key_early_reading changed from an empty list to UNKNOWN with a how_known note, as the coding guide asks. No other change."}
@@ -89,6 +90,8 @@ basics:
     how_known: "Posts from S1 and S2. S3 says he put no less effort into theology and biblical studies than into mathematics and physics."
 
 contribution:
+  primary_domain: physics
+  era_bucket: early_modern
   fields: {value: [mathematics, physics, optics, astronomy, "chemistry and alchemy", "theology and chronology"], certainty: 1.0, cites: [{source: S1, locator: "opening paragraph; Influence of the Hermetic tradition"}, {source: S3, locator: "opening section"}], how_known: "Two reference sources agree."}
   lasting_original_contributions:
     - {value: "The method of fluxions (the infinitesimal calculus), developed before Leibniz's independent work", year: 1665, kind: method, lasting: "the calculus", certainty: 1.0, cites: [{source: S1, locator: "opening paragraph ('original discoverer of the infinitesimal calculus'); International prominence"}, {source: S2, locator: "Biography (plague years)"}], how_known: "Two sources agree on the discovery and the plague-years date. Published only in 1704 (S1)."}
@@ -418,6 +421,20 @@ lane_b:
   reading: "As belief, not finding: Newton has the geometric form, acquired at about 20 rather than in childhood, without the circle. His God is a ruler distinct from the world, though present in space. The record does not test H1, which is about the circle; here the circle is absent. It is a case of form acquired in early adulthood, before the major work."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: christian_protestant
+    detail: "Public Protestant: Fellow of Trinity College; Samuel Clarke was his London parish priest. Britannica calls him a fervent if unorthodox Protestant (S1)."
+    cites: [{source: S1, locator: "Warden of the mint ('a fervent if unorthodox Protestant')"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "The file records Cambridge's resistance to James II (S1, S2) and does not name a Test Act, prison, exile, or a heresy prosecution."
+    cites: [{source: S1, locator: "Warden of the mint ('a fervent if unorthodox Protestant')"}]
+  practice_gap:
+    gap: mixed
+    evidence: "Public Trinity fellowship and parish tie (S1, S4) sit beside private anti-Trinitarian manuscripts: Twelve articles, Keynes MS 8 (S9, f. 1r) and S10 MS p. 36."
+    cites: [{source: S9, locator: "f. 1r"}]
 institutions:
   - {value: "Trinity College, Cambridge", role: "scholar (1664), minor fellow (1667), major fellow (1668)", years: "1661–1701", kind: university, certainty: 1.0, cites: [{source: S2, locator: "Biography"}, {source: S1, locator: "Career (fellowship 1667)"}], how_known: "Two sources; he resigned his Cambridge posts in 1701."}
   - {value: "University of Cambridge", role: "Lucasian Professor of Mathematics", years: "1669–1701", kind: university, certainty: 1.0, cites: [{source: S1, locator: "Career"}, {source: S2, locator: "Biography"}], how_known: "Two sources."}

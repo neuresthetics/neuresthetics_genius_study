@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 4
+  schema_version: "1.4"
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (executor agent for v8, RUNBOOK stage 3, batch A: early modern philosophers)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (stage 3, batch A). Basics from SEP 'David Hume' (Qu), Britannica (Cranston, first page) and My Own Life; religion from SEP 'Hume on Religion' (Russell). Worldview quotations from the edited texts at Hume Texts Online (Millican and Merivale): Enquiry §§9–12, Dialogues Part 12, Natural History §15. DRAFT SCORES for v8's review: primary_system BELOW_THRESHOLD (candidates AGNOS, SCEPT, ATHE, EMPIR are stubs; DEISM rejected); A 3 and C 4 at 0.5; B 4, D 4, E 4 at 0.7; mid_basin BELOW_THRESHOLD (A only 0.5). Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit fixes, stage 3 batch A (two blind runs at 59a8371). #512: SCEPT locator is E 12.24–25 (SBN 161–2), not E 12.34. #539: Advocates Library 1752–1757; end year from Britannica 'Adam Ferguson' (new S9), not inferred as 1763. #518, #527: the Enquiry 11 conclusion is the friend in his own person after the Epicurus speech (E 11.9–23). #524: 'most scholars' wording replaced by SEP §10. #545: Britannica's 1744 noted beside SEP's 1745 and flagged; 1.0 left pending v8 (conflict rule). Bylines: SEP Hume now Qu and Radcliffe; SEP religion now Russell and Kraal; Britannica now Cranston and Jessop. #510 left (stub-system rule awaits v8). Not reviewed."}
     - {date: 2026-10-08, by: "Grok Bot", summary: "P30 rule 5 age sweep: ages recomputed as event year − birth year, with no month adjustment (scripts/recompute_ages.py; every change is in reports/p30_age_changes.csv). No other value changed."}
@@ -48,6 +49,8 @@ basics:
   occupations: {value: [philosopher, historian, essayist, librarian, "diplomatic secretary"], certainty: 1.0, cites: [{source: S3, locator: "opening"}, {source: S1, locator: "§1"}], how_known: "Britannica: 'Scottish philosopher, historian, economist, and essayist'; SEP: Advocates Library, embassy secretary."}
 
 contribution:
+  primary_domain: philosophy
+  era_bucket: 18c
   fields: {value: [philosophy, epistemology, ethics, "philosophy of religion", history, economics], certainty: 1.0, cites: [{source: S3, locator: "opening"}, {source: S1, locator: "§1"}], how_known: "Two sources."}
   lasting_original_contributions:
     - {value: "Empiricist theory of causation and induction (causal inference from constant conjunction and custom)", year: "1739–1748", kind: theory, lasting: "the problem of induction; regularity theories of causation", certainty: 1.0, cites: [{source: S3, locator: "opening"}, {source: S1, locator: "§2"}], how_known: "Two sources."}
@@ -275,6 +278,18 @@ lane_b:
   reading: "As belief, not finding: lawful nature with no geometric form and no circle. A sceptic case at the LIO pole on B, D and E without a mid-basin God."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: unknown
+    detail: "The Enquiry argues against miracles and says our most holy religion is founded on faith, not reason. It does not say he is an atheist. Dialogue speakers were not used. Church of Scotland is family context."
+  conformity_pressure:
+    level: moderate
+    evidence: "His Edinburgh moral-philosophy candidacy was opposed with allegations of heresy and atheism; he also failed for the Glasgow logic chair."
+    cites: [{source: S3, locator: "'Early life and works'"}]
+  practice_gap:
+    gap: unknown
+    evidence: "No stated affiliation to compare."
 institutions:
   - {value: "Advocates Library, Edinburgh (Faculty of Advocates)", role: librarian, years: "1752–1757", kind: employer, certainty: 0.7, cites: [{source: S1, locator: "§1"}, {source: S7, locator: "MOL 11"}, {source: S9, locator: "opening"}], how_known: "Start: SEP and My Own Life ('In 1752, the Faculty of Advocates chose me their librarian'). End: Britannica's 'Adam Ferguson' says that in 1757 Ferguson succeeded 'his friend David Hume as keeper of the Advocates’ Library'. The earlier end year 1763 was the coder's inference from SEP and was wrong (lens audit #539)."}
   - {value: "British embassy in Paris", role: "private secretary to the British Ambassador", years: "1763–1766", kind: "government or state body", certainty: 0.7, cites: [{source: S1, locator: "§1"}], how_known: "SEP; end year from his return in 1766."}

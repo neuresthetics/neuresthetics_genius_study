@@ -43,12 +43,14 @@ AUDITS = (
     "batch-by-batch history is in [CHANGELOG.md](CHANGELOG.md)."
 )
 NEXT_STEPS = (
-    "Deepening of all 228 coded person files is done; P47–P50 darkness/hollow cues are applied; "
-    "charts refreshed (89 plotted, 139 not scorable). "
-    "Systems pass complete (77 sourced, 0 sourced but unscored, 0 stubs). "
-    "Roster frozen — no new people. "
-    "Open for Jason (not blocking): Augustine mid_basin under P4. "
-    "Revised rubric has not started. "
+    "Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. "
+    "It supersedes open PRs #6, #7, and #8, which are not merged. "
+    "Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. "
+    "Fourteen new core records are on this branch: Marcus Aurelius, Benjamin Franklin, Seneca, Thomas Jefferson, "
+    "Steven Weinberg, Richard Dawkins, Abdus Salam, Arthur Eddington, Antonie van Leeuwenhoek, Freeman Dyson, "
+    "Alessandro Volta, George Washington Carver, Edward Gibbon, and Alexander von Humboldt. "
+    "The score charts were regenerated on 2026-12-06. The face strip and brain-mountain image were left as they were. "
+    "Augustine mid_basin under P4 remains open. Revised rubric has not started. "
     "Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md)."
 )
 

@@ -1,6 +1,26 @@
 # Changelog
 
 
+## 2026-12-07 — P50 lifted; Franklin firmed up; Seneca added (Grok Bot)
+
+- Jason lifted the P50 roster freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 freeze text is unchanged and is no longer in force.
+- Franklin: the 9 March 1790 letter to Ezra Stiles repeats the creator creed and does not mention revelation, so the adult code stays below the bar. A and C are 0.7. The first public electrical reading is fall 1749, with April 1751 as the alternative. Death 17 April 1790, Philadelphia, from one magazine chronology.
+- Seneca added from Letter 65 and Of Providence. STOIC. A 3 and B 4, both at 0.7. He would plot. The Natural Questions were not opened.
+
+## 2026-12-07 — Marcus Aurelius and Benjamin Franklin (Grok Bot)
+
+- Two core records, both with their own words on God and on how the world runs. Marcus Aurelius: STOIC, A 3 and B 4, both at 0.5, from Casaubon's Meditations. Benjamin Franklin: primary system below the bar, A 0 and B 3, both at 0.5, from the autobiography and Pine's introduction. Both would plot faded. The chart images were not redrawn.
+- P50 had frozen the roster. These files were added because this run was asked to code uncoded core people. Whether the freeze is lifted is open for Jason.
+
+## 2026-12-07 — one schema for primary_domain, era_bucket, and religion_conformity (Grok Bot)
+
+- Schema 1.4 requires all three. Open PR #6 added `contribution.primary_domain` and called it schema 1.4. Open PR #7 added `contribution.era_bucket` and also called it schema 1.4. Open PR #8 added `religion_conformity` as schema 1.5 and left 1.4 unused. This branch supersedes those drafts with one version. It does not merge them.
+- `contribution.primary_domain` is one Lane A craft label from a fixed allowlist. Not a claim and not an LIO axis. No `secondary_domain`.
+- `contribution.era_bucket` is one coarse band for when the main work landed. Not a claim and not `basics.era_bucket` (the P2 year-range claim), which is unchanged.
+- `religion_conformity` is three Lane A fields: stated affiliation, documented conformity pressure, and documented practice gap. `unknown` when the sources are thin. The fear-of-conformity hypothesis stays in Lane B, in CODING_GUIDE §2, with a stated falsifier.
+- Every existing person file carries the three fields. A–E scores are unchanged. Spinoza's schooling stage `religious school` is now `other` with `run_by: religious body` (P21), which schema 1.4 rejects the old stage for.
+- The religion-conformity figure from the unmerged draft is included and was not redrawn.
+
 ## 2026-10-15 — systems charts (Grok Bot)
 
 - Added figures/systems_cause_locus.png and figures/people_systems_overlay.png, made by scripts/make_figures.py and approved by Jason. Margin strips and a box show systems with an axis not settled, there are no range bars, and readable names are used. Both are in the README under the people chart.

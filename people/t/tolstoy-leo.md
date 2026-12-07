@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 3
+  schema_version: "1.4"
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch H)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: '2026-10-25'
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: religious_heritage_by_birth / family_religion TODO→Russian Orthodox @0.7 (S1+S6; excommunication implies prior Orthodox membership). Baptism/catechism remain UNKNOWN without opened record. Chart-moving NO. No figures/; no fallacy_catalog."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch H, order P32: F 5, rank 50). Basics from Britannica (Morson). Worldview from The Kingdom of God Is Within You (preface dated 1893), Garnett translation, Gutenberg #4602 (web copy, 0.7 cap). Not a scientist (P30). primary_system CHRIST 0.5 (alt DEISM); A 2 at 0.7 (alt 3); B 3 at 0.5 (alt 4) under P41 by analogy (rejects miracles without stating exceptionless law); C, D, E UNKNOWN; mid_basin BELOW_THRESHOLD. Plotted (faded). Ruling question RQ1 batch H. Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Batch H audit (cae9cb2, run 1: hold): B 3 at 0.5 (alt 4) now cites the P41 extension for miracle rejection instead of an analogy. No value changes."}
@@ -47,6 +48,8 @@ basics:
   occupations: {value: ["novelist", "moral and religious teacher"], certainty: 0.7, cites: [{source: S1, locator: "opening"}, {source: S6, locator: "lead"}], how_known: "Britannica + Wikipedia."}
 
 contribution:
+  primary_domain: literature
+  era_bucket: 19c
   fields: {value: ["literature", "religious and moral thought"], certainty: 0.7, cites: [{source: S1, locator: "opening"}], how_known: "Britannica."}
   lasting_original_contributions:
     - {value: "Childhood (Detstvo)", year: 1852, kind: work, lasting: "first published work (S1)", certainty: 0.7, cites: [{source: S1, locator: "'Early years'"}], how_known: "Britannica."}
@@ -206,6 +209,20 @@ lane_b:
   reading: "A late, non-dogmatic Christianity: God as the source of life, no miracles."
   notes: "Belief model only. Chart cue after D1: faded filled (A 2 @ 0.7 corr; B 3 @ 0.5 corr)."
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: christian_other
+    detail: "Published Christian teaching as a guide for life, with miracles and church dogma set aside. No Orthodox baptism record is in the file."
+    cites: [{source: S2, locator: "Gutenberg ch. IV"}]
+  conformity_pressure:
+    level: moderate
+    evidence: "Excommunicated by the Russian Orthodox Church in 1901."
+    cites: [{source: S6, locator: "excommunication from the Russian Orthodox Church (1901)"}]
+  practice_gap:
+    gap: aligned
+    evidence: "A Confession and The Kingdom of God Is Within You affirm God and Christ's teaching and reject miracle-proofs. No return to the Orthodox church is in the file."
+    cites: [{source: S4, locator: "ch. XI"}]
 institutions: []
 collaborators: []
 

@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 7
+  schema_version: "1.4"
+  record_version: 8
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, second batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages and translations"
   collected_on: 2026-10-02
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (second batch, RUNBOOK §1 order). Basics from SEP (Miller, after Machamer), Britannica (Van Helden) and MacTutor. Worldview from the Letter to the Grand Duchess Christina (1615) in Drake's translation, read in two copies (Fordham excerpt; a course selection with the Joshua section). Coded CHRIST (Catholic) at 0.7. A 1 (0.7), B 3 (0.7), C 1 (0.5), D 2 (0.7), E 3 (0.7). mid_basin true. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit, batch 2 (two blind runs at e648145). Findings #69 (and #55, #57, #60): the 'inexorable and immutable' sentence is in the Fordham paragraph beginning 'This being granted…', not 'With regard to this argument…'; locators fixed in the statement, B_cause and E_scope (S5 p. 4 was already right). S4 is no longer described as Drake's translation: its translator and provenance are unknown and its wording differs from S5 in places (finding #70 note). Finding #62: self_described_science_religion_relation certainty 1.0 → 0.7 (secondary quotations cannot by themselves support 1.0, §7). Axis scores, primary_system and mid_basin unchanged. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Schema 1.1 → 1.2 (decision P8 adds basis recorded_interview and statement kind 'recorded interview'); no content change."}
@@ -52,6 +53,8 @@ basics:
   occupations: {value: [mathematician, "natural philosopher", astronomer, "university lecturer", "court mathematician and philosopher"], certainty: 0.7, cites: [{source: S1, locator: "§2"}], how_known: "SEP."}
 
 contribution:
+  primary_domain: physics
+  era_bucket: early_modern
   fields: {value: [mechanics, astronomy, "natural philosophy", "instrument making"], certainty: 1.0, cites: [{source: S1, locator: "§3"}, {source: S2, locator: "opening summary"}], how_known: "Two sources."}
   lasting_original_contributions:
     - {value: "Telescopic discoveries (moons of Jupiter and others) and an improved telescope", year: "1609–1610", kind: discovery, lasting: "Britannica: they 'revolutionized astronomy'", certainty: 1.0, cites: [{source: S1, locator: "§2; §3.2"}, {source: S2, locator: "opening summary"}], how_known: "Two sources."}
@@ -237,6 +240,20 @@ lane_b:
   reading: "As belief, not finding: form present, acquired at 18–19; no circle. The record does not test H1."
   notes: "Lane B separate from Lane A axis scores."
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: christian_catholic
+    detail: "The Castelli and Christina letters derive Scripture from the Holy Spirit and limit it to salvation. The file reads the aim as Catholic."
+    cites: [{source: S7, locator: "§4.2 Letter to Christina"}]
+  conformity_pressure:
+    level: high
+    evidence: "In 1633 he was convicted of vehement suspicion of heresy and kept under house arrest. He abjured before the Inquisition."
+    cites: [{source: S1, locator: "§2; §5"}]
+  practice_gap:
+    gap: mixed
+    evidence: "Christina and Castelli letters state a Catholic aim. The 1632 Dialogue drew the 1633 heresy sentence; the file says the abjuration was coerced and is not used as belief."
+    cites: [{source: S1, locator: "§5"}]
 institutions:
   - {value: "University of Pisa", role: "lecturer in mathematics", years: "1589–1592", kind: university, certainty: 0.7, cites: [{source: S1, locator: "§2"}], how_known: "SEP."}
   - {value: "University of Padua", role: "chair of mathematics", years: "1592–1610", kind: university, certainty: 0.7, cites: [{source: S1, locator: "§2"}], how_known: "SEP."}

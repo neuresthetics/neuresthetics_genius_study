@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 11
+  schema_version: "1.4"
+  record_version: 12
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (overnight agent run for Jason, first pool)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages, papers and letter translations"
   collected_on: 2026-10-02
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created. Basics, contribution, childhood and worldview filled from SEP (Kennedy; Oppy et al.), Britannica, MacTutor, the IAS page, Feferman's synopsis of the Collected Works, Todorov's 2007 portrait and the IAS-approved English translations of his letters to his mother and brother. Coded CLASS_THEISM at 0.5 (theist, following Leibniz; mathematical platonism recorded but not coded as PLATO). A, B, D at 0.7; C at 0.5; E TODO. mid_basin true under P4. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "mid_basin rechecked under decision P6 (B_cause scored on the account of nature): B_cause and mid_basin unchanged. Note added to mid_basin how_known. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit fixes: primary_system CLASS_THEISM at 0.5 -> BELOW_THRESHOLD, with CLASS_THEISM and CLTHEI named as candidates in a note (no scholar places him in a theist code; the simple or immutable God test is not shown). mid_basin unchanged (true at 0.7; it uses only A and B). Lutheran baptism (nominal_affiliations) 0.5 -> 0.7, one reliable source; the same Todorov fact in family_religion, religious_heritage_by_birth and baptism_or_initiation also 0.5 -> 0.7. Not reviewed."}
@@ -73,6 +74,8 @@ basics:
     how_known: "Three sources agree."
 
 contribution:
+  primary_domain: mathematics
+  era_bucket: 20c_early
   fields: {value: ["mathematical logic", "set theory", "philosophy of mathematics", "general relativity (cosmology)", philosophy], certainty: 1.0, cites: [{source: S1, locator: "opening paragraph; §1; §2"}, {source: S2, locator: "Gödel's theorems; Turn to philosophy"}, {source: S3, locator: "Biography"}], how_known: "Three sources agree."}
   lasting_original_contributions:
     - {value: "Completeness theorem for first-order logic", year: "1929", kind: theory, lasting: "a basic theorem of logic, taught everywhere (S2)", certainty: 1.0, cites: [{source: S1, locator: "§1"}, {source: S2, locator: "Gödel's theorems"}, {source: S3, locator: "Biography"}], how_known: "Three sources."}
@@ -300,6 +303,19 @@ lane_b:
   reading: "As belief, not finding: the form is present and was acquired by adolescence; the circle is explicitly rejected. The record does not test H1."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: other_stated
+    detail: "Unsent Grandjean questionnaire and private letters to his mother: 'My belief is theistic, not pantheistic.' Baptized Lutheran; not a member of any congregation."
+    cites: [{source: S10, locator: "p. 18 (Grandjean questionnaire)"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "The file does not document a sanction for religious dissent in this working setting."
+  practice_gap:
+    gap: aligned
+    evidence: "The questionnaire and the 1961 letters keep a rational theism and reject pantheism. No congregational profession is in the file."
+    cites: [{source: S6, locator: "letter to his mother, 23 July 1961"}]
 institutions:
   - {value: "University of Vienna", role: "student; Privatdozent", years: "1924–1939", kind: university, certainty: 1.0, cites: [{source: S1, locator: "§1"}, {source: S3, locator: "Biography"}], how_known: "Two sources. The Privatdozentur (1933) was cancelled under the Nazi regime (S1)."}
   - {value: "Vienna Circle (Schlick's group)", role: "attended meetings", years: "c. 1926–1936", kind: other, certainty: 0.7, cites: [{source: S1, locator: "§1"}, {source: S6, locator: "letter of 15 August 1946"}], how_known: "SEP and his own letter; years approximate."}

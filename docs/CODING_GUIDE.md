@@ -41,9 +41,11 @@ How the rules map onto fields:
 
 ## 2. Lanes
 
-- **Lane A** (descriptive): `basics`, `contribution`, `childhood`, `worldview`, `timing`, `institutions` and `collaborators` hold facts with sources. Write them so that someone who rejects Lane B can still use them.
-- **Lane B** (labeled belief model): only `lane_b.*` and the body section "Lane B notes (labeled belief model)". Lane B language stays out of Lane A fields. Write "geometric form present: yes, because ...". Don't write "this explains the genius".
+- **Lane A** (descriptive): `basics`, `contribution`, `childhood`, `worldview`, `timing`, `religion_conformity`, `institutions` and `collaborators` hold facts with sources. Write them so that someone who rejects Lane B can still use them. `religion_conformity` is public record only (schema 1.4, §8). It does not feed Lane B.
+- **Lane B** (labeled belief model): only `lane_b.*` and the body section "Lane B notes (labeled belief model)". Lane B language stays out of Lane A fields. Write "geometric form present: yes, because ...". Don't write "this explains the genius". The fear-of-conformity hypothesis below is Lane B. It is not a finding, and a Lane A frequency does not confirm it.
 - **Heritage** is context only.
+
+**Lane B hypothesis (religion conformity; can fail).** People stated a public religious affiliation because violence or ostracism made dissent costly, and their documented words or acts diverged from that affiliation where the cost was high. This is a belief model, not a result. Lane A does not test it. What would falsify it: among people with documented `high` or `severe` conformity pressure, `practice_gap` is not more often `mixed` or `divergent` than among people with documented `low` pressure; or the documented gaps sit mainly where dissent was safe; or people under documented severe pressure are `aligned`, with no contrary document in the file. A thin record (`unknown`) does not count for or against the hypothesis. Do not write this hypothesis into `religion_conformity` or into any LIO score.
 
 Glossary (v7.1 data book, section 3 "Dictionary", verbatim):
 
@@ -107,7 +109,7 @@ Rules for the table (decisions P15, P24, P25, v8's picks, 2026-10-02):
 - When a 1.0 value rests on two sources but a detail in it rests on one, put the detail in its own note at 0.7, or cap the whole field at 0.7.
 - **A real dispute** (P30) is when reliable sources give different values for the same event and both can't be true. That gives 0.5, with the alternative named. If the values may refer to different events (two sources naming different tutors), it is not a dispute: record each as its own entry at its own certainty (0.7 for one source each; P29).
 - A source that draws on another (MacTutor's Riemann biography on Dedekind's Lebenslauf) is not independent of it, so the pair gives 0.7 (P29). A friend's memoir is not a primary document.
-- Derived fields take the lowest certainty of their inputs: `era_bucket` from `first_lasting_contribution_year` (unless every candidate year falls in the same bucket), `timing.age_at_first_lasting_contribution` from the birth date and that year, `region_of_birth` from the birth place.
+- Derived fields take the lowest certainty of their inputs: `basics.era_bucket` from `first_lasting_contribution_year` (unless every candidate year falls in the same bucket), `timing.age_at_first_lasting_contribution` from the birth date and that year, `region_of_birth` from the birth place. `contribution.era_bucket` is not one of these: it is a plain label, with no certainty.
 - **Ages** (P30). Every age field is event year − birth year, with no month adjustment. `python3 scripts/recompute_ages.py --check` lists any age that differs.
 - The validator warns on a non-worldview 1.0 that cites one non-primary source.
 
@@ -116,7 +118,7 @@ Certainty is about the claim, not the source. A primary letter can support only 
 - **Single sources count** (P48, decided by Jason, 2026-10-21; amended 11:52 the same day by Jason). A score backed by one audited, passing source is legitimate; do not set it back to UNKNOWN or BELOW_THRESHOLD for want of a second source. Its certainty still follows P15 and the basis ceilings. The chart shows two separate cues. Darkness shows certainty, as before: dark at ≥ 0.7, faded below, using the lower of A and B. Fill shows corroboration: each scored LIO axis carries `support`, `corroborated` (two or more independent agreeing sources) or `single` (one source); a person's dot is filled only if both A and B are corroborated, and a hollow ring otherwise. `support_level()` in `scripts/lib/records.py` computes it.
 - **Source quality** (P47, decided by Jason, 2026-10-21). Label every source with `source_quality`: primary / own words, scholarly edition or monograph, scholarly reconstruction, reference entry, unofficial web copy, archive scan (OCR only), newspaper interview, study roster, or other.
 - **Scholars' reconstructions** (P49, decided by Jason, 2026-10-21; RQ-AA8-1). A scholar's reconstruction of a person's view, including a non-scientist's account of nature for B, scores at most 0.5 with basis `scholarly_reconstruction`.
-- **Roster frozen** (P50, decided by Jason, 2026-10-21). No new people; deepen the 215 coded records.
+- **Roster frozen, then lifted** (P50). On 2026-10-21 Jason froze the roster: no new people, deepen the 215 coded records. On 2026-12-06, 7:09 PM Pacific, Jason lifted that freeze. Uncoded core people may be coded again. The 2026-10-21 text stays in OPEN_DECISIONS as the decision it was.
 
 ## 4. Sentinels and empty values
 
@@ -266,14 +268,14 @@ Notes:
 - Dates follow the conventions in [DATA_DICTIONARY.md](DATA_DICTIONARY.md#1-conventions). When sources disagree, give the best-supported value, put the others in `alternatives`, and set certainty 0.5 if the dispute is real (the test is in §3, P30).
 - `first_lasting_contribution_year` (decisions P13 and P23, v8's picks, 2026-10-02): P13 is the rule, and no coder-chosen "defining work" is allowed. The year is the year of the earliest listed item in `contribution.lasting_original_contributions` that is itself a lasting contribution. Don't prune the list to move the year. An item can be removed only if it isn't lasting, and the record states the reason. Early work that is not listed (a doctoral thesis, early papers) can set the year only if it is added to the list with a source and is itself lasting (see **Contribution** below).
 - The list need not be complete, but it must include the earliest lasting contribution that the sources read name (decision P17), and the latest one (P30 addendum). A published letter can be such a work (the Leibniz–Clarke correspondence, 1715–16). The period end can't leave out a major late public work just because it wasn't listed.
-- When an item is dated as a range, use the range's **start** year (decision P12, v8's pick, 2026-10-02): penicillin "1942–1945" gives 1942. For the period end, a range gives its end year (P30 addendum): Kant's period ends in 1788. If the sources do not date the start (a decade such as "1920s", or a cumulative "by 1921"), do not guess: write the item's `year` as the sources give it; the item sets the first-lasting year only once a source dates its start, and the how_known says the year might be earlier. Recompute `era_bucket` and `timing.age_at_first_lasting_contribution` whenever the year changes.
+- When an item is dated as a range, use the range's **start** year (decision P12, v8's pick, 2026-10-02): penicillin "1942–1945" gives 1942. For the period end, a range gives its end year (P30 addendum): Kant's period ends in 1788. If the sources do not date the start (a decade such as "1920s", or a cumulative "by 1921"), do not guess: write the item's `year` as the sources give it; the item sets the first-lasting year only once a source dates its start, and the how_known says the year might be earlier. Recompute `basics.era_bucket` and `timing.age_at_first_lasting_contribution` whenever the year changes. Recompute `contribution.era_bucket` from the rules under Contribution, not from the P2 table.
 - **Dating a contribution** (P30, replacing P29's "first publication"). Use the year of the person's earliest documented public statement of the result: in print (the full work, a printed abstract, or a printed notice that states the result, such as Gauss's 17-gon notice of 1796), a documented public lecture or reading, or a formal submission. Darwin's coral-reef theory is 1837 (read to the Geological Society on 31 May 1837).
   - Classified work kept out of print by secrecy (von Neumann's implosion work, Turing at Bletchley) is dated by its documented work years. This is the only exception; other unpublished work is dated by the rule above.
   - Posthumous publication: date the item by its last documented act in life (a submission, a lecture, a dated manuscript), or by the death year if there is none. Riemann's 1854 Habilitation lecture is 1854.
   - No documented public statement in life: date the item by its documented composition date, and say so in the note. The death cap still applies (P30 addendum).
   - The period never runs past death: Pascal's period ends in 1662 at the latest, Hume's in 1776 at the latest (P30 addendum). As evidence for the worldview, a late private writing published after death counts like any other adult evidence (P31, replacing the addendum's restriction).
-- **Undated works** (P39, v8's pick, 2026-10-15). If no listed lasting contribution can be dated, the first-lasting year, the span, working_years and the first-lasting age are UNKNOWN; `era_bucket` is still filled when every adult year falls in one bucket, at the certainty of the life dates.
-- `era_bucket` (decision P2) follows from that year. A year on an edge goes to the later bucket: 1600 is `1600 to 1749`, 1950 is `1950 on`. Birth year stays in `basics.birth.date`, so a birth-year version can be computed for a sensitivity check:
+- **Undated works** (P39, v8's pick, 2026-10-15). If no listed lasting contribution can be dated, the first-lasting year, the span, working_years and the first-lasting age are UNKNOWN; `basics.era_bucket` is still filled when every adult year falls in one bucket, at the certainty of the life dates.
+- `basics.era_bucket` (decision P2) follows from that year. A year on an edge goes to the later bucket: 1600 is `1600 to 1749`, 1950 is `1950 on`. Birth year stays in `basics.birth.date`, so a birth-year version can be computed for a sensitivity check. This claim is not `contribution.era_bucket`:
 
   | bucket | years |
   |---|---|
@@ -293,6 +295,61 @@ Notes:
 - List only original contributions that are still used or built on, with `lasting` saying what rests on them.
 - `evidence_of_impact` uses concrete markers: named laws or units, textbook canon, assessments by later major figures, honours.
 - `definition_fit` is `clearly meets`, `arguable` or `does not meet` against the Lane A definition (lasting original impact; not collectives, transient fame, or mastery without originality). It feeds roster status decisions, which are Jason's.
+- **`primary_domain`** (schema 1.4, 2026-10-27). One short label for the person's main craft. Lane A metadata for later slices and queues. It is not a claim: no certainty, no cites, no alternatives. It is not an LIO axis, and it does not change A–E, `mid_basin`, or `primary_system`. It is not `identity.roster.field` or `field_bucket` (those stay a checked copy of the roster row). There is no `secondary_domain`. `worldview.secondary_system` is a required scored claim with a sentinel, not a pattern for an optional second craft.
+  - Fill it from the public record already in the file (`lasting_original_contributions`, `contribution.fields`, occupations). Use a well-known public identity only when that record is thin. Pick the domain of the lasting contribution, not every office the person held. A polymath gets the one domain most central to that contribution.
+  - A coded person file uses an allowlist value. `TODO` is only for the uncoded template. Do not use `UNKNOWN` or `BELOW_THRESHOLD`.
+  - Allowlist (lowercase snake_case). Add a value only when none of these fits, and add it in `schema/person.schema.json` in the same edit:
+
+    | label | use for |
+    |---|---|
+    | `mathematics` | mathematics, including logic and mathematical physics when the lasting work is the mathematics |
+    | `physics` | physics, including theoretical astrophysics when the craft is theoretical physics |
+    | `chemistry` | chemistry, including structural chemistry of biomolecules when that is the craft |
+    | `biology` | biology and the life sciences, including genetics, natural history, and ethology |
+    | `medicine` | medicine, anatomy, surgery, and clinical discovery |
+    | `astronomy` | observational astronomy, celestial mechanics as astronomy, and cosmology when the craft is astronomy |
+    | `philosophy` | philosophy, including political philosophy |
+    | `theology` | theology and religious systems as the main craft |
+    | `literature` | poetry, fiction, and drama |
+    | `music` | composition and musical performance as the lasting work |
+    | `visual_arts` | painting, sculpture, and cinema |
+    | `history` | history and historiography |
+    | `politics_statecraft` | statecraft, political leadership, and military strategy |
+    | `economics` | economics and political economy |
+    | `psychology` | psychology, including psychiatry when the lasting work is a theory of mind |
+    | `computer_science` | computer science and artificial intelligence, including the founding of programmable computing and information theory |
+    | `engineering` | engineering of systems and production, when that rather than a device patent is the lasting work |
+    | `invention` | devices and practical inventions |
+    | `linguistics` | linguistics |
+    | `law` | law as the lasting work |
+    | `education` | education as the lasting work |
+    | `anthropology` | anthropology |
+    | `geology` | geology |
+    | `geography` | geography and travel writing whose lasting work is geographical |
+    | `architecture` | architecture |
+
+    Merges, so the list does not grow by near-duplicates: cinema is `visual_arts`; military strategy is `politics_statecraft`; a chemist who determined a biological structure stays `chemistry` when that is the craft. `law`, `education`, and `geology` are on the list for later records; none of the coded people uses them yet.
+- **`era_bucket`** (schema 1.4, 2026-10-27). One coarse band for when the person's main work landed. Lane A metadata for later slices. It is not a claim: no certainty, no cites, no alternatives. It is not an LIO axis, and it does not change A–E, `mid_basin`, or `primary_system`. It is not `basics.era_bucket` (decision P2). That field stays the fine year-range claim derived from `first_lasting_contribution_year`. There is no second coarse band. Do not recode the P2 claim when filling this label.
+  - A coded person file uses an allowlist value. `TODO` is only for the uncoded template. Do not use `UNKNOWN` or `BELOW_THRESHOLD`.
+  - Take the dates already in the file. Do not add a person, and do not look up a new year, to fill it.
+  - **Dated window.** Use `timing.major_work_period` when it has a year or a year span (`42–19 BCE` is −42 through −19). A single year is a window of that year. If the period is `UNKNOWN`, use the earliest through the latest year on `contribution.lasting_original_contributions`. If none of those is dated, use the years on `contribution.major_works`. If those are undated too and both a birth year and a death year are in the file, use adult life: birth year + 20 through the death year (or birth through death if death is earlier). If only a birth year is in the file and the person is not living, use birth year + 40. A death value of `UNKNOWN` whose `how_known` says the person is living is not a death year.
+  - **Band of a window.** Count every year from the start through the end, inclusive. The label is the band with the most years. A tie goes to the later band. A year on a cutoff belongs to the later band, because each lower bound below is inclusive and each upper bound is exclusive.
+  - **`living_or_recent`.** This is the band for a year of 2000 or later. A person who is still living stays in the earlier band when most of the dated window is before 2000. Late-career peak means at least half the window's years are 2000 or later. A span that merely continues past 2000 does not by itself move the label.
+  - **No dated window.** If the file states no year under the rules above, but every candidate year it does state (a floruit, a traditional century, a P2 bucket that sits wholly inside one band) is before 500 CE, use `ancient`.
+  - Allowlist. Add a value only when none of these fits, and add it in `schema/person.schema.json` in the same edit:
+
+    | label | years of the main work |
+    |---|---|
+    | `ancient` | through 499 CE (year < 500), including every BCE year |
+    | `medieval` | 500–1499 |
+    | `early_modern` | 1500–1699 |
+    | `18c` | 1700–1799 |
+    | `19c` | 1800–1899 |
+    | `20c_early` | 1900–1949 |
+    | `20c_late` | 1950–1999 |
+    | `living_or_recent` | 2000 and after |
+
+    Year 500 is `medieval`, not `ancient`. Year 1500 is `early_modern`. Year 1700 is `18c`. Year 1800 is `19c`. Year 1900 is `20c_early`. Year 1950 is `20c_late`. Year 2000 is `living_or_recent`.
 
 **Childhood.**
 - Record facts only. `early_mathematics` is the highest level reached before about 18.
@@ -310,7 +367,40 @@ Notes:
 - `geometric_form_present` and `circle_present` are `yes` / `partly` / `no` / `unclear`. `form_acquired` is `childhood or adolescence` / `adulthood, before major work` / `through the profession` / `unclear`.
 - Each needs cites like any claim.
 - `reading` states what the case means for H1, *as belief*. A case that cuts against H1 should be recorded just as carefully as one that fits.
+- The religion-conformity fear hypothesis is stated in §2. It lives here, not in `religion_conformity`. Do not add a per-person verdict that someone conformed out of fear. A person file's Lane B notes may say the case is compatible with the hypothesis or cuts against it only by pointing at the Lane A fields, and must name the falsifier in §2. Absence of a gap is not evidence of courage, and presence of a gap is not evidence of fear.
 
+**Religion conformity** (schema 1.4, 2026-11-05). Three small Lane A fields under `religion_conformity`. They do not change A–E, `mid_basin`, `primary_system`, `basics.era_bucket`, or the charts. They are not claims with certainty: a controlled value, one line, and a source. `unknown` is the default when the sources read are thin. Do not pad.
+
+Do not label anyone a secret unbeliever, and do not guess inner belief. Record a public statement, a public office, or a documented text or act. Banned in the one-line fields: "unbeliever", "hypocrisy", "really believed", "secretly", and the same idea in other words. The validator rejects those phrases.
+
+`primary_system` is not a stated affiliation. A CHRIST or ATHE code does not set the label. `family_religion`, infant baptism, childhood catechism, and `religious_heritage_by_birth` do not set it. A formulaic will preamble does not (P42). Fiction and a character's words do not (P42). A disciples' compilation is not the person's statement unless the file already treats a sentence as their own voice.
+
+- **`stated_affiliation`**. The adult public affiliation or stance.
+  - `christian_catholic`, `christian_protestant` (Anglican, Lutheran, Reformed, Methodist, Baptist, Congregational, Presbyterian, Quaker), `christian_orthodox`, `christian_other` (publicly Christian and the denomination is not in the file, or a Unitarian or other non-Nicene statement that still says Christian).
+  - `jewish`, `muslim`, `hindu`, `buddhist`, `confucian`, `daoist`.
+  - `other_stated`: a public stance outside that list (a civic cult they stated, a published metaphysical theology they claimed and no church).
+  - `secular`: their own words say atheist, agnostic, freethinker, humanist, no religion, or that they do not practice. A scholar's adjective is not enough. If the words are a private letter or a posthumous memoir, the detail says so.
+  - `mixed`: two public affiliations, or an explicit combination, in the same adult period.
+  - `none_stated`: the adult record was checked and no affiliation was stated. Say what was checked. Use this only when the check is real; otherwise `unknown`.
+  - `unknown`: the file does not settle it.
+  - A non-`unknown` label needs a cite already in the file, or a well-known scholarly or primary source added to `sources`. The detail is one line.
+
+- **`conformity_pressure`**. Documented risk for religious dissent in that place and working years. Do not infer the level from the century or the region alone. One line of evidence and a cite, unless `unknown`.
+  - `severe`: death, torture, or the same kind of destruction was a used sanction against religious dissent (a working capital inquisition, an execution for impiety, blasphemy, or apostasy, a camp or execution for religion).
+  - `high`: prison, exile, legal incapacitation, or a formal heresy or blasphemy prosecution was a used sanction, short of that capital apparatus.
+  - `moderate`: censorship, loss of post, excommunication, a professional bar, or a civic disability (a test act, recusancy fines), without a working capital apparatus in their immediate setting.
+  - `low`: the sources document that religious dissent was legally protected or openly unpunished.
+  - `unknown`: the sources read do not document the setting's risk.
+
+- **`practice_gap`**. Whether documented adult letters, published work, or behavior diverged from the stated affiliation. Observable comparison only.
+  - `aligned`: at least one documented adult act or text matches the stated affiliation, and the file has no documented adult act or text that contradicts a core public claim of it.
+  - `mixed`: both a documented match and a documented contradiction (a public office in one church, and letters or manuscripts that reject a core doctrine of that church).
+  - `divergent`: a documented contradiction, and no remaining documented adult endorsement of the stated affiliation.
+  - `unknown`: stated affiliation is `unknown` or `none_stated` (nothing to compare), or the sources do not contain a comparison.
+  - No contradiction found is not `aligned`. Alignment needs a positive documented match.
+  - The validator requires `unknown` when the label is `unknown` or `none_stated`.
+
+Prefer a source already in the person file. Add a scholarly or primary source only when the file does not already document a point you can actually cite. Do not add a source in order to upgrade `unknown`.
 **Institutions and collaborators.** Use `roster_id` when the other person is on the roster (the validator checks it). Use institution kind `research institute` for a body that exists mainly for research outside a university's teaching (IAS, the Kaiser Wilhelm and Max Planck institutes, Dublin IAS, Institut Pasteur, the Royal Institution) (P21).
 
 **Schooling** (P21, schema 1.3). `stage` is the level: home, elementary school, grammar or secondary school, apprenticeship, tutor, university, self-directed, other. Who ran the school goes in the optional `run_by` field: religious body, state or municipal, private, charity, family, other. The old stages `religious school` and `dame or charity school` mixed the two and are valid only in schema 1.2 files.

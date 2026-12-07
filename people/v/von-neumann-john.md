@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 5
+  schema_version: "1.4"
+  record_version: 6
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch B)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (stage 3 batch B). Basics from MacTutor. Religion from a colleague's recollection, Seeger, 'Von Neumann, Jewish Catholic' (PSCF 40, 1988): nominal Catholic after his first marriage and Catholic instruction in his last illness. No statement of his own on religion was read, and no recorded interview of him on religion was found (the P8 interview route is unavailable). primary_system BELOW_THRESHOLD. B 4 (0.5) from working science; A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. All scores are drafts for v8's review. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit fix, stage 3 batch B (two blind runs at 3db6511). #352: full_name now follows MacTutor ('born János von Neumann'); the earlier 'born János Neumann' is kept only as a marked inference from the 1913 title. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Stage 3 rulings P14–P28 (v8, main 6aeba87), schema 1.3. B_cause 4 (0.5) → BELOW_THRESHOLD (no remark of his own on natural law) (P16); D_authority BELOW_THRESHOLD → UNKNOWN (the Psalms recitation is practice, off-point) and E_scope stays BELOW_THRESHOLD (working science; the draft's UNKNOWN reverted), A, C notes rewritten (P19); first_lasting_contribution_year how_known and the ordinals item year rewritten without a chosen year, alternative 1924 named (P12, P23, P25); tutor Fekete 0.7 → 0.5 with Fejér named, marriage date alternatives named (P25); Lutheran Gymnasium stage religious school → grammar or secondary school, run_by religious body (P21); major_work_period how_known cites the sources' dates (P23); Seeger's 1947 quotation marked primary check pending (P26); mid_basin note rewritten; IAS kind university → research institute (P21); single-source 1.0 fields → 0.7 (P15) (era_bucket, definition_fit, working_years); region_of_birth, region_of_work, sex keep 1.0 with a Seeger cite. Not reviewed."}
@@ -52,6 +53,8 @@ basics:
   occupations: {value: ["mathematician", "physicist", "computer pioneer", "government scientific adviser"], certainty: 1.0, cites: [{source: S1, locator: "Summary; Biography"}, {source: S2, locator: "paragraphs 4–5"}, {source: S4, locator: "opening summary"}], how_known: "Three sources."}
 
 contribution:
+  primary_domain: mathematics
+  era_bucket: 20c_early
   fields: {value: ["set theory", "operator theory", "quantum mechanics", "game theory", "hydrodynamics", "computer science"], certainty: 1.0, cites: [{source: S1, locator: "Summary; Biography"}, {source: S2, locator: "paragraphs 7–8"}, {source: S4, locator: "opening / European career"}], how_known: "Three sources."}
   lasting_original_contributions:
     - {value: "Definition of the ordinal numbers", year: "1923–1924", kind: "concept or term", lasting: "the definition used today", certainty: 0.7, cites: [{source: S1, locator: "Biography (doctorate paragraph)"}], how_known: "MacTutor gives his age (20), not the year, so the item is dated by the age window (P12, P23). Was '1923'."}
@@ -150,6 +153,19 @@ lane_b:
   reading: "As belief, not finding: form present, circle unclear. The record does not test H1."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: christian_catholic
+    detail: "Baptized Roman Catholic in 1930 (family conversion dated 1929 or 1930). Catholic burial at his death. No words of his on religion are in the file."
+    cites: [{source: S7, locator: "baptism paragraph"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "No religious sanction (death, prison, exile, prosecution, censorship, excommunication, or loss of post) is recorded in the file."
+  practice_gap:
+    gap: aligned
+    evidence: "Catholic burial and reported last-illness instruction match the 1930 baptism. No contrary membership is in the file."
+    cites: [{source: S2, locator: "last paragraph"}]
 institutions:
   - {value: "Institute for Advanced Study, Princeton", role: "one of the original six mathematics professors", years: "1933–1957", kind: "research institute", certainty: 1.0, cites: [{source: S1, locator: "Biography (1933)"}, {source: S2, locator: "paragraph 3"}, {source: S4, locator: "Princeton, 1930–42"}], how_known: "Three sources. Kind 'research institute' (P21)."}
   - {value: "Los Alamos Scientific Laboratory", role: consultant, years: "1943–1955", kind: "government or state body", certainty: 1.0, cites: [{source: S1, locator: "Biography (war work)"}, {source: S4, locator: "World War II"}], how_known: "MacTutor and Britannica."}

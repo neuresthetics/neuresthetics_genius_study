@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 7
+  schema_version: "1.4"
+  record_version: 8
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, third batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages and library scans"
   collected_on: 2026-10-02
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (third batch, RUNBOOK §1 order). Basics from Britannica (Bensaude-Vincent, first page) and the Science History Institute. Worldview from two of his own books in Presidential Library scans on the Internet Archive: Materialy dlya suzhdeniya o spiritizme (1876; his April 1876 lectures, pp. 376–377) and Zavetnye mysli (1903–1905; p. 136 note and the Afterword, p. 426), each passage checked on the page images. primary_system BELOW_THRESHOLD (DEISM and CHRIST considered). B 4 (0.7); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Schema 1.1 → 1.2 (decision P8 adds basis recorded_interview and statement kind 'recorded interview'); no content change."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit, batch 3 (run 2, #81; run 1 noted the same): the p. 426 Afterword quotation stops mid-sentence (it continues ', получится неустойчивая и слащавая шаткость'), so the trailing cut is now marked [...]. No score changed. Not reviewed."}
@@ -51,6 +52,8 @@ basics:
   occupations: {value: [chemist, "university professor", "government official (weights and measures)"], certainty: 1.0, cites: [{source: S1, locator: "'Early life and education'"}, {source: S2, locator: "'Later Lives'"}], how_known: "Two sources."}
 
 contribution:
+  primary_domain: chemistry
+  era_bucket: 19c
   fields: {value: [chemistry, metrology, "industrial and economic policy"], certainty: 0.7, cites: [{source: S1, locator: "opening"}, {source: S2, locator: "'Later Lives'"}], how_known: "Chemistry from both; the rest from SHI."}
   lasting_original_contributions:
     - {value: "Periodic law and periodic table of the elements, with predicted elements (gallium, scandium, germanium) and corrected atomic weights", year: "1869–1871", kind: "law or principle", lasting: "framework of chemistry", certainty: 1.0, cites: [{source: S1, locator: "'Formulation of the periodic law'"}, {source: S2, locator: "'Who Got There First?'"}], how_known: "Two sources."}
@@ -198,6 +201,18 @@ lane_b:
   reading: "As belief, not finding: form partly present (predictive law); A BELOW; B 4 @0.7 corroborated; unplotted (A blocks)."
   notes: "Lane B only. Chart-moving NO."
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: unknown
+    detail: "A published triad names religion beside art and science but states no church. A son's report that he left the Church is not his own words."
+    cites: [{source: S3, locator: "p. 426"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "No documented sanction against religious dissent in the sources read."
+  practice_gap:
+    gap: unknown
+    evidence: "No stated affiliation to compare."
 institutions:
   - {value: "St. Petersburg Technological Institute", role: professor, years: "1864–1866", kind: university, certainty: 0.7, cites: [{source: S1, locator: "'Early life and education'"}, {source: S2, locator: "'Who Got There First?'"}], how_known: "Two sources; end year is the coder's estimate."}
   - {value: "University of St. Petersburg", role: "professor of chemical technology, then of general chemistry", years: "1865–1890", kind: university, certainty: 1.0, cites: [{source: S1, locator: "'Early life and education'"}, {source: S2, locator: "'Later Lives'"}], how_known: "Two sources; left in 1890 after an official rebuke."}

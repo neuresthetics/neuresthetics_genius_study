@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 5
+  schema_version: "1.4"
+  record_version: 6
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, third batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (third batch, RUNBOOK §1 order). Basics from Britannica (Kojevnikov, first page), MacTutor and the Nobel biography. No writing by Dirac on religion could be checked: the 1963 Scientific American article is access-restricted on the Internet Archive, the FSU Library scan of his 1976 Lindau lecture notes sits behind a bot challenge, and the 1927 Solvay remarks survive only in Heisenberg's later reconstruction (another person's report). primary_system BELOW_THRESHOLD (ATHE candidate, stub). B 4 at 0.5 from his working science (P6); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Schema 1.1 → 1.2 (decision P8 adds basis recorded_interview and statement kind 'recorded interview'); no content change."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Stage 3 lens-audit rulings applied to the batch's other records (OPEN_DECISIONS P14–P28, v8's picks, 2026-10-02). Schema 1.2 → 1.3. One reliable source caps a fact at 0.7; derived fields take the lowest certainty of their inputs; BELOW_THRESHOLD vs UNKNOWN per P19; kind lists (P21: research institute, school stage and run_by, scholarly edition); basis inference_from_work for 0.5 inference from working science (P24). Full before → after list: reports/stage3_rulings_changes.csv. Not reviewed."}
@@ -51,6 +52,8 @@ basics:
   occupations: {value: ["theoretical physicist", "university professor"], certainty: 1.0, cites: [{source: S1, locator: "opening"}, {source: S2, locator: "Biography"}], how_known: "Two sources."}
 
 contribution:
+  primary_domain: physics
+  era_bucket: 20c_early
   fields: {value: ["quantum mechanics", "quantum electrodynamics", "theoretical physics"], certainty: 1.0, cites: [{source: S1, locator: "opening"}, {source: S2, locator: "Summary"}], how_known: "Two sources."}
   lasting_original_contributions:
     - {value: "General mathematical formulation of quantum mechanics (q-numbers, Poisson-bracket analogy; transformation theory)", year: "1925–1926", kind: theory, lasting: "foundation of quantum mechanics", certainty: 1.0, cites: [{source: S1, locator: "paragraph after 'Physics and Natural Law'"}, {source: S2, locator: "Biography (1925 paragraph)"}], how_known: "Two sources."}
@@ -171,6 +174,17 @@ lane_b:
   reading: "As belief, not finding: form partly present (mathematical beauty as guide), circle unclear. The record does not test H1."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: unknown
+    detail: "The 1963 'God is a mathematician' line is a hedged metaphor. The 1976 lecture has no theology. 'God and the Big Bang' was not opened."
+  conformity_pressure:
+    level: unknown
+    evidence: "The file does not document a sanction for religious dissent in this working setting."
+  practice_gap:
+    gap: unknown
+    evidence: "No adult affiliation is stated in the texts that were opened."
 institutions:
   - {value: "University of Cambridge (St John's College)", role: "fellow (1927); Lucasian Professor of Mathematics (1932–1969)", years: "1923–1969", kind: university, certainty: 1.0, cites: [{source: S2, locator: "Biography"}, {source: S3, locator: "paragraph 1"}], how_known: "Two sources."}
   - {value: "Florida State University", role: "professor of physics", years: "1971–1984", kind: university, certainty: 1.0, cites: [{source: S1, locator: "'Dirac taught at Cambridge' paragraph"}, {source: S2, locator: "Biography (1971)"}], how_known: "Two sources."}

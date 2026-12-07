@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 2
+  schema_version: "1.4"
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA8; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4 labels filled from the unmerged drafts. Shape fix only: statement language moved to note; changes_over_life uses value; first_evidence is UNKNOWN because no axis is scored at 3 or 4 (P27). LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #199/228, F 3, rank 212). Goals: letters own words if any; keep silence if none; do not force plot. Music/liturgy subject alone does not score A or religion. Read: Tchaikovsky Research Letter 633 (30 Oct/11 Nov 1877 von Meck — reason rejects Orthodox/Christian dogmas; pantheistic future life; still turns to Christ in prayer); Letter 659 (23 Nov/5 Dec 1877 von Meck — poetic church bonds / Liturgy & Vigil as artistic delight; lost dogmas; pantheistic eternity of nature; convinced no eternal life vs instinct for mother); Letter 5046 (26 Sept/8 Oct 1893 to K.R. — rejects God the Judge/Avenger; still 'creator and source of all blessings'; dreams of Gospel 'Come unto me'). Wikipedia EN bio (P50 dual bio; Cyrillic native name) + Religious views page (secondary; scholars disagree Sizko vs Zakharova — not used to force a code). P47 source_quality on S1–S7. primary_system UNKNOWN → BELOW_THRESHOLD (leads CHRIST, PANT; no listed code fits; Liturgy Op.41 / Vigil Op.52 are works not profession). A UNKNOWN → BELOW_THRESHOLD (mixed A 0–1 Christ-prayer/creator vs A 4 pantheistic nature; neither ≥0.5). B stays UNKNOWN (not a scientist, P30; pantheistic eternity remark is afterlife/locus, not P16 nature-law). C/D BELOW_THRESHOLD leads only; E UNKNOWN; mid BELOW. first_evidence 1877. Chart-moving NO (still unplotted). No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-20, by: "Grok Bot", summary: "AA8 audit fixes: premiere days labelled Old Style (4 March 1877 and 28 October 1893 New Style); 1880 revision of Romeo and Juliet noted."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA8, order P32: F 3, rank 212). Source: Britannica, signed by Alexander Poznansky (scholars edition, read in full). Lasting work: Romeo and Juliet (completed 1869; first performed 1870), 'the first of Tchaikovsky's compositions eventually to enter the standard international classical repertoire'; his ballets, beginning with Swan Lake (premiere 20 February 1877 Old Style, 4 March New Style), with which 'he revolutionized the genre'; and the Symphony No. 6 (Pathétique; premiere 16 October 1893 Old Style, 28 October New Style), 'his most celebrated masterpiece' (S1). Dated by first performance (RQ-Z7-N1 analogue); S1's day dates are Old Style (Russian calendar); years are unaffected (P12). Romeo and Juliet's repertoire version is the 1880 revision; the 1870 premiere is still the first public statement of the work. Span 1870–1893, age 30. Worldview: S1 says the von Meck correspondence discussed 'religious faith', but no own words on belief are quoted. primary_system UNKNOWN; A UNKNOWN; not a scientist; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
@@ -47,6 +48,8 @@ basics:
   occupations: {value: ["composer", "conductor", "teacher"], certainty: 0.7, cites: [{source: S1, locator: "Middle years; Final years"}], how_known: "Britannica."}
 
 contribution:
+  primary_domain: music
+  era_bucket: 19c
   fields: {value: ["music"], certainty: 0.7, cites: [{source: S1, locator: "Introduction"}], how_known: "Britannica."}
   lasting_original_contributions:
     - {value: "Romeo and Juliet (fantasy overture)", year: 1870, kind: "work", lasting: "'the first of Tchaikovsky's compositions eventually to enter the standard international classical repertoire' (S1)", certainty: 0.7, cites: [{source: S1, locator: "Middle years"}], how_known: "Completed 1869; first performed 1870 (S1; 4/16 March 1870, Old/New Style). The version in the repertoire is the 1880 revision."}
@@ -105,30 +108,30 @@ worldview:
     - text: "On the one hand, my reason stubbornly refuses to accept the truth of dogma, whether from the Orthodox church or any other Christian denomination. For example, however much I might think about the doctrine of retribution and rewards, I can never discover the slightest sense in this belief. … My mind finds a firm belief in eternal life equally elusive. In this respect, I am completely enthralled by the pantheistic view of future life and immortality. On the other hand, my education, my habits from childhood, my poetic received ideas about Christ and his teaching — all this makes me involuntarily turn to him in prayer at times of grief and with gratitude in times of joy."
       cites: [{source: S4, locator: "Letter 633, Clarens, 30 October/11 November 1877 (EN Winter)"}]
       date: "1877-11-11"
-      language: "English translation of Russian"
       axes: [A_locus, C_ledger, D_authority]
       kind: "private letter"
       verified_against: "scholarly edition"
       verified_on: 2026-10-24
+      note: "English translation of the Russian letter."
     - text: "And so on the one hand I still have strong bonds which tie me to the church, on the other I, like you, have long since lost faith in the dogmas. The dogma of retribution in particular seems to me terribly unfair and unreasonable. I, like you, have come to believe that if there is a future life, it is only in the sense that matter is preserved, and that in a pantheistic view of the eternity of nature I am merely one microscopic phenomena. In short, I cannot comprehend individual immortality. … And so as a result of all my reasoning, I became convinced that there is no eternal life. But conviction is one thing, and instinctive feelings another. … So you see, my dear friend, that I am full of contradictions, and although I continue to mature in years, neither religion nor philosophy has yet to soothe my restless spirit."
       cites: [{source: S5, locator: "Letter 659, Vienna, 23 November/5 December 1877 (EN Langston)"}]
       date: "1877-12-05"
-      language: "English translation of Russian"
       axes: [A_locus, C_ledger]
       kind: "private letter"
       verified_against: "scholarly edition"
       verified_on: 2026-10-24
+      note: "English translation of the Russian letter."
     - text: "In the Requiem a lot is said about God the Judge, God the Chastiser, God the Avenger (!!!). Forgive me, Your Highness — but I shall venture to point out that I do not believe in such a God, or at least that such a God could not elicit from me those tears, that rapture, that veneration before the creator and source of all blessings, which would inspire me. If it were possible, I would be extremely delighted to attempt to set to music some Gospel texts. For instance, how many times have I dreamt of illustrating through music these words of Christ: 'Come unto me all ye that labour and are heavy laden' and then: 'For my yoke is easy and my burden is light'."
       cites: [{source: S6, locator: "Letter 5046, Klin, 26 September/8 October 1893 (EN Sundkvist)"}]
       date: "1893-10-08"
-      language: "English translation of Russian"
       axes: [A_locus, C_ledger]
       kind: "private letter"
       verified_against: "scholarly edition"
       verified_on: 2026-10-24
+      note: "English translation of the Russian letter."
   changes_over_life:
-    - {from: "childhood Orthodox piety (heritage; secondary)", to: "1877 crisis: dogmas rejected, pantheistic immortality lean, Christ-prayer retained (S4, S5)", when: "1877", certainty: 0.7, cites: [{source: S4, locator: "Letter 633"}, {source: S5, locator: "Letter 659"}], how_known: "Own letters in the marriage-crisis year."}
-    - {from: "1877 mixed private profession", to: "1893: still rejects Judge/Avenger God; still wants Gospel Christ texts and a blessing-source creator (S6)", when: "1893", certainty: 0.7, cites: [{source: S6, locator: "Letter 5046"}], how_known: "Own letter a month before death; contradiction pattern persists — no clean shift to a single scored code."}
+    - {value: "Childhood Orthodox piety, then the 1877 letters: dogmas rejected, a pantheistic lean on immortality, and Christ-prayer retained", year: "1877", certainty: 0.7, cites: [{source: S4, locator: "Letter 633"}, {source: S5, locator: "Letter 659"}], how_known: "Own letters in the marriage-crisis year. Childhood piety is heritage."}
+    - {value: "The 1877 mixed private profession still holds in 1893: he rejects a Judge and Avenger God, and still wants Gospel texts and a creator who is a source of blessings", year: "1893", certainty: 0.7, cites: [{source: S6, locator: "Letter 5046"}], how_known: "Own letter a month before death. The contradiction remains. No clean shift to one scored code."}
   coder_notes: "Deepen D1. Own voice: Letters 633, 659, 5046 on Tchaikovsky Research (EN translations; Russian also printed). Standing rule applied: Liturgy Op.41 / Vigil Op.52 / loving Orthodox services as poetic art do NOT score A or CHRIST. Secondary Religious views wiki (S7) documents scholar disagreement (Sizko Orthodox path vs Zakharova Renan/Spinoza lean) — used for heritage and open questions only, not to force 0.5. 1887 diary entry on doubting Christ's divinity (quoted in S7) not fetched as a primary diary page (site 500/404); left open. Britannica S1 Cloudflare-blocked this pass; kept as prior full read; dual bio via Wikipedia EN (P50). Chart still unplotted (A BELOW; B UNKNOWN)."
 
 heritage:
@@ -142,8 +145,8 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1870–1893", certainty: 0.7, cites: [{source: S1, locator: "Middle years; Final years"}], how_known: "Romeo and Juliet (1870) to the Pathétique (1893), the first and last lasting items, dated by first performance (P29, P30)."}
   age_at_first_lasting_contribution: {value: 30, certainty: 0.7, cites: [{source: S1, locator: "Introduction; Middle years"}], how_known: "1870 − 1840 = 30 (P30 year difference)."}
-  first_evidence_of_lio_type_views: {value: 1877, certainty: 0.7, cites: [{source: S4, locator: "Letter 633"}, {source: S5, locator: "Letter 659"}], how_known: "Private letters on dogma, pantheism, Christ-prayer (within span)."}
-  lio_views_relative_to_major_work: {value: "during major work", rationale: "Letters 633/659 (1877) and 5046 (1893) fall inside 1870–1893; A remains BELOW_THRESHOLD.", certainty: 0.7, cites: [{source: S4, locator: "1877"}, {source: S6, locator: "1893"}], how_known: "Dates."}
+  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "Letters 633, 659, and 5046 were read. No axis is scored at 3 or 4, so none of them is an LIO-type view (P27)."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The 1877 and 1893 letters fall inside 1870-1893, and A remains BELOW_THRESHOLD. They are not scored at 3 or 4.", certainty: 0.7, cites: [{source: S4, locator: "1877"}, {source: S6, locator: "1893"}], how_known: "Same letters as the axis scores."}
   worldview_during_major_work: {value: "Mixed private letters: dogmas and Judge-God rejected; pantheistic lean on immortality (1877); Christ-prayer and creator/Gospel attraction retained (1877, 1893); self-described contradictions. primary_system and A BELOW_THRESHOLD; B UNKNOWN.", certainty: 0.7, cites: [{source: S4, locator: "Letter 633"}, {source: S5, locator: "Letter 659"}, {source: S6, locator: "Letter 5046"}], how_known: "Own letters in span."}
 
 lane_b:
@@ -154,6 +157,19 @@ lane_b:
   reading: "Lane B separate. No H1 test (A BELOW; B UNKNOWN)."
   notes: "Sacred compositions and church attendance are not Lane A scores (standing rule)."
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: mixed
+    detail: "Private letters: he keeps bonds to the church and prayer to Christ, and he refuses Orthodox and other Christian dogmas and God the Judge."
+    cites: [{source: S5, locator: "Letter 659, Vienna, 23 November/5 December 1877"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "No religious sanction (death, prison, exile, prosecution, censorship, excommunication, or loss of post) is recorded in the file."
+  practice_gap:
+    gap: mixed
+    evidence: "Letters 633 and 659 affirm church bonds and Christ-prayer and reject retribution and the dogmas. Letter 5046 rejects God the Judge and still wants Gospel texts."
+    cites: [{source: S4, locator: "Letter 633, Clarens, 30 October/11 November 1877"}]
 institutions:
   - {value: "Moscow Conservatory", role: "teacher of music theory", years: "1866–1878", kind: "university", certainty: 0.7, cites: [{source: S1, locator: "Middle years; Years of fame"}], how_known: "Britannica."}
 collaborators:
