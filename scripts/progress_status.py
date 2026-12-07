@@ -45,10 +45,10 @@ AUDITS = (
 NEXT_STEPS = (
     "Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. "
     "It supersedes open PRs #6, #7, and #8, which are not merged. "
-    "Carson and Tchaikovsky now pass the validator on the existing shape rules. "
-    "Two core records were added (Marcus Aurelius, Benjamin Franklin). Both would plot. "
+    "Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. "
+    "New core records on this branch: Marcus Aurelius, Benjamin Franklin, Seneca. "
+    "Franklin's 1790 Stiles letter and the 1749 electrical reading are in his file. "
     "The chart images were not redrawn. "
-    "P50 had frozen the roster at 215 coded core people. That freeze is open for Jason. "
     "Augustine mid_basin under P4 remains open. Revised rubric has not started. "
     "Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md)."
 )

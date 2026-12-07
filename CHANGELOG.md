@@ -1,6 +1,12 @@
 # Changelog
 
 
+## 2026-12-07 — P50 lifted; Franklin firmed up; Seneca added (Grok Bot)
+
+- Jason lifted the P50 roster freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 freeze text is unchanged and is no longer in force.
+- Franklin: the 9 March 1790 letter to Ezra Stiles repeats the creator creed and does not mention revelation, so the adult code stays below the bar. A and C are 0.7. The first public electrical reading is fall 1749, with April 1751 as the alternative. Death 17 April 1790, Philadelphia, from one magazine chronology.
+- Seneca added from Letter 65 and Of Providence. STOIC. A 3 and B 4, both at 0.7. He would plot. The Natural Questions were not opened.
+
 ## 2026-12-07 — Marcus Aurelius and Benjamin Franklin (Grok Bot)
 
 - Two core records, both with their own words on God and on how the world runs. Marcus Aurelius: STOIC, A 3 and B 4, both at 0.5, from Casaubon's Meditations. Benjamin Franklin: primary system below the bar, A 0 and B 3, both at 0.5, from the autobiography and Pine's introduction. Both would plot faded. The chart images were not redrawn.
