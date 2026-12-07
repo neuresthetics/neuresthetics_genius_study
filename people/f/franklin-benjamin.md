@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
   last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Stiles letter of 9 March 1790 read (unofficial web copy). Adult creed repeated: one creator, providence, worship, justice in another life. Doubts Jesus's divinity and does not mention revelation, so the youth rejection of revelation stays youth and DEISM still fails P27. A and C raised 0.5 to 0.7 (two private documents; named alternatives cap at 0.7). Franklin Papers headnote: Royal Society reading of the 29 April 1749 lightning letters in fall 1749; Cave pamphlet April 1751 named as the alternative first year. First-lasting year 1771 to 1749. Death 17 April 1790, Philadelphia, from Herschbach 1995. B stays 3 at 0.5. Still would plot, faded. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created from Franklin's Autobiography (Gutenberg eBook 20203, Pine edition) and Pine's introduction. primary_system BELOW_THRESHOLD. A 0 at 0.5 (alt 1). B 3 at 0.5 (alt 2 and alt 4). C 0 at 0.5. D BELOW_THRESHOLD. E UNKNOWN. mid_basin BELOW_THRESHOLD. Would plot faded. Death year not in the pages read. Draft, not reviewed."}
 
 identity:
@@ -32,10 +33,10 @@ basics:
     date: {value: "1706-01-06", certainty: 0.7, cites: [{source: S1, locator: "note 10"}], how_known: "Griffin's footnote in the Pine edition: Sunday, 6 January, old style, 1706. His own sentence says he was born in Boston and does not give the day. One source for the day. Old style is not converted."}
     place: {value: "Boston, New England", modern_name: "Boston, Massachusetts, United States of America", polity_then: "Massachusetts Bay", certainty: 0.7, cites: [{source: S1, locator: "I, paragraph beginning 'I was the youngest son'"}], how_known: "His own sentence: born in Boston, New England. The modern country is the United States. The polity name Massachusetts Bay is the usual name for that colony; the autobiography says New England and does not use the colony's title."}
   death:
-    date: {value: UNKNOWN, how_known: "The autobiography is a letter of 1771 and later memories. Pine's introduction speaks of him in the past and does not give a death year. Not guessed."}
-    place: {value: UNKNOWN, how_known: "No death place in the pages read."}
-  first_lasting_contribution_year: {value: 1771, certainty: 0.5, cites: [{source: S1, locator: "dateline Twyford, 1771"}], how_known: "The autobiography's dateline is the earliest year the sources date. Pine names the identity of lightning and electricity and the lightning rod with no year. That work might be earlier (P12)."}
-  era_bucket: {value: "1750 to 1849", certainty: 0.5, cites: [{source: S1, locator: "dateline Twyford, 1771"}, {source: S2, locator: "Introduction"}], how_known: "1771 falls in this bucket. If the undated electrical work is before 1750, the bucket would be 1600 to 1749. That year was not in the sources.", alternatives: [{value: "1600 to 1749", note: "Only if the electrical result is before 1750. No such year was read.", cites: [{source: S2, locator: "Introduction"}]}]}
+    date: {value: "1790-04-17", certainty: 0.7, cites: [{source: S5, locator: "Chronology of Curiosity"}], how_known: "Herschbach, Harvard Magazine 1995: died in Philadelphia on 17 April 1790. One source. The Stiles-letter website also says 17 April, in an editor's note, and is not a second independent source."}
+    place: {value: "Philadelphia", modern_name: "Philadelphia, Pennsylvania, United States of America", polity_then: "Pennsylvania", certainty: 0.7, cites: [{source: S5, locator: "Chronology of Curiosity"}], how_known: "Same sentence. The 9 March 1790 letter is dated from Philadelphia."}
+  first_lasting_contribution_year: {value: 1749, certainty: 0.7, cites: [{source: S4, locator: "headnote, fall of 1749"}], how_known: "Franklin Papers: the 29 April 1749 letters on electricity and thundergusts were read in the Royal Society in the fall of 1749. That is a documented public reading of his result (P30). The Cave pamphlet of April 1751 is the first publication under his name. Gentleman's Magazine printed the pointed-conductor letter in May 1750. The 25 May 1747 letter was not read in the Society.", alternatives: [{value: 1751, note: "April 1751 Cave pamphlet. Using it would move the P2 bucket to 1750 to 1849 and the age to 45. The coarse band stays 18c.", cites: [{source: S4, locator: "headnote, April 1751"}]}]}
+  era_bucket: {value: "1600 to 1749", certainty: 0.5, cites: [{source: S4, locator: "headnote, fall of 1749"}], how_known: "1749 is in this bucket. The alternative year 1751 is in the next bucket, so the derived field is 0.5.", alternatives: [{value: "1750 to 1849", note: "If the first public statement is the April 1751 pamphlet rather than the 1749 reading.", cites: [{source: S4, locator: "headnote, April 1751"}]}]}
   region_of_birth: {value: "North America", certainty: 0.7, cites: [{source: S1, locator: "born in Boston, New England"}], how_known: "Boston is in the United States of America, which regions.csv maps to North America."}
   region_of_work: {value: "North America", certainty: 0.7, cites: [{source: S1, locator: "Philadelphia passages; Twyford dateline"}], how_known: "The press, the creed, and the Philadelphia years are in North America. He also dates the autobiography at Twyford in England. The lasting pages read are the American life and that letter. North America is the region of the work he describes. England is where he sat to write."}
   sex_as_recorded: {value: "male", certainty: 0.7, cites: [{source: S1, locator: "Dear son; youngest son"}], how_known: "His own words."}
@@ -47,7 +48,7 @@ contribution:
   era_bucket: 18c
   fields: {value: [electricity, printing, public affairs], certainty: 0.7, cites: [{source: S2, locator: "Introduction"}, {source: S1, locator: "printing-house"}], how_known: "Pine leads with lightning and electricity. The autobiography is the life of a printer who also writes the creed and the public projects. Physics is the natural-science result. Invention and politics are real alternatives, noted in coder_notes."}
   lasting_original_contributions:
-    - {value: "The identity of lightning and electricity, and the lightning rod", kind: discovery, lasting: "Pine: he perceived that identity and set up the lightning rod.", certainty: 0.7, cites: [{source: S2, locator: "Introduction"}], how_known: "Pine's introduction. No year. This item does not set the first-lasting year (P12). It is a result about a natural system, so he is a scientist for B (P30)."}
+    - {value: "The identity of lightning and electricity, and the proposal of pointed conductors", year: 1749, kind: discovery, lasting: "Fothergill's 1751 preface and Priestley in 1767 treat the letters as the account of lightning and electricity that Europe read. The rod follows from that account.", certainty: 0.7, cites: [{source: S4, locator: "headnote; Fothergill preface; Priestley 1767"}], how_known: "Franklin Papers headnote. Public reading fall 1749. He is a scientist for B (P30): a result about a natural system."}
     - {value: "The Autobiography", year: 1771, kind: work, lasting: "Pine treats it, with Poor Richard, as writing not surpassed in its kind.", certainty: 0.7, cites: [{source: S1, locator: "dateline Twyford, 1771"}, {source: S2, locator: "Introduction"}], how_known: "He dates the opening letter 1771. Pine's praise is the impact line. Later parts of the book may be later. This file's dateline is 1771."}
   evidence_of_impact:
     - {value: "Pine quotes Lord Jeffrey that Franklin stood high as both statesman and philosopher, and credits the lightning rod", kind: "assessment by a later major figure", certainty: 0.7, cites: [{source: S2, locator: "Introduction"}], how_known: "One introduction. Jeffrey's sentence is given there as quoted by Pine."}
@@ -79,25 +80,25 @@ childhood:
 
 worldview:
   unit: "adult working worldview"
-  working_years: {value: "1771", certainty: 0.5, cites: [{source: S1, locator: "dateline Twyford, 1771"}], how_known: "Same span as timing.major_work_period. The electrical work is undated and might start earlier."}
+  working_years: {value: "1749-1771", certainty: 0.5, cites: [{source: S4, locator: "fall of 1749"}, {source: S1, locator: "dateline 1771"}], how_known: "Same span as timing.major_work_period. The 1790 Stiles letter is after this span. It agrees with the creed, so it counts for the span (P31). It is not a new lasting contribution."}
   nominal_affiliations:
     - {value: "He paid an annual subscription for the only Presbyterian minister in Philadelphia, and seldom attended.", years: "Philadelphia years, as told in 1771", certainty: 0.7, cites: [{source: S1, locator: "Presbyterian minister paragraph"}], how_known: "His narrative. Membership is not the code."}
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The pages read do not tie the electrical work to the creed. The youth sentence on Revelation is about morals, and it is in the past tense."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "The 1771 creed states one God who made all things, governs by providence, should be worshipped by prayer, and will reward virtue and punish vice. That is not DEISM: the rejection of Revelation is told as youth ('this dangerous time of youth'), and the adult creed does not reject revelation (P27). It is not CHRIST: no Christ, and he had left the assemblies. It is not CLTHEI: the use_when needs God acting against or beyond the regular course, and he does not say that. It is not CLASS_THEISM: no argument from the world to a simple immutable God, and he keeps prayer and a ledger. No code reaches 0.5."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "The 1771 creed and the 9 March 1790 letter to Ezra Stiles state one God, creator, who governs by providence. The 1790 letter was read. It doubts the divinity of Jesus and does not mention revelation. The rejection of Revelation in the autobiography is past tense about youth. P27: he does not reject revelation in the adult texts, so not DEISM. Not CHRIST: doubts about Jesus's divinity, and no adult Christ confession. Not CLTHEI: he does not say God acts against the regular course. Not CLASS_THEISM: no argument to a simple immutable God. No code reaches 0.5."}
   secondary_system: {value: UNKNOWN, how_known: "No second system. The London pamphlet is a youthful piece he later doubted."}
   candidate_codes_considered:
-    - {code: DEISM, reason: "Youth only: at about fifteen he doubted Revelation and 'soon became a thorough Deist,' and 'Revelation had indeed no weight with me, as such.' Past tense, about youth. The 1771 creed does not reject revelation. P27: without that rejection, not DEISM."}
+    - {code: DEISM, reason: "Youth only: at about fifteen he doubted Revelation and called himself a thorough Deist. The 9 March 1790 letter, his last creed, does not mention revelation. It doubts Jesus's divinity and does not dogmatize. P27: declining to reject revelation is not DEISM."}
     - {code: CHRIST, reason: "Presbyterian education and a paid subscription. Not the working creed: he absented himself, and the creed he prints has no Christ."}
     - {code: CLTHEI, reason: "Lead only. He wants prayer and a God who governs by providence and rewards and punishes. CLTHEI's use_when also needs action against or beyond the regular course. That sentence is not in the pages read."}
     - {code: CLASS_THEISM, reason: "Against: no a-posteriori argument, and he keeps prayer plus reward and punishment. That is not the simple God whose prayer does not change him."}
     - {code: ATHE, reason: "Against: 'I never doubted, for instance, the existence of the Deity.'"}
   lio_axes:
-    A_locus: {value: 0, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S1, locator: "intended creed"}], how_known: "One unpublished autobiography, read on Gutenberg, not checked against a printing. Explicit creed, so 0.5 rather than BELOW_THRESHOLD. Not 0.7: one document. Alternative 1 if 'governs by providence' is read as God remaining inside events rather than as maker.", alternatives: [{value: 1, note: "Providence can be read as presence in events. The creed still says he made all things.", cites: [{source: S1, locator: "creed, second sentence"}]}], rationale: "Interventionist pole: 'one God, who made all things.' The world is what he made, not what he is. He is a person who is to be worshipped."}
+    A_locus: {value: 0, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "intended creed"}, {source: S6, locator: "9 March 1790, the creed"}], how_known: "Two private documents, the autobiography and the Stiles letter, state a creator of the universe. Both were read as web copies, so not 1.0. Named alternative 1 caps the certainty at 0.7. The letter is after the 1749-1771 span and agrees with the creed, so it counts for the span (P31).", alternatives: [{value: 1, note: "Providence can be read as presence in events. Both texts still say he made or created the world.", cites: [{source: S1, locator: "creed"}, {source: S6, locator: "governs it by his Providence"}]}], rationale: "Interventionist pole: one God who made all things, and in 1790 'Creator of the Universe.' The world is what he made, not what he is."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S2, locator: "Introduction"}, {source: S1, locator: "creed"}], how_known: "Scientist under P30: the listed electrical result is about a natural system. No statement of exceptionless law was read, so P35: B 3 at 0.5, alternative 4, not 4. The creed's 'governs the world by his providence' does not say miracles are the ordinary course and does not say there are no exceptions. Alternative 2 if that providence is particular governance.", alternatives: [{value: 4, note: "P35: working science cannot separate one stated exception from none.", cites: [{source: S2, locator: "Introduction"}]}, {value: 2, note: "If providence means particular acts, the score is mixed rather than a limited exception.", cites: [{source: S1, locator: "creed"}]}], rationale: "Scored on nature (P6). The electrical identity is lawful investigation of lightning. The creed adds governance by providence and does not state a second, unlimited miraculous course. Not B 4, because he never says nature has no exceptions."}
-    C_ledger: {value: 0, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S1, locator: "creed, last sentence"}], how_known: "One autobiography. The sentence is explicit.", alternatives: [{value: 1, note: "Reward 'either here or hereafter' might be read as mostly natural consequence plus a residual hereafter.", cites: [{source: S1, locator: "creed"}]}], rationale: "Interventionist pole: 'God will certainly reward virtue and punish vice, either here or hereafter.' A personal ledger. The 'here' clause does not remove the person who rewards."}
-    D_authority: {value: BELOW_THRESHOLD, how_known: "Youth: 'Revelation had indeed no weight with me, as such,' and actions are bad or good in their own natures. That sentence is past tense about 'this dangerous time of youth' (P30). The 1771 creed does not repeat it. Not scored for the working years. He is a scientist, so silence in the adult creed is not D by itself (P19)."}
+    C_ledger: {value: 0, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "creed, last sentence"}, {source: S6, locator: "Justice in another Life"}], how_known: "Autobiography and the 1790 letter agree: a future justice for conduct in this life. Web copies, and a named alternative, so 0.7.", alternatives: [{value: 1, note: "The autobiography's 'either here or hereafter' can be read as mostly consequence in this life. The 1790 letter puts the justice in another life.", cites: [{source: S1, locator: "creed"}]}], rationale: "Interventionist pole: a personal ledger. 1790: the soul 'will be treated with Justice in another Life respecting its Conduct in this.'"}
+    D_authority: {value: BELOW_THRESHOLD, how_known: "Youth: 'Revelation had indeed no weight with me, as such.' Past tense, about youth (P30). The 9 March 1790 letter was read for this point. It does not mention revelation. It doubts the divinity of Jesus and refuses to dogmatize. That is not a statement that observation outranks revelation, or the reverse. Silence in the adult texts is not D (P19)."}
     E_scope: {value: UNKNOWN, how_known: "No statement that the same natural rules hold for every kind of thing, and none about an in-group exemption in events (P7, P19). The moral ledger is on C, not E. Working science is not E."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 and B is 3, which is the shape of the true branch, but both are at 0.5. The test needs both at 0.7 or above (P4)."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 at 0.7 and B is 3 at 0.5. The true branch needs both at 0.7 or above (P4). B is under that bar."}
   statements:
     - text: "That there is one God, who made all things."
       cites: [{source: S1, locator: "intended creed"}]
@@ -140,9 +141,27 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-07
       note: "Italics in the Gutenberg text are not kept. The sentence is about youth."
+    - text: "Here is my Creed: I believe in one God, Creator of the Universe. That He governs it by his Providence. That he ought to be worshipped. That the most acceptable Service we can render to him, is doing Good to his other Children. That the Soul of Man is immortal, and will be treated with Justice in another Life respecting its Conduct in this."
+      cites: [{source: S6, locator: "Philadelphia, 9 March 1790"}]
+      date: "1790-03-09"
+      context: "Letter to Ezra Stiles, president of Yale, answering a question about his religion. He asks that it not be published."
+      axes: [A_locus, C_ledger]
+      kind: "private letter"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-07
+      note: "Read on sacredliberty.us, which points at a page image and a Writings edition. Another web copy disagrees on a later clause (Believers versus unbelievers). That clause is not quoted."
+    - text: "I have with most of the present Dissenters in England, some Doubts as to his Divinity: tho' it is a Question I do not dogmatise upon, having never studied it"
+      cites: [{source: S6, locator: "9 March 1790, on Jesus of Nazareth"}]
+      date: "1790-03-09"
+      context: "Same letter. Stiles had asked his opinion of Jesus."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-07
+      note: "Does not mention revelation. Not used to score D."
   changes_over_life:
-    - {value: "At about fifteen he doubted Revelation and called himself a thorough Deist. The 1771 autobiography states a later creed: one maker, providence, prayer, an immortal soul, and reward and punishment, without repeating the rejection of revelation.", year: "about 15, then by 1771", certainty: 0.7, cites: [{source: S1, locator: "scarce fifteen; intended creed"}], how_known: "His own retrospective. The working code follows the 1771 creed, not the youth (P20, P30)."}
-  coder_notes: "Coder's call: the creed is explicit, so A and C are 0.5 rather than BELOW_THRESHOLD, under the one-document cap. primary_domain physics, with invention (the rod) and politics as real alternatives. P50 had frozen new people; this file exists because the 2026-12-07 request said to code uncoded core people. Death year was not in the pages read."
+    - {value: "At about fifteen he doubted Revelation and called himself a thorough Deist. By 1771 and again on 9 March 1790 he states one creator, providence, worship, and a future justice, and he does not repeat the rejection of revelation. In 1790 he adds doubts about the divinity of Jesus and refuses to dogmatize.", year: "about 15, then 1771 and 1790", certainty: 0.7, cites: [{source: S1, locator: "scarce fifteen; intended creed"}, {source: S6, locator: "9 March 1790"}], how_known: "His own words. The working code follows the adult creed (P20, P30, P31)."}
+  coder_notes: "Coder's call: the 1749 Royal Society reading, not the 1751 pamphlet, is the first public statement (P30). primary_domain physics, with invention and politics as real alternatives. The Stiles letter is an unofficial web copy. The Believers/unbelievers clause was not used. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -153,8 +172,8 @@ heritage:
 
 timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
-  major_work_period: {value: "1771", certainty: 0.5, cites: [{source: S1, locator: "dateline Twyford, 1771"}], how_known: "Earliest dated lasting item. The electrical result is named and undated, so the start might be earlier (P12). The period does not run past a death year, because no death year was read."}
-  age_at_first_lasting_contribution: {value: 65, certainty: 0.5, cites: [{source: S1, locator: "note 10; dateline 1771"}], how_known: "1771 minus 1706, no month adjustment (P30). Certainty follows the first-lasting year, which might be earlier."}
+  major_work_period: {value: "1749-1771", certainty: 0.5, cites: [{source: S4, locator: "fall of 1749"}, {source: S1, locator: "dateline 1771"}], how_known: "Public reading of the lightning letters, 1749, through the autobiography dateline, 1771. Later editions of the electrical book run to 1774 (S4). Death is 1790. Those later dates are not a new lasting work in this file. The 1751 alternative would start the span in 1751."}
+  age_at_first_lasting_contribution: {value: 43, certainty: 0.5, cites: [{source: S4, locator: "fall of 1749"}, {source: S1, locator: "note 10"}], how_known: "1749 minus 1706, no month adjustment (P30). If the first year is 1751, the age is 45."}
   first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "B is inferred from the electrical result, which is not an LIO-type view (P27). The creed is not scored at 3 or 4 on A, C, or D. No dated statement scored at 3 or 4 was read."}
   lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A is 0, C is 0, and B is an inference from work with no statement scored at 3 or 4 as an LIO-type view.", certainty: 0.5, cites: [{source: S1, locator: "creed"}, {source: S2, locator: "Introduction"}], how_known: "P27. The electrical year was not read, so nothing earlier was checked in his own electrical papers."}
   worldview_during_major_work: {value: "In the 1771 autobiography he still states one God who made all things and governs by providence, prayer, and a moral ledger. The Deist youth is past tense.", certainty: 0.5, cites: [{source: S1, locator: "creed; scarce fifteen"}], how_known: "His retrospective, one document."}
@@ -171,7 +190,7 @@ religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
   stated_affiliation:
     label: other_stated
-    detail: "The 1771 creed: one God who made all things, providence, prayer, and reward of virtue. He had left regular Presbyterian worship."
+    detail: "1771 and 9 March 1790: one creator, providence, worship, and future justice. In 1790 he doubts Jesus's divinity and does not mention revelation."
     cites: [{source: S1, locator: "intended creed"}]
   conformity_pressure:
     level: unknown
@@ -189,14 +208,13 @@ review:
   roster_status_reason: {value: "Core in the v8 roster at F 2.", certainty: 0.7, cites: [{source: S3, locator: "roster.csv rank 255"}], how_known: "The study roster."}
   controversies: []
   data_quality_flags:
-    - "Birth day is Griffin's footnote, old style, one source. His own sentence gives Boston, not the day."
-    - "Death year was not in the autobiography or in Pine's introduction as read."
-    - "The electrical result has no year in Pine. The first-lasting year 1771 might be late."
-    - "Gutenberg text, not checked against a printing of the autobiography."
+    - "Birth day is Griffin's footnote, old style, one source. Herschbach gives 17 January 1706, the new-style date of the same day. Not a dispute."
+    - "Death date rests on one magazine chronology."
+    - "First public year: the fall 1749 reading, or the April 1751 pamphlet. The P2 bucket depends on which."
+    - "The Stiles letter is an unofficial web copy. A later clause reads Believers there and unbelievers elsewhere. That clause is not quoted."
   open_questions:
-    - "Death date and place, from a record or a signed biography."
-    - "A year for the electrical papers, which would move the span and maybe the P2 bucket."
-    - "The letter to Ezra Stiles was not read. It might raise or lower the adult rejection of revelation."
+    - "Check the 9 March 1790 letter against the Franklin Papers printing."
+    - "A death record would put the death date on a primary document."
 
 sources:
   - id: S1
@@ -229,6 +247,36 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: secondary
+    kind: "scholarly edition"
+    author: "Leonard W. Labaree and others, editors, The Papers of Benjamin Franklin"
+    citation: "The Papers of Benjamin Franklin. 'Experiments and Observations, [April 1751].' Founders Online. https://founders.archives.gov/documents/Franklin/01-04-02-0039"
+    url: "https://founders.archives.gov/documents/Franklin/01-04-02-0039"
+    accessed: 2026-12-07
+    reliability_note: "Yale edition headnote, with Fothergill's 1751 preface printed on the page. Dates the Royal Society reading, the Gentleman's Magazine printing, and the April 1751 pamphlet."
+    source_quality: "scholarly edition or monograph"
+    used_for: [basics, contribution, timing, worldview]
+  - id: S5
+    type: secondary
+    kind: other
+    author: "Dudley R. Herschbach"
+    citation: "Herschbach, Dudley R. 'Ben Franklin's Scientific Amusements.' Harvard Magazine, November-December 1995. Chronology of Curiosity."
+    url: "https://harvardmagazine.com/sites/default/files/media/BenFranklin1995.pdf"
+    accessed: 2026-12-07
+    reliability_note: "A chemist writing in a university magazine. Used for the death date and place only. One source."
+    source_quality: other
+    used_for: [basics]
+  - id: S6
+    type: primary
+    kind: letter
+    author: "Benjamin Franklin"
+    citation: "Franklin, Benjamin. Letter to Ezra Stiles, Philadelphia, 9 March 1790. Read at https://sacredliberty.us/letter-from-benjamin-franklin-to-ezra-stiles/ which displays a page image and attributes a Writings edition."
+    url: "https://sacredliberty.us/letter-from-benjamin-franklin-to-ezra-stiles/"
+    accessed: 2026-12-07
+    reliability_note: "Unofficial web copy. He asks that it not be published. A later sentence differs across web copies (Believers versus unbelievers) and is not quoted. Not checked against the Franklin Papers printing."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, timing]
 ---
 
 # Benjamin Franklin
@@ -237,15 +285,15 @@ sources:
 
 ## Summary
 
-Benjamin Franklin was born in Boston in 1706, on the day Griffin's footnote gives, and wrote the autobiography dated at Twyford in 1771 [S1]. Pine credits him with the identity of lightning and electricity and with the lightning rod [S2]. primary_system is below the bar. A 0 at 0.5 (alternative 1). B 3 at 0.5 (alternatives 2 and 4). C 0 at 0.5. D is below the bar for the working years. E is unknown. mid_basin is below the bar. He would plot, faded. The death year was not in the pages read. The chart image was not redrawn.
+Benjamin Franklin was born in Boston in 1706 [S1] and died in Philadelphia on 17 April 1790 [S5]. The lightning letters were read at the Royal Society in the fall of 1749 [S4]. On 9 March 1790 he repeated a creator-and-providence creed to Ezra Stiles and did not mention revelation [S6]. primary_system is below the bar. A 0 at 0.7 (alternative 1). B 3 at 0.5 (alternatives 2 and 4). C 0 at 0.7. D is below the bar. E is unknown. mid_basin is below the bar because B is 0.5. He would plot, faded. The chart image was not redrawn.
 
 ## Life and work
 
-He says he was the youngest son but two, born in Boston, New England, of Abiah Folger and a father who became a tallow-chandler [S1]. Griffin's footnote dates the birth 6 January 1706, old style, and says he was baptized that day [S1]. At eight he went to grammar school, aimed at the Church, and then to Brownell's writing school, and home at ten [S1]. The autobiography's opening letter is dated Twyford, 1771 [S1]. No death year was in that text or in Pine's introduction [S1, S2].
+He says he was the youngest son but two, born in Boston, New England, of Abiah Folger and a father who became a tallow-chandler [S1]. Griffin's footnote dates the birth 6 January 1706, old style, and says he was baptized that day [S1]. At eight he went to grammar school, aimed at the Church, and then to Brownell's writing school, and home at ten [S1]. The autobiography's opening letter is dated Twyford, 1771 [S1]. Herschbach dates the death 17 April 1790 in Philadelphia [S5].
 
 ## Contribution and impact
 
-Pine says he saw that lightning and electricity are the same thing and set up the lightning rod, and treats the autobiography as lasting writing [S2]. The rod and the identity have no year in that introduction, so they do not set the first year [S2]. The dated item is the autobiography, 1771 [S1]. That year might be later than the electrical work.
+The Franklin Papers date a Royal Society reading of the 29 April 1749 lightning letters to the fall of 1749, a Gentleman's Magazine printing in May 1750, and the Cave pamphlet in April 1751 [S4]. The first-lasting year used here is 1749. 1751 is the named alternative. Pine's introduction is the earlier, undated notice [S2].
 
 ## Childhood and education
 
@@ -253,7 +301,7 @@ His parents gave him religious impressions in the Dissenting way, and he calls t
 
 ## Adult working worldview
 
-At about fifteen he doubted Revelation and called himself a thorough Deist [S1]. He tells that as youth. In the same book he prints a creed: one God who made all things, who governs by providence, who should be worshipped, and who will reward virtue and punish vice either here or hereafter [S1]. He seldom attended public worship and still paid the Presbyterian minister [S1]. The working code stays below the bar. DEISM needs a rejection of revelation in the working years, and this creed does not state one [S1]. The electrical result makes him a scientist for B, at 0.5, with 4 and 2 as the alternatives [S2, S1].
+At about fifteen he doubted Revelation and called himself a thorough Deist [S1]. He tells that as youth. In the same book he prints a creed: one God who made all things, who governs by providence, who should be worshipped, and who will reward virtue and punish vice either here or hereafter [S1]. He seldom attended public worship and still paid the Presbyterian minister [S1]. On 9 March 1790 he wrote Ezra Stiles the same shape of creed, creator and providence and a future justice, and he doubted the divinity of Jesus without dogmatizing [S6]. He did not mention revelation. The working code stays below the bar. DEISM needs a rejection of revelation, and the adult texts do not state one [S1, S6]. The electrical result makes him a scientist for B, at 0.5 [S4].
 
 ## Heritage (context only)
 
@@ -261,7 +309,7 @@ He tells an English family story and a New England childhood [S1]. The baptism i
 
 ## Timing
 
-The span used here is 1771, age 65 if that is the first dated lasting year [S1]. It might start earlier. No statement scored at 3 or 4 counts as an LIO-type view. B is an inference from the work [S2].
+The span used here is 1749–1771, age 43 [S4, S1]. If the first year is the 1751 pamphlet, the age is 45 and the fine era bucket moves. The 1790 letter is after the span and agrees with the creed [S6]. No statement scored at 3 or 4 counts as an LIO-type view.
 
 ## Lane B notes (labeled belief model)
 
@@ -269,9 +317,10 @@ The creed is a maker and a ledger, not the circle [S1]. That cuts against H1, as
 
 ## Open questions
 
-The death date. A year for the electrical papers. The Stiles letter, which was not read, and which might change the adult line on revelation.
+The Franklin Papers printing of the Stiles letter. A death record.
 
 ## Research log
 
-- 2026-12-07: Read the Gutenberg Pine text of the autobiography (eBook 20203), including the creed, the youth paragraphs on Revelation, the Boston schooling, and Pine's introduction. Did not open a printing, the electrical papers, or the Stiles letter.
+- 2026-12-07: Read the Gutenberg Pine text of the autobiography (eBook 20203).
+- 2026-12-07: Read the Franklin Papers headnote on Experiments and Observations (Founders Online, April 1751), Herschbach's 1995 chronology for the death, and an unofficial web copy of the 9 March 1790 letter to Ezra Stiles. The Papers printing of that letter was not opened. The Believers clause was not used.
 ---

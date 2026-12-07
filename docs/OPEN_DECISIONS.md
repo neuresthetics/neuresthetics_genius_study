@@ -76,6 +76,7 @@ The 19 recommendations below were decided on 2026-10-01; P6 and P7, added later,
 | P48 | Single sources count: a score backed by one audited, passing source is legitimate and is not held at UNKNOWN for want of a second source. Chart uses two separate cues (amended 2026-10-21 11:52 by Jason, 'Both sounds better'): darkness = certainty (dark ≥ 0.7, faded below, as before); fill = corroboration (filled = 2+ independent agreeing sources, hollow ring = one source); a person takes the lower certainty of A and B and is hollow if either rests on one source | decided 2026-10-21 by Jason; amended 11:52 by Jason |
 | P49 | RQ-AA8-1 resolved yes: a scholar's reconstruction of a person's account of nature scores B (and other axes), basis `scholarly_reconstruction`, capped at 0.5; applied to Plotinus, William of Ockham; Duns Scotus confirmed | decided 2026-10-21 by Jason |
 | P50 | Roster frozen at the 215 coded core people: no new people are coded; work moves to deepening existing records | decided 2026-10-21 by Jason |
+| P50 later | The 2026-10-21 freeze stands as history. Jason lifted it: uncoded core people may be coded again, alongside deepening | decided 2026-12-06 by Jason |
 | S7 | System backlog: ATHE, AGNOS, IDEAL first; French spiritualism listed as a system to consider, no file | medium-high | decided 2026-10-02, v8's pick (added by the people run, batch 3) |
 
 **Decided 2026-10-01:** R1, R2, R3, R4, R5 and S2 were approved together as recommended. The other 13 were decided later the same day (10:55 PM PT): R6 with all 9 names core, Vint Cerf included; R7 with the six fixes; the rest as recommended. For P4, deists pass the test, and this is recorded as a stated consequence with no exclusion. Each item is under "Decided" with what changed.
@@ -975,6 +976,11 @@ Process:
 **Decided 2026-10-21 by Jason.**
 - **Rule.** No new people are coded. The study is the 215 coded core people. The uncoded core people stay on the roster unchanged. Work moves to deepening existing records (reports/deepening_queue.md). The paused AB2 drafts (Bengio, LeCun) stay on the local branch `ab2-paused` and are not merged.
 - **Result-changing.** Coverage stops at 215 / 441.
+
+### P50, later decision. Freeze lifted
+**Decided 2026-12-06 by Jason, 7:09 PM Pacific.** The 2026-10-21 text above is unchanged. It is the decision it was. It is no longer in force.
+- **Rule.** Uncoded core people may be coded again. Deepening of existing records continues at the same time. The 215 count is the count at the freeze, not a cap.
+- **Result-changing.** The coded-core count may rise above 215. Marcus Aurelius and Benjamin Franklin were added on the request that asked for new core records before this confirmation. Further core records follow this decision.
 
 ### S1. CLTHEI display label
 **Decided 2026-10-01 by Jason (approved as recommended):** CLTHEI `display_label` is "Interventionist personal theism", `label_status` `approved`. The code and `v7_1_label` are unchanged.

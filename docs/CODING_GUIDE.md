@@ -118,7 +118,7 @@ Certainty is about the claim, not the source. A primary letter can support only 
 - **Single sources count** (P48, decided by Jason, 2026-10-21; amended 11:52 the same day by Jason). A score backed by one audited, passing source is legitimate; do not set it back to UNKNOWN or BELOW_THRESHOLD for want of a second source. Its certainty still follows P15 and the basis ceilings. The chart shows two separate cues. Darkness shows certainty, as before: dark at ≥ 0.7, faded below, using the lower of A and B. Fill shows corroboration: each scored LIO axis carries `support`, `corroborated` (two or more independent agreeing sources) or `single` (one source); a person's dot is filled only if both A and B are corroborated, and a hollow ring otherwise. `support_level()` in `scripts/lib/records.py` computes it.
 - **Source quality** (P47, decided by Jason, 2026-10-21). Label every source with `source_quality`: primary / own words, scholarly edition or monograph, scholarly reconstruction, reference entry, unofficial web copy, archive scan (OCR only), newspaper interview, study roster, or other.
 - **Scholars' reconstructions** (P49, decided by Jason, 2026-10-21; RQ-AA8-1). A scholar's reconstruction of a person's view, including a non-scientist's account of nature for B, scores at most 0.5 with basis `scholarly_reconstruction`.
-- **Roster frozen** (P50, decided by Jason, 2026-10-21). No new people; deepen the 215 coded records.
+- **Roster frozen, then lifted** (P50). On 2026-10-21 Jason froze the roster: no new people, deepen the 215 coded records. On 2026-12-06, 7:09 PM Pacific, Jason lifted that freeze. Uncoded core people may be coded again. The 2026-10-21 text stays in OPEN_DECISIONS as the decision it was.
 
 ## 4. Sentinels and empty values
 
