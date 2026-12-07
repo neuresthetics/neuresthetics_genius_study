@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: '1.3'
-  record_version: 7
+  schema_version: "1.4"
+  record_version: 8
   review_status: draft — unreviewed
   collected_by: "Grok Bot (agent run for Jason, second batch: physical science 1600–1950)"
   model_used: Grok Bot executor agent; web search plus direct reads of the cited pages
   collected_on: '2026-10-02'
-  last_updated: '2026-10-24'
+  last_updated: 2026-12-07
   change_log:
+  - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
   - date: '2026-10-02'
     by: Grok Bot
     summary: "Record created (second batch, RUNBOOK §1 order). Basics from Britannica (Westman), MacTutor (J. V. Field) and\
@@ -211,6 +212,8 @@ basics:
       locator: §1
     how_known: Two sources.
 contribution:
+  primary_domain: astronomy
+  era_bucket: early_modern
   fields:
     value:
     - astronomy
@@ -721,6 +724,20 @@ lane_b:
     how_known: Own words (Creator) plus SEP.
   reading: "As belief, not finding: form present, acquisition unclear, no circle. The record does not test H1."
   notes: ''
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: christian_protestant
+    detail: "Lutheran member, excommunicated in 1612 over the Eucharist and never reinstated. The 1595 letter says he had wanted to be a theologian and that his astronomy celebrates God."
+    cites: [{source: S2, locator: "University education"}]
+  conformity_pressure:
+    level: moderate
+    evidence: "Excommunicated in 1612 over the Eucharist and never reinstated."
+    cites: [{source: S2, locator: "University education"}]
+  practice_gap:
+    gap: mixed
+    evidence: "Harmonices mundi still names God the Creator, and the excommunication records a break on the Eucharist. His Eucharist letters were not read."
+    cites: [{source: S8, locator: "Harmonices mundi IV.1, KGW 6 p. 223"}]
 institutions:
 - value: "Protestant school, Graz"
   role: teacher of mathematics

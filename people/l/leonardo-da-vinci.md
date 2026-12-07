@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 3
+  schema_version: "1.4"
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch H)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: religious_heritage_by_birth / family_religion TODO→Roman Catholic (Tuscan/Florentine Latin Church) @0.5 (S1+S6 milieu). Baptism/catechism UNKNOWN. Chart-moving NO. No figures/; no fallacy_catalog."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch H, order P32: F 5, rank 51). Basics from Britannica (Heydenreich). Worldview from the notebooks (Richter's English edition, 1888, Gutenberg #5000; private manuscript in a web-copy translation, 0.7 cap). Scientist under P30 (anatomy, mechanics; S1). primary_system BELOW_THRESHOLD (candidates CHRIST, DEISM); A 0 at 0.5 (alt 1); B 3 at 0.5 (alt 4) — No. 1134 says no force fails of its necessary results, but No. 1132 prays to a Lord who 'canst shorten or prolong the lives of men' (RQ2 batch H); C, D, E UNKNOWN; mid_basin BELOW_THRESHOLD. Plotted (faded). Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Batch H audit (cae9cb2, run 1: hold): RQ2 resolved, B stays 3 at 0.5 (alternative 4); reasoning recorded in coder_notes. No value changes."}
@@ -46,6 +47,8 @@ basics:
   occupations: {value: ["painter", "draftsman", "sculptor", "architect", "engineer"], certainty: 0.7, cites: [{source: S1, locator: "opening"}, {source: S6, locator: "lead"}], how_known: "Britannica + Wikipedia EN."}
 
 contribution:
+  primary_domain: visual_arts
+  era_bucket: early_modern
   fields: {value: ["painting", "anatomy", "mechanics", "engineering"], certainty: 0.7, cites: [{source: S1, locator: "opening; 'Anatomical studies and drawings'; 'Mechanics and cosmology'"}, {source: S6, locator: "lead"}], how_known: "Britannica + Wikipedia EN."}
   lasting_original_contributions:
     - {value: "Last Supper", year: 1498, kind: work, lasting: "'one of the most famous artworks in the world' (S1)", certainty: 0.7, cites: [{source: S1, locator: "'Last Supper'"}], how_known: "Britannica: 1495–98."}
@@ -173,6 +176,18 @@ lane_b:
   reading: "Necessity as the law of nature under a first Mover, held alongside prayer. Chart: faded filled after D1 (both A and B corroborated; cert still 0.5)."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: unknown
+    detail: "Notebooks address a Lord and a first Mover, but they name no church. The nominal list is empty. Catholic milieu is heritage only."
+    cites: [{source: S2, locator: "No. 1132"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "No documented sanction against religious dissent in the sources read."
+  practice_gap:
+    gap: unknown
+    evidence: "No stated affiliation to compare."
 institutions:
   - {value: "Court of Ludovico Sforza, Milan", role: "painter and engineer of the duke", years: "1482–1499", kind: "patron or funder", certainty: 0.7, cites: [{source: S1, locator: "'First Milanese period'"}], how_known: "Britannica."}
   - {value: "Francis I of France", role: "First painter, architect and engineer to the King", years: "1516–1519", kind: "patron or funder", certainty: 0.7, cites: [{source: S1, locator: "'Later life in France'"}], how_known: "Britannica."}

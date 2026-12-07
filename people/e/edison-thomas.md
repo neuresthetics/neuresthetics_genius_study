@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 3
+  schema_version: "1.4"
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch L; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: religious_heritage_by_birth / baptism / catechism / family_religion TODO→UNKNOWN after Wikipedia Religion section + Early life re-read (no childhood denomination). Chart-moving NO."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch L, order P32: F 5, rank 76). Basics from Britannica (Robert E. Conot), signed body through the Newark years; Top Questions not cited. Worldview from Edward Marshall's interview, 'No Immortality of the Soul', New York Times, 2 October 1910 (transcript on sundaymagazine.org; NYT archive abstract; Edison Papers bibliography). primary_system BELOW_THRESHOLD; A BELOW_THRESHOLD; B 4 (0.5, alt 3; interview, partly the interviewer's paraphrase); mid_basin BELOW_THRESHOLD. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Audit fixes (fallacy_catalog audit of 2742382, run 1). B_cause 4 -> BELOW_THRESHOLD: the strict wording is Marshall's paraphrase (reported speech cannot score alone, §7) and he is an inventor (P33). If the full NYT p. 15 text gives a line in his own voice, B becomes 3 (0.5, alternative 4) under P41. Timing fields updated."}
@@ -46,6 +47,8 @@ basics:
   languages_of_work: {value: [English], certainty: 0.7, cites: [{source: S1, locator: "text"}], how_known: "Britannica."}
   occupations: {value: ["inventor", "entrepreneur"], certainty: 0.7, cites: [{source: S1, locator: "opening"}, {source: S6, locator: "infobox"}], how_known: "Britannica and Wikipedia."}
 contribution:
+  primary_domain: invention
+  era_bucket: 19c
   fields: {value: ["electrical engineering", "telegraphy", "sound recording", "electric lighting", "motion pictures"], certainty: 0.7, cites: [{source: S1, locator: "opening"}, {source: S6, locator: "Known for"}], how_known: "Dual bio."}
   lasting_original_contributions:
     - {value: "Quadruplex telegraph (four messages on one wire)", year: 1874, kind: invention, lasting: "'one of the larger payments for any invention up to that time' (S1)", certainty: 0.5, cites: [{source: S1, locator: "Newark paragraph"}], how_known: "Britannica; dated by the December 1874 sale (0.5)."}
@@ -240,6 +243,19 @@ lane_b:
   reading: "Scientific deism / freethinker: Nature or Supreme Intelligence, unchangeable laws, no personal intervening God, no personal immortality."
   notes: "Lane B only — not a finding. Chart darkness from Lane A certainties."
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: other_stated
+    detail: "1910–11 public replies: he calls God 'Nature, the Supreme intelligence,' denies a throned personal god and the soul's immortality, and does not deny that intelligence."
+    cites: [{source: S9, locator: "clarifying letter"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "The file does not document a sanction for religious dissent in this working setting."
+  practice_gap:
+    gap: aligned
+    evidence: "The 1910–11 interviews agree on a supreme intelligence without a personal god. The 1885 diary of fixed laws and a remote Almighty does not contradict that."
+    cites: [{source: S8, locator: "Columbian paraphrase/quote"}]
 institutions:
   - {value: "Western Union Telegraph Company", role: inventor, kind: "patron or funder", certainty: 0.7, cites: [{source: S1, locator: "Newark paragraph"}], how_known: "Britannica."}
   - {value: "Menlo Park laboratory", role: founder, kind: "research institute", certainty: 0.7, cites: [{source: S6, locator: "Research and development facility"}], how_known: "Wikipedia."}

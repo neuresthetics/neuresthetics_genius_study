@@ -179,7 +179,7 @@ Bookkeeping for this file: version, review state, who collected it, change histo
 |---|---|---|---|
 | `record` | object | yes |  |
 | `record.record_type` | fixed: `person` | yes | Fixed: tells the validator which schema applies. |
-| `record.schema_version` | one of: `1.2`, `1.3` | yes | Version of the schema this file was written against. Bump in the schema and in every file together. 1.1 (2026-10-01): descriptions updated for decisions P1-P5 and S3-S4; no field or enum changes. 1.2 (2026-10-02): decision P8 adds basis recorded_interview (ceiling 0.7) and statement kind 'recorded interview'. 1.3 (2026-10-02, decisions P18, P21, P24 and P28 from the stage 3 lens audit): statement kinds 'autobiography', 'unpublished manuscript', 'document in own hand' and 'published letter'; institution kind 'research institute'; schooling stage 'elementary school' and an optional run_by; basis inference_from_work (ceiling 0.5). 1.2 files stay valid; the validator rejects 1.3-only values in a 1.2 file and the retired school stages ('religious school', 'dame or charity school') in a 1.3 file. |
+| `record.schema_version` | one of: `1.2`, `1.3`, `1.4` | yes | Version of the schema this file was written against. Bump in the schema and in every file together. 1.1 (2026-10-01): descriptions updated for decisions P1-P5 and S3-S4; no field or enum changes. 1.2 (2026-10-02): decision P8 adds basis recorded_interview (ceiling 0.7) and statement kind 'recorded interview'. 1.3 (2026-10-02, decisions P18, P21, P24 and P28 from the stage 3 lens audit): statement kinds 'autobiography', 'unpublished manuscript', 'document in own hand' and 'published letter'; institution kind 'research institute'; schooling stage 'elementary school' and an optional run_by; basis inference_from_work (ceiling 0.5). 1.4 (2026-12-07): one version that requires contribution.primary_domain, contribution.era_bucket, and religion_conformity together. primary_domain is a Lane A craft label. contribution.era_bucket is a coarse band for when the main work landed, and is not basics.era_bucket. religion_conformity is a Lane A block (stated affiliation, documented conformity pressure, documented practice gap), not an LIO axis and not a Lane B input. Open drafts had split these across a 1.4 and a 1.5; this schema uses 1.4 for all three. TODO on the two contribution labels is allowed only on an uncoded template. 1.2 files stay valid against 1.2 rules; the validator rejects 1.3-only values in a 1.2 file and the retired school stages ('religious school', 'dame or charity school') in a 1.3 or 1.4 file. |
 | `record.record_version` | integer | yes | Integer, starts at 1. Add 1 every time the file's content changes in a commit. |
 | `record.review_status` | one of: `stub`, `example — unreviewed`, `draft — unreviewed`, `in review`, `reviewed`, `needs revision` | yes | Where the file is in review. Only a named human reviewer may set 'reviewed', with reviewed_by and reviewed_on (decision P5). Agents set only 'draft — unreviewed' or 'example — unreviewed' ('stub' for generated stubs). 'example — unreviewed' marks the worked examples. |
 | `record.collected_by` | string | yes | who ran the collection (person or agent) |
@@ -228,8 +228,8 @@ Dates, places, era and region: the descriptive frame for era- and region-matched
 | `basics.death` | object | yes | Death date and place. For a living person use UNKNOWN with how_known 'living as of <date>'. |
 | `basics.death.date` | claim; value string; extra keys: `approx`, `calendar` | yes | Death date. |
 | `basics.death.place` | claim; value string; extra keys: `modern_name`, `polity_then` | yes | Death place. |
-| `basics.first_lasting_contribution_year` | claim; value integer; extra keys: `approx` | yes | Year of the earliest contribution listed in contribution.lasting_original_contributions; a contribution dated as a range counts from its start year (decisions P12, P13). Drives era_bucket. |
-| `basics.era_bucket` | claim; value one of: `before -500`, `-500 to 499`, `500 to 1399`, `1400 to 1599`, `1600 to 1749`, `1750 to 1849`, `1850 to 1949`, `1950 on` | yes | Bucket of first_lasting_contribution_year (decision P2). A year on an edge goes to the later bucket (1950 is '1950 on'). Birth year stays in basics.birth.date, so a birth-year version can be computed for a sensitivity check. |
+| `basics.first_lasting_contribution_year` | claim; value integer; extra keys: `approx` | yes | Year of the earliest contribution listed in contribution.lasting_original_contributions; a contribution dated as a range counts from its start year (decisions P12, P13). Drives basics.era_bucket (the P2 claim). It does not by itself set contribution.era_bucket. |
+| `basics.era_bucket` | claim; value one of: `before -500`, `-500 to 499`, `500 to 1399`, `1400 to 1599`, `1600 to 1749`, `1750 to 1849`, `1850 to 1949`, `1950 on` | yes | Fine bucket of first_lasting_contribution_year (decision P2), stored as a claim. A year on an edge goes to the later bucket (1950 is '1950 on'). Birth year stays in basics.birth.date, so a birth-year version can be computed for a sensitivity check. Not contribution.era_bucket, which is a separate coarse label with no certainty and no cites. |
 | `basics.region_of_birth` | claim; value one of: `Northern Europe`, `Western Europe`, `Southern Europe`, `Eastern Europe`, `Middle East and North Africa`, `Sub-Saharan Africa`, `Central Asia`, `South Asia`, `East Asia`, `Southeast Asia`, `North America`, `Latin America and Caribbean`, `Oceania` | yes | Macro-region of the birth place, on modern borders, from data/reference/regions.csv (decision P3: UN M49 sub-regions; MENA = Northern Africa + Western Asia + Iran). |
 | `basics.region_of_work` | claim; value one of: `Northern Europe`, `Western Europe`, `Southern Europe`, `Eastern Europe`, `Middle East and North Africa`, `Sub-Saharan Africa`, `Central Asia`, `South Asia`, `East Asia`, `Southeast Asia`, `North America`, `Latin America and Caribbean`, `Oceania` | yes | Macro-region where the major work was done. If split, pick where the main contribution was made and explain in note. |
 | `basics.sex_as_recorded` | claim; value string | yes | Sex as recorded in the sources. Descriptive, for baseline matching only. |
@@ -238,11 +238,13 @@ Dates, places, era and region: the descriptive frame for era- and region-matched
 
 #### `contribution`
 
-What the person did that earns a place on the roster (Lane A definition: lasting original impact).
+What the person did that earns a place on the roster (Lane A definition: lasting original impact). primary_domain is the controlled craft label; contribution.era_bucket is the coarse band for when that work landed. fields stays in the sources' own words. basics.era_bucket stays the fine P2 claim.
 
 | field | type / allowed values | required | meaning |
 |---|---|---|---|
 | `contribution` | object | yes |  |
+| `contribution.primary_domain` | one of: `mathematics`, `physics`, `chemistry`, `biology`, `medicine`, `astronomy`, `philosophy`, `theology`, `literature`, `music`, `visual_arts`, `history`, `politics_statecraft`, `economics`, `psychology`, `computer_science`, `engineering`, `invention`, `linguistics`, `law`, `education`, `anthropology`, `geology`, `geography`, `architecture`, `TODO` | yes | Lane A label for the person's main craft, for later slices. One allowlist value (docs/CODING_GUIDE.md §8). Not a claim: no certainty and no cites. Not an LIO axis, and not a copy of identity.roster.field or field_bucket. TODO is only for an uncoded template; validate_people.py rejects TODO on a person file. |
+| `contribution.era_bucket` | one of: `ancient`, `medieval`, `early_modern`, `18c`, `19c`, `20c_early`, `20c_late`, `living_or_recent`, `TODO` | yes | Coarse band for when the person's main work landed, for later slices. One allowlist value (docs/CODING_GUIDE.md §8). Not a claim: no certainty and no cites. Not an LIO axis. Not basics.era_bucket (decision P2), which stays the fine year-range claim. TODO is only for an uncoded template; validate_people.py rejects TODO on a person file. |
 | `contribution.fields` | claim; value list | yes | Fields of work, in the sources' terms. |
 | `contribution.lasting_original_contributions` | list of claims (claim; value string; extra keys: `year`, `kind`, `lasting`) | yes | Each original contribution that is still used or built on, with year, kind, and what rests on it now. |
 | `contribution.evidence_of_impact` | list of claims (claim; value string; extra keys: `kind`) | yes | Evidence that the impact is lasting: named laws or units, textbook canon, assessments by later major figures, honours. |
@@ -335,6 +337,27 @@ Lane B: the labeled belief model. Values here are inputs to a model that can fai
 | `lane_b.circle_present` | claim; value one of: `yes`, `partly`, `no`, `unclear`; extra keys: `rationale` | yes | the PANT circle (entity in Nature, Nature in entity), as distinct from form alone |
 | `lane_b.reading` | string |  | what this case means for H1, stated as belief |
 | `lane_b.notes` | string |  | Free text. |
+
+#### `religion_conformity`
+
+Lane A public record only (schema 1.5). What affiliation or stance was stated, what dissent risk is documented for that place and time, and whether documented words or acts diverged from the stated affiliation. Not inner belief. Does not feed Lane B, LIO axes, or primary_system. Coding rules: docs/CODING_GUIDE.md §8.
+
+| field | type / allowed values | required | meaning |
+|---|---|---|---|
+| `religion_conformity` | object | yes |  |
+| `religion_conformity.lane` | fixed: `A — public record only; not inner belief; does not feed Lane B` | yes | Fixed reminder. This block is descriptive. The fear-of-conformity hypothesis stays in Lane B. |
+| `religion_conformity.stated_affiliation` | object | yes | Adult public affiliation or stance. Heritage, infant baptism, and family religion do not count. |
+| `religion_conformity.stated_affiliation.label` | one of: `christian_catholic`, `christian_protestant`, `christian_orthodox`, `christian_other`, `jewish`, `muslim`, `hindu`, `buddhist`, `confucian`, `daoist`, `other_stated`, `secular`, `mixed`, `none_stated`, `unknown` | yes | Controlled label. none_stated: the adult record was checked and no affiliation was stated. secular: own words of no religion, atheism, agnosticism, or freethought. mixed: more than one public affiliation in the same adult period. unknown: the record is too thin. |
+| `religion_conformity.stated_affiliation.detail` | string | yes | One line: denomination or stance as the source gives it, or what was checked when the label is unknown. |
+| `religion_conformity.stated_affiliation.cites` | list of `citation` |  | Required unless label is unknown. |
+| `religion_conformity.conformity_pressure` | object | yes | Documented risk for religious dissent in the person's place and working years. Not a guess about fear. |
+| `religion_conformity.conformity_pressure.level` | one of: `low`, `moderate`, `high`, `severe`, `unknown` | yes | low: dissent documented as legally safe. moderate: censorship, loss of post, excommunication, or a civic disability. high: prison, exile, or a formal heresy or blasphemy prosecution. severe: death or torture used against religious dissent. unknown: not documented in the sources read. |
+| `religion_conformity.conformity_pressure.evidence` | string | yes | One line of evidence, or what was checked when the level is unknown. |
+| `religion_conformity.conformity_pressure.cites` | list of `citation` |  | Required unless level is unknown. |
+| `religion_conformity.practice_gap` | object | yes | Whether documented adult words or acts diverged from the stated affiliation. Observable only. |
+| `religion_conformity.practice_gap.gap` | one of: `aligned`, `mixed`, `divergent`, `unknown` | yes | aligned: a documented match and no documented contradiction. mixed: both. divergent: a documented contradiction and no remaining documented endorsement. unknown: no stated affiliation to compare, or no comparison in the sources. Must be unknown when stated_affiliation is unknown or none_stated. |
+| `religion_conformity.practice_gap.evidence` | string | yes | One line naming the documents compared, or what was checked. |
+| `religion_conformity.practice_gap.cites` | list of `citation` |  | Required unless gap is unknown. |
 
 #### `institutions`
 

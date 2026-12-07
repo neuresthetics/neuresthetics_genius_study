@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 3
+  schema_version: "1.4"
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch D)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: '2026-10-25'
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: score C_ledger 4 (0.5), D_authority 4 (0.7), E_scope 4 (0.7) from EN X (Ross MIT, new S9) and Met. XII tradition/myth (S2/S6/S7). C impersonal eudaimonia with named alt 1 (EN X.8 gods-reward philosopher). D reason over mythic tradition (Met Λ). E same natural order (Phys II.8 + Met Λ divine encloses nature); P7 sends EN X.8 reward to C. Mid_basin unchanged true. Chart-moving: no (A/B already plotted). No figures/; no fallacy_catalog."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch D, order P32: F 5, rank 9). Basics from SEP (Shields 2020). Worldview from Metaphysics XII (Ross trans.), Physics II (Hardie and Gaye trans.) and Nicomachean Ethics III (Ross trans.), read in the MIT Internet Classics Archive web copies. primary_system ARIST (0.7, founder rule); A_locus 1 (0.7, alternative 2); B_cause 3 (0.7, alternative 4); mid_basin true (0.7). C, D, E TODO. Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Audit fixes (fallacy_catalog audit of 3f4817e, run 1). B_cause 3 kept (0.7, alternative 4) but reframed: free will placed in nature (§6 B 3 anchor), not an exception to lawful cause; added EN 1113b17-19, Met. Θ.2 1046b4-7, Θ.5 1048a5-11 and the compatibilist alternative EN 1114a13-21; chance noted as incidental cause. Bekker numbers verified, approximate caveats removed. mid_basin true (0.7) unchanged."}
@@ -47,6 +48,8 @@ basics:
   occupations: {value: ["philosopher", "teacher (head of the Lyceum)", "naturalist"], certainty: 1.0, cites: [{source: S1, locator: "§1; opening (empirical biology)"}, {source: S8, locator: "body (founded the Lyceum; detailed study of nature)"}], how_known: "SEP and MacTutor."}
 
 contribution:
+  primary_domain: philosophy
+  era_bucket: ancient
   fields: {value: ["logic", "metaphysics", "natural philosophy", "biology", "ethics", "politics", "rhetoric", "poetics"], certainty: 0.7, cites: [{source: S1, locator: "opening; §2"}], how_known: "SEP."}
   lasting_original_contributions:
     - {value: "First systematic formal logic: the syllogistic, with a modal syllogistic and meta-theorems", year: "undated (before 322 BC)", kind: theory, lasting: "Kant: logic 'has not had to go a single step backwards' since Aristotle (quoted in S1 §4.1)", certainty: 0.7, cites: [{source: S1, locator: "§4.1"}], how_known: "SEP; treatise undated."}
@@ -222,6 +225,19 @@ lane_b:
   reading: "As belief, not finding: form present, circle partly present."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: other_stated
+    detail: "Metaphysics XII says God is a living being, eternal and most good, and that this is God. No civic cult or church membership is stated."
+    cites: [{source: S7, locator: "Met. XII ch. 7 (1072b28–30)"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "No sanction for religious dissent is documented in the sources read."
+  practice_gap:
+    gap: aligned
+    evidence: "Metaphysics XII states that God is an eternal living being. No adult text in the file withdraws that claim."
+    cites: [{source: S7, locator: "Met. XII ch. 7 (1072b28–30)"}]
 institutions:
   - {value: "Lyceum, Athens", role: "founder and head", years: "335–323 BC", kind: "other", certainty: 1.0, cites: [{source: S1, locator: "§1"}, {source: S8, locator: "body ('In 335 BC Aristotle founded his own school the Lyceum')"}], how_known: "SEP and MacTutor."}
 collaborators:

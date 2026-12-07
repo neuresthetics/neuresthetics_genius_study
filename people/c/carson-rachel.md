@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 2
+  schema_version: "1.4"
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA9; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4 labels filled from the unmerged drafts. Shape fix only: source kinds and qualities mapped onto the allowlists; statements use allowed kind and verified_against; changes_over_life uses value; PROT is not a system so the lead stays on CHRIST; first_evidence is UNKNOWN because no axis is scored at 3 or 4 (P27). LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #200/228, F 3, rank 213). Goals: letters/essays own words on God/nature; leave B per RQ-AA9-1 unless new warrant; do not force plot. Nature writing alone does not force pantheism/A. Read: 1954 Theta Sigma Phi address 'The Real World Around Us' / Exceeding Beauty (AWPC full text + Lost Woods excerpt via Bron Taylor PDF) — natural beauty as spiritual development; 'part of the whole stream of life'; 'mysterious spark of life was added'; Jefferies lines as 'creed I have lived by'. Always, Rachel letter 1 Feb 1958 (LOE transcript) — 'stream of life' in 'whatever course that God had appointed'; genesis of Silent Spring. Silent Spring closing (1962) — 'control of nature' phrase 'conceived in arrogance'. Always, Rachel (Goodreads quote; day undated this pass) — 'denied formal religion too much' yet reaches for 'God help me'. Wikipedia EN (P50 dual bio). PCUSA Historical Society (heritage: United Presbyterian family; maternal grandfather minister; not known to attend church as adult — secondary). Honor RQ-AA9-1: B stays UNKNOWN (Silent Spring public synthesis; no new P16 warrant). primary_system UNKNOWN → BELOW_THRESHOLD (leads PROT/CHRIST, nature-spirituality; denied formal religion; nature writing ≠ PANT). A UNKNOWN → BELOW_THRESHOLD (A 0–1 spark/God-language vs A 4 stream-of-life/earth-origins; neither ≥0.5). mid UNKNOWN → BELOW. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-20, by: "Grok Bot", summary: "AA9 audit fixes: not a scientist for B under RQ-AA9-1 (B UNKNOWN, alternative B 3 at 0.5); National Book Award 1952 at 0.7 (National Book Foundation, S3)."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA9, order P32: F 3, rank 213). Source: Britannica scholars edition (The Editors, unsigned, read in full). Lasting work: Silent Spring (1962); she 'left behind some of the most influential environmental writing ever published' (S1). The sea books (1941, 1951, 1955) are praised and best-selling, but S1 gives no lasting claim for them (P13). Span 1962, age 55. Not a scientist for B under RQ-AA9-1 (v8's call on the auditor's advice; work, not job): her only lasting item, Silent Spring, is a synthesis and public argument, not a result of her own; B UNKNOWN, alternative B 3 at 0.5 (P35) if her biology counted. Worldview: no own words read; primary_system UNKNOWN; A UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
@@ -45,6 +46,8 @@ basics:
   occupations: {value: ["biologist", "science writer", "editor"], certainty: 0.7, cites: [{source: S1, locator: "opening; para. 3"}], how_known: "Britannica."}
 
 contribution:
+  primary_domain: biology
+  era_bucket: 20c_late
   fields: {value: ["biology", "marine biology", "environmental science"], certainty: 0.7, cites: [{source: S1, locator: "opening"}], how_known: "Britannica: 'environmental pollution and the natural history of the sea'."}
   lasting_original_contributions:
     - {value: "Silent Spring", year: 1962, kind: "work", lasting: "'creating worldwide awareness of the dangers of environmental pollution'; she 'left behind some of the most influential environmental writing ever published' (S1)", certainty: 0.7, cites: [{source: S1, locator: "para. 4"}], how_known: "Published 1962 after serialization in The New Yorker (S1)."}
@@ -80,11 +83,10 @@ worldview:
   nominal_affiliations:
     - {value: "United Presbyterian heritage (childhood); not known to attend church as adult", years: "childhood", certainty: 0.5, cites: [{source: S8, locator: "not known to have attended church of any kind as an adult"}], how_known: "Secondary (PCUSA Historical Society). Heritage / practice note — not coded as primary_system."}
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "No direct science-vs-religion essay read; 1954 address treats science of earth/life as compatible with spiritual response to natural beauty."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "Own words mix: denied formal religion yet reaches for God-language (S7); 1958 private letter speaks of the stream of life in 'whatever course that God had appointed' (S6); 1954 public address roots spiritual development in natural beauty and the stream of life / earth-origins, with a 'mysterious spark of life' added (S5). Leads PROT/CHRIST (God language; Presbyterian heritage) and nature-spirituality / thin PANT (stream of life; earth as spiritual locus). Standing rule: nature writing alone does not force pantheism. No listed code reaches 0.5. Secondary PCUSA: not known to attend church as adult (S8)."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "Own words mix: denied formal religion yet reaches for God-language (S7); 1958 private letter speaks of the stream of life in 'whatever course that God had appointed' (S6); 1954 public address roots spiritual development in natural beauty and the stream of life / earth-origins, with a 'mysterious spark of life' added (S5). Leads CHRIST (God language; Presbyterian heritage) and nature-spirituality / thin PANT (stream of life; earth as spiritual locus). Standing rule: nature writing alone does not force pantheism. No listed code reaches 0.5. Secondary PCUSA: not known to attend church as adult (S8)."}
   secondary_system: {value: UNKNOWN, how_known: "None (P29)."}
   candidate_codes_considered:
-    - {code: PROT, reason: "Lead: United Presbyterian family heritage (S8); God-appointed course language (S6); reaches for 'God help me' (S7). Not coded: denied formal religion (S7); not known to attend as adult (S8); spiritual locus often nature/beauty rather than church dogma."}
-    - {code: CHRIST, reason: "Weak lead via God language and heritage. Not coded: same blockers as PROT; no Christ/Gospel profession read."}
+    - {code: CHRIST, reason: "Lead: United Presbyterian family heritage (S8); God-appointed course language (S6); reaches for 'God help me' (S7). Not coded: denied formal religion (S7); not known to attend as adult (S8); spiritual locus often nature or beauty rather than church dogma; no Christ or Gospel profession read. There is no separate Protestant code."}
     - {code: PANT, reason: "Thin lead: 'part of the whole stream of life'; origins of the earth; spiritual development via natural beauty (S5). Not coded: standing rule — nature writing alone does not force pantheism; 'mysterious spark of life was added' and God-appointed language cut against clean Deus sive Natura (S6 test fails)."}
   lio_axes:
     A_locus: {value: BELOW_THRESHOLD, how_known: "Mixed in own words: A 0–1 lead — 'mysterious spark of life was added' (S5); stream of life in 'whatever course that God had appointed' (S6); reaches for God-help language despite denying formal religion (S7). A 4 lead — 'part of the whole stream of life'; 'Our origins are of the earth'; natural beauty necessary to spiritual development; Jefferies earth-beauty as 'creed I have lived by' (S5); Silent Spring rejects 'control of nature' arrogance that nature exists for man's convenience (S9). Standing rule: nature writing alone does not force pantheism/A. Neither pole ≥0.5. Do not force plot."}
@@ -97,37 +99,36 @@ worldview:
     - text: "I am not afraid of being thought a sentimentalist when I stand here tonight and tell you that I believe natural beauty has a necessary place in the spiritual development of any individual or any society. I believe that whenever we destroy beauty, or whenever we substitute something man-made and artificial for a natural feature of the earth, we have retarded some part of man's spiritual growth. … As human beings, we are part of the whole stream of life. … But its living protoplasm is built of the same elements as air, water, and rock. To these the mysterious spark of life was added. Our origins are of the earth. And so there is in us a deeply seated response to the natural universe, which is part of our humanity. … Those lines [Jefferies on the exceeding beauty of the earth] are, in a way, a statement of the creed I have lived by."
       cites: [{source: S5, locator: "Theta Sigma Phi / 'The Real World Around Us', Columbus, 21 April 1954"}]
       date: "1954-04-21"
-      language: "English"
       axes: [A_locus]
-      kind: "public speech"
-      verified_against: "archive transcript"
+      kind: "written profession (public)"
+      verified_against: "primary transcription"
       verified_on: 2026-10-24
+      note: "Public lecture text. Checked against the Iowa State archive transcript, not the Lost Woods printing."
     - text: "About the book. It was comforting to suppose that the stream of life would flow on through time in whatever course that God had appointed for it. Without interference by one of the drops of the stream, man, and to suppose that, however the physical environment might mold life, that life would never assume the power to change drastically or even destroy the physical world. These beliefs have almost been part of me for as long as I have thought about such things. … So it seems time someone wrote of life in the light of the truth as it now appears to us, and I think that may be the book I am to write."
       cites: [{source: S6, locator: "letter to Dorothy Freeman, 1 February 1958 (Always, Rachel; LOE transcript)"}]
       date: "1958-02-01"
-      language: "English"
       axes: [A_locus]
       kind: "private letter"
-      verified_against: "broadcast transcript of published letters"
+      verified_against: "secondary quotation"
       verified_on: 2026-10-24
+      note: "Broadcast reading of the published letters. The print edition of Always, Rachel was not checked."
     - text: "I'm not being cynical, dear. I only wish I could get the same comfort. I fear I have denied formal religion too much, for when the time has come when I feel the need for saying 'God help me, God give me strength, God help him, God help her,' the thought always comes 'You've been too independent too long to have the affrontery to expect God to listen now.' … And yet when I do read some expression of faith that might help, I want to snatch at it."
       cites: [{source: S7, locator: "Always, Rachel (quoted; day/month not verified this pass)"}]
-      date: UNKNOWN
-      language: "English"
       axes: [A_locus, D_authority]
       kind: "private letter"
       verified_against: "unofficial web copy"
       verified_on: 2026-10-24
+      note: "Day not verified against the print edition."
     - text: "The 'control of nature' is a phrase conceived in arrogance, born of the Neanderthal age of biology and philosophy, when it was supposed that nature exists for the convenience of man. The concepts and practices of applied entomology for the most part date from that Stone Age of science. It is our alarming misfortune that so primitive a science has armed itself with the most modern and terrible weapons, and that in turning them against the insects it has also turned them against the earth."
       cites: [{source: S9, locator: "Silent Spring closing, ~p. 297 (1994 ed. pagination in S9)"}]
       date: "1962"
-      language: "English"
       axes: [A_locus]
-      kind: "published book"
-      verified_against: "scholarly excerpt / selection"
+      kind: "written profession (public)"
+      verified_against: "secondary quotation"
       verified_on: 2026-10-24
+      note: "Course selection of the published book. The 1962 printing was not checked."
   changes_over_life:
-    - {from: "United Presbyterian childhood heritage (secondary)", to: "adult: denied formal religion; nature/beauty as spiritual locus; retained God-language in private letters; Silent Spring against arrogant control of nature", when: "by 1954–1962", certainty: 0.5, cites: [{source: S5, locator: "1954"}, {source: S6, locator: "1958"}, {source: S7, locator: "Always, Rachel"}, {source: S8, locator: "adult church"}, {source: S9, locator: "1962"}], how_known: "Own words + secondary heritage; not a clean scored shift."}
+    - {value: "United Presbyterian childhood heritage, then an adult record that denies formal religion, treats nature and beauty as a spiritual locus, and keeps God-language in private letters", year: "by 1954-1962", certainty: 0.5, cites: [{source: S5, locator: "1954"}, {source: S6, locator: "1958"}, {source: S7, locator: "Always, Rachel"}, {source: S8, locator: "adult church"}, {source: S9, locator: "1962"}], how_known: "Own words plus secondary heritage. Not a clean scored shift."}
   coder_notes: "Deepen D1. Honor RQ-AA9-1 — B UNKNOWN unchanged; alt B 3@0.5 retained. Standing rule applied: nature writing / spiritual beauty of earth do NOT force PANT or scored A. Britannica S1 Cloudflare-blocked this pass; prior full read retained; dual bio via Wikipedia EN (P50). Always, Rachel 'denied formal religion' quote via Goodreads (day undated); 1 Feb 1958 letter via LOE broadcast reading from the published collection. Chart still unplotted (A BELOW; B UNKNOWN)."
 
 heritage:
@@ -141,8 +142,8 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1962", certainty: 0.7, cites: [{source: S1, locator: "para. 4"}], how_known: "The one lasting item (P29, P30)."}
   age_at_first_lasting_contribution: {value: 55, certainty: 0.7, cites: [{source: S1, locator: "opening; para. 4"}], how_known: "1962 − 1907 = 55 (P30 year difference)."}
-  first_evidence_of_lio_type_views: {value: 1954, certainty: 0.7, cites: [{source: S5, locator: "21 April 1954 address"}], how_known: "Public address on natural beauty and spiritual development; 1958 letter follows during Silent Spring genesis."}
-  lio_views_relative_to_major_work: {value: "before and during major work", rationale: "1954 speech before 1962; 1958 letter during Silent Spring writing; 1962 book itself. A remains BELOW_THRESHOLD.", certainty: 0.7, cites: [{source: S5, locator: "1954"}, {source: S6, locator: "1958"}, {source: S9, locator: "1962"}], how_known: "Dates."}
+  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "The 1954 address, the 1958 letter, and the 1962 book were read. No axis is scored at 3 or 4, so none of them is an LIO-type view (P27)."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A stays BELOW_THRESHOLD and B stays UNKNOWN. The 1954 address is before the 1962 span and the letters sit beside it, but none is scored at 3 or 4.", certainty: 0.7, cites: [{source: S5, locator: "1954"}, {source: S6, locator: "1958"}, {source: S9, locator: "1962"}], how_known: "Same texts as the axis scores."}
   worldview_during_major_work: {value: "Mixed: denied formal religion; God-language and 'God-appointed' stream of life in private letters; public nature/beauty spirituality; Silent Spring against arrogant control of nature. primary_system and A BELOW_THRESHOLD; B UNKNOWN (RQ-AA9-1).", certainty: 0.7, cites: [{source: S5, locator: "1954"}, {source: S6, locator: "1958"}, {source: S7, locator: "Always, Rachel"}, {source: S9, locator: "1962"}], how_known: "Own words bracketing the span."}
 
 lane_b:
@@ -153,6 +154,17 @@ lane_b:
   reading: "Lane B separate. No H1 test (A BELOW; B UNKNOWN per RQ-AA9-1)."
   notes: "Nature writing and spiritual beauty language are not Lane A scores for pantheism (standing rule)."
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: unknown
+    detail: "A private letter fears she denied formal religion too much and still reaches for God-language. That does not settle a label."
+  conformity_pressure:
+    level: unknown
+    evidence: "No sanction for religious dissent is documented in the sources read."
+  practice_gap:
+    gap: unknown
+    evidence: "The God-appointed letter and the formal-religion letter were not compared to a settled affiliation."
 institutions:
   - {value: "U.S. Bureau of Fisheries (from 1940 U.S. Fish and Wildlife Service)", role: "aquatic biologist; editor in chief of publications 1949–1952", years: "1936–1952", kind: "government or state body", certainty: 0.7, cites: [{source: S1, locator: "para. 2"}], how_known: "Britannica."}
   - {value: "University of Maryland", role: "faculty", years: "1931–1936", kind: "university", certainty: 0.7, cites: [{source: S1, locator: "para. 1"}], how_known: "Britannica."}
@@ -203,7 +215,7 @@ sources:
     accessed: 2026-10-19
     reliability_note: "Award page, read in full."
     used_for: [contribution]
-    source_quality: "institutional page"
+    source_quality: "other"
   - id: S4
     type: tertiary
     kind: "encyclopedia"
@@ -216,14 +228,14 @@ sources:
     source_quality: "reference entry"
   - id: S5
     type: primary
-    kind: "speech"
+    kind: "archive record"
     author: "Rachel Carson"
     citation: "Carson, Rachel. 'Exceeding Beauty of the Earth' / 'The Real World Around Us.' Address to Theta Sigma Phi, Columbus, Ohio, 21 April 1954. Archives of Women's Political Communication (Iowa State). Also in Lost Woods, ed. Linda Lear (Beacon, 1998)."
     url: "https://awpc.cattcenter.iastate.edu/communication/exceeding-beauty-earth-april-21-1954"
     accessed: 2026-10-24
     reliability_note: "Archive transcript of public address; Bron Taylor PDF corroborates Lost Woods pagination for closing pages."
     used_for: [worldview]
-    source_quality: "archive transcript"
+    source_quality: "primary / own words"
   - id: S6
     type: primary
     kind: "letter"
@@ -253,10 +265,10 @@ sources:
     accessed: 2026-10-24
     reliability_note: "Denomination historical blog; used for heritage only. Father-as-minister claim conflicts with Wikipedia occupation — left open."
     used_for: [heritage, childhood, worldview]
-    source_quality: "institutional page"
+    source_quality: "other"
   - id: S9
     type: primary
-    kind: "book"
+    kind: "published work by the subject"
     author: "Rachel Carson"
     citation: "Carson, Rachel. Silent Spring (1962). Closing paragraphs; pagination from 1994 Houghton Mifflin ed. as given in Bron Taylor course selection PDF."
     url: "http://www.brontaylor.com/courses/pdf/Carson,Rachel--SilentSpring.pdf"
@@ -268,7 +280,7 @@ sources:
 
 ## Summary
 
-Rachel Carson (1907–1964), biologist and writer [S1, S4]. Deepen D1: primary_system BELOW_THRESHOLD (leads PROT/CHRIST, nature-spirituality); A BELOW_THRESHOLD; B UNKNOWN (RQ-AA9-1); mid_basin BELOW_THRESHOLD. Not plotted.
+Rachel Carson (1907–1964), biologist and writer [S1, S4]. Deepen D1: primary_system BELOW_THRESHOLD (leads CHRIST, nature-spirituality); A BELOW_THRESHOLD; B UNKNOWN (RQ-AA9-1); mid_basin BELOW_THRESHOLD. Not plotted.
 
 ## Life and work
 

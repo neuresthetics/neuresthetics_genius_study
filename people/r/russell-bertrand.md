@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 5
+  schema_version: "1.4"
+  record_version: 6
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch D)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-10-25
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: native_name TODO→Bertrand Arthur William Russell @0.7 (matches full_name / SEP). Chart-moving NO."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: religious_heritage_by_birth / baptism / catechism / family_religion TODO→UNKNOWN (grandmother upbringing; denomination not named on file). Chart-moving NO."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: score E_scope 4 (0.7) from What I Believe / Free Man's Worship in S5 plus WINaC Natural-Law (S2/S5) — man part of nature under same laws as stars and atoms; no in-group miracles. P7 world's order. C/D already 4. Chart-moving: no (A/B plotted). No figures/; no fallacy_catalog."}
@@ -51,6 +52,8 @@ basics:
   occupations: {value: ["philosopher", "logician", "writer"], certainty: 0.7, cites: [{source: S1, locator: "opening; §1 ('Author' on his passport)"}], how_known: "SEP."}
 
 contribution:
+  primary_domain: philosophy
+  era_bucket: 20c_early
   fields: {value: ["mathematical logic", "philosophy of mathematics", "analytic philosophy"], certainty: 0.7, cites: [{source: S1, locator: "opening"}], how_known: "SEP."}
   lasting_original_contributions:
     - {value: "Russell's paradox and the logicist programme (The Principles of Mathematics)", year: 1903, kind: discovery, lasting: "prompted 'a large amount of work in logic, set theory, and the philosophy and foundations of mathematics' (S1 §2)", certainty: 0.7, cites: [{source: S1, locator: "§2"}], how_known: "SEP."}
@@ -219,6 +222,20 @@ lane_b:
   reading: "As belief, not finding: form present, circle absent. A case that does not fit H1's circle."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: secular
+    detail: "Published 1949 essay: an Agnostic to philosophers and an Atheist to the ordinary man (S3). 1927 lecture Why I Am Not a Christian (S2). Brixton form: agnostic (S1 §6)."
+    cites: [{source: S3, locator: "paragraph 3"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "Life and work, citing S1 and S6: dismissed in 1916 and imprisoned in 1918 for anti-war writing, not for a religious charge."
+    cites: [{source: S1, locator: "§1 chronology"}]
+  practice_gap:
+    gap: aligned
+    evidence: "S2, S3, and the Brixton form (S1 §6) match. No church membership is in the file."
+    cites: [{source: S3, locator: "paragraph 3"}]
 institutions:
   - {value: "Trinity College, Cambridge", role: "student, lecturer, fellow", years: "1890–1916; 1944–", kind: university, certainty: 0.7, cites: [{source: S1, locator: "§1 chronology"}], how_known: "SEP."}
 collaborators:

@@ -1,6 +1,15 @@
 # Changelog
 
 
+## 2026-12-07 — one schema for primary_domain, era_bucket, and religion_conformity (Grok Bot)
+
+- Schema 1.4 requires all three. Open PR #6 added `contribution.primary_domain` and called it schema 1.4. Open PR #7 added `contribution.era_bucket` and also called it schema 1.4. Open PR #8 added `religion_conformity` as schema 1.5 and left 1.4 unused. This branch supersedes those drafts with one version. It does not merge them.
+- `contribution.primary_domain` is one Lane A craft label from a fixed allowlist. Not a claim and not an LIO axis. No `secondary_domain`.
+- `contribution.era_bucket` is one coarse band for when the main work landed. Not a claim and not `basics.era_bucket` (the P2 year-range claim), which is unchanged.
+- `religion_conformity` is three Lane A fields: stated affiliation, documented conformity pressure, and documented practice gap. `unknown` when the sources are thin. The fear-of-conformity hypothesis stays in Lane B, in CODING_GUIDE §2, with a stated falsifier.
+- Every existing person file carries the three fields. A–E scores are unchanged. Spinoza's schooling stage `religious school` is now `other` with `run_by: religious body` (P21), which schema 1.4 rejects the old stage for.
+- The religion-conformity figure from the unmerged draft is included and was not redrawn.
+
 ## 2026-10-15 — systems charts (Grok Bot)
 
 - Added figures/systems_cause_locus.png and figures/people_systems_overlay.png, made by scripts/make_figures.py and approved by Jason. Margin strips and a box show systems with an axis not settled, there are no range bars, and readable names are used. Both are in the README under the people chart.

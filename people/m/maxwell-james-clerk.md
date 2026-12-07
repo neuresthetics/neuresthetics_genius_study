@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 11
+  schema_version: "1.4"
+  record_version: 12
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (overnight agent run for Jason, first pool)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages and scans"
   collected_on: 2026-10-01
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #43). P47 source_quality on S1–S14. P48 support: corroborated written on A–E (already computed). Re-verified Molecules (1873) A/B quotes against Victorian Web Nature transcription (S14). Baptism 1831-07-29 at St Andrew's (now St Andrew's & St George's), Edinburgh (Clerk Maxwell Foundation walking tour S14). Schooling run_by added. A 0 @1.0 / B 3 @0.7 unchanged; already dark filled — not chart-moving. E still 3 @0.5 (Theerman paywalled). No fallacy_catalog (Jason). Draft, not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created. Basics, contribution, childhood, worldview (CHRIST at 0.7), A_locus, B_cause, C_ledger, D_authority and mid_basin (true) filled from his own letters, lecture and essays and three reference sources; E_scope left TODO. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "mid_basin rechecked under decision P6 (B_cause scored on the account of nature): B_cause and mid_basin unchanged. Note added to mid_basin how_known. Not reviewed."}
@@ -77,6 +78,8 @@ basics:
     how_known: "Chairs at Aberdeen, London and Cambridge and the Cavendish Laboratory from S1 and S2; the estate from S1 (Early life) and S3."
 
 contribution:
+  primary_domain: physics
+  era_bucket: 19c
   fields: {value: [physics, "electromagnetism", "kinetic theory of gases", "colour vision", mathematics], certainty: 1.0, cites: [{source: S1, locator: "opening paragraph; Later life"}, {source: S2, locator: "Summary"}], how_known: "Two reference summaries agree."}
   lasting_original_contributions:
     - {value: "'On Faraday's Lines of Force': a mathematical treatment of Faraday's lines of force", year: 1855, kind: theory, lasting: "first step to his field equations", certainty: 1.0, cites: [{source: S3, locator: "p. 517"}, {source: S1, locator: "Later life (preface to the Treatise: to convert Faraday's ideas into mathematical form)"}], how_known: "Read 10 Dec 1855 and 11 Feb 1856 (S3); S1 describes the programme."}
@@ -332,6 +335,19 @@ lane_b:
   reading: "As belief, not finding: Maxwell is a case of early geometric form without the circle, in a devout Christian whose physics allows no exemptions inside nature. The v7.1 papers say a devout lawful physicist 'is predicted, not forbidden', and list as damaging 'Faraday/Maxwell look like late professional lawfulness only'. For Maxwell the form is documented from age 14, before any professional training, so this record does not support the 'late professional lawfulness only' reading. It also does not test H1, which is about the circle; here the circle is absent."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: christian_protestant
+    detail: "Elder of the Church of Scotland kirk at Parton, leaving Cambridge for the midsummer communion. He also attended a Baptist chapel in London."
+    cites: [{source: S3, locator: "p. 371"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "No documented sanction against religious dissent in the sources read."
+  practice_gap:
+    gap: aligned
+    evidence: "An 1852 letter calls Christianity the religion of the Bible. Eldership and that letter match. No contrary adult text is in the file."
+    cites: [{source: S4, locator: "p. 179"}]
 institutions:
   - {value: "Trinity College, Cambridge", role: "Fellow", years: "1855–1856", kind: university, certainty: 0.7, cites: [{source: S1, locator: "Early life ('elected to a fellowship at Trinity')"}], how_known: "One source; years inferred from his move to Aberdeen in 1856."}
   - {value: "Marischal College, Aberdeen", role: "Professor of Natural Philosophy", years: "1856–1860", kind: university, certainty: 1.0, cites: [{source: S1, locator: "Early life"}, {source: S2, locator: "Biography"}], how_known: "Two sources agree."}

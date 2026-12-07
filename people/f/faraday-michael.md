@@ -1,14 +1,15 @@
 ---
 record:
   record_type: person
-  schema_version: "1.3"
-  record_version: 15
+  schema_version: "1.4"
+  record_version: 16
   review_status: "example — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, repo setup)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-01
-  last_updated: 2026-10-24
+  last_updated: 2026-12-07
   change_log:
+    - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-01, by: "Grok Bot", summary: "Worked example created to show the record structure. Only well-sourced fields filled; everything else TODO. Not reviewed."}
     - {date: 2026-10-01, by: "Grok Bot", summary: "1844 exclusion: reason, length and restoration added from Cantor 2020 (S8), Brooke 1991 (S9) and Gladstone 1872/1873 (S10, S11); second eldership after 1860 added. Exact readmission date still a gap."}
     - {date: 2026-10-01, by: "Grok Bot", summary: "Schema 1.1. Era and region notes now cite the decided buckets (P2) and the region table (P3). mid_basin note: the P4 test exists; value stays TODO until A_locus and B_cause are scored."}
@@ -81,6 +82,8 @@ basics:
     how_known: "From the Royal Institution's own list of his posts and the encyclopedia summary."
 
 contribution:
+  primary_domain: physics
+  era_bucket: 19c
   fields: {value: [chemistry, physics, electromagnetism, electrochemistry], certainty: 0.7, cites: [{source: S1, locator: "opening paragraph"}], how_known: "Encyclopedia summary."}
   lasting_original_contributions:
     - {value: "Electromagnetic rotation: the first electric motor", year: 1821, kind: invention, lasting: "the principle of the electric motor", certainty: 1.0, cites: [{source: S1, locator: "Early life"}, {source: S2, locator: "Biography"}], how_known: "Two summaries agree."}
@@ -305,6 +308,19 @@ lane_b:
   reading: "Not assessed. The v7.1 two-lane paper uses Faraday as the case where the no-exemption form is present without the pantheist metaphysics (Lane B, B3 and V7.1-N B5). This record collects the facts that claim would be tested on; it does not test it."
   notes: ""
 
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: christian_other
+    detail: "His 1844 letter: a 'very small and despised sect of christians' called Sandemanians, whose hope is 'the faith that is in Christ.' Member from 1821; deacon; elder."
+    cites: [{source: S3, locator: "letter to Lovelace, 24 October 1844"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "The 1844 exclusion was an internal Sandemanian discipline dispute, then reversed. No civic religious disability is documented."
+  practice_gap:
+    gap: aligned
+    evidence: "Membership, eldership, the 1844 letter, and the later lectures keep the same Christ-centered hope. The 1844 exclusion was discipline, then restored."
+    cites: [{source: S5, locator: "profession of faith, 1821"}]
 institutions:
   - {value: "Royal Institution of Great Britain", role: "Laboratory Assistant (1813, 1815–1826); Director of the Laboratory (1825–1867); Fullerian Professor of Chemistry (1833–1867); Superintendent of the House (1852–1867)", years: "1813–1867", kind: "research institute", certainty: 0.7, cites: [{source: S2, locator: "Ri positions"}], how_known: "The institution's own record."}
   - {value: "Royal Military Academy, Woolwich", role: "Professor of Chemistry", years: "1830–1851", kind: employer, certainty: 0.7, cites: [{source: S2, locator: "Biography"}], how_known: "Institution's record."}
