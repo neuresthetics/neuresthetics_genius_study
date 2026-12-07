@@ -255,7 +255,7 @@ Three fields sit on each person, under `religion_conformity`. Rules and threshol
 
 Lane B holds a separate hypothesis, and it can fail: people stated a public affiliation because violence or ostracism made dissent costly, and documented words or acts diverged from that affiliation where the cost was high. The counts below do not test it. It would fail if, among people with documented high or severe pressure, mixed or divergent gaps were not more common than among people with documented low pressure; or if the gaps sat mainly where dissent was safe; or if people under severe pressure were aligned, with no contrary document. A thin record (`unknown`) counts neither for nor against it. On this pass, low pressure is 0 and severe pressure is one person (Socrates, whose affiliation is unknown), so the comparison cannot be run.
 
-`unknown` in the files: stated affiliation 72 of 230; conformity pressure 220 of 230; practice gap 99 of 230. A further 27 stated affiliations are `none_stated` (checked, and nothing stated), which is not the same as `unknown`.
+`unknown` in the 230-file count below: stated affiliation 72 of 230; conformity pressure 220 of 230; practice gap 99 of 230. A further 27 stated affiliations are `none_stated` (checked, and nothing stated), which is not the same as `unknown`. Seneca, added after that count, is `other_stated`, pressure `unknown`, gap `aligned`, and is not in the tables.
 
 ### Stated affiliation
 
