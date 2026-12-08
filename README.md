@@ -26,12 +26,12 @@ Most talk about genius and belief leans on anecdotes or summary labels. Here the
 | Item | Status |
 |---|---|
 | Roster people | 1,380: 441 core, 33 provisional, 17 review, 889 new names still need a status |
-| People coded (of core) | 229 / 441 (draft, unreviewed) |
+| People coded (of core) | 231 / 441 (draft, unreviewed) |
 | Belief systems sourced | 77 / 77 (P46; plus 0 sourced, unscored; 0 stubs) |
 | Decisions settled | 65 / 65 |
 | Audits | Early work: 9 blind lens runs on four claim packets — see [reports/audit_2026-10-02.md](reports/audit_2026-10-02.md). Stage 3 person batches and belief-system batches S1–S12 were each blind-audited with fixes applied. Rulings live in [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md); batch-by-batch history is in [CHANGELOG.md](CHANGELOG.md). |
 | Latest tag | `v8.0-alpha` (prerelease) |
-| Next steps | Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. It supersedes open PRs #6, #7, and #8, which are not merged. Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. Fourteen new core records are on this branch: Marcus Aurelius, Benjamin Franklin, Seneca, Thomas Jefferson, Steven Weinberg, Richard Dawkins, Abdus Salam, Arthur Eddington, Antonie van Leeuwenhoek, Freeman Dyson, Alessandro Volta, George Washington Carver, Edward Gibbon, and Alexander von Humboldt. The score charts were regenerated on 2026-12-06. The face strip and brain-mountain image were left as they were. Augustine mid_basin under P4 remains open. Revised rubric has not started. Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md). |
+| Next steps | Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. It supersedes open PRs #6, #7, and #8, which are not merged. Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. Fourteen new core records were added on 2026-12-07, including Marcus Aurelius, Benjamin Franklin, Seneca, Abdus Salam, and Alessandro Volta. On 2026-12-08 Marcus Aurelius's B fell below the bar, Seneca's eternal-law paragraph was re-read and kept, and Florence Nightingale and John Dewey were added. The score charts were regenerated on 2026-12-06 and were not redrawn on 2026-12-08. The face strip and brain-mountain image were left as they were. Augustine mid_basin under P4 remains open. Revised rubric has not started. Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md). |
 
 <!-- END GENERATED: progress -->
 
@@ -50,21 +50,21 @@ python3 scripts/make_figures.py --fullweight # sensitivity view only
 
 ![Draft person scores: where coded people fall on where God is against how things happen, with no region marked](figures/people_cause_locus.png)
 
-These drawings were regenerated on 2026-12-06 from the person files. They show the 103 plotted people in the caption below. The face strip above and the brain-mountain image at the end were left as they were.
+These drawings were regenerated on 2026-12-06 and were not redrawn on 2026-12-08. The caption below is the count from the person files now. The face strip above and the brain-mountain image at the end were left as they were.
 
 <!-- BEGIN GENERATED: people_chart_caption -->
-*Draft person scores: where God is (up the chart) against how things happen (across the chart). No region is marked. Plotted: the 103 coded people with both axes scored; every plotted person is B_cause 2, 3 or 4. Nobody plotted scores in the left two columns (miracles or intervention, or mostly intervention). **Interview voice (P43):** Igor Stravinsky (A 0, B 2) rests on interview statements of disputed wording (for Stravinsky, the Craft books), capped at 0.5 and drawn faded; 7 plotted people score left of B 3 (Augustine, Eddington, Hegel, Ibn Khaldun, James, Pascal, Stravinsky). **Not scorable yet:** 139 coded people lack a score on at least one axis (40 with no A_locus score, 30 with no B_cause score, 69 with neither; the value is UNKNOWN or BELOW_THRESHOLD). They are not plotted and are left out of every count here. These are unreviewed, hand-picked drafts, not a sample, and there is no base rate for any era, so the chart shows only where these people fall, not a pattern or a rate. Each surname sits next to its dot. A faded dot is a less certain score (below 0.7 on at least one axis).*
+*Draft person scores: where God is (up the chart) against how things happen (across the chart). No region is marked. Plotted: the 104 coded people with both axes scored; every plotted person is B_cause 2, 3 or 4. Nobody plotted scores in the left two columns (miracles or intervention, or mostly intervention). **Interview voice (P43):** Igor Stravinsky (A 0, B 2) rests on interview statements of disputed wording (for Stravinsky, the Craft books), capped at 0.5 and drawn faded; 7 plotted people score left of B 3 (Augustine, Eddington, Hegel, Ibn Khaldun, James, Pascal, Stravinsky). **Not scorable yet:** 140 coded people lack a score on at least one axis (40 with no A_locus score, 31 with no B_cause score, 69 with neither; the value is UNKNOWN or BELOW_THRESHOLD). They are not plotted and are left out of every count here. These are unreviewed, hand-picked drafts, not a sample, and there is no base rate for any era, so the chart shows only where these people fall, not a pattern or a rate. Each surname sits next to its dot. A faded dot is a less certain score (below 0.7 on at least one axis).*
 <!-- END GENERATED: people_chart_caption -->
 
 #### Including weaker scores (sensitivity view)
 
-The main person chart above fades any dot with certainty below 0.7, so you can see what rests on firmer ground. A second view draws the **same 103 people** at full weight — including the **50** whose best public evidence only clears 0.5 — while hollow rings still mark a single source.
+The main person chart above fades any dot with certainty below 0.7, so you can see what rests on firmer ground. The full-weight drawing on this page is the 2026-12-06 image. A refresh would draw the same people the caption counts, at full weight, including those whose best public evidence only clears 0.5, while hollow rings still mark a single source.
 
 That view is not a claim that weak evidence equals strong evidence. It is an illustration: the cloud of placements does not vanish when you stop visually discounting soft scores. It also marks a hard stop. Analysis is "enough" here when further reading would not move someone onto the grid or change a rule — only deepen a footnote. Complete coverage of every remembered genius is impossible; honest gaps are part of the work. Drafts only — no results yet. Lane A stays descriptive.
 
-![Same 103 people at full weight: certainty fade removed; hollow ring still marks a single source](figures/people_cause_locus_fullweight.png)
+![The 2026-12-06 full-weight drawing, not redrawn on 2026-12-08](figures/people_cause_locus_fullweight.png)
 
-*Full-weight sensitivity view of the same 103 plotted people (50 would be faded on the main chart). Fade off; hollow = single source. Not a result. Regenerate with `python3 scripts/make_figures.py --fullweight`.*
+*The image is the 2026-12-06 drawing (103 people, 50 of them faded on that day's main chart). It was not redrawn. Fade off; hollow = single source. Not a result. A later refresh would use `python3 scripts/make_figures.py --fullweight`.*
 
 <details>
 <summary><strong>People not yet on the chart</strong> (139 — click to expand)</summary>
@@ -161,6 +161,7 @@ The 139 coded people below are not on the chart because at least one axis has no
 - **Ludwig van Beethoven** — How nature runs never clears the evidence bar; where-God score is in place.
 - **Mahatma Gandhi** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Marcel Proust** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Marcus Aurelius** — How nature runs never clears the evidence bar; where-God score is in place.
 - **Marie Curie** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Martin Heidegger** — Where God sits and how nature runs both never clear the evidence bar.
 - **Marvin Minsky** — No settled score for how nature runs; where-God score is in place.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-07
+  last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "Looked for the printing of the Quran-and-laws sentence. Quote sites attribute it to a 1979 UNESCO address in Ideals and Realities (1989), page 251. That page was not opened. DISF.org still traces the English to Lewis. Scores unchanged. The filled point still rests on her quotation plus the banquet speech."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note by Miriam Lewis and the Nobel facts page. God and the order of creation from his Nobel banquet speech, 10 December 1979, and from a sentence Lewis quotes as his. primary_system ISLAM at 0.7. A 0 at 0.7. B 3 at 0.7 (alt 4). D 2 at 0.5 (alt 1). E 4 at 0.5. C BELOW_THRESHOLD. mid_basin true at 0.7. Would plot, dark, and the script would call it filled because both axes cite S1 and S2. The S1 sentence is Lewis quoting him; the original printing was not opened. Draft, not reviewed."}
 
 identity:
@@ -180,7 +181,7 @@ review:
     - "Birth day and death place are on the facts page. The biographical note has the year of birth and the day of death, not the day of birth or the place of death."
     - "Trieste (Southern Europe) runs beside the London chair from 1964. Region of work is Northern Europe at 0.5."
   open_questions:
-    - "Find the printing of the Quran-and-laws sentence and date it."
+    - "The printing is still unopened. Quote sites say a 1979 UNESCO address, Ideals and Realities (World Scientific, 1989), page 251. That page was not opened, so the sentence stays Lewis's quotation."
     - "If that sentence is only Lewis's report and the banquet speech is read as a courtesy quotation, ISLAM and A could move. The speech as printed does adopt the verse."
 
 sources:
@@ -269,3 +270,4 @@ The printing and date of the laws sentence. A reading of the banquet speech as c
 ## Research log
 
 - 2026-12-07: Read the Nobel biographical note, the Nobel facts page, the banquet speech, and searched the Nobel lecture PDF. Did not open the 1951 thesis or the 1968 papers. Did not score Pauli's line or the technical use of "miracle" in the lecture.
+- 2026-12-08: Searched for the original of the laws sentence. Wikiquote and sites that copy it name a 1979 UNESCO address printed in Ideals and Realities (1989), p. 251. The page was not opened. DISF.org quotes the same English and cites the Nobel biographical note. Coding unchanged.

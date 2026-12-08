@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-07
+  last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "B falls to BELOW_THRESHOLD. Casaubon's I.17 is Farquharson's II.3. The Greek is 'necessity is present besides' and fortune is 'not without nature,' not Casaubon's 'whatsoever is, is necessary.' P40 does not apply. He would not plot. A, E, and the code are unchanged."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Own words from Casaubon's Meditations on Gutenberg (eBook 2680), not checked against the 1634 printing. Life dates from SEP (Kamtekar, rev. 2025). primary_system STOIC at 0.5. A 3 at 0.5 (alt 2). B 4 at 0.5 (alt BELOW_THRESHOLD, P40). E 4 at 0.5 (alt 3). C BELOW_THRESHOLD. D UNKNOWN. mid_basin BELOW_THRESHOLD. Would plot faded. Draft, not reviewed."}
 
 identity:
@@ -90,11 +91,11 @@ worldview:
     - {code: ATHE, reason: "Against: I.17 and VI.8 affirm gods and providence. II.8 in the same notebook says that if there were no gods the world would be void of providence, and then says there are gods."}
   lio_axes:
     A_locus: {value: 3, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S1, locator: "II.1"}, {source: S1, locator: "VI.8"}], how_known: "One private notebook, read in a Gutenberg copy of Casaubon, not the 1634 printing. II.1: he is part of the world, and a channel from its Lord and Governor. VI.8: if the universe is order administered by Providence, he trusts the Governor of all. Immanent whole, with a person still addressed. Alternative 2, if that Governor is read as outside the world.", alternatives: [{value: 2, note: "A Governor addressed as a person can be read as a second, non-immanent side.", cites: [{source: S1, locator: "VI.8"}]}], rationale: "LIO pole: the world is the whole he is part of, and events follow its nature. Limited exception: he still speaks to a Governor and to the gods. Not A 4, because the Governor is not said to be identical with the world in so many words."}
-    B_cause: {value: 4, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S1, locator: "I.17"}, {source: S1, locator: "V.10"}], how_known: "Scored on his account of nature (P6). One notebook, so 0.5. P40 alternative is BELOW_THRESHOLD: 'necessary' might be a Stoic formula rather than an explicit ban on exceptions. Gutenberg copy, not the 1634 printing.", alternatives: [{value: BELOW_THRESHOLD, note: "P40 does not apply to every use of necessity. If I.17 does not explicitly rule out exceptions, the score is not 4.", cites: [{source: S1, locator: "I.17"}]}], rationale: "I.17: what is called fortune still depends on nature and on the connection of things, and what is, is necessary and conduces to the whole. V.10: nothing shall happen to him that is not according to the nature of the universe. Chance is pulled back into the order. That is the LIO pole on nature, not a miracle exception."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on his account of nature (P6). Casaubon's I.17 says whatever is, is necessary, and that fortune depends on nature. That sentence is Farquharson's II.3. The Greek printed with the Loeb, corrected against Farquharson, is πρόσεστι δὲ τὸ ἀναγκαῖον ('necessity is present besides') and τὰ τῆς τύχης οὐκ ἄνευ φύσεως ('the things of fortune are not without nature'). Farquharson: 'there is, besides, necessity,' and his commentary says the chapter lists names for destiny. P40 does not apply to every use of necessity, and this one does not explicitly rule out exceptions. V.10 is an assurance about his own lot, not a ban on exceptions in events. Not scored."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "II.2 says the gods will require no more than gravity, natural affection, freedom, and justice. That is not a scored ledger of reward and punishment. No afterlife ledger was scored from the passages read."}
     D_authority: {value: UNKNOWN, how_known: "The passages read do not set revelation against observation. He is not a scientist (P30), so D is not filled from the notebook's silence (P19)."}
     E_scope: {value: 4, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S1, locator: "V.10"}], how_known: "Scored on the world's order (P7). One notebook, so 0.5. Alternative 3 if trust in the Governor is read as particular protection.", alternatives: [{value: 3, note: "VI.8, trust in the Governor of all, can be read as care for him in particular. That reading is not what V.10 says.", cites: [{source: S1, locator: "VI.8"}]}], rationale: "V.10: nothing shall happen to him except according to the nature of the universe. Same order for his lot as for events generally. No hidden in-group exemption is stated in that sentence. Moral community is not scored here."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 3, so the true branch (A at most 1) does not apply. The false branch through A at least 3 needs A at certainty at least 0.7 (P4, P10). A is 0.5. B is not used for that branch."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 3, so the true branch (A at most 1) does not apply. The false branch through A at least 3 needs A at certainty at least 0.7 (P4, P10). A is 0.5. B is also below the bar, so it is not a scored axis for the test."}
   statements:
     - text: "It is high time for thee to understand the true nature both of the world, whereof thou art a part; and of that Lord and Governor of the world, from whom, as a channel from the spring, thou thyself didst flow"
       cites: [{source: S1, locator: "II.1"}]
@@ -111,7 +112,7 @@ worldview:
       kind: "notebook or diary"
       verified_against: "unofficial web copy"
       verified_on: 2026-12-07
-      note: "Casaubon. A comma after 'whole' in the Gutenberg text is kept as the parenthesis that follows."
+      note: "Casaubon I.17. Farquharson's II.3 is the same paragraph. Casaubon's 'whatsoever it is that is, is both necessary' is stronger than the Greek 'necessity is present besides' (S4, S5). Not used for a B score."
     - text: "either a providence, or Democritus his atoms; and with it, whatsoever we brought to prove that the whole world is as it were one city"
       cites: [{source: S1, locator: "IV.3"}]
       context: "Book IV, on retiring into himself. He calls this his ordinary dilemma."
@@ -137,7 +138,7 @@ worldview:
       verified_on: 2026-12-07
       note: "Casaubon."
   changes_over_life: []
-  coder_notes: "Coder's call: one private notebook is not 0.7. The sentences are explicit, and SEP backs the Stoic reading, so the scores are 0.5 rather than BELOW_THRESHOLD. Gutenberg is an unofficial copy of Casaubon, so nothing here is 1.0. P40 is used for B because I.17 folds fortune into a necessary connection. If that use of 'necessary' is too loose for P40, B is the named alternative, BELOW_THRESHOLD, and he would not plot. Earlier works were not read."
+  coder_notes: "Coder's call: one private notebook is not 0.7. Gutenberg is an unofficial copy of Casaubon, so nothing here is 1.0. Coder's call, 2026-12-08: B is below the bar. P40 needs a stated necessity that explicitly rules out exceptions or chance. Casaubon I.17 says that. Farquharson II.3 and the Greek do not. The score follows the Greek, not the stronger English. Earlier works were not read."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -192,7 +193,7 @@ review:
     - "Birth city was not found in the sources read."
   open_questions:
     - "A dated composition year for the Meditations would set the span and the age."
-    - "If I.17's 'necessary' is not P40, B falls to BELOW_THRESHOLD and he does not plot."
+    - "Checked 2026-12-08. Casaubon I.17 is Farquharson II.3. The Greek does not explicitly rule out exceptions. B is below the bar. He does not plot."
     - "Fronto's letters were not read."
 
 sources:
@@ -226,6 +227,26 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: secondary
+    kind: "scholarly edition"
+    author: "A. S. L. Farquharson"
+    citation: "Farquharson, A. S. L., translator. The Meditations of the Emperor Marcus Antoninus, Book II, chapter 3, and the commentary on that chapter. Oxford University Press, 1944. Read on Wikisource. https://en.wikisource.org/wiki/The_Meditations_of_the_Emperor_Marcus_Antoninus/Book_2 and https://en.wikisource.org/wiki/The_Meditations_of_the_Emperor_Marcus_Antoninus/Commentary_on_Book_2"
+    url: "https://en.wikisource.org/wiki/The_Meditations_of_the_Emperor_Marcus_Antoninus/Book_2"
+    accessed: 2026-12-08
+    reliability_note: "The 1944 Oxford translation and commentary, read on Wikisource, not in the printed volume. Used to locate Casaubon's I.17 and to check the English of 'necessary.'"
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
+  - id: S5
+    type: primary
+    kind: "scholarly edition"
+    author: "Marcus Aurelius"
+    citation: "Marcus Aurelius. Meditations 2.3, Greek. Printed by E. J. Hutchinson, 'The Meditations of Marcus Aurelius: Meditations 2.3,' Ad Fontes, from the Loeb text corrected against Farquharson 1944. https://adfontesjournal.com/ej-hutchinson/the-meditations-of-marcus-aurelius-meditations-2-3/"
+    url: "https://adfontesjournal.com/ej-hutchinson/the-meditations-of-marcus-aurelius-meditations-2-3/"
+    accessed: 2026-12-08
+    reliability_note: "A journal page that prints the Greek of 2.3 and a literal English. Not a critical edition. Used for the two phrases that Casaubon renders more strongly."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Marcus Aurelius
@@ -234,7 +255,7 @@ sources:
 
 ## Summary
 
-Marcus Aurelius (121–180) was emperor of Rome from 161 and a Stoic [S2]. The Meditations, read here in Casaubon's English on Gutenberg, are a private notebook [S1, S2]. primary_system STOIC at 0.5. A 3 at 0.5 (alternative 2). B 4 at 0.5 (alternative BELOW_THRESHOLD, P40). E 4 at 0.5 (alternative 3). C is below the bar. D is unknown. mid_basin is below the bar because A is only 0.5. He would plot, faded. The chart image was not redrawn.
+Marcus Aurelius (121–180) was emperor of Rome from 161 and a Stoic [S2]. The Meditations, read here in Casaubon's English on Gutenberg, are a private notebook [S1, S2]. primary_system STOIC at 0.5. A 3 at 0.5 (alternative 2). B is below the bar: Casaubon's "whatsoever is, is necessary" is stronger than the Greek of the same paragraph [S1, S4, S5]. E 4 at 0.5 (alternative 3). C is below the bar. D is unknown. mid_basin is below the bar. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -250,7 +271,7 @@ He thanks his mother for teaching him to be religious [S1, I.1]. SEP says he was
 
 ## Adult working worldview
 
-He calls himself part of the world and a channel from its Governor [S1, II.1]. What is, he says, is necessary, and fortune still depends on nature [S1, I.17]. Nothing shall happen to him except according to the nature of the universe [S1, V.10]. If the universe is order under Providence, he trusts the Governor of all [S1, VI.8]. That is STOIC, not PANT: a Governor remains [S1, S2]. The code and the scores are 0.5 because the notebook is one private document and the English was not checked against the 1634 printing.
+He calls himself part of the world and a channel from its Governor [S1, II.1]. Casaubon's I.17 says whatever is, is necessary, and that fortune depends on nature [S1]. Farquharson's II.3, the same paragraph, says there is, besides, necessity, and that fortune is not divorced from nature [S4]. The Greek is "necessity is present besides" and "not without nature" [S5]. That is not an explicit ban on exceptions, so B is not scored [S4, S5]. Nothing shall happen to him except according to the nature of the universe [S1, V.10]. If the universe is order under Providence, he trusts the Governor of all [S1, VI.8]. That is STOIC, not PANT: a Governor remains [S1, S2]. A and E stay at 0.5 because the notebook is one private document.
 
 ## Heritage (context only)
 
@@ -271,4 +292,5 @@ A composition year would set the span. If I.17 is not the P40 necessity claim, B
 ## Research log
 
 - 2026-12-07: Read SEP (Kamtekar, rev. 31 Mar 2025) and Gutenberg eBook 2680 (Casaubon). Quoted II.1, I.17, IV.3, VI.8, and V.10 from that file. Did not open the 1634 printing or the Fronto letters.
+- 2026-12-08: Compared Casaubon I.17 with Farquharson II.3 and the Greek of 2.3. Casaubon strengthened "necessity is present besides." B dropped below the bar. The 1634 printing was still not opened.
 ---

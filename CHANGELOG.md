@@ -1,6 +1,15 @@
 # Changelog
 
 
+## 2026-12-08 — Aurelius B dropped; Seneca kept; Nightingale and Dewey added (Grok Bot)
+
+- Marcus Aurelius: Casaubon's I.17 is Farquharson's II.3. The Greek says necessity is present besides, and fortune is not without nature. P40 does not apply. B is below the bar. He would not plot.
+- Seneca: Of Providence I was re-read in full. Eternal law is not only the heavens. Rain, lightning, earthquakes, and tides are in the same section. B stays 4.
+- Franklin: the Federal Gazette (Saturday night before 19 April 1790) and a Times obituary transcription both give 17 April 1790 in Philadelphia. The Papers headnote still supports the fall 1749 reading, so the first year stays 1749 and 1751 stays the alternative. Scores unchanged.
+- Salam: the Quran-and-laws sentence is still Miriam Lewis's quotation. Quote sites name Ideals and Realities (1989), page 251. That page was not opened. Scores unchanged.
+- Volta: the abstract of the 1800 Banks letter and the marsh-gas letters that were opened do not state a law or an exception. B stays the inference from the contact theory.
+- Florence Nightingale and John Dewey added. Nightingale would plot, dark and hollow, mid-basin true, no worldview code. Dewey would plot, faded and hollow, mid-basin false. The chart images were not redrawn.
+
 ## 2026-12-07 — P50 lifted; Franklin firmed up; Seneca added (Grok Bot)
 
 - Jason lifted the P50 roster freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 freeze text is unchanged and is no longer in force.

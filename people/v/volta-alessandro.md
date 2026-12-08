@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-07
+  last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "Looked for a sentence of his on law or exception. The Philosophical Transactions abstract of the 20 March 1800 letter to Banks describes the pile and its effects and does not mention law, miracle, or God. The 1776-77 marsh-gas letters that were opened are experimental. B stays the P35 inference. The full French letter was not read line by line."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Life from the National High Magnetic Field Laboratory page. The Catholic declaration of 6 January 1815 from the Vatican Observatory PDF (Italian and an English translation on the same page). primary_system CHRIST at 0.7. A 0 at 0.7. B 3 at 0.5 from the contact theory (P35, alt 4). D 2 at 0.7. C 0 at 0.5. E UNKNOWN. mid_basin BELOW_THRESHOLD. Would plot, faded and hollow. Draft, not reviewed."}
 
 identity:
@@ -243,8 +244,9 @@ A Catholic God who gives the faith, and a contact theory read as lawful. Not the
 
 ## Open questions
 
-The 1800 letter to Banks, if it speaks of law. A place of death.
+A place of death. The full French of the 20 March 1800 letter, if a line about law was cut from the abstract. The abstract that was read does not settle B.
 
 ## Research log
 
 - 2026-12-07: Read the Magnet Academy page and the Vatican Observatory PDF of the 6 January 1815 declaration, Italian and English. Did not open the 1769 treatise or the Banks letter.
+- 2026-12-08: Read the abstract of the Banks letter as reprinted from the Philosophical Transactions notice (electrochem.org, "Historic Publications In Electrochemistry"). It describes the column and the shocks. No God, law, or providence. Also opened pages of the 1776-77 Lettere sull'aria infiammabile (e-rara) and the 2 September 1777 letter to Priestley (Pavia). Those pages are experiments on inflammable air. B stays 3 at 0.5. The full French letter was not read line by line.

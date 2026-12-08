@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-07
+  last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "Re-read Of Providence I in full (Stewart on Wikisource, and the same translation on Gutenberg eBook 64576). Eternal law is not only the heavens: the same section gives causes to rain, lightning, earthquakes, and tides. B stays 4. The heavens-only alternative is dropped. The P40 alternative remains."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created after P50 was lifted. Own words: Moral Letter 65 (Gummere, Wikisource) and Of Providence (Stewart, 1900, Wikisource). Life from SEP (Vogt). primary_system STOIC at 0.7. A 3 at 0.7 (alt 2). B 4 at 0.7 (alt BELOW_THRESHOLD, P40). E 4 at 0.7 (alt 3). C BELOW_THRESHOLD. D UNKNOWN. mid_basin false at 0.7. Would plot, dark and hollow. Web copies, not the printings. Draft, not reviewed."}
 
 identity:
@@ -89,7 +90,7 @@ worldview:
     - {code: ATHE, reason: "Against: Of Providence I argues that the world is not without a guardian, and Letter 65 identifies the creative cause with God."}
   lio_axes:
     A_locus: {value: 3, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "65.23-24"}, {source: S2, locator: "I"}], how_known: "Two works, both web copies of translations, so not 1.0. Named alternative 2 caps the certainty at 0.7.", alternatives: [{value: 2, note: "Letter 65 also says all things are made of matter and of God, and God is the maker. That can be read as two sides, not a lean to immanence.", cites: [{source: S1, locator: "65.9 and 65.24"}]}], rationale: "LIO lean: 'God is amongst us' (Of Providence I), and 'God controls matter, which encompasses him' (65.24). He is in the world. Limited exception: he is still the guide and leader of that matter, and the maker, not a bare identity of God and the world. Not A 4."}
-    B_cause: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "I"}], how_known: "Scored on his account of nature (P6). One dialogue for this sentence. Web copy of Stewart, so not 1.0. P40 alternative is BELOW_THRESHOLD.", alternatives: [{value: BELOW_THRESHOLD, note: "P40 does not apply to every claim of law. If 'eternal law' here is only the stars' regular motion, and not a ban on exceptions in events, the score is not 4.", cites: [{source: S2, locator: "I"}]}], rationale: "Of Providence I: the movements of the stars do not depend on accidental impulses, the swift movement goes on governed by eternal law, and this regularity does not belong to matter moving at random. Chance is ruled out for that order. That is the LIO pole on nature."}
+    B_cause: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "I"}], how_known: "Scored on his account of nature (P6). Section I was re-read in full, on Wikisource and in Gutenberg eBook 64576 (the same Stewart translation). Web copy, so not 1.0. P40 still requires BELOW_THRESHOLD as the named alternative. The heavens-only reading does not hold.", alternatives: [{value: BELOW_THRESHOLD, note: "P40 does not apply to every claim of law. If 'have their causes' and 'eternal law' still leave an unstated exception, the score is not 4. The section is not only about the stars.", cites: [{source: S2, locator: "I"}]}], rationale: "Of Providence I: the stars do not depend on accidental impulses, and the movement governed by eternal law bears sea and land. The same section says rain, lightning, fire from mountains, and earthquakes do not come to pass without reason, and that they have their causes, and that the tides obey a hidden law and come at an appointed day and hour. Chance is ruled out for that order, not only for the heavens."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "Of Providence opens by asking why evils befall good men if providence rules. The opening was read. A scored answer, reward or no ledger, was not taken from it. Not guessed."}
     D_authority: {value: UNKNOWN, how_known: "The passages read do not set revelation against observation. He is not scored from silence (P19)."}
     E_scope: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "I"}], how_known: "Scored on the world's order (P7). Same web-copy cap. Alternative 3 if the special training of good men is read as an in-group exemption. That reading is not what the sentence says.", alternatives: [{value: 3, note: "The dialogue is about evils befalling good men. If that is favour or a special rule for them, E is not 4. The sentence quoted is about stars, sea, and land.", cites: [{source: S2, locator: "opening question"}]}], rationale: "The eternal law in section I covers the stars and 'so many things both on sea and land.' Same regularity, not an exception for a favoured group. Moral desert is the dialogue's question and is not scored on E."}
@@ -111,14 +112,14 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-07
       note: "Gummere."
-    - text: "the assemblage and movements of the stars do not depend upon accidental impulses [...] this swift and safe movement goes on, governed by eternal law [...] this regularity does not belong to matter moving at random"
+    - text: "this swift and safe movement goes on, governed by eternal law, bearing with it so many things both on sea and land [...] Even those phenomena which appear to be confused and irregular, I mean showers of rain and clouds, the rush of lightning from the heavens, fire that pours from the riven peaks of mountains, quakings of the trembling earth [...] do not come to pass without reason, though they do so suddenly: but they also have their causes"
       cites: [{source: S2, locator: "I"}]
       context: "Of Providence, section I, to Lucilius. He says a full proof that providence governs the universe can wait, and then gives this as what is already superfluous to point out."
       axes: [B_cause, E_scope]
       kind: "written profession (public)"
       verified_against: "unofficial web copy"
       verified_on: 2026-12-07
-      note: "Stewart, 1900. Cuts marked. Wikisource, not the Bohn printing."
+      note: "Stewart. Cuts marked. Wikisource, and the same sentences in Gutenberg eBook 64576. Not the Bohn printing. The heavens-only reading stops before this second sentence."
     - text: "providence governs the universe, and that God is amongst us"
       cites: [{source: S2, locator: "I"}]
       context: "Same opening. He says the answer about evils would be easier after this has been proved."
@@ -128,7 +129,7 @@ worldview:
       verified_on: 2026-12-07
       note: "Stewart."
   changes_over_life: []
-  coder_notes: "Coder's call: the Moral Letters count as written for circulation, so the kind is published letter, and the certainty is still 0.7 because the text is a web copy. Natural Questions were not read in a translation. SEP's paraphrase of them is used only for the self-described relation, at 0.5, and is not a quotation. P40 is the reason B is 4. If eternal law in Of Providence I is only the heavens, B is the named alternative and he might not plot."
+  coder_notes: "Coder's call: the Moral Letters count as written for circulation, so the kind is published letter, and the certainty is still 0.7 because the text is a web copy. Natural Questions were not read in a translation. SEP's paraphrase of them is used only for the self-described relation, at 0.5, and is not a quotation. P40 is the reason B is 4, and the named alternative stays. Coder's call, 2026-12-08: section I is not only the heavens. Rain, lightning, earthquakes, and tides are in the same paragraph."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -182,7 +183,7 @@ review:
     - "Natural Questions were not opened. SEP's sentences about them are paraphrase."
   open_questions:
     - "Read Natural Questions 2.45 in a translation. SEP says he there calls god fate, providence, nature, and the universe. That could move A."
-    - "If Of Providence I is only about the heavens, B falls to BELOW_THRESHOLD and he does not plot."
+    - "Checked 2026-12-08. Of Providence I is not only the heavens. B stays 4. Natural Questions 2.45 is still unread and could move A."
 
 sources:
   - id: S1
@@ -249,7 +250,7 @@ SEP gives the Roman education in rhetoric and philosophy and little else about t
 
 ## Adult working worldview
 
-He says "our Stoic philosophers" teach cause and matter, and that all things are matter and God, with God controlling the matter that encompasses him [S1]. Of Providence says God is amongst us, and that the stars' movement is governed by eternal law and does not depend on accidental impulses [S2]. That is STOIC, not PANT: he still pleads the cause of the gods, and God leads matter [S1, S2]. The Natural Questions were not opened. SEP's report of them is not quoted as his words [S3].
+He says "our Stoic philosophers" teach cause and matter, and that all things are matter and God, with God controlling the matter that encompasses him [S1]. Of Providence says God is amongst us, and that the movement governed by eternal law bears sea and land and does not depend on accidental impulses [S2]. The same section says rain, lightning, earthquakes, and the tides have causes or a hidden law [S2]. That is not a claim about the heavens only. It is STOIC, not PANT: he still pleads the cause of the gods, and God leads matter [S1, S2]. The Natural Questions were not opened. SEP's report of them is not quoted as his words [S3].
 
 ## Heritage (context only)
 
@@ -265,9 +266,10 @@ God inside the world, and a law that is not chance, is only part of the circle, 
 
 ## Open questions
 
-Natural Questions 2.45, in a translation. If the eternal law in Of Providence is only the heavens, B falls below the bar and he does not plot.
+Natural Questions 2.45, in a translation. That passage could move A. The heavens-only reading of Of Providence I was checked and does not hold.
 
 ## Research log
 
 - 2026-12-07: Read SEP (Vogt), Wikisource Letter 65 (Gummere), and Wikisource Of Providence (Stewart, 1900). Did not open the Loeb, the Bohn volume, or a translation of the Natural Questions.
+- 2026-12-08: Re-read Of Providence I on Wikisource and in Gutenberg eBook 64576 (Stewart, Bell, 1889). The paragraph after the stars covers rain, lightning, earthquakes, and tides. B stays 4.
 ---
