@@ -9,7 +9,8 @@
 - Salam: the Quran-and-laws sentence is still Miriam Lewis's quotation. Quote sites name Ideals and Realities (1989), page 251. That page was not opened. Scores unchanged.
 - Volta: the abstract of the 1800 Banks letter and the marsh-gas letters that were opened do not state a law or an exception. B stays the inference from the contact theory.
 - Florence Nightingale and John Dewey added. Nightingale would plot, dark and hollow, mid-basin true, no worldview code. Dewey would plot, faded and hollow, mid-basin false.
-- Walt Whitman added from Song of Myself 48 and the poem Miracles. A 3 at 0.7. B is below the bar. He would not plot. The chart images were not redrawn.
+- Walt Whitman added from Song of Myself 48 and the poem Miracles. A 3 at 0.7. B is below the bar. He would not plot.
+- Ayn Rand added from the 1973 essay The Metaphysical Versus the Man-Made. OBJCT. A 4 and B 4, both at 0.7. She would plot, dark and hollow. The chart images were not redrawn.
 
 ## 2026-12-07 — P50 lifted; Franklin firmed up; Seneca added (Grok Bot)
 
