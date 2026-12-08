@@ -1,6 +1,26 @@
 # Changelog
 
 
+## 2026-12-08 — Aurelius B dropped; Seneca kept; Nightingale and Dewey added (Grok Bot)
+
+- Marcus Aurelius: Casaubon's I.17 is Farquharson's II.3. The Greek says necessity is present besides, and fortune is not without nature. P40 does not apply. B is below the bar. He would not plot.
+- Seneca: Of Providence I was re-read in full. Eternal law is not only the heavens. Rain, lightning, earthquakes, and tides are in the same section. B stays 4.
+- Franklin: the Federal Gazette (Saturday night before 19 April 1790) and a Times obituary transcription both give 17 April 1790 in Philadelphia. The Papers headnote still supports the fall 1749 reading, so the first year stays 1749 and 1751 stays the alternative. Scores unchanged.
+- Salam: the Quran-and-laws sentence is still Miriam Lewis's quotation. Quote sites name Ideals and Realities (1989), page 251. That page was not opened. Scores unchanged.
+- Volta: the abstract of the 1800 Banks letter and the marsh-gas letters that were opened do not state a law or an exception. B stays the inference from the contact theory.
+- Florence Nightingale and John Dewey added. Nightingale would plot, dark and hollow, mid-basin true, no worldview code. Dewey would plot, faded and hollow, mid-basin false.
+- Walt Whitman added from Song of Myself 48 and the poem Miracles. A 3 at 0.7. B is below the bar. He would not plot.
+- Ayn Rand added from the 1973 essay The Metaphysical Versus the Man-Made. OBJCT. A 4 and B 4, both at 0.7. She would plot, dark and hollow.
+- Abdus Salam: the laws sentence is his own paragraph in the 1980 IAEA speech. Ideals and Realities page 251 was not opened. D and E rise to 0.7. A and B stay.
+- Seneca: Natural Questions 2.45 says he is the world you see. A moves from 3 to 4. B stays 4. The code stays STOIC.
+- Alessandro Volta: the French opening and an Italian text of the 20 March 1800 letter do not state a law of events or a God. B stays the inference.
+- Mark Twain added from The Turning Point of My Life. A 0 and B 2, both at 0.5. He would plot, faded. The dialogue What Is Man was not scored.
+- Charles Dickens added from letters of 1858 and 1868. CHRIST. A 0 at 0.7. B is unknown. He would not plot.
+- John Stuart Mill: System of Logic, Book III, was read. B moves from unknown to 3 at 0.7. Every fact in nature has a cause, unless a controlling volition supervenes. A stays below the bar. He would not plot.
+- Zora Neale Hurston added from the religion chapter of Dust Tracks on a Road. A 4 at 0.7. B 3 at 0.5. She would plot, faded and hollow. Volta's full French letter of 20 March 1800 was read and does not change B. Salam's 1989 book, page 251, is still unread.
+- Abraham Lincoln added from the Second Inaugural of 4 March 1865. CHRIST. A 0 at 0.7. B is unknown, because the speech is about the war, not the order of nature. He would not plot.
+- Score charts regenerated on 2026-12-08 from the person files: 107 plotted, 52 of them faded, 143 not scorable. Drafts only, not a result. The face strip and the brain-mountain image were left as they were.
+
 ## 2026-12-07 — P50 lifted; Franklin firmed up; Seneca added (Grok Bot)
 
 - Jason lifted the P50 roster freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 freeze text is unchanged and is no longer in force.

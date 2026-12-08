@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-07
+  last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "Natural Questions 2.45-46 read in Hine's English and checked in the Latin. He says you are not mistaken to call God the world, because he is all that you see. A moves from 3 to 4, alternative 3. B stays 4: lightning is not thrown by Jupiter now, and what is not done by him still does not happen without reason. Code stays STOIC."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created after P50 was lifted. Own words: Moral Letter 65 (Gummere, Wikisource) and Of Providence (Stewart, 1900, Wikisource). Life from SEP (Vogt). primary_system STOIC at 0.7. A 3 at 0.7 (alt 2). B 4 at 0.7 (alt BELOW_THRESHOLD, P40). E 4 at 0.7 (alt 3). C BELOW_THRESHOLD. D UNKNOWN. mid_basin false at 0.7. Would plot, dark and hollow. Web copies, not the printings. Draft, not reviewed."}
 
 identity:
@@ -88,12 +89,12 @@ worldview:
     - {code: CLASS_THEISM, reason: "Against: God is in the world and encompassed by matter, not a simple God outside it known only as first cause. Letter 65's 'Creative Reason' is the Stoic cause, which he identifies with God inside the cosmos."}
     - {code: ATHE, reason: "Against: Of Providence I argues that the world is not without a guardian, and Letter 65 identifies the creative cause with God."}
   lio_axes:
-    A_locus: {value: 3, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "65.23-24"}, {source: S2, locator: "I"}], how_known: "Two works, both web copies of translations, so not 1.0. Named alternative 2 caps the certainty at 0.7.", alternatives: [{value: 2, note: "Letter 65 also says all things are made of matter and of God, and God is the maker. That can be read as two sides, not a lean to immanence.", cites: [{source: S1, locator: "65.9 and 65.24"}]}], rationale: "LIO lean: 'God is amongst us' (Of Providence I), and 'God controls matter, which encompasses him' (65.24). He is in the world. Limited exception: he is still the guide and leader of that matter, and the maker, not a bare identity of God and the world. Not A 4."}
-    B_cause: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "I"}], how_known: "Scored on his account of nature (P6). One dialogue for this sentence. Web copy of Stewart, so not 1.0. P40 alternative is BELOW_THRESHOLD.", alternatives: [{value: BELOW_THRESHOLD, note: "P40 does not apply to every claim of law. If 'eternal law' here is only the stars' regular motion, and not a ban on exceptions in events, the score is not 4.", cites: [{source: S2, locator: "I"}]}], rationale: "Of Providence I: the movements of the stars do not depend on accidental impulses, the swift movement goes on governed by eternal law, and this regularity does not belong to matter moving at random. Chance is ruled out for that order. That is the LIO pole on nature."}
+    A_locus: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S5, locator: "2.45.3"}, {source: S1, locator: "65.24"}], how_known: "Natural Questions 2.45 in Hine, checked against the Latin at 2.45.3. Web texts, so not 1.0. Alternative 3 if master and craftsman keep him from being only the world.", alternatives: [{value: 3, note: "2.45.1 also calls him ruler, guardian, mind, breath, master, and craftsman. If those names limit the identity, A is 3.", cites: [{source: S5, locator: "2.45.1"}]}], rationale: "LIO pole: 2.45.3 says you are not mistaken to call him the world, for he himself is all this that you see, contained in his own parts. Letter 65 still has him inside the matter he leads. The identity is now stated."}
+    B_cause: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "I"}, {source: S5, locator: "2.46"}], how_known: "Scored on his account of nature (P6). Of Providence I and Natural Questions 2.46. Web texts, so not 1.0. P40 still requires BELOW_THRESHOLD as the named alternative.", alternatives: [{value: BELOW_THRESHOLD, note: "P40 does not apply to every claim of law. If 'without reason' and 'eternal law' still leave an unstated exception, the score is not 4.", cites: [{source: S5, locator: "2.46"}]}], rationale: "Of Providence I rules chance out for stars, sea, land, rain, lightning, earthquakes, and tides. Natural Questions 2.46: lightning-bolts are not thrown by Jupiter, but everything is so arranged that even what he does not do does not happen without reason, and he does not handle individual things. He gave everything its cause."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "Of Providence opens by asking why evils befall good men if providence rules. The opening was read. A scored answer, reward or no ledger, was not taken from it. Not guessed."}
     D_authority: {value: UNKNOWN, how_known: "The passages read do not set revelation against observation. He is not scored from silence (P19)."}
     E_scope: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "I"}], how_known: "Scored on the world's order (P7). Same web-copy cap. Alternative 3 if the special training of good men is read as an in-group exemption. That reading is not what the sentence says.", alternatives: [{value: 3, note: "The dialogue is about evils befalling good men. If that is favour or a special rule for them, E is not 4. The sentence quoted is about stars, sea, and land.", cites: [{source: S2, locator: "opening question"}]}], rationale: "The eternal law in section I covers the stars and 'so many things both on sea and land.' Same regularity, not an exception for a favoured group. Moral desert is the dialogue's question and is not scored on E."}
-  mid_basin: {value: false, certainty: 0.7, cites: [{source: S1, locator: "65.24"}, {source: S2, locator: "I"}], how_known: "A is 3 at 0.7. The false branch through A at least 3 uses A only (P10). The alternative A 2 would not be this branch. The value used is 3, and 3 is at least 3. B is not the cap.", rationale: "Not a mid-basin theist. God is in the world, not a transcendent person at A 0 or 1."}
+  mid_basin: {value: false, certainty: 0.7, cites: [{source: S5, locator: "2.45.3"}], how_known: "A is 4 at 0.7. The false branch through A at least 3 uses A only (P10). The alternative A 3 is also at least 3. B is not the cap.", rationale: "Not a mid-basin theist. He says God is the world you see."}
   statements:
     - text: "All things are made up of matter and of God; God controls matter, which encompasses him and follows him as its guide and leader."
       cites: [{source: S1, locator: "Letter 65, sections 23-24"}]
@@ -111,14 +112,14 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-07
       note: "Gummere."
-    - text: "the assemblage and movements of the stars do not depend upon accidental impulses [...] this swift and safe movement goes on, governed by eternal law [...] this regularity does not belong to matter moving at random"
+    - text: "this swift and safe movement goes on, governed by eternal law, bearing with it so many things both on sea and land [...] Even those phenomena which appear to be confused and irregular, I mean showers of rain and clouds, the rush of lightning from the heavens, fire that pours from the riven peaks of mountains, quakings of the trembling earth [...] do not come to pass without reason, though they do so suddenly: but they also have their causes"
       cites: [{source: S2, locator: "I"}]
       context: "Of Providence, section I, to Lucilius. He says a full proof that providence governs the universe can wait, and then gives this as what is already superfluous to point out."
       axes: [B_cause, E_scope]
       kind: "written profession (public)"
       verified_against: "unofficial web copy"
       verified_on: 2026-12-07
-      note: "Stewart, 1900. Cuts marked. Wikisource, not the Bohn printing."
+      note: "Stewart. Cuts marked. Wikisource, and the same sentences in Gutenberg eBook 64576. Not the Bohn printing. The heavens-only reading stops before this second sentence."
     - text: "providence governs the universe, and that God is amongst us"
       cites: [{source: S2, locator: "I"}]
       context: "Same opening. He says the answer about evils would be easier after this has been proved."
@@ -127,8 +128,24 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-07
       note: "Stewart."
+    - text: "Do you want to call him the world? You are not mistaken: for he himself is all this that you see, contained in his own parts, sustaining both himself and his creation."
+      cites: [{source: S5, locator: "2.45.3"}]
+      context: "Natural Questions 2.45. He has said they do not believe Jupiter throws lightning with his hand. The Latin checked here is vis illum vocare mundum, non falleris; ipse enim est hoc quod vides totum."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-08
+      note: "Hine's English. The Latin is on The Latin Library, book 2, section 45. Not the Chicago printing."
+    - text: "lightning-bolts are not thrown by Jupiter, but everything has been so arranged that even things that are not done by him do not happen without reason"
+      cites: [{source: S5, locator: "2.46"}]
+      context: "Natural Questions 2.46. He says Jupiter does not handle individual things, but gave everything its power and its cause."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-08
+      note: "Hine. Latin 2.46: fulmina non mitti a Iove, sed sic omnia esse disposita ut etiam quae ab illo non fiunt tamen sine ratione non fiant."
   changes_over_life: []
-  coder_notes: "Coder's call: the Moral Letters count as written for circulation, so the kind is published letter, and the certainty is still 0.7 because the text is a web copy. Natural Questions were not read in a translation. SEP's paraphrase of them is used only for the self-described relation, at 0.5, and is not a quotation. P40 is the reason B is 4. If eternal law in Of Providence I is only the heavens, B is the named alternative and he might not plot."
+  coder_notes: "Coder's call: the Moral Letters count as written for circulation, so the kind is published letter, and the certainty is still 0.7 because the text is a web copy. Coder's call, 2026-12-08: A is 4 because Natural Questions 2.45.3 says you are not mistaken to call him the world. The code stays STOIC. He still says our Stoic philosophers. S6 keeps an avowed Stoic at STOIC even when the God is the world. P40 still names the B alternative."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -143,7 +160,7 @@ timing:
   age_at_first_lasting_contribution: {value: 44, certainty: 0.5, cites: [{source: S3, locator: "c. 1 BCE; perhaps 43"}], how_known: "43 minus -1, no month adjustment (P30). If the first year is 62, the age is 63. Both inputs are soft."}
   first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "The scored sentences are in Of Providence and Letter 65. Of Providence is undated in the sources read. The letters are 62-65, but Letter 65 was not checked as the earliest letter. Earlier works were not read."}
   lio_views_relative_to_major_work: {value: "unclear", rationale: "The scored sentences sit in works inside a span whose start is only a 'perhaps'.", certainty: 0.5, cites: [{source: S3, locator: "chronology"}], how_known: "Earlier works not read."}
-  worldview_during_major_work: {value: "Stoic: God amongst us and encompassed by the matter he leads, and the heavens governed by eternal law rather than chance.", certainty: 0.7, cites: [{source: S1, locator: "65.24"}, {source: S2, locator: "I"}], how_known: "The two works read."}
+  worldview_during_major_work: {value: "Stoic: God amongst us and, in Natural Questions 2.45, the world you see, with events not left to chance.", certainty: 0.7, cites: [{source: S1, locator: "65.24"}, {source: S5, locator: "2.45.3"}], how_known: "Letter 65 and Natural Questions 2.45."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
@@ -181,8 +198,7 @@ review:
     - "The Consolation date is SEP's 'perhaps 43 or 44'."
     - "Natural Questions were not opened. SEP's sentences about them are paraphrase."
   open_questions:
-    - "Read Natural Questions 2.45 in a translation. SEP says he there calls god fate, providence, nature, and the universe. That could move A."
-    - "If Of Providence I is only about the heavens, B falls to BELOW_THRESHOLD and he does not plot."
+    - "Checked 2026-12-08. Natural Questions 2.45-46 were read. A is 4. The Chicago printing of Hine was not opened."
 
 sources:
   - id: S1
@@ -225,6 +241,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Lucius Annaeus Seneca"
+    citation: "Seneca. Natural Questions 2.45-46. English: Harry M. Hine, Seneca, Natural Questions (University of Chicago Press). Read as a web PDF of that translation. Latin: The Latin Library, Quaestiones Naturales II, sections 45-46. https://thelatinlibrary.com/sen/sen.qn2.shtml"
+    url: "https://thelatinlibrary.com/sen/sen.qn2.shtml"
+    accessed: 2026-12-08
+    reliability_note: "Hine's English was read in a web PDF, not the Chicago printing. The Latin sentences used were checked on The Latin Library. Not the Loeb."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Seneca
@@ -233,7 +259,7 @@ sources:
 
 ## Summary
 
-Lucius Annaeus Seneca (about 1 BCE – 65) was a Stoic writer and an advisor of Nero [S3]. Letter 65 and Of Providence were read in English on Wikisource [S1, S2]. primary_system STOIC at 0.7. A 3 at 0.7 (alternative 2). B 4 at 0.7 (alternative BELOW_THRESHOLD). E 4 at 0.7 (alternative 3). C is below the bar. D is unknown. mid_basin is false. He would plot, dark and hollow. The chart image was not redrawn.
+Lucius Annaeus Seneca (about 1 BCE – 65) was a Stoic writer and an advisor of Nero [S3]. Letter 65 and Of Providence were read in English on Wikisource [S1, S2]. primary_system STOIC at 0.7. A 4 at 0.7 (alternative 3). B 4 at 0.7 (alternative BELOW_THRESHOLD). E 4 at 0.7 (alternative 3). C is below the bar. D is unknown. mid_basin is false. He would plot, dark. The chart image was not redrawn.
 
 ## Life and work
 
@@ -249,7 +275,7 @@ SEP gives the Roman education in rhetoric and philosophy and little else about t
 
 ## Adult working worldview
 
-He says "our Stoic philosophers" teach cause and matter, and that all things are matter and God, with God controlling the matter that encompasses him [S1]. Of Providence says God is amongst us, and that the stars' movement is governed by eternal law and does not depend on accidental impulses [S2]. That is STOIC, not PANT: he still pleads the cause of the gods, and God leads matter [S1, S2]. The Natural Questions were not opened. SEP's report of them is not quoted as his words [S3].
+He says "our Stoic philosophers" teach cause and matter, and that all things are matter and God, with God controlling the matter that encompasses him [S1]. Of Providence says God is amongst us, and that the movement governed by eternal law bears sea and land and does not depend on accidental impulses [S2]. The same section says rain, lightning, earthquakes, and the tides have causes or a hidden law [S2]. That is not a claim about the heavens only. Natural Questions 2.45 says you are not mistaken to call him the world, because he is all that you see, and 2.46 says lightning is not thrown by Jupiter now and still does not happen without reason [S5]. It is STOIC, not PANT: he still says our Stoic philosophers, and he still names a ruler and a craftsman [S1, S5].
 
 ## Heritage (context only)
 
@@ -265,9 +291,10 @@ God inside the world, and a law that is not chance, is only part of the circle, 
 
 ## Open questions
 
-Natural Questions 2.45, in a translation. If the eternal law in Of Providence is only the heavens, B falls below the bar and he does not plot.
+The Chicago printing of Hine. The heavens-only reading of Of Providence I was checked and does not hold. Natural Questions 2.45 was read: he is the world you see, and lightning is not thrown now by Jupiter.
 
 ## Research log
 
 - 2026-12-07: Read SEP (Vogt), Wikisource Letter 65 (Gummere), and Wikisource Of Providence (Stewart, 1900). Did not open the Loeb, the Bohn volume, or a translation of the Natural Questions.
+- 2026-12-08: Re-read Of Providence I on Wikisource and in Gutenberg eBook 64576 (Stewart, Bell, 1889). The paragraph after the stars covers rain, lightning, earthquakes, and tides. B stays 4.
 ---

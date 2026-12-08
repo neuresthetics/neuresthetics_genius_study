@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-07
+  last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "Death date no longer one magazine. The Federal Gazette of 19 April 1790 says he died Saturday night, and 17 April 1790 was a Saturday. A Times obituary transcription says 17 April at Philadelphia. The Papers headnote was re-read: the fall 1749 reading is stated, so the first year stays 1749 and 1751 stays the alternative. Scores unchanged."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Stiles letter of 9 March 1790 read (unofficial web copy). Adult creed repeated: one creator, providence, worship, justice in another life. Doubts Jesus's divinity and does not mention revelation, so the youth rejection of revelation stays youth and DEISM still fails P27. A and C raised 0.5 to 0.7 (two private documents; named alternatives cap at 0.7). Franklin Papers headnote: Royal Society reading of the 29 April 1749 lightning letters in fall 1749; Cave pamphlet April 1751 named as the alternative first year. First-lasting year 1771 to 1749. Death 17 April 1790, Philadelphia, from Herschbach 1995. B stays 3 at 0.5. Still would plot, faded. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created from Franklin's Autobiography (Gutenberg eBook 20203, Pine edition) and Pine's introduction. primary_system BELOW_THRESHOLD. A 0 at 0.5 (alt 1). B 3 at 0.5 (alt 2 and alt 4). C 0 at 0.5. D BELOW_THRESHOLD. E UNKNOWN. mid_basin BELOW_THRESHOLD. Would plot faded. Death year not in the pages read. Draft, not reviewed."}
 
@@ -33,8 +34,8 @@ basics:
     date: {value: "1706-01-06", certainty: 0.7, cites: [{source: S1, locator: "note 10"}], how_known: "Griffin's footnote in the Pine edition: Sunday, 6 January, old style, 1706. His own sentence says he was born in Boston and does not give the day. One source for the day. Old style is not converted."}
     place: {value: "Boston, New England", modern_name: "Boston, Massachusetts, United States of America", polity_then: "Massachusetts Bay", certainty: 0.7, cites: [{source: S1, locator: "I, paragraph beginning 'I was the youngest son'"}], how_known: "His own sentence: born in Boston, New England. The modern country is the United States. The polity name Massachusetts Bay is the usual name for that colony; the autobiography says New England and does not use the colony's title."}
   death:
-    date: {value: "1790-04-17", certainty: 0.7, cites: [{source: S5, locator: "Chronology of Curiosity"}], how_known: "Herschbach, Harvard Magazine 1995: died in Philadelphia on 17 April 1790. One source. The Stiles-letter website also says 17 April, in an editor's note, and is not a second independent source."}
-    place: {value: "Philadelphia", modern_name: "Philadelphia, Pennsylvania, United States of America", polity_then: "Pennsylvania", certainty: 0.7, cites: [{source: S5, locator: "Chronology of Curiosity"}], how_known: "Same sentence. The 9 March 1790 letter is dated from Philadelphia."}
+    date: {value: "1790-04-17", certainty: 0.7, cites: [{source: S7, locator: "Federal Gazette, 19 April 1790"}, {source: S8, locator: "Times obituary"}, {source: S5, locator: "Chronology of Curiosity"}], how_known: "The Federal Gazette of Monday 19 April 1790 says he died Saturday night. 17 April 1790 was a Saturday. A Times obituary transcription says 17 April at Philadelphia. Herschbach agrees. The Times issue date is not on the MacTutor page. The newspaper's reading of his epitaph as Christian belief is not used."}
+    place: {value: "Philadelphia", modern_name: "Philadelphia, Pennsylvania, United States of America", polity_then: "Pennsylvania", certainty: 0.7, cites: [{source: S8, locator: "at Philadelphia"}, {source: S5, locator: "Chronology of Curiosity"}, {source: S7, locator: "Philadelphia, 17 April 1790"}], how_known: "The Times transcription and Herschbach name Philadelphia. The Gazette is a Philadelphia paper reporting the death. The 9 March 1790 letter is dated from Philadelphia."}
   first_lasting_contribution_year: {value: 1749, certainty: 0.7, cites: [{source: S4, locator: "headnote, fall of 1749"}], how_known: "Franklin Papers: the 29 April 1749 letters on electricity and thundergusts were read in the Royal Society in the fall of 1749. That is a documented public reading of his result (P30). The Cave pamphlet of April 1751 is the first publication under his name. Gentleman's Magazine printed the pointed-conductor letter in May 1750. The 25 May 1747 letter was not read in the Society.", alternatives: [{value: 1751, note: "April 1751 Cave pamphlet. Using it would move the P2 bucket to 1750 to 1849 and the age to 45. The coarse band stays 18c.", cites: [{source: S4, locator: "headnote, April 1751"}]}]}
   era_bucket: {value: "1600 to 1749", certainty: 0.5, cites: [{source: S4, locator: "headnote, fall of 1749"}], how_known: "1749 is in this bucket. The alternative year 1751 is in the next bucket, so the derived field is 0.5.", alternatives: [{value: "1750 to 1849", note: "If the first public statement is the April 1751 pamphlet rather than the 1749 reading.", cites: [{source: S4, locator: "headnote, April 1751"}]}]}
   region_of_birth: {value: "North America", certainty: 0.7, cites: [{source: S1, locator: "born in Boston, New England"}], how_known: "Boston is in the United States of America, which regions.csv maps to North America."}
@@ -209,12 +210,12 @@ review:
   controversies: []
   data_quality_flags:
     - "Birth day is Griffin's footnote, old style, one source. Herschbach gives 17 January 1706, the new-style date of the same day. Not a dispute."
-    - "Death date rests on one magazine chronology."
-    - "First public year: the fall 1749 reading, or the April 1751 pamphlet. The P2 bucket depends on which."
+    - "Death date: the Federal Gazette (Saturday night before the 19 April 1790 issue) and a Times obituary transcription both give 17 April 1790 in Philadelphia. Herschbach agrees. The Times issue date is not printed on the MacTutor page."
+    - "First public year stays 1749. The Papers headnote was re-read on 2026-12-08: the 29 April 1749 letters were read in the Royal Society in the fall of 1749. May 1750 Gentleman's Magazine did not name him. April 1751 is the pamphlet under his name. P30 counts the reading. 1751 stays the alternative, and the P2 bucket still depends on it."
     - "The Stiles letter is an unofficial web copy. A later clause reads Believers there and unbelievers elsewhere. That clause is not quoted."
   open_questions:
     - "Check the 9 March 1790 letter against the Franklin Papers printing."
-    - "A death record would put the death date on a primary document."
+    - "A parish or city death record would still be a closer document than the newspapers. The date itself is no longer single-source."
 
 sources:
   - id: S1
@@ -277,6 +278,26 @@ sources:
     reliability_note: "Unofficial web copy. He asks that it not be published. A later sentence differs across web copies (Believers versus unbelievers) and is not quoted. Not checked against the Franklin Papers printing."
     source_quality: "unofficial web copy"
     used_for: [worldview, timing]
+  - id: S7
+    type: primary
+    kind: other
+    author: "The Federal Gazette (Philadelphia)"
+    citation: "The Federal Gazette, Philadelphia, 19 April 1790. 'Died on Saturday night, in the 85th year of his age, the illustrious BENJAMIN FRANKLIN.' Transcription in National Humanities Center, America in Class, 'Commentary on the death of Benjamin Franklin, 1790.' https://americainclass.org/sources/makingrevolution/constitution/text7/deathoffranklin.pdf"
+    url: "https://americainclass.org/sources/makingrevolution/constitution/text7/deathoffranklin.pdf"
+    accessed: 2026-12-08
+    reliability_note: "A teaching-site transcription of the newspaper, with the Center's header dating the death 17 April 1790. The paper's own words are 'Saturday night.' Monday 19 April 1790 makes that Saturday the 17th. Not a page image of the Gazette."
+    source_quality: other
+    used_for: [basics]
+  - id: S8
+    type: secondary
+    kind: other
+    author: "The Times, transcription at MacTutor"
+    citation: "MacTutor History of Mathematics, University of St Andrews. 'Benjamin Franklin,' Times obituary: 'On April 17, at Philadelphia, aged 84 years and three months, the celebrated philosopher Doctor Franklin died.' https://mathshistory.st-andrews.ac.uk/TimesObituaries/Franklin_Benjamin/"
+    url: "https://mathshistory.st-andrews.ac.uk/TimesObituaries/Franklin_Benjamin/"
+    accessed: 2026-12-08
+    reliability_note: "A university transcription of a Times obituary. The issue date is not on the page. Used for the date and the place only. The sentence about the Christian doctrine of the Resurrection is the paper's reading of the epitaph and is not scored."
+    source_quality: "reference entry"
+    used_for: [basics]
 ---
 
 # Benjamin Franklin
@@ -285,11 +306,11 @@ sources:
 
 ## Summary
 
-Benjamin Franklin was born in Boston in 1706 [S1] and died in Philadelphia on 17 April 1790 [S5]. The lightning letters were read at the Royal Society in the fall of 1749 [S4]. On 9 March 1790 he repeated a creator-and-providence creed to Ezra Stiles and did not mention revelation [S6]. primary_system is below the bar. A 0 at 0.7 (alternative 1). B 3 at 0.5 (alternatives 2 and 4). C 0 at 0.7. D is below the bar. E is unknown. mid_basin is below the bar because B is 0.5. He would plot, faded. The chart image was not redrawn.
+Benjamin Franklin was born in Boston in 1706 [S1] and died in Philadelphia on 17 April 1790 [S7, S8, S5]. The lightning letters were read at the Royal Society in the fall of 1749 [S4]. On 9 March 1790 he repeated a creator-and-providence creed to Ezra Stiles and did not mention revelation [S6]. primary_system is below the bar. A 0 at 0.7 (alternative 1). B 3 at 0.5 (alternatives 2 and 4). C 0 at 0.7. D is below the bar. E is unknown. mid_basin is below the bar because B is 0.5. He would plot, faded. The chart image was not redrawn.
 
 ## Life and work
 
-He says he was the youngest son but two, born in Boston, New England, of Abiah Folger and a father who became a tallow-chandler [S1]. Griffin's footnote dates the birth 6 January 1706, old style, and says he was baptized that day [S1]. At eight he went to grammar school, aimed at the Church, and then to Brownell's writing school, and home at ten [S1]. The autobiography's opening letter is dated Twyford, 1771 [S1]. Herschbach dates the death 17 April 1790 in Philadelphia [S5].
+He says he was the youngest son but two, born in Boston, New England, of Abiah Folger and a father who became a tallow-chandler [S1]. Griffin's footnote dates the birth 6 January 1706, old style, and says he was baptized that day [S1]. At eight he went to grammar school, aimed at the Church, and then to Brownell's writing school, and home at ten [S1]. The autobiography's opening letter is dated Twyford, 1771 [S1]. The Federal Gazette of 19 April 1790 says he died Saturday night, and a Times obituary says 17 April at Philadelphia [S7, S8]. Herschbach gives the same day [S5].
 
 ## Contribution and impact
 
@@ -317,10 +338,11 @@ The creed is a maker and a ledger, not the circle [S1]. That cuts against H1, as
 
 ## Open questions
 
-The Franklin Papers printing of the Stiles letter. A death record.
+The Franklin Papers printing of the Stiles letter. A parish or city death record. The 1749 reading and the 1751 pamphlet are both in the Papers headnote; P30 keeps 1749.
 
 ## Research log
 
 - 2026-12-07: Read the Gutenberg Pine text of the autobiography (eBook 20203).
 - 2026-12-07: Read the Franklin Papers headnote on Experiments and Observations (Founders Online, April 1751), Herschbach's 1995 chronology for the death, and an unofficial web copy of the 9 March 1790 letter to Ezra Stiles. The Papers printing of that letter was not opened. The Believers clause was not used.
+- 2026-12-08: Re-read the same Papers headnote. The fall 1749 Royal Society reading is stated. May 1750 did not name him. April 1751 is the pamphlet. First year stays 1749. Death: Federal Gazette transcription (Saturday night before 19 April 1790) and a Times obituary transcription (17 April, Philadelphia). The Times resurrection sentence was not scored.
 ---
