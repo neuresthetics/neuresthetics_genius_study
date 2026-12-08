@@ -18,7 +18,8 @@
 - Charles Dickens added from letters of 1858 and 1868. CHRIST. A 0 at 0.7. B is unknown. He would not plot.
 - John Stuart Mill: System of Logic, Book III, was read. B moves from unknown to 3 at 0.7. Every fact in nature has a cause, unless a controlling volition supervenes. A stays below the bar. He would not plot.
 - Zora Neale Hurston added from the religion chapter of Dust Tracks on a Road. A 4 at 0.7. B 3 at 0.5. She would plot, faded and hollow. Volta's full French letter of 20 March 1800 was read and does not change B. Salam's 1989 book, page 251, is still unread.
-- Abraham Lincoln added from the Second Inaugural of 4 March 1865. CHRIST. A 0 at 0.7. B is unknown, because the speech is about the war, not the order of nature. He would not plot. The chart images were not redrawn.
+- Abraham Lincoln added from the Second Inaugural of 4 March 1865. CHRIST. A 0 at 0.7. B is unknown, because the speech is about the war, not the order of nature. He would not plot.
+- Score charts regenerated on 2026-12-08 from the person files: 107 plotted, 52 of them faded, 143 not scorable. Drafts only, not a result. The face strip and the brain-mountain image were left as they were.
 
 ## 2026-12-07 — P50 lifted; Franklin firmed up; Seneca added (Grok Bot)
 
