@@ -48,7 +48,7 @@ NEXT_STEPS = (
     "Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. "
     "Fourteen new core records were added on 2026-12-07, including Marcus Aurelius, Benjamin Franklin, Seneca, "
     "Abdus Salam, and Alessandro Volta. On 2026-12-08 Marcus Aurelius's B fell below the bar, Seneca's eternal-law "
-    "paragraph was re-read and kept, and Florence Nightingale and John Dewey were added. "
+    "paragraph was re-read and kept, and Florence Nightingale, John Dewey, and Walt Whitman were added. "
     "The score charts were regenerated on 2026-12-06 and were not redrawn on 2026-12-08. "
     "The face strip and brain-mountain image were left as they were. "
     "Augustine mid_basin under P4 remains open. Revised rubric has not started. "
