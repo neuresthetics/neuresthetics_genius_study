@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
   last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "Tried Ideals and Realities (1989) again. The Internet Archive copy is print-disabled and has no file to download. Page 251 is still unread. Scores unchanged."}
     - {date: 2026-12-08, by: "Grok Bot", summary: "The laws sentence is his own paragraph in the 1980 IAEA speech Internationalization of Science in Developing Countries, read as an OCR scan. Ideals and Realities page 251 was not opened. D rises from 0.5 to 0.7. E rises from 0.5 to 0.7. A and B stay. The 1980 speech is after the 1951-1979 span and agrees with it."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note by Miriam Lewis and the Nobel facts page. God and the order of creation from his Nobel banquet speech, 10 December 1979, and from a sentence Lewis quotes as his. primary_system ISLAM at 0.7. A 0 at 0.7. B 3 at 0.7 (alt 4). D 2 at 0.5 (alt 1). E 4 at 0.5. C BELOW_THRESHOLD. mid_basin true at 0.7. Would plot, dark, and the script would call it filled because both axes cite S1 and S2. The S1 sentence is Lewis quoting him; the original printing was not opened. Draft, not reviewed."}
 
@@ -282,3 +283,4 @@ Ideals and Realities page 251, and whether the 1980 speech repeats an earlier UN
 
 - 2026-12-07: Read the Nobel biographical note, the Nobel facts page, the banquet speech, and searched the Nobel lecture PDF. Did not open the 1951 thesis or the 1968 papers. Did not score Pauli's line or the technical use of "miracle" in the lecture.
 - 2026-12-08: Read the OCR of his 1980 IAEA speech. The laws sentence is his paragraph after the greeting. Ideals and Realities (1989), page 251, was not opened. D and E raised to 0.7. A and B unchanged.
+- 2026-12-08: Tried the 1989 edition again. Internet Archive has idealsrealitiess0000sala_3ed as a print-disabled book with no file to download. The World Scientific contents list does not give page 251. The page is still unread. Scores unchanged.

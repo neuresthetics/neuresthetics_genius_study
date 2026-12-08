@@ -49,7 +49,7 @@ NEXT_STEPS = (
     "Fourteen new core records were added on 2026-12-07, including Marcus Aurelius, Benjamin Franklin, Seneca, "
     "Abdus Salam, and Alessandro Volta. On 2026-12-08 Marcus Aurelius's B fell below the bar, Seneca's eternal-law "
     "paragraph was re-read and kept. Florence Nightingale, John Dewey, Walt Whitman, Ayn Rand, Mark Twain, and Charles Dickens were added. "
-    "On 2026-12-08 Salam's laws sentence was read in his 1980 speech, Seneca's Natural Questions 2.45 moved A from 3 to 4, and Mill's Logic scored B at 3. "
+    "On 2026-12-08 Salam's laws sentence was read in his 1980 speech, Seneca's Natural Questions 2.45 moved A from 3 to 4, Mill's Logic scored B at 3, and Hurston was added from Dust Tracks. "
     "The score charts were regenerated on 2026-12-06 and were not redrawn on 2026-12-08. "
     "The face strip and brain-mountain image were left as they were. "
     "Augustine mid_basin under P4 remains open. Revised rubric has not started. "

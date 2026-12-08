@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
   last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "The full French letter of 20 March 1800 was read in the Smithsonian copy of the Philosophical Transactions offprint (archive.org). No Dieu, miracle, or Providence. The one loix is the known laws of electricity, used for the torpedo, not a claim that every event is exceptionless. B stays 3 at 0.5."}
     - {date: 2026-12-08, by: "Grok Bot", summary: "Looked for a sentence of his on law or exception. The Philosophical Transactions abstract of the 20 March 1800 letter to Banks describes the pile and its effects and does not mention law, miracle, or God. The 1776-77 marsh-gas letters that were opened are experimental. B stays the P35 inference. The full French letter was not read line by line."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Life from the National High Magnetic Field Laboratory page. The Catholic declaration of 6 January 1815 from the Vatican Observatory PDF (Italian and an English translation on the same page). primary_system CHRIST at 0.7. A 0 at 0.7. B 3 at 0.5 from the contact theory (P35, alt 4). D 2 at 0.7. C 0 at 0.5. E UNKNOWN. mid_basin BELOW_THRESHOLD. Would plot, faded and hollow. Draft, not reviewed."}
 
@@ -91,7 +92,7 @@ worldview:
     - {code: ATHE, reason: "Against: the declaration is aimed at the suspicion of unbelief, and he denies it."}
   lio_axes:
     A_locus: {value: 0, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "6 January 1815"}], how_known: "The declaration. God infuses supernatural faith. Eternal life is hoped for. He is not identified with the world. The English is the translation on the PDF.", alternatives: [{value: 1, note: "Nothing in the declaration places God inside the world. If the hope of eternal life were read as God at work in events, the text does not say that.", cites: [{source: S1, locator: "eternal life"}]}], rationale: "Transcendent pole: God gives the faith, and the hope is eternal life. No sentence identifies God with nature."}
-    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S2, locator: "metallic electricity"}], how_known: "Scored on his account of nature (P6). He is a scientist: metallic electricity is a theory of a physical process (P30). The declaration does not speak of law or miracle. P35: B 3 at 0.5, alternative 4, not 4. The pile as a device alone would not make him a scientist (P33). The contact theory does.", alternatives: [{value: 4, note: "P35: the working theory cannot separate one stated exception from none.", cites: [{source: S2, locator: "contact"}]}], rationale: "The contact account is lawful investigation of a current between metals. No statement of an exception, and no statement that there are none, was read."}
+    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S2, locator: "metallic electricity"}], how_known: "Scored on his account of nature (P6). He is a scientist: metallic electricity is a theory of a physical process (P30). The declaration does not speak of law or miracle. The full French letter of 20 March 1800 was read (S4) and has no God, miracle, or exceptionless-law sentence. P35: B 3 at 0.5, alternative 4, not 4. The pile as a device alone would not make him a scientist (P33). The contact theory does.", alternatives: [{value: 4, note: "P35: the working theory cannot separate one stated exception from none.", cites: [{source: S2, locator: "contact"}]}], rationale: "The contact account is lawful investigation of a current between metals. No statement of an exception, and no statement that there are none, was read. In the 1800 letter, loix connues is the known laws of electricity applied to the torpedo, not a law of all events."}
     C_ledger: {value: 0, basis: written_profession, certainty: 0.5, cites: [{source: S1, locator: "eternal life"}], how_known: "One declaration. He hopes to live and die in the faith and so to attain eternal life. That is a personal hope, not a schedule of rewards. Alternative below the bar if a hope is not a ledger.", alternatives: [{value: BELOW_THRESHOLD, note: "He states a hope of eternal life and does not state how deeds are weighed. If that is not a ledger, C is not scored.", cites: [{source: S1, locator: "eternal life"}]}], rationale: "Personal pole: eternal life is the hoped outcome of the faith God infused. He says he failed in good works and did not fail in faith. Salvation, not the world's order (P7)."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "supernatural; natural reason"}], how_known: "The declaration. Alternative 1 if the supernatural gift is the authority and the reading only confirms it.", alternatives: [{value: 1, note: "He calls the faith a supernatural gift first, and the reading a means he did not neglect. If the gift leads, D is 1.", cites: [{source: S1, locator: "gift of God"}]}], rationale: "D 2: the faith is a supernatural gift, and he studied books for and against until natural reason found the religion highly credible. Neither is dropped."}
     E_scope: {value: UNKNOWN, how_known: "The declaration does not say how widely any natural order holds. Working science does not score E (P19, P30)."}
@@ -168,9 +169,8 @@ review:
   data_quality_flags:
     - "The English of the 1815 declaration is a translation printed with the Italian on a Vatican Observatory PDF. The translator is not named. The Italian extract has no accents."
     - "Death place is not on the laboratory page."
-    - "The 1800 Banks letter was not opened, so B is the P35 inference and not his words on nature."
+    - "The 1800 Banks letter was read as OCR of the Smithsonian offprint. B stays the P35 inference. The OCR is rough at the margins."
   open_questions:
-    - "The Banks letter, if it says anything about law or about God."
     - "A death place."
 
 sources:
@@ -204,6 +204,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: "published work by the subject"
+    author: "Alessandro Volta"
+    citation: "Volta, Alessandro. 'On the Electricity excited by the mere Contact of conducting Substances of different kinds.' Letter to Sir Joseph Banks, Como, 20 March 1800. Philosophical Transactions of the Royal Society 90, part 2 (1800): 403ff. Smithsonian Libraries copy. https://archive.org/details/onelectricitye9021800volt"
+    url: "https://archive.org/details/onelectricitye9021800volt"
+    accessed: 2026-12-08
+    reliability_note: "The French letter as printed in 1800, read from the PDF of the Smithsonian offprint. OCR is poor in the margins and clean enough in the body to search. Dated from Como, 20 March 1800, and read in the Society on 26 June 1800. No Dieu, miracle, or Providence. loix connues is the known laws of electricity."
+    source_quality: "primary / own words"
+    used_for: [worldview]
 ---
 
 # Alessandro Volta
@@ -228,7 +238,7 @@ The family was aristocratic and not rich. His father died when he was 7, and rel
 
 ## Adult working worldview
 
-The declaration says he was born and brought up in the Roman Catholic religion and has always held it, externally and internally, as the one true and infallible faith [S1]. God infused the faith. He hopes to live and die in it and to attain eternal life [S1]. He also read the arguments for and against, and says natural reason finds the religion highly credible [S1]. He does not mention electricity. The lawful score on nature is the inference from the contact theory, not a sentence of his about exceptions [S2].
+The declaration says he was born and brought up in the Roman Catholic religion and has always held it, externally and internally, as the one true and infallible faith [S1]. God infused the faith. He hopes to live and die in it and to attain eternal life [S1]. He also read the arguments for and against, and says natural reason finds the religion highly credible [S1]. He does not mention electricity. The full French letter of 20 March 1800 describes the pile and the torpedo and does not mention God, a miracle, or an exceptionless law of events [S4]. The lawful score on nature stays the inference from the contact theory [S2].
 
 ## Heritage (context only)
 
@@ -244,10 +254,11 @@ A Catholic God who gives the faith, and a contact theory read as lawful. Not the
 
 ## Open questions
 
-A place of death. The full French of the 20 March 1800 letter, if a line about law was cut from the abstract. The abstract that was read does not settle B.
+A place of death. The 1800 letter was read and does not settle B.
 
 ## Research log
 
 - 2026-12-07: Read the Magnet Academy page and the Vatican Observatory PDF of the 6 January 1815 declaration, Italian and English. Did not open the 1769 treatise or the Banks letter.
 - 2026-12-08: Read the abstract of the Banks letter as reprinted from the Philosophical Transactions notice (electrochem.org). It describes the column and the shocks. Also opened pages of the 1776-77 Lettere sull'aria infiammabile and the 2 September 1777 letter to Priestley. Those pages are experiments.
 - 2026-12-08: Read the French opening on the Royal Society OCR page (Après un long silence, through the description of the column) and searched an Italian text of the 20 March 1800 letter. The one use of legge is a ratio among metals, not a law of events. A Spanish rendering of the letter has no Dios. The Royal Society fetch of the whole article timed out, so the French was not read to the last page. B stays 3 at 0.5.
+- 2026-12-08: Read the full French letter in the Smithsonian Libraries PDF of the 1800 offprint (archive.org/details/onelectricitye9021800volt), from the Como date through the artificial electric organ and the torpedo. Searched the extracted text. No Dieu, miracle, Providence, or hasard. nature is the electric nature of conductors and the natural organ of the torpedo. loix connues jusqu'ici en électricité is the known laws of electricity. volonté is a switch one can open. B stays 3 at 0.5. The OCR is rough at the page edges.
