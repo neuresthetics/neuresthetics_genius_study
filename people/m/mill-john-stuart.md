@@ -7,8 +7,9 @@ record:
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA4)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-08
   change_log:
+    - {date: 2026-12-08, by: "Grok Bot", summary: "System of Logic, Book III, on the law of universal causation, read on Wikisource. B moves from UNKNOWN to 3 at 0.7, alternative 4. Every fact in nature has an invariable antecedent, unless a new volition of a power capable of controlling the universe supervenes. A stays below the bar. He still would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #182, F 3, rank 193). Hunt: firm AGNOS/A from Autobiography + Three Essays on Religion with composition timing (Helen Taylor: Nature and Utility of Religion composed 1850–1858, in span; Theism 1868–1870, after span; all published posthumously 1874). New primary: Nature (S5) and Utility of Religion (S6) via UT Austin Classical Utilitarianism transcription of 1874 Longmans text; Helen Taylor Introductory Notice (S7) for dating; Wikipedia EN Mill + Three Essays (S8, S9) dual bio / composition corroboration (P50). primary_system AGNOS 0.5→0.7 written_profession (in-span Nature/Utility + Autobiography corroboration); named alt SECHUM (Religion of Humanity). A stays BELOW_THRESHOLD (P20/P38: suspension, no 'I do not believe in God'; Nature's limited-power design phrase + Theism limited-creator reading are leads only — do not force A up). B stays UNKNOWN (philosopher not scientist P30; Logic Book III unread; do not force B from method-of-science or Nature's moral critique of imitating nature). mid BELOW_THRESHOLD; not plotted. Chart-moving NO. Dual bio P50; P47 source_quality on S1–S9; death day Britannica 8 May vs Wikipedia 7 May → 0.5 contested (P25). No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA4 audit fix (v8's call on the auditor's advice): span certainty lowered to 0.5 (On Liberty lasting only at 0.5), alternative 1843 alone; the 1858 end of his India House post is now cited to the Autobiography (ch. III, ch. VII) and the 'Company's dissolution' wording is dropped."}
@@ -99,7 +100,7 @@ worldview:
     - {code: ATHE, reason: "Rejected: no in-span 'I do not believe in God'; Utility leaves imaginative God-hypotheses open (S6); P38 would cap A 4 at 0.5 even if such a line existed alongside AGNOS."}
   lio_axes:
     A_locus: {value: BELOW_THRESHOLD, how_known: "P20: agnostic / suspension with no stated locus. Autobiography: 'Who made me?' 'cannot be answered' (S2). Utility: supernatural evidences insufficient; theistic hypotheses planted as imagination-possibilities 'which cannot be known to be false' — not a locus claim (S6). Nature: if there is beneficent design, power is limited (S5) — lead toward A 1 / limited creator, not scored. Theism (1868–1870, after span) limited-creator reading likewise lead only. No 'I do not believe in God' → do not apply P38 A 4. A stays BELOW_THRESHOLD."}
-    B_cause: {value: UNKNOWN, how_known: "Philosopher, not a scientist (P30): A System of Logic treats inductive method, not a lasting result about natural systems. Nature critiques imitating nature as a moral standard (S5) — not a P16 nature-order / law-and-exception claim for B. System of Logic Book III (causation) unread this pass. Do not force B from method-of-science alone."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.7, cites: [{source: S10, locator: "Book III, Of the Law of Universal Causation"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). This is his statement in the Logic, which is inside the 1843 span, not an inference from method alone. Wikisource, so not 1.0. Alternative 4 if the supervening volition is only a caveat and not a live exception.", alternatives: [{value: 4, note: "The invariable succession is said of every fact in nature. If 'unless some new volition of a power capable of controlling the universe should supervene' is not a live exception, B is 4.", cites: [{source: S10, locator: "supervene"}]}], rationale: "Leans LIO: invariability of succession obtains between every fact in nature and some earlier fact, and every fact which has a beginning has a cause. Limited exception: the history of the universe could be predicted from its present state unless a new volition of a power capable of controlling the universe should supervene. Not B 4. Not B 2: the law is stated for the whole field of successive phenomena, not only a part."}
     C_ledger: {value: UNKNOWN, how_known: "Not scored this pass; Utility discusses posthumous rewards/punishments as weak inducements — lead only."}
     D_authority: {value: UNKNOWN, how_known: "Lead: duty of collecting and weighing evidence for himself (S1); not scored."}
     E_scope: {value: UNKNOWN, how_known: "Not read."}
@@ -114,6 +115,15 @@ worldview:
       verified_against: "primary transcription"
       verified_on: 2026-10-24
       note: "Project Gutenberg eBook #10378; re-checked D1."
+    - text: "The Law of Causation, the recognition of which is the main pillar of inductive science, is but the familiar truth, that invariability of succession is found by observation to obtain between every fact in nature and some other fact which has preceded it"
+      cites: [{source: S10, locator: "Book III, Of the Law of Universal Causation, section 2"}]
+      date: "1843"
+      context: "A System of Logic. He says he is speaking of physical causes, not efficient causes, and that he is not called on to say whether efficient causes exist."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-08
+      note: "Wikisource chapter. The same chapter says the state of the universe at any instant is the consequence of the previous instant, unless a new volition of a power capable of controlling the universe should supervene."
     - text: "he impressed upon me from the first, that the manner in which the world came into existence was a subject on which nothing was known: that the question, \"Who made me?\" cannot be answered, because we have no experience or authentic information from which to answer it"
       cites: [{source: S2, locator: "ch. 2"}]
       date: "1873"
@@ -176,7 +186,7 @@ timing:
   age_at_first_lasting_contribution: {value: 37, certainty: 0.7, cites: [{source: S1, locator: "Introduction"}, {source: S3, locator: "para. 4"}], how_known: "1843 − 1806 = 37 (P30 year difference)."}
   first_evidence_of_lio_type_views: {value: "1850–1858 (Nature and Utility of Religion composed)", certainty: 0.7, cites: [{source: S5, locator: "Nature"}, {source: S6, locator: "Utility of Religion"}, {source: S7, locator: "Introductory Notice"}], how_known: "Helen Taylor: both essays written 1850–1858, between Principles of Political Economy and On Liberty (S7)."}
   lio_views_relative_to_major_work: {value: "during major work", certainty: 0.7, cites: [{source: S7, locator: "Introductory Notice"}], how_known: "Nature and Utility composed 1850–1858 inside 1843–1859; published 1874. Autobiography 1873 is after-span corroboration (P20)."}
-  worldview_during_major_work: {value: "AGNOS (suspension / non-supernatural Religion of Humanity); A BELOW_THRESHOLD; B UNKNOWN", certainty: 0.7, cites: [{source: S5, locator: "Nature"}, {source: S6, locator: "Utility of Religion"}, {source: S2, locator: "ch. 2"}], how_known: "Coded above."}
+  worldview_during_major_work: {value: "AGNOS; A below the bar; B 3 from the Logic, every fact in nature has a cause, with a possible supervening volition.", certainty: 0.7, cites: [{source: S10, locator: "Law of Causation"}, {source: S6, locator: "Utility of Religion"}], how_known: "The Logic is 1843, inside the span. Nature and Utility are the religion side."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
@@ -215,7 +225,7 @@ review:
     - "Death day contested (Britannica 8 May vs Wikipedia 7 May)."
   open_questions:
     - "Full primary read of Theism (1868–1870) for changes_over_life detail; do not move span A without P31 warrant."
-    - "System of Logic Book III on causation for a possible B score (P16 nature-order)."
+    - "Checked 2026-12-08. Book III on universal causation was read. B is 3. The 1843 printing was not opened."
     - "Anschutz later Britannica sections / SEP John Stuart Mill for scholarly corroboration."
 
 sources:
@@ -309,11 +319,21 @@ sources:
     reliability_note: "Composition/publication dating corroborates Helen Taylor (S7); essay summaries only."
     source_quality: "reference entry"
     used_for: [contribution, worldview, timing, review]
+  - id: S10
+    type: primary
+    kind: "published work by the subject"
+    author: "John Stuart Mill"
+    citation: "Mill, John Stuart. A System of Logic, Ratiocinative and Inductive. Book III, 'Of the Law of Universal Causation.' Wikisource. https://en.wikisource.org/wiki/A_System_of_Logic,_Ratiocinative_and_Inductive/Chapter_20"
+    url: "https://en.wikisource.org/wiki/A_System_of_Logic,_Ratiocinative_and_Inductive/Chapter_20"
+    accessed: 2026-12-08
+    reliability_note: "His Logic, read on Wikisource. The page is headed Chapter V of the causation discussion. Not checked against the 1843 Parker printing."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 ## Summary
 
-John Stuart Mill (1806–1873), philosopher and economist [S1, S8]. Deepen D1: AGNOS @0.7; A BELOW_THRESHOLD; B UNKNOWN. Not plotted.
+John Stuart Mill (1806–1873), philosopher and economist [S1, S8]. AGNOS at 0.7. A is below the bar. B 3 at 0.7 from the Logic: every fact in nature has an invariable antecedent, unless a controlling volition supervenes [S10]. He would not plot, because A is below the bar.
 
 ## Life and work
 
@@ -329,7 +349,7 @@ At home, by his father; without religious belief [S1, S2].
 
 ## Adult working worldview
 
-AGNOS @0.7 from in-span Nature and Utility of Religion (composed 1850–1858) plus Autobiography corroboration [S5, S6, S2, S7]. A BELOW_THRESHOLD (suspension; no P38 disbelief line; limited-creator leads not scored). B UNKNOWN (not a scientist; Logic III unread). Religion of Humanity = SECHUM alternative. Theism after span — lead only.
+AGNOS at 0.7 from Nature and Utility of Religion plus the Autobiography [S5, S6, S2, S7]. A is below the bar. B 3 at 0.7: the Logic says every fact in nature has an invariable antecedent, unless a power capable of controlling the universe supervenes [S10]. He would not plot. Theism after the span is a lead only.
 
 ## Heritage (context only)
 
@@ -350,5 +370,6 @@ Everything in this section is Lane B: labeled belief, not a finding. No B from L
 ## Research log
 
 - 2026-10-24 (D1): Read Nature + Utility (UT Austin 1874 text); Helen Taylor intro; Wikipedia Mill + Three Essays. Firm AGNOS 0.5→0.7; A stays BELOW_THRESHOLD; B UNKNOWN. Chart-moving NO. No fallacy_catalog; no figures/.
+- 2026-12-08: Read System of Logic, Book III, on the law of universal causation (Wikisource). B is 3 at 0.7. A stays below the bar. He would not plot. The 1843 printing was not opened.
 - 2026-10-19: AA4 audit fix (v8's call on the auditor's advice): span certainty lowered to 0.5 (On Liberty lasting only at 0.5), alternative 1843 alone; the 1858 end of his India House post is now cited to the Autobiography (ch. III, ch. VII) and the 'Company's dissolution' wording is dropped.
 - 2026-10-19: Read Britannica (Anschutz, partly; students); Autobiography ch. 2.
