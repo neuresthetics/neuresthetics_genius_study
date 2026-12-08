@@ -2,14 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
   last_updated: 2026-12-08
   change_log:
-    - {date: 2026-12-08, by: "Grok Bot", summary: "Looked for the printing of the Quran-and-laws sentence. Quote sites attribute it to a 1979 UNESCO address in Ideals and Realities (1989), page 251. That page was not opened. DISF.org still traces the English to Lewis. Scores unchanged. The filled point still rests on her quotation plus the banquet speech."}
+    - {date: 2026-12-08, by: "Grok Bot", summary: "The laws sentence is his own paragraph in the 1980 IAEA speech Internationalization of Science in Developing Countries, read as an OCR scan. Ideals and Realities page 251 was not opened. D rises from 0.5 to 0.7. E rises from 0.5 to 0.7. A and B stay. The 1980 speech is after the 1951-1979 span and agrees with it."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note by Miriam Lewis and the Nobel facts page. God and the order of creation from his Nobel banquet speech, 10 December 1979, and from a sentence Lewis quotes as his. primary_system ISLAM at 0.7. A 0 at 0.7. B 3 at 0.7 (alt 4). D 2 at 0.5 (alt 1). E 4 at 0.5. C BELOW_THRESHOLD. mid_basin true at 0.7. Would plot, dark, and the script would call it filled because both axes cite S1 and S2. The S1 sentence is Lewis quoting him; the original printing was not opened. Draft, not reviewed."}
 
 identity:
@@ -92,11 +92,11 @@ worldview:
     - {code: CLASS_THEISM, reason: "Against: he does not argue from a simple, immutable, necessary being. The text is the Quran and a creation without fissure."}
     - {code: DEISM, reason: "Against: he does not reject revelation. The Quran is the text he uses."}
   lio_axes:
-    A_locus: {value: 0, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "All-merciful"}, {source: S1, locator: "His design"}], how_known: "Published speech and the quoted sentence. Alternative 1 if 'His design' means God is also the order inside the world.", alternatives: [{value: 1, note: "A design in the laws can be read as God present in the world's order, not only beyond it. He does not say that.", cites: [{source: S1, locator: "His design"}]}], rationale: "Transcendent pole: Allah the All-merciful, whose creation the gaze inspects and returns from, and whose design is glimpsed in the created laws. He is not identified with the world."}
-    B_cause: {value: 3, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "any fissure"}, {source: S1, locator: "created laws of nature"}], how_known: "Scored on his account of nature (P6). He is a scientist: the electroweak theory is a theory of physical forces (P30). These sentences are his own, not only the inference from the papers. Alternative 4: 'no fissure' can be read as no exception at all.", alternatives: [{value: 4, note: "The verse he adopts says the creation of the All-merciful has no imperfection and no fissure. If that is a ban on exceptions, B is 4. He applies it as the physicist's wonder at a deeper search, not as a stated 'no exceptions.'", cites: [{source: S2, locator: "any fissure"}]}], rationale: "Leans LIO: Allah's created laws of nature, and a creation in which one sees no fissure. He does not say the laws have exceptions, and he does not say they cannot have any. Not B 4. Not B 2: no miracle is asserted as part of how events go. The lecture's 'Kaluza-Klein miracle' is a technical name and was not scored."}
+    A_locus: {value: 0, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "All-merciful"}, {source: S5, locator: "His design"}], how_known: "The banquet speech and his 1980 IAEA speech. The IAEA text is an OCR scan, so not 1.0. Alternative 1 if 'His design' means God is also the order inside the world.", alternatives: [{value: 1, note: "A design in the laws can be read as God present in the world's order, not only beyond it. He does not say that.", cites: [{source: S5, locator: "His design"}]}], rationale: "Transcendent pole: Allah the All-merciful, whose creation the gaze inspects and returns from, and whose design is glimpsed in the created laws. He is not identified with the world."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "any fissure"}, {source: S5, locator: "created laws of Nature"}], how_known: "Scored on his account of nature (P6). He is a scientist: the electroweak theory is a theory of physical forces (P30). The laws sentence is now his 1980 speech, not only Lewis. Alternative 4: 'no fissure' can be read as no exception at all.", alternatives: [{value: 4, note: "The verse he adopts says the creation of the All-merciful has no imperfection and no fissure. If that is a ban on exceptions, B is 4. He applies it as the physicist's wonder at a deeper search, not as a stated 'no exceptions.'", cites: [{source: S2, locator: "any fissure"}]}], rationale: "Leans LIO: Allah's created laws of nature, and a creation in which one sees no fissure. He does not say the laws have exceptions, and he does not say they cannot have any. Not B 4. Not B 2: no miracle is asserted as part of how events go. The lecture's 'Kaluza-Klein miracle' is a technical name and was not scored."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "He thanks God for a bounty and a grace. He does not state a ledger of reward, punishment, or impersonal moral consequence."}
-    D_authority: {value: 2, basis: written_profession, certainty: 0.5, cites: [{source: S1, locator: "Quran enjoins us"}, {source: S2, locator: "faith of all physicists"}], how_known: "The sentence is a secondary quotation; the original printing was not opened, so this axis stays at 0.5. Alternative 1 if the Quran is the authority that directs the science.", alternatives: [{value: 1, note: "The Quran enjoins the reflection. If that makes revelation the lead and physics the obedience, D is 1.", cites: [{source: S1, locator: "enjoins us"}]}], rationale: "Two authorities in one life: the Quran enjoins reflection on the created laws, and the physicist's gaze is what he offers the banquet as the same faith. He does not say a verse overrides a measurement, and he does not say measurement overrides the Quran."}
-    E_scope: {value: 4, basis: written_profession, certainty: 0.5, cites: [{source: S2, locator: "creation of the All-merciful"}, {source: S1, locator: "laws of nature"}], how_known: "Scored on the world's order (P7). Certainty 0.5 because the verse is applied in one speech and the laws sentence is a quotation whose original was not opened.", rationale: "The creation of the All-merciful, not a special in-group, is what has no fissure. The created laws of nature are the laws he says the Quran tells them to reflect on. No hidden exception for one people is stated."}
+    D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S5, locator: "Quran enjoins us"}, {source: S2, locator: "faith of all physicists"}], how_known: "Two of his speeches. The 1980 text is an OCR scan, so not 1.0. Alternative 1 if the Quran is the authority that directs the science.", alternatives: [{value: 1, note: "The Quran enjoins the reflection. If that makes revelation the lead and physics the obedience, D is 1.", cites: [{source: S5, locator: "enjoins us"}]}], rationale: "Two authorities in one life: the Quran enjoins reflection on the created laws, and the physicist's gaze is what he offers the banquet as the same faith. He does not say a verse overrides a measurement, and he does not say measurement overrides the Quran."}
+    E_scope: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "creation of the All-merciful"}, {source: S5, locator: "laws of Nature"}], how_known: "Scored on the world's order (P7). The banquet speech and the 1980 speech. OCR scan, so not 1.0.", rationale: "The creation of the All-merciful, not a special in-group, is what has no fissure. The created laws of nature are the laws he says the Quran tells them to reflect on. No hidden exception for one people is stated."}
   mid_basin: {value: true, certainty: 0.7, cites: [{source: S2, locator: "any fissure"}, {source: S1, locator: "created laws"}], how_known: "A is 0 and B is 3, both at 0.7 (P4). Both are required for the true branch.", rationale: "A creator outside the world, and created laws with no fissure asserted as an exception. Mid-basin."}
   statements:
     - text: "Thou seest not, in the creation of the All-merciful any imperfection, Return thy gaze, seest thou any fissure. Then Return thy gaze, again and again. Thy gaze, Comes back to thee dazzled, aweary."
@@ -116,16 +116,17 @@ worldview:
       kind: "written profession (public)"
       verified_against: "primary transcription"
       verified_on: 2026-12-07
-    - text: "The Holy Quran enjoins us to reflect on the verities of Allah's created laws of nature; however, that our generation has been privileged to glimpse a part of His design is a bounty and a grace for which I render thanks with a humble heart."
-      cites: [{source: S1, locator: "once wrote"}]
-      context: "Lewis says he once wrote this. She does not date it. The original printing was not opened."
-      axes: [A_locus, B_cause, D_authority]
-      kind: other
-      verified_against: "secondary quotation"
-      verified_on: 2026-12-07
-      note: "A quotation of his writing inside Lewis's biographical note, not a paraphrase."
+    - text: "The Holy Quran enjoins us to reflect on the verities of Allah's created laws of Nature; however, that our generation has been privileged to glimpse a part of His design is a bounty and a grace for which I render thanks with a humble heart."
+      cites: [{source: S5, locator: "second paragraph"}]
+      date: "1980"
+      context: "His speech Internationalization of Science in Developing Countries, to the IAEA Board of Governors, Miramare-Trieste, 1980. It is the paragraph after the greeting."
+      axes: [A_locus, B_cause, D_authority, E_scope]
+      kind: "written profession (public)"
+      verified_against: "archive scan (OCR only)"
+      verified_on: 2026-12-08
+      note: "IAEA INIS scan, OCR. The scan prints ha3 for has. Lewis's biographical note has the same sentence with nature in lowercase. Ideals and Realities page 251 was not opened."
   changes_over_life: []
-  coder_notes: "Coder's call: ISLAM rather than CLTHEI, because he names the Quran. Coder's call: B 3 rather than 4, because 'no fissure' is applied as wonder, not as a ban on exceptions. Coder's call: the first lasting year is 1951, the thesis, not 1968. The S1 sentence was not seen in his own printing. If a reviewer drops it, A and B still stand on the banquet speech alone and the point is hollow rather than filled."
+  coder_notes: "Coder's call: ISLAM rather than CLTHEI, because he names the Quran. Coder's call: B 3 rather than 4, because 'no fissure' is applied as wonder, not as a ban on exceptions. Coder's call: the first lasting year is 1951, the thesis, not 1968. Coder's call, 2026-12-08: the laws sentence is his 1980 speech, so D and E are 0.7. The 1989 book page was not opened. The 1980 speech is after the span and agrees with the banquet speech (P31)."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -177,11 +178,11 @@ review:
   roster_status_reason: {value: "Core in the v8 roster at F 1.", certainty: 0.7, cites: [{source: S4, locator: "roster.csv rank 417"}], how_known: "The study roster."}
   controversies: []
   data_quality_flags:
-    - "The sentence on Allah's created laws is quoted by Miriam Lewis. The printing he wrote was not opened."
+    - "The laws sentence is in his 1980 IAEA speech, read as OCR. Ideals and Realities (1989), page 251, was not opened. Lewis has the same sentence."
     - "Birth day and death place are on the facts page. The biographical note has the year of birth and the day of death, not the day of birth or the place of death."
     - "Trieste (Southern Europe) runs beside the London chair from 1964. Region of work is Northern Europe at 0.5."
   open_questions:
-    - "The printing is still unopened. Quote sites say a 1979 UNESCO address, Ideals and Realities (World Scientific, 1989), page 251. That page was not opened, so the sentence stays Lewis's quotation."
+    - "Ideals and Realities (1989), page 251, and the 1979 UNESCO address named by quote sites, were not opened. The sentence was read in the 1980 IAEA speech."
     - "If that sentence is only Lewis's report and the banquet speech is read as a courtesy quotation, ISLAM and A could move. The speech as printed does adopt the verse."
 
 sources:
@@ -225,6 +226,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Abdus Salam"
+    citation: "Salam, Abdus. Internationalization of Science in Developing Countries. International Centre for Theoretical Physics, Miramare-Trieste, 1980. IAEA INIS record. https://inis.iaea.org/records/p8yyx-2fw69/files/15042318.pdf"
+    url: "https://inis.iaea.org/records/p8yyx-2fw69/files/15042318.pdf"
+    accessed: 2026-12-08
+    reliability_note: "His speech to the IAEA Board, read as OCR of the scan. The laws sentence is the paragraph after the greeting. OCR prints ha3 for has. Not the 1989 book page."
+    source_quality: "archive scan (OCR only)"
+    used_for: [worldview, religion_conformity, timing]
 ---
 
 # Abdus Salam
@@ -233,7 +244,7 @@ sources:
 
 ## Summary
 
-Abdus Salam shared the 1979 Nobel Prize in Physics for the unification of the weak and electromagnetic interactions [S3]. At the Nobel banquet he quoted the Quran on a creation without fissure and called that, in effect, the faith of all physicists [S2]. A sentence quoted as his says the Quran enjoins reflection on Allah's created laws of nature [S1]. primary_system ISLAM at 0.7. A 0 at 0.7. B 3 at 0.7 (alternative 4). mid_basin true at 0.7. He would plot, dark. The chart image was not redrawn.
+Abdus Salam shared the 1979 Nobel Prize in Physics for the unification of the weak and electromagnetic interactions [S3]. At the Nobel banquet he quoted the Quran on a creation without fissure and called that, in effect, the faith of all physicists [S2]. In a 1980 speech he says the Quran enjoins reflection on Allah's created laws of nature [S5]. primary_system ISLAM at 0.7. A 0 at 0.7. B 3 at 0.7 (alternative 4). D 2 at 0.7. E 4 at 0.7. mid_basin true at 0.7. He would plot, dark. The chart image was not redrawn.
 
 ## Life and work
 
@@ -249,7 +260,7 @@ His father was an education official in a poor farming district [S1]. At 14 he l
 
 ## Adult working worldview
 
-In the 1979 banquet speech he quotes Allah in the Holy Book of Islam: no imperfection and no fissure in the creation of the All-merciful, and he says this is in effect the faith of all physicists [S2]. The sentence Lewis quotes thanks God for a glimpse of His design in the created laws [S1]. That is a creator outside the world, and laws, without a stated exception. The original printing of the sentence was not opened.
+In the 1979 banquet speech he quotes Allah in the Holy Book of Islam: no imperfection and no fissure in the creation of the All-merciful, and he says this is in effect the faith of all physicists [S2]. The 1980 speech says the Quran enjoins reflection on Allah's created laws, and thanks God for a glimpse of His design [S5]. Lewis has the same sentence [S1]. That is a creator outside the world, and laws, without a stated exception. The 1989 book page was not opened.
 
 ## Heritage (context only)
 
@@ -265,9 +276,9 @@ A creator and created laws. Not the circle. Belief, not a finding.
 
 ## Open questions
 
-The printing and date of the laws sentence. A reading of the banquet speech as courtesy only would have to say why he calls the verse the faith of physicists.
+Ideals and Realities page 251, and whether the 1980 speech repeats an earlier UNESCO address. A reading of the banquet speech as courtesy only would have to say why he calls the verse the faith of physicists.
 
 ## Research log
 
 - 2026-12-07: Read the Nobel biographical note, the Nobel facts page, the banquet speech, and searched the Nobel lecture PDF. Did not open the 1951 thesis or the 1968 papers. Did not score Pauli's line or the technical use of "miracle" in the lecture.
-- 2026-12-08: Searched for the original of the laws sentence. Wikiquote and sites that copy it name a 1979 UNESCO address printed in Ideals and Realities (1989), p. 251. The page was not opened. DISF.org quotes the same English and cites the Nobel biographical note. Coding unchanged.
+- 2026-12-08: Read the OCR of his 1980 IAEA speech. The laws sentence is his paragraph after the greeting. Ideals and Realities (1989), page 251, was not opened. D and E raised to 0.7. A and B unchanged.

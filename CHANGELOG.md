@@ -10,7 +10,11 @@
 - Volta: the abstract of the 1800 Banks letter and the marsh-gas letters that were opened do not state a law or an exception. B stays the inference from the contact theory.
 - Florence Nightingale and John Dewey added. Nightingale would plot, dark and hollow, mid-basin true, no worldview code. Dewey would plot, faded and hollow, mid-basin false.
 - Walt Whitman added from Song of Myself 48 and the poem Miracles. A 3 at 0.7. B is below the bar. He would not plot.
-- Ayn Rand added from the 1973 essay The Metaphysical Versus the Man-Made. OBJCT. A 4 and B 4, both at 0.7. She would plot, dark and hollow. The chart images were not redrawn.
+- Ayn Rand added from the 1973 essay The Metaphysical Versus the Man-Made. OBJCT. A 4 and B 4, both at 0.7. She would plot, dark and hollow.
+- Abdus Salam: the laws sentence is his own paragraph in the 1980 IAEA speech. Ideals and Realities page 251 was not opened. D and E rise to 0.7. A and B stay.
+- Seneca: Natural Questions 2.45 says he is the world you see. A moves from 3 to 4. B stays 4. The code stays STOIC.
+- Alessandro Volta: the French opening and an Italian text of the 20 March 1800 letter do not state a law of events or a God. B stays the inference.
+- Mark Twain added from The Turning Point of My Life. A 0 and B 2, both at 0.5. He would plot, faded. The dialogue What Is Man was not scored. The chart images were not redrawn.
 
 ## 2026-12-07 — P50 lifted; Franklin firmed up; Seneca added (Grok Bot)
 
