@@ -8,6 +8,7 @@
 - Rita Levi-Montalcini added from the Nobel sketch, the 2006 Repubblica interview, and a repost of the 27 April 2009 Times interview. ATHE at 0.5. A 4 at 0.7. B 3 at 0.5 from the work. She would plot, faded and hollow. The Odifreddi interview was not used.
 - Thomas Nagel added from his June 2024 CV, the Balzan page, The Last Word, and Mind and Cosmos, the last two as archive PDFs. ATHE at 0.7. A 4 at 0.7. B 2 at 0.7. He would plot, dark and hollow.
 - Abraham Maslow added from the Britannica editors' life and Religions, Values, and Peak-Experiences (1964), read as a web PDF. A stays below the bar: he says the word God is optional and does not say what he holds. B 3 at 0.5. He would not plot.
+- Alasdair MacIntyre added from Murphy's Britannica article, the Notre Dame notice, and an unofficial transcript of the 9 November 2012 lecture Catholic Instead of What? CHRIST at 0.7. A 1 at 0.7. B 2 at 0.7: God ordains laws of nature and works miracles, and intervenes here and not there. mid_basin has no branch. He would plot, dark and hollow.
 - The score charts were not regenerated. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided.
 
 ## 2026-12-08 — Aurelius B dropped; Seneca kept; Nightingale and Dewey added (Grok Bot)
