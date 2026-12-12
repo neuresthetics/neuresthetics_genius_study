@@ -52,6 +52,8 @@ NEXT_STEPS = (
     "On 2026-12-08 Salam's laws sentence was read in his 1980 speech, Seneca's Natural Questions 2.45 moved A from 3 to 4, Mill's Logic scored B at 3, Hurston was added from Dust Tracks, and Lincoln was added from the Second Inaugural. "
     "The score charts were regenerated on 2026-12-08. "
     "The face strip and brain-mountain image were left as they were. "
+    "On 2026-12-12 Jocelyn Bell Burnell, Frank Wilczek, Rita Levi-Montalcini, Thomas Nagel, Abraham Maslow, Alasdair MacIntyre, Hilary Putnam, Hans Eysenck, and Emile Durkheim were added. Maslow's where-God axis stays below the bar. MacIntyre's mid_basin has no branch because B is 2. "
+    "The score charts were regenerated on 2026-12-12. The face strip and the brain-mountain image were left as they were. "
     "Augustine mid_basin under P4 remains open. Revised rubric has not started. "
     "Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md)."
 )

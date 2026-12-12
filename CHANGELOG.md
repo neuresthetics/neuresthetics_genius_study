@@ -1,6 +1,19 @@
 # Changelog
 
 
+## 2026-12-12 — Bell Burnell, Wilczek, Levi-Montalcini, Nagel (Grok Bot)
+
+- Jocelyn Bell Burnell added from the 2013 Backhouse Lecture and the BBC Belief transcript. CHRIST at 0.5. A 1 at 0.7. B 3 at 0.5. She would plot, faded. The Nature paper was not opened.
+- Frank Wilczek added from the Nobel sketch, Fundamentals (preface, bookstore PDF), and the 19 May 2022 Los Angeles Times interview. PANENT at 0.7. A 3 at 0.7. B 4 at 0.7, from the interview alone. He would plot, dark and hollow.
+- Rita Levi-Montalcini added from the Nobel sketch, the 2006 Repubblica interview, and a repost of the 27 April 2009 Times interview. ATHE at 0.5. A 4 at 0.7. B 3 at 0.5 from the work. She would plot, faded and hollow. The Odifreddi interview was not used.
+- Thomas Nagel added from his June 2024 CV, the Balzan page, The Last Word, and Mind and Cosmos, the last two as archive PDFs. ATHE at 0.7. A 4 at 0.7. B 2 at 0.7. He would plot, dark and hollow.
+- Abraham Maslow added from the Britannica editors' life and Religions, Values, and Peak-Experiences (1964), read as a web PDF. A stays below the bar: he says the word God is optional and does not say what he holds. B 3 at 0.5. He would not plot.
+- Alasdair MacIntyre added from Murphy's Britannica article, the Notre Dame notice, and an unofficial transcript of the 9 November 2012 lecture Catholic Instead of What? CHRIST at 0.7. A 1 at 0.7. B 2 at 0.7: God ordains laws of nature and works miracles, and intervenes here and not there. mid_basin has no branch. He would plot, dark and hollow.
+- Hilary Putnam added from the Britannica life, the Library of Congress authority, and Reading Rosenzweig's Little Book (Argumenta, 2016). ATHE at 0.5. A 4 at 0.7: the God he prays to is a human construct. B 3 at 0.5. He would plot, faded and hollow.
+- Hans Eysenck added from Rebel with a Cause (web PDF) and a reprint of the 1991 Attallah interview. ATHE at 0.5. A 4 at 0.7. B 3 at 0.5: psychology discovers the laws of nature for behavior, with no no-exception sentence. He would plot, faded and hollow. mid_basin stays below the bar because the A alternative is below the bar and B is only at 0.5.
+- Emile Durkheim added from Peyre's Britannica article and Swain's 1915 English of The Elementary Forms of the Religious Life (Gutenberg). ATHE at 0.7. A 4 at 0.7: the god of the clan is the clan. B 4 at 0.7: the order of things is immutable, and determinism is established in the physical sciences. He would plot, dark and hollow. The domain list gained sociology. The French text was not opened.
+- The score charts were regenerated on 2026-12-12 (`scripts/make_figures.py` and `scripts/religion_conformity_figure.py`). 115 plotted (59 dark, 56 faded), 144 not scorable. Label check: 0 overlaps on the people chart, the full-weight chart, the systems chart, and the people-and-systems overlay. The overlay canvas is wider so Schrödinger's label clears the next dot. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided.
+
 ## 2026-12-08 — Aurelius B dropped; Seneca kept; Nightingale and Dewey added (Grok Bot)
 
 - Marcus Aurelius: Casaubon's I.17 is Farquharson's II.3. The Greek says necessity is present besides, and fortune is not without nature. P40 does not apply. B is below the bar. He would not plot.
