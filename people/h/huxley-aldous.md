@@ -1,0 +1,243 @@
+---
+record:
+  record_type: person
+  schema_version: "1.4"
+  record_version: 1
+  review_status: "draft — unreviewed"
+  collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
+  model_used: "Grok 4.7; direct reads of the cited pages"
+  collected_on: 2026-12-12
+  last_updated: 2026-12-12
+  change_log:
+    - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Britannica article body, not the Top Questions. A 2 at 0.7 from The Minimum Working Hypothesis: the Ground is at once transcendent and immanent. B below the bar: the Dharma is a way of life, not a law of events. Would not plot. Draft, not reviewed."}
+
+identity:
+  id: huxley-aldous
+  display_name: "Aldous Huxley"
+  roster:
+    canonical_name: "Aldous Huxley"
+    rank: 441
+    F: 1
+    models: [GPT]
+    band: "single-source (1)"
+    status: core
+    field: literature
+    field_bucket: literature
+  full_name: {value: "Aldous Leonard Huxley", certainty: 0.7, cites: [{source: S1, locator: "Also known as"}], how_known: "The Britannica article's name line, not the Top Questions box. One source."}
+  native_name: {value: UNKNOWN, how_known: "The pages read are English."}
+  aliases:
+    - {name: "Aldous Huxley", kind: "pen or art name"}
+
+basics:
+  birth:
+    date: {value: "1894-07-26", certainty: 0.7, cites: [{source: S1, locator: "July 26, 1894"}], how_known: "The Britannica article body. One source."}
+    place: {value: "Godalming, Surrey, England", modern_name: "Godalming, Surrey, England", polity_then: "England", certainty: 0.7, cites: [{source: S1, locator: "Godalming"}], how_known: "The article. It says England. It does not give a further constitutional title."}
+  death:
+    date: {value: "1963-11-22", certainty: 0.7, cites: [{source: S1, locator: "November 22, 1963"}], how_known: "The article body. One source. It also says he died aged 69."}
+    place: {value: "Los Angeles, California", modern_name: "Los Angeles, California, United States", polity_then: "United States", certainty: 0.7, cites: [{source: S1, locator: "Los Angeles"}], how_known: "The article."}
+  first_lasting_contribution_year: {value: 1921, certainty: 0.5, cites: [{source: S1, locator: "Crome Yellow"}, {source: S1, locator: "1916"}], how_known: "Crome Yellow, 1921, is the first novel the article names, and it says the first two novels established him. The same paragraph says he published a first book in 1916 and does not name it. The year might be earlier.", alternatives: [{value: 1916, note: "The untitled first book.", cites: [{source: S1, locator: "1916"}]}]}
+  era_bucket: {value: "1850 to 1949", certainty: 0.7, cites: [{source: S1, locator: "1921"}, {source: S1, locator: "1916"}], how_known: "Both candidate years are in this bucket (P2)."}
+  region_of_birth: {value: "Western Europe", certainty: 0.7, cites: [{source: S1, locator: "England"}], how_known: "England is Western Europe in regions.csv."}
+  region_of_work: {value: "North America", certainty: 0.7, cites: [{source: S1, locator: "California"}], how_known: "He settled in California in the late 1930s. The earlier years were England and Italy, which are Western Europe. The essay used here is from the California years, so the work region is recorded as North America."}
+  sex_as_recorded: {value: "male", certainty: 0.7, cites: [{source: S1, locator: "he"}], how_known: "The article uses he. One source."}
+  languages_of_work: {value: [English], certainty: 0.7, cites: [{source: S1, locator: "Brave New World"}, {source: S2, locator: "the essay"}], how_known: "The novels and the essay are English."}
+  occupations: {value: ["novelist", "critic", "essayist"], certainty: 0.7, cites: [{source: S1, locator: "novelist and critic"}], how_known: "The article."}
+
+contribution:
+  primary_domain: literature
+  era_bucket: 20c_early
+  fields: {value: ["fiction", "essays"], certainty: 0.7, cites: [{source: S1, locator: "1921"}, {source: S1, locator: "1962"}], how_known: "From Crome Yellow in 1921 to Island in 1962. More of those years fall before 1950 than after, so the coarse band is 20c_early. He is not a scientist under P30. The novels are not a theory of physical systems."}
+  lasting_original_contributions:
+    - {value: "Brave New World", year: 1932, kind: work, lasting: "The article calls it the novel he remains best known for, and a model for much dystopian science fiction that followed.", certainty: 0.7, cites: [{source: S1, locator: "1932"}], how_known: "The article. The novel was not opened. Crome Yellow, 1921, is earlier and is the first named novel."}
+    - {value: "The Perennial Philosophy", year: 1946, kind: work, lasting: "The article says many later works reflect the interest in Hindu philosophy and mysticism shown in Eyeless in Gaza, notably this book.", certainty: 0.7, cites: [{source: S1, locator: "1946"}], how_known: "The article. The book was not opened. Island, 1962, is the last novel named."}
+  evidence_of_impact:
+    - {value: "The article says Brave New World was a model for much later dystopian science fiction", kind: "scholarly consensus", certainty: 0.7, cites: [{source: S1, locator: "dystopian science fiction"}], how_known: "The Britannica article body."}
+  major_works:
+    - {value: "Brave New World", year: 1932, kind: book, certainty: 0.7, cites: [{source: S1, locator: "1932"}], how_known: "The article. Not opened."}
+    - {value: "The Minimum Working Hypothesis", year: 1945, kind: other, certainty: 0.7, cites: [{source: S2, locator: "essay header"}], how_known: "The reprint says the essay subsequently appeared in Sebastian's notebook in Time Must Have a Stop (1945). The Vedanta and the West issue was not opened, so 1945 may be late."}
+  honours: []
+  definition_fit: {value: "clearly meets", rationale: "Brave New World is a lasting original work in literature, and the article marks it as the novel he is known for.", certainty: 0.7, cites: [{source: S1, locator: "Brave New World"}], how_known: "The article."}
+
+childhood:
+  family_religion: {value: UNKNOWN, how_known: "The grandfather was a biologist. A household religion is not stated."}
+  family_religious_practice: {value: UNKNOWN, how_known: "Not stated."}
+  parents_and_household:
+    - {value: "Third child of Leonard Huxley. Grandson of Thomas Henry Huxley. Brothers included Julian Huxley and Andrew Fielding Huxley.", role: parents, certainty: 0.7, cites: [{source: S1, locator: "Leonard Huxley"}], how_known: "The article. Andrew Huxley is a different person on the roster and is not scored here."}
+  household_circumstances: {value: UNKNOWN, how_known: "Godalming is the birthplace. The household is not described."}
+  schooling:
+    - {value: "Eton, where keratitis left him partially blind, then Balliol College, Oxford, graduating in 1916.", stage: university, certainty: 0.7, cites: [{source: S1, locator: "Balliol"}], how_known: "The article. He retained enough sight to read with difficulty."}
+  early_mathematics: {value: UNKNOWN, how_known: "Not stated."}
+  early_geometric_style_reasoning: {value: UNKNOWN, how_known: "Not stated."}
+  early_science_exposure:
+    - {value: "He hoped for a career in science, in a family of biologists, and keratitis turned him from it.", certainty: 0.7, cites: [{source: S1, locator: "keratitis"}], how_known: "The article. The age is the Eton and Oxford years."}
+  key_early_reading: []
+  childhood_mentors: []
+  languages_in_childhood: {value: [English], certainty: 0.5, cites: [{source: S1, locator: "Eton"}], how_known: "Inferred from the English schooling. Not named as a childhood language."}
+  notable_events:
+    - {value: "Keratitis at Eton left him partially blind.", certainty: 0.7, cites: [{source: S1, locator: "keratitis"}], how_known: "The article."}
+
+worldview:
+  unit: "adult working worldview"
+  working_years: {value: "1921-1962", certainty: 0.5, cites: [{source: S1, locator: "1921"}, {source: S1, locator: "1962"}], how_known: "From Crome Yellow to Island. Certainty 0.5 because an untitled book in 1916 may start the span earlier. The essay is inside the span. He died in 1963."}
+  nominal_affiliations:
+    - {value: "In the essay he writes for those of us who are not members of an organized church by birth, and who have found that humanism and nature-worship are not enough.", certainty: 0.7, cites: [{source: S2, locator: "organized church"}], how_known: "The essay. An editor's later claim that he was initiated was not used. It is not his sentence."}
+  self_described_science_religion_relation: {value: "He defines natural science as research into sense-experience, and religion as research into spiritual experience. He does not say whether physical events have exceptions.", certainty: 0.7, cites: [{source: S2, locator: "natural science"}], how_known: "The essay."}
+  primary_system: {value: PANENT, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "transcendent and immanent"}], how_known: "His sentence keeps a Ground that is the principle of all manifestations and is at once transcendent and immanent. That is a divine reality that includes the world and exceeds it (PANENT, S6). Not HINDU as the code: he says he is not a member of an organized church, and Brahman is one name in a list. Not PANT: the Ground is unmanifested and transcendent, not only the world. Certainty 0.7 because HINDU is the live alternative and the magazine issue was not opened.", alternatives: [{value: HINDU, note: "Brahman and Dharma are in the list, and the essay was printed for Vedanta and the West. If that context is the working tradition, the code is HINDU. He lists several names and refuses a church.", cites: [{source: S2, locator: "Brahman"}]}]}
+  secondary_system: {value: UNKNOWN, how_known: "Clear Light of the Void is another name in the same list, not a second system he keeps beside the Ground."}
+  candidate_codes_considered:
+    - {code: PANENT, reason: "The Ground is the principle of all manifestations and is at once transcendent and immanent."}
+    - {code: HINDU, reason: "The alternative. Brahman, Dharma, and the Vedanta magazine."}
+    - {code: BUDDH, reason: "Against as the code: Clear Light of the Void is one name in the list, not a separate Buddhism."}
+    - {code: PANT, reason: "Against: the Ground is unmanifested and transcendent, not identical with the world and nothing beyond it."}
+    - {code: CHRIST, reason: "Against: he sets the hypothesis against the dogmatic working hypotheses of the churches, including the Catholics."}
+    - {code: DEISM, reason: "Against: he does not reject a way or a Ground that can be known and become identical with. He is not stating a creator known only by reason (P27)."}
+  lio_axes:
+    A_locus: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "transcendent and immanent"}], how_known: "The magazine issue was not opened, and the alternative is named, so not 1.0. He states both poles in one sentence.", alternatives: [{value: 1, note: "If transcendent is the locus and immanent is only presence in the manifestations, A is 1. He says at once.", cites: [{source: S2, locator: "at once"}]}], rationale: "Mixed: the Ground is transcendent and immanent at once, the unmanifested principle of all manifestations. Not only outside the world, and not only the world. Becoming identical with it is the human end in the next sentence, not a second locus."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). Natural science is defined as research into sense-experience. The Law or Dharma is a way to the final end, humility and love, and he says it accounts for the facts of history. That is not a statement that physical events run by law or by a break in law.", note: "The Dharma sentence was the passage checked."}
+    C_ledger: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S2, locator: "we get exactly what we ask for"}], how_known: "The disasters are the consequence of keeping the ego, not the sentence of a judging person. Certainty 0.5 because the alternative is live.", alternatives: [{value: 4, note: "If there is no ledger at all, only a final end, C is 4. He says we get what we ask for, inevitably.", cites: [{source: S2, locator: "inevitably"}]}], rationale: "Leans LIO: wars and the other disasters are what follows from not mortifying the ego. No judge is named. The limit is that a final end is still stated, so it is not scored as none."}
+    D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "natural science"}, {source: S2, locator: "religion is also research"}], how_known: "Two researches, each with its own field.", alternatives: [{value: 3, note: "If the minimum hypothesis is only a tool and the spiritual research can look through dogma, D is 3.", cites: [{source: S2, locator: "looking through their dogmas"}]}], rationale: "D 2: sense-experience is the field of natural science, and nonsensuous experience is the field of the religious research. Church dogma, he says, makes most people find only what they were taught. Neither field is said to cancel the other."}
+    E_scope: {value: UNKNOWN, how_known: "Nothing read on whether the same rules cover every kind of being (P7). The historical disasters are on C."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "B is below the bar. The true branch is not available (P4).", note: "A is 2, which also has no true branch, but B is the axis under the bar."}
+  statements:
+    - text: "That there is a Godhead, Ground, Brahman, Clear Light of the Void, which is the unmanifested principle of all manifestations. That the Ground is at once transcendent and immanent."
+      cites: [{source: S2, locator: "minimum working hypothesis"}]
+      date: "1945"
+      context: "The Minimum Working Hypothesis, offered for those who are not members of an organized church and who have found humanism and nature-worship not enough. He says the hypothesis would seem to run to about this."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-12
+      note: "The reprint says the essay later appeared in a character's notebook in Time Must Have a Stop (1945). The score uses the essay, not the novel. The Vedanta and the West issue was not opened. 1945 may be late."
+  changes_over_life: []
+  coder_notes: "Coder's call: A is 2 because he says both. B stays below the bar. He would not plot. The editor's sentence that he believed in God, and the editor's report of an initiation, are not his words and are not scored. P50 was lifted on 2026-12-06."
+
+heritage:
+  use: "context only — never an outcome and never a worldview code"
+  ethnic_or_communal_heritage: {value: UNKNOWN, how_known: "An English family is stated. No further label was read."}
+  religious_heritage_by_birth: {value: UNKNOWN, how_known: "Not stated. The essay's 'not congenitally the members of an organized church' is his adult phrasing for the people he includes himself among."}
+  baptism_or_initiation: {value: UNKNOWN, how_known: "An editor says he was initiated. That sentence is not his, and it was not used."}
+  childhood_catechism: {value: UNKNOWN, how_known: "Not stated."}
+
+timing:
+  lane: "A — descriptive facts; Lane B's H1 timing test reads them"
+  major_work_period: {value: "1921-1962", certainty: 0.5, cites: [{source: S1, locator: "1921"}, {source: S1, locator: "1962"}], how_known: "See working_years."}
+  age_at_first_lasting_contribution: {value: 27, certainty: 0.5, cites: [{source: S1, locator: "1894"}, {source: S1, locator: "1921"}], how_known: "1921 minus 1894, no month adjustment (P30). Certainty 0.5 because the year may be 1916, which would make him 22."}
+  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 2, not 3 or 4. No earlier sentence at 3 or 4 was read."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The essay is inside 1921-1962 and does not score 3 or 4.", certainty: 0.7, cites: [{source: S2, locator: "1945"}], how_known: "The essay."}
+  worldview_during_major_work: {value: "The essay is the Ground that is transcendent and immanent, inside the span. Brave New World was not opened for a different view. No reversal was read.", certainty: 0.7, cites: [{source: S2, locator: "the Ground"}], how_known: "The novel of 1932 was not opened."}
+
+lane_b:
+  label: "Lane B — labeled belief model, not a finding"
+  geometric_form_present: {value: "no", rationale: "The lasting work is the novel and the essays, not a formal system.", certainty: 0.7, cites: [{source: S1, locator: "Brave New World"}], how_known: "The article. Lane B only."}
+  form_acquired: {value: UNKNOWN, how_known: "No childhood formal system is dated."}
+  circle_present: {value: "yes", rationale: "The Ground is immanent as well as transcendent, the principle of the manifestations, and he says a person can become identical with it.", certainty: 0.7, cites: [{source: S2, locator: "immanent"}], how_known: "The essay. Lane B only. Not a finding."}
+  reading: "Lane B, as belief, not a finding. A Ground that is both beyond and in the manifestations, without a stated law of events, is not a completed mid-basin case. The fear hypothesis is not applied."
+  notes: "The novel's reuse of the essay was not scored as the character's speech."
+
+religion_conformity:
+  lane: "A — public record only; not inner belief; does not feed Lane B"
+  stated_affiliation:
+    label: other_stated
+    detail: "The essay states a minimum hypothesis of a Godhead or Ground, and he writes as one of those who are not members of an organized church. The pages read do not use the name of a church he joined."
+    cites: [{source: S2, locator: "organized church"}]
+  conformity_pressure:
+    level: unknown
+    evidence: "The pages read do not document a sanction for religious dissent in England or California in his years."
+  practice_gap:
+    gap: aligned
+    evidence: "The essay is his own statement of the hypothesis. No text in the pages read rejects it. The editor's initiation report was not used."
+    cites: [{source: S2, locator: "minimum working hypothesis"}]
+
+institutions:
+  - {value: "Balliol College, Oxford", role: "student, graduated 1916", kind: university, years: "to 1916", certainty: 0.7, cites: [{source: S1, locator: "1916"}], how_known: "The article."}
+  - {value: "The Athenaeum", role: "staff, 1919-1921", kind: other, years: "1919-1921", certainty: 0.7, cites: [{source: S1, locator: "Athenaeum"}], how_known: "The article. A periodical, not a university."}
+collaborators: []
+
+review:
+  roster_status_reason: {value: "Core in the v8 roster at F 1.", certainty: 0.7, cites: [{source: S3, locator: "roster.csv rank 441"}], how_known: "The study roster."}
+  controversies: []
+  data_quality_flags:
+    - "The essay text is a reprint. The Vedanta and the West issue was not opened."
+    - "The same essay was later put in a character's notebook. The score uses the essay."
+    - "An editor says he was initiated and that he believed in God. Those sentences are not his."
+  open_questions:
+    - "The Vedanta and the West issue and year, if the wording differs from the reprint."
+    - "The Perennial Philosophy, if a sentence there states a law of events. That would move B."
+    - "Brave New World was not opened."
+
+sources:
+  - id: S1
+    type: secondary
+    kind: encyclopedia
+    author: "Encyclopaedia Britannica"
+    citation: "Encyclopaedia Britannica. 'Aldous Huxley.' Article body, Britannica Editors. https://www.britannica.com/biography/Aldous-Huxley"
+    url: "https://www.britannica.com/biography/Aldous-Huxley"
+    accessed: 2026-12-12
+    reliability_note: "The article body. The Top Questions box was not used. One encyclopedia, so life facts stay at 0.7."
+    source_quality: "reference entry"
+    used_for: [identity, basics, contribution, childhood, institutions]
+  - id: S2
+    type: primary
+    kind: "published work by the subject"
+    author: "Aldous Huxley"
+    citation: "Huxley, Aldous. 'The Minimum Working Hypothesis.' Reprinted in Jacqueline Hazard Bridgeman, ed., Huxley and God: Essays. The reprint says the essay later appeared in Time Must Have a Stop (1945). https://huxleyarchive.org/Non-fiction/BOOKS/Huxley%20and%20God.pdf"
+    url: "https://huxleyarchive.org/Non-fiction/BOOKS/Huxley%20and%20God.pdf"
+    accessed: 2026-12-12
+    reliability_note: "His essay, in a later reprint. The magazine issue was not opened. The novel's reuse was not scored."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview, religion_conformity]
+  - id: S3
+    type: secondary
+    kind: database
+    author: "Neuresthetics Genius Study"
+    citation: "Neuresthetics Genius Study. data/roster/roster.csv (v8 roster)."
+    url: "https://github.com/neuresthetics/neuresthetics_genius_study/blob/main/data/roster/roster.csv"
+    accessed: 2026-12-12
+    reliability_note: "The study roster."
+    source_quality: "study roster"
+    used_for: [review]
+---
+
+# Aldous Huxley
+
+> Status: draft — unreviewed. Cite every factual sentence with a source id from the front matter.
+
+## Summary
+
+Aldous Leonard Huxley was born in Godalming on 26 July 1894 and died in Los Angeles on 22 November 1963 [S1]. Brave New World is 1932 [S1]. In The Minimum Working Hypothesis he says the Ground is at once transcendent and immanent [S2]. primary_system is PANENT. A is 2 at 0.7. B is below the bar. He would not plot. The chart image was not redrawn.
+
+## Life and work
+
+He was the grandson of Thomas Henry Huxley, went to Eton and Balliol, and settled in California in the late 1930s [S1]. Keratitis at Eton left him partially blind [S1].
+
+## Contribution and impact
+
+Crome Yellow is 1921. An untitled book in 1916 may be earlier. Island is 1962 [S1]. The coarse band is 20c_early.
+
+## Childhood and education
+
+The scientific family and the blindness are the article's account [S1]. They do not set the code.
+
+## Adult working worldview
+
+The essay is a minimum hypothesis for people who are not members of an organized church [S2]. The Ground is the unmanifested principle of all manifestations, transcendent and immanent at once [S2]. That is A 2. The Dharma is a way to the final end, and he ties it to the disasters of history [S2]. It is not a law of physical events. B stays below the bar.
+
+## Heritage (context only)
+
+The English family is the article's account [S1]. It does not set the code.
+
+## Timing
+
+The span used is 1921 to 1962, at 0.5. He was 27 in 1921 if that year holds [S1]. The essay is inside the span. No axis is at 3 or 4.
+
+## Lane B notes (labeled belief model)
+
+The novels are not a formal system [S1]. The Ground is in the manifestations as well as beyond them [S2]. Not a completed mid-basin case. Belief, not a finding.
+
+## Open questions
+
+The magazine issue. A law of events in The Perennial Philosophy. Brave New World was not opened.
+
+## Research log
+
+- 2026-12-12: Read the Britannica article body, skipping the Top Questions, and the reprint of The Minimum Working Hypothesis. Did not open the Vedanta and the West issue, the novel, or The Perennial Philosophy.
