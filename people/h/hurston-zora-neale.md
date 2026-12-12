@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-08)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-08
-  last_updated: 2026-12-08
+  last_updated: 2026-12-12
   change_log:
+    - {date: 2026-12-12, by: "Grok Bot", summary: "Checked the religion chapter against a transcription of the 1942 Lippincott edition. The scored sentences match. The web copy's 'Universe' is 'universe' in that text. Scores unchanged. Page images were not viewed."}
     - {date: 2026-12-08, by: "Grok Bot", summary: "Record created. Life from the Britannica scholars and students articles. Dust Tracks on a Road, the religion chapter, read as a continuous web text. primary_system BELOW_THRESHOLD. A 4 at 0.7 (alt 3). B 3 at 0.5 under P41 (alt 4). C 4 at 0.7. D 4 at 0.7 (alt 3). E 4 at 0.7. mid_basin false at 0.7. Would plot, faded and hollow. The 1942 printing was not opened. Draft, not reviewed."}
 
 identity:
@@ -88,11 +89,11 @@ worldview:
     - {code: DEISM, reason: "Against: P27. She sets organized creeds aside for herself. She does not say revelation is rejected as a source."}
     - {code: AGNOS, reason: "Against: she states what she holds. She does not say she cannot tell."}
   lio_axes:
-    A_locus: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "part and parcel of the world"}, {source: S1, locator: "one with the infinite"}], how_known: "Published autobiography, read as a web text, so not 1.0. The 1942 printing was not opened. Alternative 3 if 'the infinite' is more than the world of matter.", alternatives: [{value: 3, note: "She is part of the world and also 'one with the infinite.' If the infinite is not the same as the world, A is 3.", cites: [{source: S1, locator: "one with the infinite"}]}], rationale: "LIO pole: when consciousness ceases she will still be part and parcel of the world. The stuff of her being is matter, never lost. She is one with the infinite and needs no other assurance. The conditional 'If He has a plan' is why she will not pray. It does not place a God outside the world."}
-    B_cause: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S1, locator: "bow to its laws"}], how_known: "Scored on her account of nature (P6, P16). She is not a scientist (P30): the lasting works are novels and folklore, and the novel was not scored (P42). P41: she rejects prayer as a way around the rules and does not say the rules have no exceptions, so 3 at 0.5, alternative 4.", alternatives: [{value: 4, note: "She bows to the laws and calls prayer trickery against the rules as laid down. If that is a claim that the rules are never broken, B is 4.", cites: [{source: S1, locator: "rules of the game as laid down"}]}], rationale: "She has made her peace with the universe as she finds it and bows to its laws. Prayer seems to her a cry of weakness and an attempt to avoid, by trickery, the rules of the game as laid down. She does not say those rules cannot be broken. 'If He has a plan of the Universe worked out to the smallest detail' is a condition, not a statement that the plan is so."}
-    C_ledger: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "nothing is destructible"}], how_known: "Her chapter, web text, so not 1.0.", rationale: "Nothing is destructible. Things change forms. When the consciousness we know as life ceases, she will still be part and parcel of the world. That is impersonal continuation as matter, not reward or punishment of a person."}
-    D_authority: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "creeds are collections of words around a wish"}], how_known: "Her chapter. Alternative 3 if refusing to read God's mind leaves that mind as a domain she will not judge.", alternatives: [{value: 3, note: "'I do not pretend to read God's mind' can be read as leaving God's mind outside the reach of her judgment. If that domain stays, D is 3.", cites: [{source: S1, locator: "I do not pretend to read God's mind"}]}], rationale: "Organized creeds are collections of words around a wish, and she feels no need for them. What seemed true to her came from the tongues of people and the lips of books. Religion keeps no domain of its own in the account she gives of herself."}
-    E_scope: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "single me out"}], how_known: "Scored on the world's order (P7). Her chapter. Web text, so not 1.0.", rationale: "She does not expect God to single her out and grant her advantages over her fellow men. She bows to the laws of the universe she finds. No hidden exemption for a favoured group is stated. Reward after death is scored on C."}
+    A_locus: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "part and parcel of the world"}, {source: S1, locator: "one with the infinite"}], how_known: "The 1942 Lippincott text, in the Gutenberg Canada transcription. Certainty stays at 0.7 because of the named alternative, not because the printing was unread. Page images were not viewed.", alternatives: [{value: 3, note: "She is part of the world and also 'one with the infinite.' If the infinite is not the same as the world, A is 3.", cites: [{source: S1, locator: "one with the infinite"}]}], rationale: "LIO pole: when consciousness ceases she will still be part and parcel of the world. The stuff of her being is matter, never lost. She is one with the infinite and needs no other assurance. The conditional 'If He has a plan' is why she will not pray. It does not place a God outside the world."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S1, locator: "bow to its laws"}], how_known: "Scored on her account of nature (P6, P16). She is not a scientist (P30): the lasting works are novels and folklore, and the novel was not scored (P42). P41: she rejects prayer as a way around the rules and does not say the rules have no exceptions, so 3 at 0.5, alternative 4. The 1942 transcription has the same sentences.", alternatives: [{value: 4, note: "She bows to the laws and calls prayer trickery against the rules as laid down. If that is a claim that the rules are never broken, B is 4.", cites: [{source: S1, locator: "rules of the game as laid down"}]}], rationale: "She has made her peace with the universe as she finds it and bows to its laws. Prayer seems to her a cry of weakness and an attempt to avoid, by trickery, the rules of the game as laid down. She does not say those rules cannot be broken. 'If He has a plan of the universe worked out to the smallest detail' is a condition, not a statement that the plan is so."}
+    C_ledger: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "nothing is destructible"}], how_known: "The 1942 transcription. Certainty stays at 0.7. No alternative is named, and the page images were not viewed, so it is not raised to 1.0.", rationale: "Nothing is destructible. Things change forms. When the consciousness we know as life ceases, she will still be part and parcel of the world. That is impersonal continuation as matter, not reward or punishment of a person."}
+    D_authority: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "creeds are collections of words around a wish"}], how_known: "The 1942 transcription. Alternative 3 if refusing to read God's mind leaves that mind as a domain she will not judge.", alternatives: [{value: 3, note: "'I do not pretend to read God's mind' can be read as leaving God's mind outside the reach of her judgment. If that domain stays, D is 3.", cites: [{source: S1, locator: "I do not pretend to read God's mind"}]}], rationale: "Organized creeds are collections of words around a wish, and she feels no need for them. What seemed true to her came from the tongues of people and the lips of books. Religion keeps no domain of its own in the account she gives of herself."}
+    E_scope: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "single me out"}], how_known: "Scored on the world's order (P7). The 1942 transcription. Page images were not viewed, so certainty is not raised to 1.0.", rationale: "She does not expect God to single her out and grant her advantages over her fellow men. She bows to the laws of the universe she finds. No hidden exemption for a favoured group is stated. Reward after death is scored on C."}
   mid_basin: {value: false, certainty: 0.7, cites: [{source: S1, locator: "part and parcel of the world"}], how_known: "A is 4, which is at least 3, at 0.7. That branch uses A only (P10).", rationale: "She places herself in the world and in matter. The test is false on A. B is not needed for this branch."}
   statements:
     - text: "Prayer seems to me a cry of weakness, and an attempt to avoid, by trickery, the rules of the game as laid down. I do not choose to admit weakness. I accept the challenge of responsibility. Life, as it is, does not frighten me, since I have made my peace with the universe as I find it, and bow to its laws."
@@ -101,36 +102,36 @@ worldview:
       context: "Dust Tracks on a Road, the chapter on religion, stating why she does not pray."
       axes: [B_cause]
       kind: autobiography
-      verified_against: "unofficial web copy"
-      verified_on: 2026-12-08
-      note: "Read as a continuous chapter on readfrom.net. The 1942 Lippincott printing was not opened. Britannica dates the book 1942."
+      verified_against: "primary transcription"
+      verified_on: 2026-12-12
+      note: "Gutenberg Canada's transcription of the 1942 Lippincott edition, chapter XV. The same words are on the earlier web copy. Page images were not viewed."
     - text: "I know that nothing is destructible; things merely change forms. When the consciousness we know as life ceases, I know that I shall still be part and parcel of the world. ... The stuff of my being is matter, ever changing, ever moving, but never lost. ... I am one with the infinite and need no other assurance."
       cites: [{source: S1, locator: "the last paragraphs of the religion chapter"}]
       date: "1942"
       context: "The chapter's closing account of what remains when life ceases."
       axes: [A_locus, C_ledger]
       kind: autobiography
-      verified_against: "unofficial web copy"
-      verified_on: 2026-12-08
-      note: "Ellipses mark sentences left out of a longer paragraph. The web text says 'whirling rubble in space' in the sentence before 'Why fear?'"
-    - text: "If He has a plan of the Universe worked out to the smallest detail, it would be folly for me to presume to get down on my knees and attempt to revise it. That, to me, seems the highest form of sacrilege. So I do not pray. ... I do not expect God to single me out and grant me advantages over my fellow men."
+      verified_against: "primary transcription"
+      verified_on: 2026-12-12
+      note: "Ellipses mark sentences left out. The 1942 transcription has 'whirling rubble in space' in the sentence before 'Why fear?' Page images were not viewed."
+    - text: "If He has a plan of the universe worked out to the smallest detail, it would be folly for me to presume to get down on my knees and attempt to revise it. That, to me, seems the highest form of sacrilege. So I do not pray. ... I do not expect God to single me out and grant me advantages over my fellow men."
       cites: [{source: S1, locator: "why she does not pray"}]
       date: "1942"
       context: "The same chapter, just before the sentence on prayer as weakness."
       axes: [B_cause, E_scope]
       kind: autobiography
-      verified_against: "unofficial web copy"
-      verified_on: 2026-12-08
-      note: "The 'if' is in the text. It is not read as a claim that such a plan exists."
+      verified_against: "primary transcription"
+      verified_on: 2026-12-12
+      note: "The 1942 transcription prints 'universe' with a small u. An earlier web copy had a capital U. The 'if' is in the text. It is not read as a claim that such a plan exists. Page images were not viewed."
     - text: "It seems to me that organized creeds are collections of words around a wish. I feel no need for such."
       cites: [{source: S1, locator: "creeds"}]
       date: "1942"
       context: "She says she would not try to take that consolation from someone else."
       axes: [D_authority]
       kind: autobiography
-      verified_against: "unofficial web copy"
-      verified_on: 2026-12-08
-      note: "Web text of the chapter."
+      verified_against: "primary transcription"
+      verified_on: 2026-12-12
+      note: "The 1942 transcription, chapter XV. Page images were not viewed."
   changes_over_life: []
   coder_notes: "Coder's call: no worldview code reaches 0.5. The axes are scored from the chapter anyway. Coder's call: A 4 rather than a transcendent reading of 'If He has a plan,' because the plan sentence is conditional and the closing sentences place her in the world. Coder's call: B 3 at 0.5 under P41, not 4, because she does not say the laws cannot be broken. Coder's call: the first lasting year is 1934, the first novel, not 1937. A sentence about an accusing God beyond the stars, reported on a secondary page, is not in the chapter text that was read, and was not scored. P50 was lifted on 2026-12-06."
 
@@ -182,11 +183,11 @@ review:
   roster_status_reason: {value: "Core in the v8 roster at F 2.", certainty: 0.7, cites: [{source: S4, locator: "roster.csv rank 413"}], how_known: "The study roster."}
   controversies: []
   data_quality_flags:
-    - "The religion chapter was read on readfrom.net, not in the 1942 Lippincott printing or a Library of America volume."
+    - "The religion chapter was checked in Gutenberg Canada's transcription of the 1942 Lippincott edition. Page images were not viewed. An earlier web copy matched, except that it capitalized Universe."
     - "A secondary page reports a sentence about an accusing God beyond the stars. That sentence is not in the chapter text that was read, and it was not scored."
     - "She claimed a 1901 birth in Eatonville. Both Britannica articles give 7 January 1891 in Notasulga."
   open_questions:
-    - "The 1942 printing, if it differs from this web text, could move a sentence."
+    - "Page images of the 1942 Lippincott printing, if the transcription dropped a word."
     - "A letter that names atheism, or that says the laws cannot be broken, could move the code or B."
 
 sources:
@@ -194,11 +195,11 @@ sources:
     type: primary
     kind: "published work by the subject"
     author: "Hurston, Zora Neale"
-    citation: "Hurston, Zora Neale. Dust Tracks on a Road. The chapter on religion, read as a continuous web text. https://readfrom.net/zora-neale-hurston/page,23,33962-dust_tracks_on_a_road.html"
-    url: "https://readfrom.net/zora-neale-hurston/page,23,33962-dust_tracks_on_a_road.html"
-    accessed: 2026-12-08
-    reliability_note: "Her autobiography. Read as an unofficial web copy of one continuous chapter, from the unseen spirit through 'I am one with the infinite and need no other assurance.' Not the 1942 Lippincott printing. Britannica dates the book 1942."
-    source_quality: "unofficial web copy"
+    citation: "Hurston, Zora Neale. Dust Tracks on a Road. Philadelphia: J. B. Lippincott, 1942. Chapter XV, Religion. Transcription: Project Gutenberg Canada ebook 1490, which states that the 1942 Lippincott edition is its base. http://gutenberg.ca/ebooks/hurstonzn-dusttracksonaroad/hurstonzn-dusttracksonaroad-00-t.txt"
+    url: "http://gutenberg.ca/ebooks/hurstonzn-dusttracksonaroad/hurstonzn-dusttracksonaroad-00-t.txt"
+    accessed: 2026-12-12
+    reliability_note: "A keyed transcription of the 1942 first edition, as the ebook states. Page images were not viewed. The scored sentences were compared with an earlier web copy of the chapter. They match, except that the web copy capitalized Universe where this text has universe."
+    source_quality: "primary / own words"
     used_for: [worldview, timing, lane_b, religion_conformity, heritage, childhood]
   - id: S2
     type: secondary
@@ -270,9 +271,10 @@ She takes herself to be matter in the world and will not ask the laws to bend. N
 
 ## Open questions
 
-The 1942 printing was not opened. A letter that names atheism, or that says the laws cannot be broken, could move the code or B.
+The 1942 text was checked in a transcription. Page images were not viewed. A letter that names atheism, or that says the laws cannot be broken, could move the code or B.
 
 ## Research log
 
 - 2026-12-08: Read the Britannica scholars article and the Britannica students article. Read the religion chapter of Dust Tracks as one continuous web text, from the unseen spirit through the last sentence, "I am one with the infinite and need no other assurance." Did not open the 1942 Lippincott printing or the Library of America volume. A sentence about an accusing God beyond the stars was reported elsewhere and is not in this text, so it was not scored.
+- 2026-12-12: Read Gutenberg Canada's transcription of the 1942 Lippincott edition, chapter XV. The scored sentences match the earlier web copy. That copy capitalized Universe. This text has universe. Scores unchanged. Page images were not viewed.
 ---
