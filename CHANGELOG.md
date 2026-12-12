@@ -1,6 +1,14 @@
 # Changelog
 
 
+## 2026-12-12 — Bell Burnell, Wilczek, Levi-Montalcini, Nagel (Grok Bot)
+
+- Jocelyn Bell Burnell added from the 2013 Backhouse Lecture and the BBC Belief transcript. CHRIST at 0.5. A 1 at 0.7. B 3 at 0.5. She would plot, faded. The Nature paper was not opened.
+- Frank Wilczek added from the Nobel sketch, Fundamentals (preface, bookstore PDF), and the 19 May 2022 Los Angeles Times interview. PANENT at 0.7. A 3 at 0.7. B 4 at 0.7, from the interview alone. He would plot, dark and hollow.
+- Rita Levi-Montalcini added from the Nobel sketch, the 2006 Repubblica interview, and a repost of the 27 April 2009 Times interview. ATHE at 0.5. A 4 at 0.7. B 3 at 0.5 from the work. She would plot, faded and hollow. The Odifreddi interview was not used.
+- Thomas Nagel added from his June 2024 CV, the Balzan page, The Last Word, and Mind and Cosmos, the last two as archive PDFs. ATHE at 0.7. A 4 at 0.7. B 2 at 0.7. He would plot, dark and hollow.
+- The score charts were not regenerated. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided.
+
 ## 2026-12-08 — Aurelius B dropped; Seneca kept; Nightingale and Dewey added (Grok Bot)
 
 - Marcus Aurelius: Casaubon's I.17 is Farquharson's II.3. The Greek says necessity is present besides, and fortune is not without nature. P40 does not apply. B is below the bar. He would not plot.
