@@ -12,7 +12,7 @@
 - Hilary Putnam added from the Britannica life, the Library of Congress authority, and Reading Rosenzweig's Little Book (Argumenta, 2016). ATHE at 0.5. A 4 at 0.7: the God he prays to is a human construct. B 3 at 0.5. He would plot, faded and hollow.
 - Hans Eysenck added from Rebel with a Cause (web PDF) and a reprint of the 1991 Attallah interview. ATHE at 0.5. A 4 at 0.7. B 3 at 0.5: psychology discovers the laws of nature for behavior, with no no-exception sentence. He would plot, faded and hollow. mid_basin stays below the bar because the A alternative is below the bar and B is only at 0.5.
 - Emile Durkheim added from Peyre's Britannica article and Swain's 1915 English of The Elementary Forms of the Religious Life (Gutenberg). ATHE at 0.7. A 4 at 0.7: the god of the clan is the clan. B 4 at 0.7: the order of things is immutable, and determinism is established in the physical sciences. He would plot, dark and hollow. The domain list gained sociology. The French text was not opened.
-- The score charts were not regenerated. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided.
+- The score charts were regenerated on 2026-12-12 (`scripts/make_figures.py` and `scripts/religion_conformity_figure.py`). 115 plotted (59 dark, 56 faded), 144 not scorable. Label check: 0 overlaps on the people chart, the full-weight chart, the systems chart, and the people-and-systems overlay. The overlay canvas is wider so Schrödinger's label clears the next dot. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided.
 
 ## 2026-12-08 — Aurelius B dropped; Seneca kept; Nightingale and Dewey added (Grok Bot)
 

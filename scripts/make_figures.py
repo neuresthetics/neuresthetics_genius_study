@@ -619,9 +619,9 @@ def fig_people_systems_overlay(out):
     items = [{"B": p["B"], "A": p["A"], "kind": "person", "faded": min(p["cA"], p["cB"]) < 0.7, "hollow": p["hollow"],
               "label": short_label(p["name"]) + ("*" if p["name"] in P43_PEOPLE else "")}
              for p in pts]
-    # Taller than the systems-only chart: the A4/B4 cell now holds 14 systems plus 13 people,
-    # and the shorter canvas made fit_cell fall through to a size that overlaps (Schrödinger).
-    fig = plt.figure(figsize=(22, 20))
+    # Wider than 22 in: with 17 people under 14 systems in the A4/B4 cell, fit_cell is
+    # already at the minimum font, and Schrödinger's label still clipped the next dot.
+    fig = plt.figure(figsize=(26, 22))
     ax, left, bot, box = _layout(fig)
     _draw_cells(ax, items + grid)
     _draw_strips(left, bot, a_only, b_only)
