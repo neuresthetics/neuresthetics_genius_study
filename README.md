@@ -26,12 +26,12 @@ Most talk about genius and belief leans on anecdotes or summary labels. Here the
 | Item | Status |
 |---|---|
 | Roster people | 1,380: 441 core, 33 provisional, 17 review, 889 new names still need a status |
-| People coded (of core) | 258 / 441 (draft, unreviewed) |
+| People coded (of core) | 259 / 441 (draft, unreviewed) |
 | Belief systems sourced | 77 / 77 (P46; plus 0 sourced, unscored; 0 stubs) |
 | Decisions settled | 65 / 65 |
 | Audits | Early work: 9 blind lens runs on four claim packets — see [reports/audit_2026-10-02.md](reports/audit_2026-10-02.md). Stage 3 person batches and belief-system batches S1–S12 were each blind-audited with fixes applied. Rulings live in [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md); batch-by-batch history is in [CHANGELOG.md](CHANGELOG.md). |
 | Latest tag | `v8.0-alpha` (prerelease) |
-| Next steps | Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. It supersedes open PRs #6, #7, and #8, which are not merged. Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. Fourteen new core records were added on 2026-12-07, including Marcus Aurelius, Benjamin Franklin, Seneca, Abdus Salam, and Alessandro Volta. On 2026-12-08 Marcus Aurelius's B fell below the bar, Seneca's eternal-law paragraph was re-read and kept. Florence Nightingale, John Dewey, Walt Whitman, Ayn Rand, Mark Twain, and Charles Dickens were added. On 2026-12-08 Salam's laws sentence was read in his 1980 speech, Seneca's Natural Questions 2.45 moved A from 3 to 4, Mill's Logic scored B at 3, Hurston was added from Dust Tracks, and Lincoln was added from the Second Inaugural. The score charts were regenerated on 2026-12-08. The face strip and brain-mountain image were left as they were. On 2026-12-12 Jocelyn Bell Burnell, Frank Wilczek, Rita Levi-Montalcini, Thomas Nagel, Abraham Maslow, Alasdair MacIntyre, Hilary Putnam, Hans Eysenck, and Emile Durkheim were added. Maslow's where-God axis stays below the bar. MacIntyre's mid_basin has no branch because B is 2. The score charts were regenerated on 2026-12-12. The face strip and the brain-mountain image were left as they were. Later on 2026-12-12 Linus Torvalds, Ahmed Zewail, Anthony Leggett, Desmond Tutu, Maria Gaetana Agnesi, Eric Kandel, W.V.O. Quine, bell hooks, Saul Kripke, Albrecht von Haller, Aldous Huxley, and Auguste Rodin were added. Agnesi and Haller would plot dark. Torvalds, Zewail, and Kandel would plot faded. Leggett, Tutu, Quine, hooks, Kripke, Huxley, and Rodin would not plot: a needed axis stays unsettled. Huxley's where-God axis is 2, transcendent and immanent at once. Haller's mid_basin stays below the bar because one reading of motion derived from God is B 2. Agnesi's mid_basin stays below the bar because one reading of providence is B 2. Hurston's 1942 religion chapter was checked in a transcription and the scores stayed. Salam's 1989 page 251 is still unread. The score charts were not regenerated. Augustine mid_basin under P4 remains open. Revised rubric has not started. Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md). |
+| Next steps | Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. It supersedes open PRs #6, #7, and #8, which are not merged. Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. Fourteen new core records were added on 2026-12-07, including Marcus Aurelius, Benjamin Franklin, Seneca, Abdus Salam, and Alessandro Volta. On 2026-12-08 Marcus Aurelius's B fell below the bar, Seneca's eternal-law paragraph was re-read and kept. Florence Nightingale, John Dewey, Walt Whitman, Ayn Rand, Mark Twain, and Charles Dickens were added. On 2026-12-08 Salam's laws sentence was read in his 1980 speech, Seneca's Natural Questions 2.45 moved A from 3 to 4, Mill's Logic scored B at 3, Hurston was added from Dust Tracks, and Lincoln was added from the Second Inaugural. The score charts were regenerated on 2026-12-08. The face strip and brain-mountain image were left as they were. On 2026-12-12 Jocelyn Bell Burnell, Frank Wilczek, Rita Levi-Montalcini, Thomas Nagel, Abraham Maslow, Alasdair MacIntyre, Hilary Putnam, Hans Eysenck, and Emile Durkheim were added. Maslow's where-God axis stays below the bar. MacIntyre's mid_basin has no branch because B is 2. The score charts were regenerated on 2026-12-12. The face strip and the brain-mountain image were left as they were. Later on 2026-12-12 Linus Torvalds, Ahmed Zewail, Anthony Leggett, Desmond Tutu, Maria Gaetana Agnesi, Eric Kandel, W.V.O. Quine, bell hooks, Saul Kripke, Albrecht von Haller, Aldous Huxley, Auguste Rodin, and Giovanni Boccaccio were added. Agnesi and Haller would plot dark. Torvalds, Zewail, and Kandel would plot faded. Leggett, Tutu, Quine, hooks, Kripke, Huxley, Rodin, and Boccaccio would not plot: a needed axis stays unsettled. Huxley's where-God axis is 2, transcendent and immanent at once. Haller's mid_basin stays below the bar because one reading of motion derived from God is B 2. Agnesi's mid_basin stays below the bar because one reading of providence is B 2. Hurston's 1942 religion chapter was checked in a transcription and the scores stayed. Salam's 1989 page 251 is still unread. The score charts were not regenerated. Augustine mid_basin under P4 remains open. Revised rubric has not started. Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md). |
 
 <!-- END GENERATED: progress -->
 
@@ -53,7 +53,7 @@ python3 scripts/make_figures.py --fullweight # sensitivity view only
 The image is the drawing regenerated on 2026-12-12. It shows 115 plotted people, 59 dark and 56 faded. It was not redrawn for the people added later that day. A refresh would plot 120 (61 dark, 59 faded). The caption below is computed from the person files. Drafts only, not a result. The face strip above and the brain-mountain image at the end were left as they were.
 
 <!-- BEGIN GENERATED: people_chart_caption -->
-*Draft person scores: where God is (up the chart) against how things happen (across the chart). No region is marked. Plotted: the 120 coded people with both axes scored; every plotted person is B_cause 2, 3 or 4. Nobody plotted scores in the left two columns (miracles or intervention, or mostly intervention). **Interview voice (P43):** Igor Stravinsky (A 0, B 2) rests on interview statements of disputed wording (for Stravinsky, the Craft books), capped at 0.5 and drawn faded; 10 plotted people score left of B 3 (Augustine, Eddington, Hegel, Ibn Khaldun, James, MacIntyre, Nagel, Pascal, Stravinsky, Twain). **Not scorable yet:** 151 coded people lack a score on at least one axis (45 with no A_locus score, 37 with no B_cause score, 69 with neither; the value is UNKNOWN or BELOW_THRESHOLD). They are not plotted and are left out of every count here. These are unreviewed, hand-picked drafts, not a sample, and there is no base rate for any era, so the chart shows only where these people fall, not a pattern or a rate. Each surname sits next to its dot. A faded dot is a less certain score (below 0.7 on at least one axis).*
+*Draft person scores: where God is (up the chart) against how things happen (across the chart). No region is marked. Plotted: the 120 coded people with both axes scored; every plotted person is B_cause 2, 3 or 4. Nobody plotted scores in the left two columns (miracles or intervention, or mostly intervention). **Interview voice (P43):** Igor Stravinsky (A 0, B 2) rests on interview statements of disputed wording (for Stravinsky, the Craft books), capped at 0.5 and drawn faded; 10 plotted people score left of B 3 (Augustine, Eddington, Hegel, Ibn Khaldun, James, MacIntyre, Nagel, Pascal, Stravinsky, Twain). **Not scorable yet:** 152 coded people lack a score on at least one axis (45 with no A_locus score, 38 with no B_cause score, 69 with neither; the value is UNKNOWN or BELOW_THRESHOLD). They are not plotted and are left out of every count here. These are unreviewed, hand-picked drafts, not a sample, and there is no base rate for any era, so the chart shows only where these people fall, not a pattern or a rate. Each surname sits next to its dot. A faded dot is a less certain score (below 0.7 on at least one axis).*
 <!-- END GENERATED: people_chart_caption -->
 
 #### Including weaker scores (sensitivity view)
@@ -67,9 +67,9 @@ That view is not a claim that weak evidence equals strong evidence. It is an ill
 *Full-weight sensitivity view of the 115 plotted people (56 would be faded on the main chart). Fade off; hollow = single source. Not a result. Regenerated on 2026-12-12 with `python3 scripts/make_figures.py --fullweight`.*
 
 <details>
-<summary><strong>People not yet on the chart</strong> (151 — click to expand)</summary>
+<summary><strong>People not yet on the chart</strong> (152 — click to expand)</summary>
 
-The 151 coded people below are not on the chart because at least one axis has no settled score yet — either no public own-voice claim was found, or the best evidence never clears the bar. They are left out of every chart count. One line each; regenerate with `python3 scripts/progress_status.py`. Drafts only — no results yet.
+The 152 coded people below are not on the chart because at least one axis has no settled score yet — either no public own-voice claim was found, or the best evidence never clears the bar. They are left out of every chart count. One line each; regenerate with `python3 scripts/progress_status.py`. Drafts only — no results yet.
 
 <!-- BEGIN GENERATED: not_scorable -->
 - **Abraham Lincoln** — No settled score for how nature runs; where-God score is in place.
@@ -127,6 +127,7 @@ The 151 coded people below are not on the chart because at least one axis has no
 - **Geoffrey Hinton** — No settled score for how nature runs; where-God score is in place.
 - **George Orwell** — No settled score for how nature runs; where-God score is in place.
 - **Georgia O'Keeffe** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Giovanni Boccaccio** — How nature runs never clears the evidence bar; where-God score is in place.
 - **Grace Hopper** — No settled score for where God is or how nature runs.
 - **Gregor Mendel** — No settled score for where God is; nature-side score is in place.
 - **Grigori Perelman** — No settled score for where God is or how nature runs.
@@ -253,7 +254,7 @@ The 151 coded people below are not on the chart because at least one axis has no
 
 ## Religion conformity
 
-This is a count of the public record on the person files. It does not change the LIO scores. The drawing below is the 2026-12-12 figure from the 259 files then on hand. It was not redrawn. The tables below are counted from the 271 person files.
+This is a count of the public record on the person files. It does not change the LIO scores. The drawing below is the 2026-12-12 figure from the 259 files then on hand. It was not redrawn. The tables below are counted from the 272 person files.
 
 The question is narrow. Many people on the chart have a public religious affiliation or stance. Do the words and acts in the file match that affiliation, and does the file document a risk for dissent in their place and time?
 
@@ -267,7 +268,7 @@ Three fields sit on each person, under `religion_conformity`. Rules and threshol
 
 Lane B holds a separate hypothesis, and it can fail: people stated a public affiliation because violence or ostracism made dissent costly, and documented words or acts diverged from that affiliation where the cost was high. The counts below do not test it. It would fail if, among people with documented high or severe pressure, mixed or divergent gaps were not more common than among people with documented low pressure; or if the gaps sat mainly where dissent was safe; or if people under severe pressure were aligned, with no contrary document. A thin record (`unknown`) counts neither for nor against it. On this pass, low pressure is 0 and severe pressure is one person (Socrates, whose affiliation is unknown), so the comparison cannot be run.
 
-`unknown` in the 271-file count below: stated affiliation 77 of 271; conformity pressure 260 of 271; practice gap 106 of 271. A further 29 stated affiliations are `none_stated` (checked, and nothing stated), which is not the same as `unknown`.
+`unknown` in the 272-file count below: stated affiliation 77 of 272; conformity pressure 261 of 272; practice gap 106 of 272. A further 29 stated affiliations are `none_stated` (checked, and nothing stated), which is not the same as `unknown`.
 
 ### Stated affiliation
 
@@ -276,19 +277,19 @@ Lane B holds a separate hypothesis, and it can fail: people stated a public affi
 | christian_catholic | 20 | 7.4 |
 | christian_protestant | 18 | 6.6 |
 | christian_orthodox | 2 | 0.7 |
-| christian_other | 15 | 5.5 |
+| christian_other | 16 | 5.9 |
 | jewish | 4 | 1.5 |
 | muslim | 10 | 3.7 |
 | hindu | 5 | 1.8 |
 | buddhist | 0 | 0 |
 | confucian | 0 | 0 |
 | daoist | 0 | 0 |
-| other_stated | 42 | 15.5 |
-| secular | 39 | 14.4 |
+| other_stated | 42 | 15.4 |
+| secular | 39 | 14.3 |
 | mixed | 10 | 3.7 |
 | none_stated | 29 | 10.7 |
-| unknown | 77 | 28.4 |
-| **total** | **271** | **100** |
+| unknown | 77 | 28.3 |
+| **total** | **272** | **100** |
 
 ### Conformity pressure
 
@@ -298,8 +299,8 @@ Lane B holds a separate hypothesis, and it can fail: people stated a public affi
 | moderate | 7 | 2.6 |
 | high | 3 | 1.1 |
 | severe | 1 | 0.4 |
-| unknown | 260 | 95.9 |
-| **total** | **271** | **100** |
+| unknown | 261 | 96.0 |
+| **total** | **272** | **100** |
 
 The eleven documented pressures are Galileo, Rita Levi-Montalcini, and William of Ockham (high), Socrates (severe), and Hume, Kepler, Noether, Rousseau, Spinoza, Tolstoy, and van Gogh (moderate).
 
@@ -307,15 +308,15 @@ The eleven documented pressures are Galileo, Rita Levi-Montalcini, and William o
 
 | gap | n | % |
 |---|---:|---:|
-| aligned | 138 | 50.9 |
-| mixed | 27 | 10.0 |
+| aligned | 139 | 51.1 |
+| mixed | 27 | 9.9 |
 | divergent | 0 | 0 |
-| unknown | 106 | 39.1 |
-| **total** | **271** | **100** |
+| unknown | 106 | 39.0 |
+| **total** | **272** | **100** |
 
 ![Stated affiliation by practice gap](figures/religion_conformity_stated_x_gap.png)
 
-*Stated affiliation by practice gap. The drawing is the 2026-12-12 figure and was not redrawn. The tables above are the 271-file count. Drafts only, not a result.*
+*Stated affiliation by practice gap. The drawing is the 2026-12-12 figure and was not redrawn. The tables above are the 272-file count. Drafts only, not a result.*
 
 ### Needs a second reading
 
