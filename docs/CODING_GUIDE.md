@@ -324,6 +324,7 @@ Notes:
     | `law` | law as the lasting work |
     | `education` | education as the lasting work |
     | `anthropology` | anthropology |
+    | `sociology` | sociology, when the lasting work is a theory of social facts rather than anthropology, economics, or philosophy |
     | `geology` | geology |
     | `geography` | geography and travel writing whose lasting work is geographical |
     | `architecture` | architecture |
