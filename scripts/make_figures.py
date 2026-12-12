@@ -253,7 +253,9 @@ def fig_people_cause_locus(out, fullweight=False):
     for p in pts:
         cells[(p["B"], p["A"])].append(p)
 
-    W, H = 18, 13
+    # Wider and taller than 18x13: the A4/B3 cell now holds 22 people, and Levi-Montalcini
+    # and Chandrasekhar still ran into the next dot at the old size (fit_cell at its floor).
+    W, H = 26, 18
     AX = (0.14, 0.12, 0.84, 0.74)
     fig = plt.figure(figsize=(W, H))
     ax = fig.add_axes(AX)
