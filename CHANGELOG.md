@@ -1,6 +1,12 @@
 # Changelog
 
 
+## 2026-12-14 — Frost and Evans-Pritchard (Grok Bot)
+
+- Robert Frost added from Thompson's Selected Letters (chronology and the Untermeyer letters of 11 January 1916 and 27 October 1917) and Accidentally on Purpose in In the Clearing. A 1 at 0.7. B 2 at 0.7. CHRIST at 0.5 because the Elliott page was not opened. mid_basin has no branch and was not decided. He would plot, dark and hollow. The chart image was not redrawn.
+- E. E. Evans-Pritchard added from Britannica Kids, Encyclopedia.com, and Lee's quotations of the 1973 New Blackfriars essay. CHRIST at 0.7. A 1 at 0.7. B stays below the bar. He would not plot. The journal pages were not opened.
+- Counts if the charts were refreshed, without redrawing them: 125 plotted (64 dark, 61 faded) and 159 not scorable. Core coded 271 / 441. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided. Frost's mid_basin was not decided either.
+
 ## 2026-12-12 — Bell Burnell, Wilczek, Levi-Montalcini, Nagel (Grok Bot)
 
 - Jocelyn Bell Burnell added from the 2013 Backhouse Lecture and the BBC Belief transcript. CHRIST at 0.5. A 1 at 0.7. B 3 at 0.5. She would plot, faded. The Nature paper was not opened.
