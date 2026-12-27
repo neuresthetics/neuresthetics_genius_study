@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from his Nobel autobiography and the 2003 press release. primary_system BELOW_THRESHOLD. A BELOW_THRESHOLD: he says he ceased to be a practicing Catholic and does not state a locus. B 3 at 0.5 from the superfluid theory (alt 4). Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "Checked a 2013 blog interview in which he says he is not himself religious, and that religious statements do not compete with science. The blog misspells the name, and the sentence is not a locus. A stays below the bar. Scores unchanged. Would not plot."}
 
 identity:
   id: leggett-anthony
@@ -90,7 +91,7 @@ worldview:
     - {code: AGNOS, reason: "Not stated. He does not say he suspends judgment."}
     - {code: CLASS_THEISM, reason: "No argument from the world to God is in the pages read."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "He says he ceased to be a practicing Catholic. He does not say where God is, or that there is no God. The childhood faith is off the adult score (P29).", note: "The early-twenties sentence is the evidence, and it is about practice."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "He says he ceased to be a practicing Catholic. He does not say where God is, or that there is no God. The childhood faith is off the adult score (P29). A 2013 blog interview says he is not himself religious. That is practice and stance, not a locus, and the page misspells the name.", note: "The early-twenties sentence is the evidence, and it is about practice. The 2013 sentence was checked and did not settle A."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S2, locator: "superfluid"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the theory is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the pairing theory is read as an exceptionless account of that liquid, B is 4. The press release does not say that, and the papers were not opened.", cites: [{source: S2, locator: "the 1970s"}]}], rationale: "Leans LIO, from the work alone: the superfluid order is a theory of how the atoms interact. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward, punishment, or impersonal moral consequence was read."}
     D_authority: {value: UNKNOWN, how_known: "He says he left professional philosophy because, as practiced at Oxford then, it seemed to lack an objective criterion, and physics had one. That is a choice of craft. It does not rank revelation against observation."}
@@ -162,7 +163,7 @@ review:
     - "The thesis on liquid helium is his, and he says it made little impact. It is not the prize theory."
   open_questions:
     - "The paper that states the pairing theory, if it is dated and if it says whether the order has an exception. A date would set the span. A no-exception sentence would move B."
-    - "Any later sentence that says what he holds about God after he ceased to practice. That would move A and the code."
+    - "Any later sentence that says what he holds about God after he ceased to practice. That would move A and the code. The 2013 blog sentence that he is not himself religious was checked and did not settle A."
 
 sources:
   - id: S1
@@ -195,6 +196,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: other
+    author: "Anthony J. Leggett, interviewed by Meher Wan"
+    year: 2013
+    citation: "Wan, Meher. 'Interview of Prof. A. J. Legget, Nobel Laureate in Physics.' Time Traveller, 1 June 2013. 'I am not in fact myself religious.' The page spells the surname Legget. https://a-timetraveller.blogspot.com/2013/06/"
+    url: "https://a-timetraveller.blogspot.com/2013/06/"
+    accessed: 2026-12-26
+    reliability_note: "A blog transcript of answers attributed to him. The name is misspelled. Used only to record that the sentence was checked. Not used as a score."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Anthony Leggett
@@ -240,3 +252,4 @@ The paper, for a year and for any sentence on exceptions. A later sentence on Go
 ## Research log
 
 - 2026-12-12: Read the Nobel autobiographical sketch and the 2003 physics press release. Did not open the helium papers.
+- 2026-12-26: Read the 2013 blog interview. He says he is not himself religious. A stays below the bar. The chart image was not redrawn.
