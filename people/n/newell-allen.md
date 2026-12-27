@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from Dennis's Britannica article body. B 3 at 0.5 from the 1991 lecture: the world is governed by physics, with no stated no-exception (P16). A below the bar: apostate Christian is a departure, not a locus. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "Added the June 1991 oral history: he says he is an Episcopalian. The December lecture still says apostate Christian. A stays below the bar. He would not plot."}
 
 identity:
   id: newell-allen
@@ -79,15 +80,16 @@ worldview:
   working_years: {value: "1956-1992", certainty: 0.7, cites: [{source: S1, locator: "1956"}, {source: S1, locator: "1992"}], how_known: "From the Logic Theorist to his death. The 1991 lecture is inside the span."}
   nominal_affiliations:
     - {value: "In the 1991 lecture he calls himself an apostate Christian, while describing a scientific conversion.", certainty: 0.7, cites: [{source: S2, locator: "apostate Christian"}], how_known: "(interview) The lecture transcript."}
+    - {value: "In the June 1991 oral history he says he is an Episcopalian, while contrasting himself with Calvinist duty.", certainty: 0.7, cites: [{source: S4, locator: "Episcopalian"}], how_known: "(interview) The Charles Babbage Institute transcript."}
   self_described_science_religion_relation: {value: "He says we now know the world is governed by physics, and that biology nestles within that, and he asks how mind will do that as well.", certainty: 0.7, cites: [{source: S2, locator: "governed by physics"}], how_known: "(interview) The lecture."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "Apostate Christian is a departure from Christianity. He does not say there is no God, and he does not name another system. ATHE is the candidate. It is not scored from the departure alone.", note: "The departure is why the code stays below the bar."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "In December 1991 he calls himself an apostate Christian. In June 1991 he says he is an Episcopalian. The two sentences are six months apart. Neither says there is no God, and neither places God. CHRIST and ATHE are both live. The code stays below the bar.", note: "The two 1991 sentences do not settle a code."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: ATHE, reason: "He calls himself an apostate Christian. He does not say there is no God. Not scored."}
     - {code: CHRIST, reason: "Against as the adult code: apostate is the word he uses."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) Apostate Christian says he has left that confession. It does not say where a God is, or that there is none.", note: "A departure, not a locus."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) Apostate Christian says he has left that confession. The June oral history says he is an Episcopalian. Neither sentence says where a God is, or that there is none.", note: "A departure and a church name, not a locus."}
     B_cause: {value: 3, basis: recorded_interview, certainty: 0.5, cites: [{source: S2, locator: "governed by physics"}], how_known: "(interview) Scored on his account of nature (P6). He says the world is governed by physics. He does not say the governance has no exceptions, so not 4, and the certainty is 0.5 (P16 addendum).", alternatives: [{value: 4, note: "If governed by physics is exceptionless, B is 4. He does not say that.", cites: [{source: S2, locator: "governed by physics"}]}], rationale: "Leans LIO, on nature: the world is governed by physics, and biology nestles within that. No exception is stated, and no claim that there is none. Not B 4 as the value."}
     C_ledger: {value: UNKNOWN, how_known: "Not stated."}
     D_authority: {value: UNKNOWN, how_known: "The lecture ranks scientific questions against a philosopher's mind-body question. It does not rank revelation against observation."}
@@ -112,8 +114,18 @@ worldview:
       verified_against: "primary transcription"
       verified_on: 2026-12-12
       note: "(interview) The conversion he is comparing is the scientific one. Apostate Christian is the earlier one."
-  changes_over_life: []
-  coder_notes: "Coder's call: B is 3 at 0.5 because governed by physics does not say there are no exceptions (P16). A stays below the bar. He would not plot. P50 was lifted on 2026-12-06."
+    - text: "I'm an Episcopalian, so I don't come from that part of the world."
+      cites: [{source: S4, locator: "Episcopalian"}]
+      date: "1991-06"
+      context: "Oral history interview with Arthur L. Norberg, 10-12 June 1991. He is talking about duty, and he says he is not a Calvinist."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "primary transcription"
+      verified_on: 2026-12-26
+      note: "(interview) The Charles Babbage Institute transcript. The sentence names a church. It does not place God. The December lecture says apostate Christian."
+  changes_over_life:
+    - {value: "In June 1991 he says he is an Episcopalian. In December 1991 he calls himself an apostate Christian. Both sentences are inside the span. Neither places God.", certainty: 0.7, cites: [{source: S4, locator: "Episcopalian"}, {source: S2, locator: "apostate Christian"}], how_known: "The two 1991 interviews."}
+  coder_notes: "Coder's call: B is 3 at 0.5 because governed by physics does not say there are no exceptions (P16). A stays below the bar. The Episcopalian sentence does not settle A. He would not plot. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -141,16 +153,16 @@ lane_b:
 religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
   stated_affiliation:
-    label: secular
-    detail: "In the 1991 lecture he calls himself an apostate Christian. He does not name a church he still holds."
-    cites: [{source: S2, locator: "apostate Christian"}]
+    label: mixed
+    detail: "In June 1991 he says he is an Episcopalian. In December 1991 he calls himself an apostate Christian."
+    cites: [{source: S4, locator: "Episcopalian"}, {source: S2, locator: "apostate Christian"}]
   conformity_pressure:
     level: unknown
     evidence: "The pages read do not document a sanction for religious dissent in the United States in his adult years."
   practice_gap:
-    gap: aligned
-    evidence: "The lecture states the departure. No text in the pages read shows a remaining Christian practice."
-    cites: [{source: S2, locator: "apostate Christian"}]
+    gap: mixed
+    evidence: "The June interview names the Episcopal church. The December lecture states a departure. Practice is not described in either."
+    cites: [{source: S4, locator: "Episcopalian"}, {source: S2, locator: "apostate Christian"}]
 
 institutions:
   - {value: "Stanford University", role: "bachelor's degree in physics, 1949", kind: university, years: "to 1949", certainty: 0.7, cites: [{source: S1, locator: "1949"}], how_known: "The article."}
@@ -200,6 +212,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: other
+    author: "Allen Newell"
+    year: 1991
+    citation: "Newell, Allen. Oral history interview with Arthur L. Norberg, 10-12 June 1991, Pittsburgh. Charles Babbage Institute, OH 227. https://conservancy.umn.edu/bitstream/handle/11299/107544/oh227an.pdf"
+    url: "https://conservancy.umn.edu/bitstream/handle/11299/107544/oh227an.pdf"
+    accessed: 2026-12-26
+    reliability_note: "A transcript of his oral history. Used for the Episcopalian sentence. Not used to settle A."
+    source_quality: "primary / own words"
+    used_for: [worldview, religion_conformity]
 ---
 
 # Allen Newell
@@ -208,7 +231,7 @@ sources:
 
 ## Summary
 
-Allen Newell was born in San Francisco on 19 March 1927 and died in Pittsburgh on 19 July 1992 [S1]. The Logic Theorist is 1956 [S1]. In a lecture on 4 December 1991 he says the world is governed by physics, and that he is an apostate Christian [S2]. primary_system is below the bar. A is below the bar. B is 3 at 0.5. He would not plot. The chart image was not redrawn.
+Allen Newell was born in San Francisco on 19 March 1927 and died in Pittsburgh on 19 July 1992 [S1]. The Logic Theorist is 1956 [S1]. In a lecture on 4 December 1991 he says the world is governed by physics, and that he is an apostate Christian [S2]. In June 1991 he says he is an Episcopalian [S4]. primary_system is below the bar. A is below the bar. B is 3 at 0.5. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -224,7 +247,7 @@ The article does not describe a childhood church. The apostate line is the 1991 
 
 ## Adult working worldview
 
-He asks how mind can occur in a physical universe, and he says the world is governed by physics and biology nestles within that [S2]. That is B 3 at 0.5, because he does not say the governance has no exceptions. Apostate Christian is a departure. It does not say where a God is. A stays below the bar.
+He asks how mind can occur in a physical universe, and he says the world is governed by physics and biology nestles within that [S2]. That is B 3 at 0.5, because he does not say the governance has no exceptions. Apostate Christian is a departure [S2]. In June 1991 he says he is an Episcopalian [S4]. Neither sentence says where a God is. A stays below the bar.
 
 ## Heritage (context only)
 
@@ -245,3 +268,4 @@ A letter that says there is no God, or that physics has no exceptions.
 ## Research log
 
 - 2026-12-12: Read Dennis's Britannica article body, skipping the Top Questions, and the ACM transcript of the 4 December 1991 lecture.
+- 2026-12-26: Read the Charles Babbage Institute oral history of June 1991. He says he is an Episcopalian. A stays below the bar.
