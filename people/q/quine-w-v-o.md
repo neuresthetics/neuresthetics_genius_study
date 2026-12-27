@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Britannica article body (Brian Duignan). B from his 1978 New York Review essay Otherworldly and his 1979 reply. primary_system BELOW_THRESHOLD. A UNKNOWN: the essay does not mention God, and a quoted childhood doubt of heaven is not the adult score. B 4 at 0.7 under P40 (alt BELOW_THRESHOLD). Would not plot. What I Believe (1984) was not opened. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "A moved from unknown to 4 at 0.5, and the code to ATHE at 0.5. The 1988 Cogito interview says there is no such thing as God in any ordinary sense, and that he is not a religious man. The interview is after the 1960-1985 span, so 0.5. mid_basin false at 0.5. Would plot faded and hollow."}
 
 identity:
   id: quine-w-v-o
@@ -82,20 +83,20 @@ worldview:
   working_years: {value: "1960-1985", certainty: 0.5, cites: [{source: S1, locator: "1960"}, {source: S1, locator: "1985"}], how_known: "From Word and Object to the autobiography, the dated books. The start might be earlier. See the first-lasting note."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: "In the 1978 essay he says nothing happens in the world, not the flutter of an eyelid or the flicker of a thought, without some redistribution of microphysical states, and that the physical world is the world. He does not mention God in that essay.", certainty: 0.7, cites: [{source: S3, locator: "microphysical states"}], how_known: "The New York Review text. His 1979 reply confirms that redistribution includes particles carried along."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "The essay is physicalism about events. It does not say there is no God, and it does not suspend judgment. Britannica's word naturalistic is the scholar's, not his. The age-nine doubt of heaven is childhood. What I Believe (1984) was not opened.", note: "ATHE is the candidate if a later sentence denies God. It is not scored from the essay alone."}
+  primary_system: {value: ATHE, basis: recorded_interview, certainty: 0.5, cites: [{source: S6, locator: "no such thing"}], how_known: "(interview) In the 1988 Cogito interview he says his philosophy can say of God that there is no such thing, in any ordinary sense, and that he is not a religious man. Certainty 0.5 because the interview is after the 1960-1985 span (P20), and because the page is a web PDF of the 1999 collection. Alternative BELOW_THRESHOLD if the hedge about extraordinary senses leaves the denial short of a code.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'there is no answering for extraordinary senses' means he has not denied every sense of God, the code stays below the bar. He says there is no such thing in any ordinary sense.", cites: [{source: S6, locator: "extraordinary senses"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system in the pages read."}
   candidate_codes_considered:
-    - {code: ATHE, reason: "The essay gives physics full coverage of events and calls the physical world the world. It does not deny God. Not scored."}
+    - {code: ATHE, reason: "The 1988 interview says there is no such thing as God in any ordinary sense. Scored at 0.5 because the interview is after the span."}
     - {code: AGNOS, reason: "Against: he does not suspend judgment in the essay."}
     - {code: PANT, reason: "Against: he does not identify a God with nature."}
     - {code: EMPIR, reason: "The article describes his empiricism. That is a method. It is not the metaphysics scored here, and the article is not his sentence."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the 1978 essay, the 1979 reply, and the Britannica article body. None has him place God or deny God. Gibson's quotation of a doubt of heaven at about nine is childhood and is not the adult score (P29). What I Believe was not opened."}
+    A_locus: {value: 4, basis: recorded_interview, certainty: 0.5, cites: [{source: S6, locator: "no such thing"}], how_known: "(interview) Scored on the locus. He says there is no such thing as God in any ordinary sense of the word. That is no God outside the world, and none he puts in it. Certainty 0.5 because the interview is after the 1960-1985 span (P20). Alternative BELOW_THRESHOLD if extraordinary senses leave a God he has not denied.", alternatives: [{value: BELOW_THRESHOLD, note: "If the extraordinary-sense hedge means he has not denied God, A stays below the bar.", cites: [{source: S6, locator: "extraordinary senses"}]}], rationale: "At the pole of no God. The ordinary sense is denied. The hedge about extraordinary senses is why the certainty is not higher, beside the date."}
     B_cause: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S3, locator: "there had to be"}, {source: S2, locator: "along for the ride"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). P40: a stated necessity that rules out an event with no physical redistribution is B 4, at most 0.7, with BELOW_THRESHOLD as the alternative. The reply says he meant redistribution to include particles merely carried along, because their distances change. The 1978 sentence is the claim. The reply agrees.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'there had to be' is only what a physicist will insist on, and not a claim that nature cannot contain another kind of event, B is below the bar. P40 names that alternative.", cites: [{source: S3, locator: "the very business of physics"}]}], rationale: "LIO pole: nothing happens, not an eyelid or a thought, without a redistribution of microphysical states, and some reshuffling at that level had to be. He says physics can settle for no less, and that full coverage of that kind is the business of physics and only of physics. The reply keeps the claim when the particles are only carried along. Not a limited exception."}
     C_ledger: {value: UNKNOWN, how_known: "The essay and the reply do not state a ledger of reward, punishment, or impersonal moral consequence."}
     D_authority: {value: UNKNOWN, how_known: "The essay ranks physical theory above Goodman's other world-versions. It does not rank revelation against observation. Revelation is not in the essay."}
     E_scope: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S3, locator: "not the flutter of an eyelid"}], how_known: "Scored on the world's order (P7). The same necessity covers an eyelid, a thought, and, in the reply, gravitation. No in-group exemption is stated. Alternative 3 if a thought is a human remainder the sentence does not really cover. He names the thought in the sentence.", alternatives: [{value: 3, note: "If the flicker of a thought is an example he does not mean as the same rule for persons and stones, E is 3. The sentence lists it with the eyelid.", cites: [{source: S3, locator: "flicker of a thought"}]}], rationale: "LIO pole on the world's order: no event, including a bodily flutter and a thought, without a microphysical redistribution. The reply extends the same claim to gravitation. Not a favored exemption."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19)."}
+  mid_basin: {value: false, certainty: 0.5, cites: [{source: S6, locator: "no such thing"}], how_known: "A is 4. The false branch that uses A at least 3 reads A only (P10). A is at 0.5, so the false value is at 0.5.", note: "He would plot faded."}
   statements:
     - text: "The answer is rather this: nothing happens in the world, not the flutter of an eyelid, not the flicker of a thought, without some redistribution of microphysical states. It is usually hopeless and pointless to determine just what microphysical states lapsed and what ones supervened in the event, but some reshuffling at that level there had to be; physics can settle for no less."
       cites: [{source: S3, locator: "microphysical states"}]
@@ -115,8 +116,17 @@ worldview:
       verified_against: "primary transcription"
       verified_on: 2026-12-12
       note: "The reply is printed under his name on the New York Review page. The quotation marks in the page around redistribution of the elementary states are his reference to his own earlier words. They are not reprinted here."
+    - text: "What my own philosophy can say about God is that there is no such thing, at any rate in any ordinary sense of the word; and there is no answering for extraordinary senses. I am not a religious man."
+      cites: [{source: S6, locator: "no such thing"}]
+      date: "1988"
+      context: "Cogito interview, collected in Key Philosophers in Conversation (1999). The question was whether philosophy can usefully say anything about God, and whether he is a religious man."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "Read in a web PDF of the 1999 collection. The Cogito issue was not opened. The interview year is 1988, after the span used."
   changes_over_life: []
-  coder_notes: "Coder's call: B 4 under P40, not 3, because the sentence says there had to be a redistribution and does not name an exception. Coder's call: A stays UNKNOWN. The age-nine passage is childhood. The essay does not mention God. What I Believe was not opened. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: B 4 under P40, not 3, because the sentence says there had to be a redistribution and does not name an exception. Coder's call: A 4 at 0.5 from the 1988 interview. The interview is after the span, so 0.5. The age-nine passage is childhood. What I Believe was not opened. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -131,7 +141,7 @@ timing:
   age_at_first_lasting_contribution: {value: 52, certainty: 0.5, cites: [{source: S1, locator: "1908"}, {source: S1, locator: "1960"}], how_known: "1960 minus 1908, no month adjustment (P30). The birth day is known and is not used. The year might be earlier."}
   first_evidence_of_lio_type_views: {value: "1978: Otherworldly (age 70)", certainty: 0.5, cites: [{source: S3, locator: "1978"}], how_known: "The essay is the earliest text read that scores an axis at 4. Word and Object was not opened. Earlier works not read."}
   lio_views_relative_to_major_work: {value: "during major work", rationale: "1978 sits inside 1960-1985.", certainty: 0.5, cites: [{source: S3, locator: "1978"}, {source: S1, locator: "1985"}], how_known: "The dates as used. If an earlier book moves the start, 1978 is still inside a longer span."}
-  worldview_during_major_work: {value: "The 1978 essay and the 1979 reply are inside the span used. They are the physicalism scored on B and E. No God sentence was read.", certainty: 0.7, cites: [{source: S3, locator: "1978"}, {source: S2, locator: "1979"}], how_known: "The two New York Review texts."}
+  worldview_during_major_work: {value: "The 1978 essay and the 1979 reply are inside the span used. They are the physicalism scored on B and E. The 1988 denial of God is after the span and is capped at 0.5.", certainty: 0.5, cites: [{source: S3, locator: "1978"}, {source: S6, locator: "1988"}], how_known: "The New York Review texts and the later interview."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
@@ -144,14 +154,16 @@ lane_b:
 religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
   stated_affiliation:
-    label: unknown
-    detail: "The essay and the reply do not state an adult affiliation. Sunday school is childhood. What I Believe was not opened."
+    label: secular
+    detail: "1988 interview: he says he is not a religious man, and that there is no such thing as God in any ordinary sense. The interview is after the span used for the scores."
+    cites: [{source: S6, locator: "not a religious man"}]
   conformity_pressure:
     level: unknown
     evidence: "The pages read do not document a sanction for religious dissent in his adult years."
   practice_gap:
-    gap: unknown
-    evidence: "No stated adult affiliation to compare."
+    gap: aligned
+    evidence: "The interview states that he is not a religious man. No contrary document was read."
+    cites: [{source: S6, locator: "not a religious man"}]
 
 institutions:
   - {value: "Oberlin College", role: "student, mathematics and logic", kind: university, years: "1926-1930", certainty: 0.7, cites: [{source: S1, locator: "Oberlin"}], how_known: "The article body."}
@@ -164,10 +176,12 @@ review:
   data_quality_flags:
     - "Word and Object is the earliest book the Britannica article dates. Earlier work is described and not dated. The first-lasting year might be earlier."
     - "The age-nine passage is Gibson quoting The Time of My Life, page 14. The book was not opened. It is not used for A."
-    - "What I Believe (1984) was not opened. A denial of God there would move A and the code."
+    - "What I Believe (1984) was not opened. The 1988 interview is the denial used, at 0.5 because it is after the span."
+    - "The Cogito interview was read in a web PDF of the 1999 collection. The journal issue was not opened."
     - "The Britannica Top Questions boxes were not used."
   open_questions:
-    - "What I Believe (1984), if it denies God or suspends judgment. That would move A and the code."
+    - "What I Believe (1984), if it denies God inside the span. That could raise A from 0.5."
+    - "A sentence inside 1960-1985 that denies God. That could raise A to 0.7."
     - "The year of the earliest logic book, if it is a lasting work before 1960."
     - "The Time of My Life, page 14, in the book, if Gibson's quotation has dropped a word."
 
@@ -222,6 +236,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S6
+    type: primary
+    kind: other
+    author: "W. V. Quine"
+    year: 1988
+    citation: "Quine, W. V. Interview, Cogito, 1988. Collected in Andrew Pyle, ed., Key Philosophers in Conversation: The Cogito Interviews. London: Routledge, 1999. Web PDF. https://pdf.stafforini.com/pyle-1999-key-philosophers-conversation.pdf"
+    url: "https://pdf.stafforini.com/pyle-1999-key-philosophers-conversation.pdf"
+    accessed: 2026-12-26
+    reliability_note: "His interview answers, read in a web PDF of the 1999 collection. The Cogito issue was not opened. The interview is after the span used, so scores that rest on it stay at 0.5."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, religion_conformity]
 ---
 
 # W.V.O. Quine
@@ -230,7 +255,7 @@ sources:
 
 ## Summary
 
-Willard Van Orman Quine was born in Akron, Ohio, on 25 June 1908, and died in Boston on 25 December 2000 [S1]. Word and Object (1960) is the earliest book the Britannica article dates [S1]. In a 1978 review he writes that nothing happens, not the flutter of an eyelid or the flicker of a thought, without a redistribution of microphysical states [S3]. primary_system is below the bar. A is unknown. B 4 at 0.7. He would not plot. The chart image was not redrawn.
+Willard Van Orman Quine was born in Akron, Ohio, on 25 June 1908, and died in Boston on 25 December 2000 [S1]. Word and Object (1960) is the earliest book the Britannica article dates [S1]. In a 1978 review he writes that nothing happens, not the flutter of an eyelid or the flicker of a thought, without a redistribution of microphysical states [S3]. In a 1988 interview he says there is no such thing as God in any ordinary sense [S6]. primary_system is ATHE at 0.5 (interview). A is 4 at 0.5 (interview). B 4 at 0.7. He would plot faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -246,7 +271,7 @@ Gibson quotes the autobiography on Sunday school and on a doubt of heaven at abo
 
 ## Adult working worldview
 
-He says nothing happens without a redistribution of microphysical states, and that some reshuffling at that level had to be [S3]. The reply says he meant this to include particles that are only carried along, because their distances change [S2]. The essay does not mention God. Britannica's word for the outlook is the scholar's. A stays unknown. B is the necessity in the essay, under the rule for a stated necessity that rules out an exception. What I Believe (1984) was not opened.
+He says nothing happens without a redistribution of microphysical states, and that some reshuffling at that level had to be [S3]. The reply says he meant this to include particles that are only carried along, because their distances change [S2]. The essay does not mention God. The 1988 interview does: there is no such thing as God in any ordinary sense [S6]. That interview is after the span, so A is 4 at 0.5. B is the necessity in the essay. What I Believe (1984) was not opened.
 
 ## Heritage (context only)
 

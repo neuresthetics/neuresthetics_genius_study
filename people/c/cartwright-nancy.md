@@ -2,7 +2,7 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
@@ -10,6 +10,7 @@ record:
   last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Wissenschaftskolleg note, the MacArthur page, the British Academy profile, and her 2024 Durham answers. A stays below the bar: No God, No Laws argues that laws of Nature need God, and a footnote leaves open whether God is needed to create the world. B stays below the bar: powers that make events occur are her account of governance, and she does not say whether events have exceptions. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 2 at 0.7. The 1995 Cogito interview says not much of what happens in the natural world is governed in a systematic way, and that most things that happen cannot be subsumed under a regularity. A stays below the bar. Would not plot."}
 
 identity:
   id: cartwright-nancy
@@ -92,7 +93,7 @@ worldview:
     - {code: DEISM, reason: "Against: she does not state a creator known by reason and silent afterward."}
   lio_axes:
     A_locus: {value: BELOW_THRESHOLD, how_known: "The paper says laws of Nature cannot be made sense of without God, and that powers can make sense of order without calling on God. The footnote says this does not settle whether God is necessary to create the world. She does not say where God is, or that there is no God.", note: "A conceptual claim about laws, not a locus."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). She is not a scientist under P30. She says events in Nature are made to occur by the exercise of powers, and that when circumstances are not felicitous what happens may be highly variable. That is an account of governance. It does not say whether events have exceptions, and it does not state a law with no exceptions. P41 was not applied: she does not deny a lawgiver. The footnote leaves God open.", note: "Variable outcomes under unfelicitous circumstances are not a stated break in law."}
+    B_cause: {value: 2, basis: recorded_interview, certainty: 0.7, cites: [{source: S8, locator: "natural world"}], how_known: "(interview) Scored on the account of nature (P6). She is not a scientist under P30. The 1995 interview says not much of what happens in the natural world is governed in a systematic way, and that most things that happen cannot be subsumed under a regularity. That is lawfulness covering only part of nature. Certainty 0.7 because the page is a web PDF. Alternative BELOW_THRESHOLD if the sentences are only about what science can subsume, and not about how events go. Alternative 3 if capacities govern every event and the regularity sentences are only about laws.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'cannot be subsumed' means only that we cannot find the regularity, B stays below the bar. She says most things that happen cannot be subsumed, and that a lot of what happens is interaction we cannot handle.", cites: [{source: S8, locator: "cannot be subsumed"}]}, {value: 3, note: "If capacities govern every event, and the regularity sentences deny only laws, B is 3. She says not much of what happens is governed in a systematic way.", cites: [{source: S8, locator: "systematic way"}]}], rationale: "Mixed. Capacities and nomological machines give regular behaviour in special conditions. Most of what happens is not governed in a systematic way. That is lawfulness over part of nature, not a stated exceptionless order, and not a miracle."}
     C_ledger: {value: UNKNOWN, how_known: "The paper and the life pages do not state a ledger of reward or punishment."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "She endorses an empiricism that bases science on what is given in experience, and she says powers are compatible with that. She does not rank revelation against observation.", note: "The empiricism sentence is the evidence, and it is about science."}
     E_scope: {value: UNKNOWN, how_known: "Scored on the world's order (P7). The dappled-world claim, as reported by Dupré, was not read in her book. The paper says laws of science describe powers. It does not say whether one order covers every kind of being."}
@@ -122,8 +123,26 @@ worldview:
       verified_against: "primary facsimile"
       verified_on: 2026-12-26
       note: "Same PDF. The footnote is why A stays below the bar."
+    - text: "I think most cases of causation are cases of interaction and that they're not intelligible in a scientific way. That is, not much of what happens in the natural world is governed in a systematic way, that it takes an enormous amount of effort in special background conditions in special circumstances before you get regular and repeatable behaviour."
+      cites: [{source: S8, locator: "natural world"}]
+      date: "1995"
+      context: "Cogito interview, collected in Key Philosophers in Conversation (1999). She is answering a question about interacting causes."
+      axes: [B_cause]
+      kind: "recorded interview"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "Read in a web PDF of the 1999 collection. The Cogito issue was not opened."
+    - text: "I genuinely believe that most things that happen in the world can't be subsumed under a regularity, or ought to be subsumed under a regularity."
+      cites: [{source: S8, locator: "cannot be subsumed"}]
+      date: "1995"
+      context: "The same answer, after she contrasts her view with the view that everything is an instance of some regularity."
+      axes: [B_cause]
+      kind: "recorded interview"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "Same PDF. The apostrophe in can't is the PDF's."
   changes_over_life: []
-  coder_notes: "Coder's call: A, B, and the code stay below the bar. The paper is about what laws require. It is not a confession, and it is not a statement that events have or lack exceptions. Coder's call: she is not a scientist under P30. She would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A and the code stay below the bar. Coder's call: B 2 at 0.7 from the 1995 interview. Most of what happens is not governed in a systematic way. She would not plot, because A stays below the bar. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -256,6 +275,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S8
+    type: primary
+    kind: other
+    author: "Nancy Cartwright"
+    year: 1995
+    citation: "Cartwright, Nancy. Interview, Cogito, 1995. Collected in Andrew Pyle, ed., Key Philosophers in Conversation: The Cogito Interviews. London: Routledge, 1999. Web PDF. https://pdf.stafforini.com/pyle-1999-key-philosophers-conversation.pdf"
+    url: "https://pdf.stafforini.com/pyle-1999-key-philosophers-conversation.pdf"
+    accessed: 2026-12-26
+    reliability_note: "Her interview answers, read in a web PDF of the 1999 collection. The Cogito issue was not opened. Used for B."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Nancy Cartwright
@@ -264,7 +294,7 @@ sources:
 
 ## Summary
 
-Nancy Cartwright was born in 1944 in New Castle, Pennsylvania [S1]. The day was not in a source used here. She is living: a Durham page of June 2024 speaks of her at 80 [S5]. How the Laws of Physics Lie is 1983 [S3]. In No God, No Laws she says the concept of a law of Nature cannot be made sense of without God, and a footnote leaves open whether God is necessary to create the world [S6]. A stays below the bar. B stays below the bar. She would not plot. The chart image was not redrawn.
+Nancy Cartwright was born in 1944 in New Castle, Pennsylvania [S1]. The day was not in a source used here. She is living: a Durham page of June 2024 speaks of her at 80 [S5]. How the Laws of Physics Lie is 1983 [S3]. In No God, No Laws she says the concept of a law of Nature cannot be made sense of without God, and a footnote leaves open whether God is necessary to create the world [S6]. A stays below the bar. In a 1995 interview she says most things that happen in the world cannot be subsumed under a regularity [S8]. B is 2 at 0.7 (interview). She would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -280,7 +310,7 @@ A Calvinist upbringing in western Pennsylvania, on her account [S5]. That does n
 
 ## Adult working worldview
 
-The paper is about what laws require [S6]. It does not place God, and it does not say whether events have exceptions. She would not plot.
+The paper is about what laws require [S6]. It does not place God. The 1995 interview says most of what happens is not governed in a systematic way [S8]. That is B 2. She would not plot, because A stays below the bar.
 
 ## Heritage (context only)
 
