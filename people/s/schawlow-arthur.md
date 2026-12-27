@@ -2,7 +2,7 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
@@ -10,6 +10,7 @@ record:
   last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel autobiographical note. A BELOW_THRESHOLD: interview quotations on an archive page say he is a fairly orthodox Protestant, and they do not say where God is. B 3 at 0.5 from the laser work (P35). Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "A moved from below the bar to 1 at 0.5. The 1996 oral history says he feels somebody else is in charge, and the 1992 answers say God's creation and that God did the origin of the universe. He does not say outside the world, and he also says he hopes orthodox Christianity is true and does not know for sure that anyone is listening. The code moved to CHRIST at 0.5. B stays 3 at 0.5. mid_basin stays below the bar because both axes are at 0.5. Would plot faded and hollow."}
 
 identity:
   id: schawlow-arthur
@@ -78,32 +79,69 @@ worldview:
   unit: "adult working worldview"
   working_years: {value: "1958", certainty: 0.7, cites: [{source: S1, locator: "1958"}], how_known: "The dated optical maser year used for the span."}
   nominal_affiliations:
-    - {value: "An archive page quotes him as saying he joined the Methodist Church in Paradise, California.", certainty: 0.5, cites: [{source: S2, locator: "Methodist Church"}], how_known: "The archive page quotes a 1996 oral history. Held at 0.5 because the oral history itself was not opened."}
-  self_described_science_religion_relation: {value: UNKNOWN, how_known: "The pages used do not give a sentence of his on how science stands to religion."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "Checked the Nobel note, the Optica article, and the archive page. The archive page quotes him as a fairly orthodox Protestant who hopes orthodox Christianity is true. The oral history was not opened. The code stays below the bar.", note: "CHRIST is the lead."}
+    - {value: "In the 1996 oral history he says he and his son joined the Methodist Church in Paradise, California, and that it is the only church he goes to.", certainty: 0.7, cites: [{source: S5, locator: "Methodist Church in Paradise"}], how_known: "(interview) The Bancroft transcript. One interview."}
+  self_described_science_religion_relation: {value: "In the 1992 answers he says science cannot prove or disprove religion, that religion is founded on faith, and that scientific research is a worshipful act because it reveals more of the wonders of God's creation. He also says science should pursue origin questions, and that deeper questions will have to be referred to religion.", certainty: 0.7, cites: [{source: S6, locator: "worshipful act"}, {source: S6, locator: "referred to religion"}], how_known: "The printed answers in Cosmos, Bios, Theos, read in a web PDF of the book."}
+  primary_system: {value: CHRIST, basis: written_profession, certainty: 0.5, cites: [{source: S6, locator: "Protestant Christianity"}, {source: S5, locator: "fairly orthodox Protestant"}], how_known: "The 1992 answers say that for him the religious answers mean Protestant Christianity, introduced in childhood, which has withstood the tests of a lifetime. The 1996 interview says he is a fairly orthodox Protestant. Certainty 0.5 because the same interview says he hopes orthodox Christianity is true, and that a lot of religion he does not know. Alternative BELOW_THRESHOLD if the hope sentence leaves the confession short of a code.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'I hope it's true' means he has not confessed the religion, the code stays below the bar. The 1992 answer says Protestant Christianity has withstood the tests of a lifetime.", cites: [{source: S5, locator: "I hope it's true"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
-    - {code: CHRIST, reason: "The quoted interview. Not scored, because the oral history was not opened."}
+    - {code: CHRIST, reason: "The 1992 answers name Protestant Christianity as his, and the 1996 interview says he is a fairly orthodox Protestant. Held at 0.5 because the interview also says he hopes it is true."}
     - {code: JUDA, reason: "The father's background. Not his adult affiliation."}
     - {code: ATHE, reason: "Against the quoted Protestant sentences."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The archive page quotes him as a fairly orthodox Protestant, and as saying the world is too wonderful to have just happened. Those sentences do not say where God is. The oral history was not opened. The evidence stays below the bar.", note: "The quoted interview sentences were the passages checked."}
+    A_locus: {value: 1, basis: recorded_interview, certainty: 0.5, cites: [{source: S5, locator: "somebody else in charge"}, {source: S6, locator: "God's creation"}], how_known: "(interview) The 1996 transcript says he prays every night and feels that somebody else is in charge. The 1992 answers speak of God's creation, and say that from a religious point of view God did the origin of the universe. He does not say God is outside the world, and he does not identify God with the world. Certainty 0.5 because the same interview says he hopes orthodox Christianity is true, and that he does not know for sure if anybody is listening. Alternative 0 if a God who did the universe and is in charge is the full transcendent pole. Alternative BELOW_THRESHOLD if the hedges mean he has not placed God.", alternatives: [{value: 0, note: "If God did the universe, and somebody else is in charge, is a person outside the world, A is 0. He does not say outside.", cites: [{source: S6, locator: "God did it"}]}, {value: BELOW_THRESHOLD, note: "If the hope sentence and the doubt about anyone listening mean he has not stated a locus, A stays below the bar.", cites: [{source: S5, locator: "I hope it's true"}]}], rationale: "Leans to a personal God. Somebody else is in charge, the creation is God's, and he prays. Not identified with the world. Not placed outside the world in so many words, so not 0."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "1958"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the laser work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the optical maser is read as an exceptionless account of that radiation, B is 4. The Nobel note does not say that.", cites: [{source: S1, locator: "optical maser"}]}], rationale: "Leans LIO, from the work alone: the maser principles are extended to optical wavelengths. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
-    D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
+    D_authority: {value: 2, basis: written_profession, certainty: 0.5, cites: [{source: S6, locator: "cannot either prove or disprove"}, {source: S6, locator: "referred to religion"}], how_known: "The 1992 answers. Science cannot prove or disprove religion, and religion is founded on faith. Origin questions are to be pursued by science, and deeper questions are referred to religion. Neither is said to cancel the other. Certainty 0.5 because the page is a web PDF of the book. Alternative 1 if referring the deeper questions to religion means revelation outranks the scientific pursuit.", alternatives: [{value: 1, note: "If the deeper questions being referred to religion means religion has the last word on those questions, D is 1. He also says the scientific pursuit should go as far as it can.", cites: [{source: S6, locator: "referred to religion"}]}], rationale: "D 2: science pursues the how, and religion keeps the why and the questions he says science cannot close. Neither domain is said to overrule the other."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The laser work is one physical system. He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A stays below the bar, so the test cannot be applied (P19).", note: "He would not plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1 at 0.5 and B is 3 at 0.5. The true branch needs both axes at 0.7 (P4).", note: "He would plot faded and hollow."}
   statements:
-    - text: "I'm a fairly orthodox Protestant."
-      cites: [{source: S2, locator: "fairly orthodox Protestant"}]
-      context: "Quoted on the archive page from the 1996 Bancroft oral history."
+    - text: "For me that means Protestant Christianity, to which I was introduced as a child and which has withstood the tests of a lifetime."
+      cites: [{source: S6, locator: "Protestant Christianity"}]
+      date: "1992"
+      context: "Cosmos, Bios, Theos, his answers to the questionnaire, on the relation of religion and science. The printed line is broken by the scan."
       axes: [A_locus]
-      kind: "reported speech"
-      verified_against: "secondary quotation"
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
       verified_on: 2026-12-26
-      note: "The oral history was not opened. Not scored as a locus."
+      note: "Read in a web PDF of the 1992 book. The print pages were not in hand."
+    - text: "Thus scientific research is a worshipful act, in that it reveals more of the wonders of God's creation."
+      cites: [{source: S6, locator: "God's creation"}]
+      date: "1992"
+      context: "The same answers, after he quotes Psalm 19."
+      axes: [A_locus, D_authority]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "The scan breaks 'scientific'."
+    - text: "From a religious point of view, we assume that God did it and hope to find out something about how he did it."
+      cites: [{source: S6, locator: "God did it"}]
+      date: "1992"
+      context: "His answer on the origin of the universe."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "The sentence is framed as a religious point of view. It is read with the creation sentence and the interview."
+    - text: "I really don't know for sure if there's somebody listening, but it seems to help. Somehow, I feel that there's somebody else in charge."
+      cites: [{source: S5, locator: "somebody else in charge"}]
+      date: "1996"
+      context: "Bancroft oral history, after he says he prays every night. The interviewer has asked whether in a crisis he prays to something."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "primary transcription"
+      verified_on: 2026-12-26
+      note: "(interview) The Berkeley PDF of the 1998 transcript. The recording was not heard."
+    - text: "But I think the world is too wonderful to have just happened. And I think that orthodox Christianity is a good conduct for life, and I hope it's true."
+      cites: [{source: S5, locator: "I hope it's true"}]
+      date: "1996"
+      context: "The same interview, just before the prayer answer. He has said he does not like to be pushed on what exactly he thinks about religion."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "primary transcription"
+      verified_on: 2026-12-26
+      note: "(interview) The hope sentence is why A and the code stay at 0.5."
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay below the bar. The interview quotations were not opened in the oral history. Coder's call: B 3 at 0.5 from the laser work. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A 1 at 0.5. Somebody else in charge, and God's creation, lean to a personal God. The hope sentence and the doubt about anyone listening keep the certainty at 0.5. Coder's call: the code is CHRIST at 0.5. Coder's call: B stays 3 at 0.5 from the laser work. The resurrection sentence says the story seems well attested and that some things are beyond our ken. It does not say the resurrection happened as a break in nature, so B is not moved. mid_basin stays below the bar. He would plot faded and hollow. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -118,13 +156,13 @@ timing:
   age_at_first_lasting_contribution: {value: 37, certainty: 0.7, cites: [{source: S1, locator: "1921"}, {source: S1, locator: "1958"}], how_known: "1958 minus 1921."}
   first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "No statement was scored at 3 or 4. The B score is inferred from the work."}
   lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A stays below the bar. The B score is inferred from the work.", certainty: 0.7, cites: [{source: S1, locator: "the note"}], how_known: "The pages read."}
-  worldview_during_major_work: {value: "The quoted Protestant sentences are from later interviews. No locus sentence was opened.", certainty: 0.5, cites: [{source: S2, locator: "fairly orthodox Protestant"}], how_known: "The archive page."}
+  worldview_during_major_work: {value: "The scored sentences are from 1992 and 1996, after the 1958 span. No change of view between the span and those sentences is documented, so they count (P31).", certainty: 0.5, cites: [{source: S5, locator: "somebody else in charge"}, {source: S6, locator: "Protestant Christianity"}], how_known: "The oral history and the 1992 answers."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "yes", rationale: "The lasting work extends maser principles to optical wavelengths.", certainty: 0.7, cites: [{source: S1, locator: "shorter wavelengths"}], how_known: "The Nobel note. Lane B only."}
   form_acquired: {value: "through the profession", certainty: 0.7, cites: [{source: S1, locator: "1941"}], how_known: "The physics degree is adulthood. Lane B only."}
-  circle_present: {value: "unclear", rationale: "No opened sentence of his identifies a God with the world, or denies one.", certainty: 0.5, cites: [{source: S2, locator: "the archive page"}], how_known: "The pages read. Lane B only."}
+  circle_present: {value: "no", rationale: "He speaks of God's creation and of somebody else in charge. He does not identify that God with the world.", certainty: 0.5, cites: [{source: S6, locator: "God's creation"}, {source: S5, locator: "somebody else in charge"}], how_known: "The 1992 answers and the oral history. Lane B only."}
   reading: "Lane B, as belief, not a finding. A laser with A below the bar is not a completed mid-basin case. The fear hypothesis is not applied."
   notes: "The laser work is Lane A."
 
@@ -132,8 +170,8 @@ religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
   stated_affiliation:
     label: christian_protestant
-    detail: "An archive page quotes him as a fairly orthodox Protestant who joined a Methodist church."
-    cites: [{source: S2, locator: "fairly orthodox Protestant"}]
+    detail: "The 1996 oral history says he is a fairly orthodox Protestant and that he joined the Methodist Church in Paradise, California."
+    cites: [{source: S5, locator: "fairly orthodox Protestant"}]
   conformity_pressure:
     level: unknown
     evidence: "The pages read do not document a sanction for religious dissent."
@@ -153,10 +191,11 @@ review:
   controversies: []
   data_quality_flags:
     - "Life facts rest on the Nobel autobiographical note."
-    - "The Protestant quotations were read on an archive compilation page. The oral history was not opened."
+    - "The 1992 answers were read in a web PDF of Cosmos, Bios, Theos. The print pages were not in hand."
+    - "The 1996 oral history was read in the Berkeley PDF. The recording was not heard."
     - "The death place was not on the page."
   open_questions:
-    - "The Bancroft oral history, opened. That could score A or the code."
+    - "A sentence of his that places God outside the world, or that says the resurrection happened."
 
 sources:
   - id: S1
@@ -176,9 +215,9 @@ sources:
     citation: "Adherents.com. 'The religion of Arthur Schawlow.' Archive copy of 15 September 2015. Quotes from Denis Brian, The Voice of Genius (1995), and the 1996 Bancroft oral history. https://web.archive.org/web/20150915014830/http://www.adherents.com/people/ps/Arthur_Schawlow.html"
     url: "https://web.archive.org/web/20150915014830/http://www.adherents.com/people/ps/Arthur_Schawlow.html"
     accessed: 2026-12-26
-    reliability_note: "A compilation page. Used for the quoted interview sentences. The underlying interviews were not opened, so A stays below the bar."
+    reliability_note: "A compilation page. Used only as the earlier lead. The oral history and the 1992 answers were opened later."
     source_quality: "other"
-    used_for: [worldview, religion_conformity]
+    used_for: [worldview]
   - id: S3
     type: secondary
     kind: "journal article"
@@ -199,6 +238,26 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: other
+    author: "Arthur L. Schawlow, interviewed by Suzanne B. Riess"
+    citation: "Schawlow, Arthur L. Optics and Laser Spectroscopy, Bell Telephone Laboratories, 1951-1961, and Stanford University Since 1961. Oral history interviewed by Suzanne B. Riess in 1996. Regional Oral History Office, Bancroft Library, University of California, Berkeley, 1998. PDF: https://digicoll.lib.berkeley.edu/record/217986/files/opticslaserspect00scharich.pdf"
+    url: "https://digicoll.lib.berkeley.edu/record/217986"
+    accessed: 2026-12-26
+    reliability_note: "The library transcript of the 1996 interviews. Used for the religion answers. The recording was not heard."
+    source_quality: "primary / own words"
+    used_for: [worldview, religion_conformity]
+  - id: S6
+    type: primary
+    kind: other
+    author: "Arthur L. Schawlow"
+    citation: "Schawlow, Arthur L. 'One Must Ask Why and Not Just How.' In Cosmos, Bios, Theos, edited by Henry Margenau and Roy Abraham Varghese. Open Court, 1992, pp. 105-107. Web PDF: https://alta3b.com/wp-content/uploads/2019/06/Cosmos-Bios-Theos-Henry-Margenau-Roy-Abraham-Varghese.pdf"
+    url: "https://alta3b.com/wp-content/uploads/2019/06/Cosmos-Bios-Theos-Henry-Margenau-Roy-Abraham-Varghese.pdf"
+    accessed: 2026-12-26
+    reliability_note: "His printed answers, read in a web PDF of the book. The scan breaks some words. Used for the God and science sentences."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Arthur Schawlow
@@ -207,7 +266,7 @@ sources:
 
 ## Summary
 
-Arthur L. Schawlow was born on 5 May 1921 in Mount Vernon and died on 28 April 1999 [S1]. With Charles Townes he worked out the optical maser [S1]. An archive page quotes him as a fairly orthodox Protestant [S2]. A stays below the bar. B is 3 at 0.5 from the laser work. He would not plot. The chart image was not redrawn.
+Arthur L. Schawlow was born on 5 May 1921 in Mount Vernon and died on 28 April 1999 [S1]. With Charles Townes he worked out the optical maser [S1]. In 1992 he said Protestant Christianity had withstood the tests of a lifetime, and he spoke of God's creation [S6]. In 1996 he said he felt somebody else is in charge, and also that he hoped orthodox Christianity was true [S5]. A is 1 at 0.5. B is 3 at 0.5 from the laser work. He would plot faded and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -223,7 +282,7 @@ Toronto schools and the University of Toronto [S1]. The Optica article says he w
 
 ## Adult working worldview
 
-The quoted Protestant sentences do not place God. A stays below the bar. B is 3 at 0.5 from the laser work. He would not plot.
+He feels somebody else is in charge, and he speaks of God's creation [S5] [S6]. A is 1 at 0.5. The code is CHRIST at 0.5. B is 3 at 0.5 from the laser work. He would plot faded and hollow.
 
 ## Heritage (context only)
 
@@ -239,8 +298,9 @@ The work extends maser principles [S1]. No circle was scored. Belief, not a find
 
 ## Open questions
 
-The Bancroft oral history, opened.
+A sentence that places God outside the world, or that says the resurrection happened.
 
 ## Research log
 
 - 2026-12-26: Read the Nobel autobiographical note, the Optica article, and the archive compilation page. The oral history was not opened.
+- 2026-12-26: Opened the 1996 Bancroft oral history and Schawlow's answers in Cosmos, Bios, Theos. A moved to 1 at 0.5. The code moved to CHRIST at 0.5. B stayed 3 at 0.5.
