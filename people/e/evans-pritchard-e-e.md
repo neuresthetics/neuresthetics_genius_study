@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-14)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-14
   last_updated: 2026-12-26
   change_log:
+    - {date: 2026-12-26, by: "Grok Bot", summary: "Theories of Primitive Religion was opened in a web PDF. The natural-law sentence is about what the word supernatural conveys to us, contrasted with primitive usage. The believer and atheist sentences say a social study can proceed either way. B stays below the bar. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Nuer Religion was opened in an archive text. The sentences that God is the final explanation, and that rain and death are instruments of God, are his report of Nuer belief. They are not his account of how events go. B stays below the bar. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "The 1937 Azande book was opened in a web PDF. He says witches, as the Azande conceive them, cannot exist, and he describes an ordered world conforming to natural laws as a notion of educated Europeans, contrasted with Azande thought. He does not say that this is his account of how events go. B stays below the bar. Would not plot."}
     - {date: 2026-12-14, by: "Grok Bot", summary: "Record created. Life from Britannica Kids and Encyclopedia.com. A 1 at 0.7 from the 1973 New Blackfriars essay as quoted by Lee. B stays below the bar: divine support in his dangers is not an account of nature. Would not plot. Draft, not reviewed."}
@@ -94,7 +95,7 @@ worldview:
     - {code: ATHE, reason: "Against: he says he would rather be a bad Catholic than not one."}
   lio_axes:
     A_locus: {value: 1, basis: written_profession, certainty: 0.7, cites: [{source: S3, locator: "1973: 37"}], how_known: "A published essay. Read in Lee, so not 1.0. He is a Catholic and speaks of divine support. He does not say God is the world, and he does not spell 'outside the world', so not 0.", alternatives: [{value: 0, note: "If the Catholic confession is the full transcendent pole, A is 0. The sentences read do not say outside the world.", cites: [{source: S3, locator: "Catholic at heart"}]}], rationale: "Leans to a transcendent person. A Catholic God, and divine support, and not a God identified with the world. The sentences do not place God outside in so many words, so A is 1."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the lasting books are anthropology, not a theory of physical systems. The essay says he knew he had divine support in the dangers of Africa and the war. That is one life's dangers, not an account of whether physical events have exceptions. Same bar as a prayer for protection. The 1937 book says witches, as the Azande conceive them, cannot exist, and it describes 'a notion of an ordered world conforming to what we call natural laws' as what educated Europeans hold, against Azande thought. The sentence 'I believe in natural causation' is one he says a Zande would not say. Nuer Religion was opened in an archive text. The sentences that God is the final Nuer explanation, and that rain and death are instruments of God, are his report of Nuer belief (P42). None of these is his own account of whether events have exceptions.", note: "If the divine-support sentence were read as God acting in physical events, the reading would be B 1. If the natural-laws sentence were read as his own account, the reading would be B 3 at 0.5. Neither was scored."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the lasting books are anthropology, not a theory of physical systems. The essay says he knew he had divine support in the dangers of Africa and the war. That is one life's dangers, not an account of whether physical events have exceptions. Same bar as a prayer for protection. The 1937 book says witches, as the Azande conceive them, cannot exist, and it describes 'a notion of an ordered world conforming to what we call natural laws' as what educated Europeans hold, against Azande thought. The sentence 'I believe in natural causation' is one he says a Zande would not say. Nuer Religion was opened in an archive text. The sentences that God is the final Nuer explanation, and that rain and death are instruments of God, are his report of Nuer belief (P42). Theories of Primitive Religion says we have the concept of natural law, and that supernatural may not mean, for primitive man, something outside cause and effect [S7]. That is a point about their usage. The same lectures say a social study of religion can be done by a theist or an atheist [S7]. None of these is his own account of whether events have exceptions.", note: "If the divine-support sentence were read as God acting in physical events, the reading would be B 1. If the natural-laws sentence were read as his own account, the reading would be B 3 at 0.5. Neither was scored."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing read on reward or punishment of persons."}
     D_authority: {value: UNKNOWN, how_known: "He rejects the suggestion that becoming a Catholic was a lapse from rational behaviour. He does not say whether revelation or observation outranks the other on facts about nature."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being, or on a hidden exception for a group (P7). Divine support in his own dangers is the B note, not an in-group rule."}
@@ -183,7 +184,7 @@ review:
     - "The working span ends at 1940 because later books were not dated in the pages read. The end may be early."
   open_questions:
     - "Open New Blackfriars 54 (1973), pages 35-37, and confirm the three sentences."
-    - "Theories of Primitive Religion was not opened. A sentence there in his own voice on miracles or on natural causation could score B. Nuer Religion was opened, and the God sentences are his report of Nuer belief."
+    - "Theories of Primitive Religion was opened on 2026-12-26. The natural-law sentence is about primitive usage. It did not score B."
 
 sources:
   - id: S1
@@ -239,6 +240,17 @@ sources:
     reliability_note: "An archive OCR of the book. Used only to record that the God sentences are his report of Nuer belief. The printed page was not compared."
     source_quality: "unofficial web copy"
     used_for: [worldview]
+  - id: S7
+    type: primary
+    kind: "published work by the subject"
+    author: "E. E. Evans-Pritchard"
+    year: 1965
+    citation: "Evans-Pritchard, E. E. Theories of Primitive Religion. Oxford: Clarendon Press, 1965. Conclusion: we have the concept of natural law, and the word supernatural may not have that sense for primitive man. A social study may be done by a theist or an atheist. Web PDF: https://monoskop.org/images/e/e1/Evans_Pritchard_E_E_Theories_of_Primitive_Religion_1965.pdf"
+    url: "https://monoskop.org/images/e/e1/Evans_Pritchard_E_E_Theories_of_Primitive_Religion_1965.pdf"
+    accessed: 2026-12-26
+    reliability_note: "A web PDF of the 1965 lectures. The OCR is uneven. Used only to record that the natural-law sentence is about primitive usage, and that the theist and atheist sentences are about method. Not used to score B."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
   - id: S4
     type: secondary
     kind: database
@@ -289,10 +301,11 @@ The work is ethnography [S2]. He does not identify God with the world [S3]. Beli
 
 ## Open questions
 
-Open *New Blackfriars*, 1973, pages 35-37. *Nuer Religion* was opened: the God sentences report Nuer belief. *Theories of Primitive Religion* was not opened.
+Open *New Blackfriars*, 1973, pages 35-37. *Nuer Religion* was opened: the God sentences report Nuer belief. *Theories of Primitive Religion* was opened: the natural-law sentence is about primitive usage, and B stays below the bar.
 
 ## Research log
 
 - 2026-12-14: Britannica Kids and Encyclopedia.com were read for the life and the 1937 and 1940 books. Lee's introduction was read for the 1973 quotations. The journal pages were not opened. The mysticism lecture in the same file was read far enough to see that the cause-and-effect sentence is about monist mystics, not his own claim. The Azande book and *The Nuer* were not opened.
 - 2026-12-26: The Azande book was read in a web PDF [S5]. Witches cannot exist, and the natural-laws sentence is framed as the European contrast. B stays below the bar. *The Nuer* was not opened.
 - 2026-12-26: *Nuer Religion* was read in an archive text [S6]. God as the final explanation is the Nuer account he reports. B stays below the bar. The chart image was not redrawn.
+- 2026-12-26: *Theories of Primitive Religion* was read in a web PDF [S7]. The natural-law sentence contrasts our usage with primitive usage. The theist and atheist sentences are about method. B stays below the bar. The chart image was not redrawn.
