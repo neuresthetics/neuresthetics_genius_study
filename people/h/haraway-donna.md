@@ -2,7 +2,7 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
@@ -10,6 +10,7 @@ record:
   last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Encyclopedia.com and the European Graduate School biography. A 4 at 0.7 from the 1999 interview: she says she is a committed atheist. B UNKNOWN: no sentence on whether physical events have exceptions was read. mid_basin false because A is 4. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "Otherworldly Conversations opened in the 2004 Reader. The sentence that God did not interfere sits in a report of a nineteenth-century settlement and quotes Robert Young. B stays unknown. Would not plot."}
 
 identity:
   id: haraway-donna
@@ -90,7 +91,7 @@ worldview:
     - {code: AGNOS, reason: "Against: she does not suspend judgment. She says atheist."}
   lio_axes:
     A_locus: {value: 4, basis: recorded_interview, certainty: 0.7, cites: [{source: S3, locator: "committed atheist"}], how_known: "(interview) One interview, so not 1.0. She says she is a committed atheist, and that any proof of the existence of God is almost a joke. That is no God outside the world, and none she puts in it.", alternatives: [], rationale: "At the pole of no God. The theological inheritance she describes is a formation she no longer holds as belief."}
-    B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). She is not a scientist under P30. The interview does not say whether physical events have exceptions. The cyborg essay was not opened."}
+    B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). She is not a scientist under P30. The interview does not say whether physical events have exceptions. Otherworldly Conversations, in the 2004 Reader, describes a nineteenth-century settlement in which God did not interfere in creation and became identified with the laws of nature. That paragraph reports the settlement and quotes Robert Young. It does not say that this is her account of how events go. B stays unknown."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "The interview does not rank revelation against observation."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7)."}
@@ -160,6 +161,7 @@ review:
   data_quality_flags:
     - "Book years differ between the two life pages."
     - "The cyborg essay was not opened."
+    - "Otherworldly Conversations was opened in the 2004 Reader. The uniformity passage describes a nineteenth-century settlement and was not scored as her account of events."
     - "The interview was read in a web PDF of the journal."
   open_questions:
     - "A sentence of hers on whether physical events have exceptions. That could score B."
@@ -252,3 +254,4 @@ A sentence on physical events. The 1985 essay.
 ## Research log
 
 - 2026-12-26: Read Encyclopedia.com, the European Graduate School biography, and the 1999 interview in a web PDF. The cyborg essay was not opened.
+- 2026-12-26: Read Otherworldly Conversations in a web PDF of The Haraway Reader. The uniformity passage was not scored as her account of events. B stays unknown.

@@ -2,7 +2,7 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
@@ -10,6 +10,7 @@ record:
   last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Universalis and the Kingston Cahiers page. A 4 at 0.7 from the Athens lecture of 30 January 2008: being can be thought as the infinite without God, and there is neither God nor atoms. B UNKNOWN. mid_basin false because A is 4. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from unknown to 3 at 0.5. Saint Paul, in the Brassier translation, says it is rigorously impossible to believe in the resurrection, and that the resurrection is a fable. He does not say nature has no exceptions, so P41, alternative 4. Would plot faded and hollow."}
 
 identity:
   id: badiou-alain
@@ -85,11 +86,11 @@ worldview:
     - {code: CHRIST, reason: "Against: the lecture separates the philosophy from theology."}
   lio_axes:
     A_locus: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S3, locator: "sans Dieu"}, {source: S3, locator: "ni Dieu, ni atomes"}], how_known: "The lecture is a public talk, transcribed from video, so not 1.0. He says being can be thought as the infinite without God, that there is no transcendent unity that guarantees being, and neither God nor atoms.", alternatives: [{value: BELOW_THRESHOLD, note: "If the sentences only say that ontology does not need God, A stays below the bar. He says neither God nor atoms, and no transcendent unity.", cites: [{source: S3, locator: "ni Dieu, ni atomes"}]}], rationale: "At the pole of no God. Being is multiplicity without the One, and without a transcendent unity. Not a God placed in the world."}
-    B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The lecture is about being and the One. It does not say whether physical events have exceptions. L'Être et l'événement was not opened."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S5, locator: "rigorously impossible"}, {source: S5, locator: "precisely a fable"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). Saint Paul says it is rigorously impossible to believe in the resurrection of the crucified, and that the Christian narrative reduced to 'Jesus is resurrected' is a fable that fails to touch on any Real. He does not say that physical events have no exceptions. P41: a non-scientist who rejects a miracle, without stating an exceptionless order, is B 3 at 0.5, alternative 4. The page is an archive OCR of the English translation, so not 1.0. Alternative BELOW_THRESHOLD if the fable sentence is only about Paul's discourse and not his account of whether that event happened.", alternatives: [{value: 4, note: "P41. Rejecting the resurrection without a stated no-exception claim cannot score 4.", cites: [{source: S5, locator: "rigorously impossible"}]}, {value: BELOW_THRESHOLD, note: "If 'fable' only names the fabulous element in Paul's text, and 'impossible to believe' is not his account of the event, B stays below the bar. He says it is rigorously impossible to believe in the resurrection.", cites: [{source: S5, locator: "point fabuleux"}]}], rationale: "Leans LIO, on nature: the resurrection is refused as a fable. He does not state that every physical event is closed to exception. Not B 4. Not B 2: he does not keep the resurrection as a live break in events."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "The lecture does not rank revelation against observation."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7)."}
-  mid_basin: {value: false, certainty: 0.7, cites: [{source: S3, locator: "sans Dieu"}], how_known: "A is 4 at 0.7. The false branch uses A only (P10). The named alternative would leave A below the bar, and the value is 4.", note: "B is unknown. He would not plot. He is not a mid-basin theist."}
+  mid_basin: {value: false, certainty: 0.7, cites: [{source: S3, locator: "sans Dieu"}], how_known: "A is 4 at 0.7. The false branch uses A only (P10). The named alternative would leave A below the bar, and the value is 4.", note: "B is 3 at 0.5. He would plot faded and hollow. He is not a mid-basin theist."}
   statements:
     - text: "On peut penser l'être est l'infini sans Dieu, c'est-à-dire sans l'Un."
       cites: [{source: S3, locator: "sans Dieu"}]
@@ -109,8 +110,26 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "Same transcription. In English: so one can say, neither God nor atoms."
+    - text: "let us say that so far as we are concerned it is rigorously impossible to believe in the resurrection of the crucified."
+      cites: [{source: S5, locator: "rigorously impossible"}]
+      date: "1997"
+      context: "Saint Paul: The Foundation of Universalism, chapter 1, in the Brassier translation of the 1997 French book. He has just said that holding to the real point unburdens one of the imaginary around it."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "archive scan (OCR only)"
+      verified_on: 2026-12-26
+      note: "The archive.org OCR of the Stanford translation. The French was not opened. The score uses this sentence with the fable sentence."
+    - text: "Let us be perfectly clear: so far as we are concerned, what we are dealing with here is precisely a fable. And singularly so in the case of Paul, who for crucial reasons reduces Christianity to a single statement: Jesus is resurrected. Yet this is precisely a fabulous element."
+      cites: [{source: S5, locator: "precisely a fable"}]
+      date: "1997"
+      context: "The same chapter, answering why he invokes the apparatus of Christian faith."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "archive scan (OCR only)"
+      verified_on: 2026-12-26
+      note: "Same OCR. The next sentence says a fable fails to touch on any Real."
   changes_over_life: []
-  coder_notes: "Coder's call: ATHE and A 4 at 0.7 from the Athens lecture. B stays unknown. mid_basin is false because A is 4. He would not plot. L'Être et l'événement was not opened. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: ATHE and A 4 at 0.7 from the Athens lecture. Coder's call: B 3 at 0.5 under P41 from Saint Paul. mid_basin is false because A is 4. He would plot faded and hollow. L'Être et l'événement was not opened. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -123,16 +142,16 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1988-2006", certainty: 0.7, cites: [{source: S1, locator: "1988"}, {source: S1, locator: "2006"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 51, certainty: 0.7, cites: [{source: S1, locator: "1937"}, {source: S1, locator: "1988"}], how_known: "1988 minus 1937, no month adjustment (P30)."}
-  first_evidence_of_lio_type_views: {value: "The Athens lecture: being without God, and neither God nor atoms.", year: 2008, certainty: 0.5, cites: [{source: S3, locator: "2008"}], how_known: "The lecture year. L'Être et l'événement was not opened for an earlier sentence. Earlier works not read."}
-  lio_views_relative_to_major_work: {value: "after major work", rationale: "2008 is after the span that ends in 2006. No change of view is documented.", certainty: 0.5, cites: [{source: S3, locator: "2008"}], how_known: "The lecture date. Earlier works not read."}
-  worldview_during_major_work: {value: "The lecture is 2008, after the span used. No change of view is documented.", certainty: 0.5, cites: [{source: S3, locator: "2008"}], how_known: "The lecture."}
+  first_evidence_of_lio_type_views: {value: "Saint Paul: it is rigorously impossible to believe in the resurrection.", year: 1997, certainty: 0.5, cites: [{source: S5, locator: "1997"}], how_known: "The French publication year on the translation's copyright page. L'Être et l'événement was not opened for an earlier sentence."}
+  lio_views_relative_to_major_work: {value: "during major work", rationale: "1997 falls inside the 1988-2006 span.", certainty: 0.5, cites: [{source: S5, locator: "1997"}], how_known: "The book year."}
+  worldview_during_major_work: {value: "Saint Paul, 1997, refuses the resurrection as a fable. The Athens lecture of 2008 is after the span, and no change of view is documented.", certainty: 0.5, cites: [{source: S5, locator: "1997"}, {source: S3, locator: "2008"}], how_known: "The book and the lecture."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "yes", rationale: "The lasting work uses set theory as ontology.", certainty: 0.7, cites: [{source: S1, locator: "théorie des ensembles"}], how_known: "Universalis. Lane B only."}
   form_acquired: {value: "through the profession", certainty: 0.7, cites: [{source: S1, locator: "École normale supérieure"}], how_known: "The school is adulthood. Lane B only."}
   circle_present: {value: "no", rationale: "The lecture says being without God. It does not identify a God with the world.", certainty: 0.7, cites: [{source: S3, locator: "sans Dieu"}], how_known: "The lecture. Lane B only."}
-  reading: "Lane B, as belief, not a finding. An atheist locus with B unknown is not a completed mid-basin case. The fear hypothesis is not applied."
+  reading: "Lane B, as belief, not a finding. An atheist locus with B at 3 is not a mid-basin case, because A is 4. The fear hypothesis is not applied."
   notes: "The lecture is Lane A."
 
 religion_conformity:
@@ -161,9 +180,10 @@ review:
     - "The birth day was not on the pages used. The year is 1937."
     - "The Athens text is a transcription of a video, read on a web page."
     - "L'Être et l'événement was not opened. A search of one English PDF of that book did not find the sentence 'There is no God'."
+    - "Saint Paul was read in an archive OCR of the English translation. The French was not opened."
   open_questions:
     - "Open L'Être et l'événement for a sentence on God or on physical events."
-    - "A sentence of his on whether events have exceptions. That could score B."
+    - "The French of the Saint Paul sentences, checked against the translation."
 
 sources:
   - id: S1
@@ -207,6 +227,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Alain Badiou, translated by Ray Brassier"
+    year: 2003
+    citation: "Badiou, Alain. Saint Paul: The Foundation of Universalism. Translated by Ray Brassier. Stanford: Stanford University Press, 2003. French original Saint Paul: La fondation de l'universalisme, Presses Universitaires de France, 1997. Chapter 1: 'it is rigorously impossible to believe in the resurrection of the crucified'; 'what we are dealing with here is precisely a fable.' Archive.org OCR. https://archive.org/stream/BADIOUSaintPaulTheFoundationOfUniversalism/BADIOU%20-%20%20Saint%20Paul%20The%20Foundation%20of%20Universalism_djvu.txt"
+    url: "https://archive.org/stream/BADIOUSaintPaulTheFoundationOfUniversalism/BADIOU%20-%20%20Saint%20Paul%20The%20Foundation%20of%20Universalism_djvu.txt"
+    accessed: 2026-12-26
+    reliability_note: "His book in the published English translation, read in an archive OCR. The French was not opened. Used for B."
+    source_quality: "archive scan (OCR only)"
+    used_for: [worldview, timing]
 ---
 
 # Alain Badiou
@@ -215,7 +246,7 @@ sources:
 
 ## Summary
 
-Alain Badiou was born in 1937 in Rabat [S1] [S2]. He is living. L'Être et l'événement is 1988 [S1]. In a lecture at Athens on 30 January 2008 he says being can be thought as the infinite without God, and neither God nor atoms [S3]. primary_system is ATHE at 0.7. A is 4 at 0.7. B is unknown. mid_basin is false. He would not plot. The chart image was not redrawn.
+Alain Badiou was born in 1937 in Rabat [S1] [S2]. He is living. L'Être et l'événement is 1988 [S1]. In a lecture at Athens on 30 January 2008 he says being can be thought as the infinite without God, and neither God nor atoms [S3]. In Saint Paul he says it is rigorously impossible to believe in the resurrection, and that the resurrection is a fable [S5]. primary_system is ATHE at 0.7. A is 4 at 0.7. B is 3 at 0.5. mid_basin is false. He would plot faded and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -231,7 +262,7 @@ The household religion was not stated. The École normale supérieure is named [
 
 ## Adult working worldview
 
-The lecture says being without God, and neither God nor atoms [S3]. A is 4. No sentence on whether physical events have exceptions was read. B is unknown. He would not plot.
+The lecture says being without God, and neither God nor atoms [S3]. A is 4. Saint Paul refuses the resurrection as a fable [S5]. B is 3 at 0.5. He would plot faded and hollow.
 
 ## Heritage (context only)
 
@@ -239,7 +270,7 @@ No heritage line was taken from the pages used.
 
 ## Timing
 
-He was 51 in 1988. The lecture is 2008, after the span used. Earlier books were not opened.
+He was 51 in 1988. Saint Paul is 1997, inside the span. The lecture is 2008, after the span used. Earlier books were not opened.
 
 ## Lane B notes (labeled belief model)
 
@@ -247,8 +278,9 @@ The work uses set theory [S1]. No circle was scored. Belief, not a finding.
 
 ## Open questions
 
-L'Être et l'événement. A sentence on physical events.
+L'Être et l'événement. The French of Saint Paul.
 
 ## Research log
 
 - 2026-12-26: Read Universalis, the Kingston page, and the Athens lecture transcription. Searched one English PDF of Being and Event and did not find the sentence "There is no God" in that extract. The French book was not opened.
+- 2026-12-26: Read Saint Paul in the archive.org OCR of the Brassier translation, chapter 1. The resurrection is refused as a fable. B scored 3 at 0.5 under P41.
