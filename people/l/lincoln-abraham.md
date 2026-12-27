@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-08)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-08
-  last_updated: 2026-12-08
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-08, by: "Grok Bot", summary: "Record created. Life from the 1911 Britannica and the National Park Service page. The Second Inaugural of 4 March 1865 read in the Lapsley Papers, Gutenberg eBook 2659. primary_system CHRIST at 0.7. A 0 at 0.7 (alt 1). B UNKNOWN: the speech is about the war, not the order of nature. C and E not scored from the supposition. D 2 at 0.7. mid_basin UNKNOWN. He would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from unknown to 3 at 0.5. The 13 September 1862 reply says these are not the days of miracles, and that he must study the plain physical facts. He does not say nature has no exceptions, so P41, alternative 4. The Second Inaugural supposition that God gives the war is the alternative 2. mid_basin stays below the bar because B is at 0.5. Would plot faded and hollow."}
 
 identity:
   id: lincoln-abraham
@@ -86,11 +87,11 @@ worldview:
     - {code: CLTHEI, reason: "Against as the code: a God who gives the war is not scored as a system of special intervention in nature. The speech is not a theory of miracles in the physical world."}
   lio_axes:
     A_locus: {value: 0, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "The Almighty has His own purposes"}], how_known: "The public address, web copy, so not 1.0. Alternative 1 if providence is God inside the events rather than a person outside them.", alternatives: [{value: 1, note: "He speaks of the providence of God and of God giving the war. If that is God working inside the events, A is 1. The sentence still gives the Almighty purposes of his own, distinct from both parties.", cites: [{source: S1, locator: "providence of God"}]}], rationale: "Transcendent pole: the Almighty has his own purposes. Both sides pray to the same God. He is a living God with attributes, and the judgments of the Lord are quoted as true. He is not identified with the world or with either party."}
-    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30). The address is about the war, slavery, and God's purposes in that contest. It does not say how nature runs, and it does not say whether physical events are exceptionless (P16). Van Gogh's letter on personal providence was left unscored for the same reason. Not guessed."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S5, locator: "days of miracles"}, {source: S6, locator: "days of miracles"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). On 13 September 1862 he says these are not the days of miracles, that he is not to expect a direct revelation, and that he must study the plain physical facts of the case. He does not say that physical events have no exceptions. P41: a non-scientist who rejects miracles, without stating an exceptionless order, is B 3 at 0.5, alternative 4. Two web copies of the reply agree. The reply is 1862, before the 1863-1865 span. No change of view is documented, so the sentence counts (P31). Alternative 2 if the Second Inaugural supposition, that God gives both sides the war, is a live intervention in events. Alternative BELOW_THRESHOLD if 'days of miracles' only refuses a revelation on this decision and is not an account of events.", alternatives: [{value: 4, note: "P41. Rejecting present miracles without a stated no-exception claim cannot score 4.", cites: [{source: S5, locator: "days of miracles"}]}, {value: 2, note: "If the 1865 supposition that God gives the war is his account of how the war goes, B is 2. The sentence is inside 'if we shall suppose'.", cites: [{source: S1, locator: "He gives to both North and South"}]}, {value: BELOW_THRESHOLD, note: "If the sentence only says he will not wait for a revelation before deciding emancipation, B stays below the bar.", cites: [{source: S5, locator: "direct revelation"}]}], rationale: "Leans LIO, on the present course of events: miracles and direct revelation are not what he expects, and the decision rests on physical facts. He does not state that every event is closed to exception. Not B 4. Not B 2 as the value, because the war-as-woe sentence is a supposition."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "The war as woe due to those by whom the offense came sits inside 'If we shall suppose.' That is an offered reading, not a scored claim that God punishes persons. Not forced to 0."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "All knew that this interest was somehow the cause"}, {source: S1, locator: "Woe unto the world"}], how_known: "The address. Two domains (P27 anchor): the political cause is stated as known fact, and scripture supplies the moral meaning of the war.", alternatives: [{value: 1, note: "If the Bible's woe is the last word on the whole event, including its cause, D is 1.", cites: [{source: S1, locator: "judgments of the Lord"}]}], rationale: "He states the political cause in his own words: slavery was the interest that caused the war, and all knew it. He then takes the meaning of the war's length and suffering from scripture, the woe due to offenses, and from the judgments of the Lord. Observation decides the political fact. Scripture decides the moral reading. Neither is said to overrule the other."}
     E_scope: {value: UNKNOWN, how_known: "Both sides receiving the war is inside the same supposition, and it is about this war, not a rule for every kind of event (P7). Not scored."}
-  mid_basin: {value: UNKNOWN, how_known: "B_cause is UNKNOWN, which takes precedence (P19)."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 and B is 3, which would be the true branch, but B is at 0.5, under the 0.7 bar (P4).", note: "He would plot faded and hollow."}
   statements:
     - text: "Both read the same Bible and pray to the same God, and each invokes His aid against the other. ... The prayers of both could not be answered. That of neither has been answered fully. The Almighty has His own purposes."
       cites: [{source: S1, locator: "Second Inaugural"}]
@@ -119,8 +120,17 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-08
       note: "Gutenberg eBook 2659."
+    - text: "These are not, however, the days of miracles, and I suppose it will be granted that I am not to expect a direct revelation. I must study the plain physical facts of the case, ascertain what is possible, and learn what appears to be wise and right."
+      cites: [{source: S5, locator: "days of miracles"}, {source: S6, locator: "days of miracles"}]
+      date: "1862-09-13"
+      context: "Reply to the Chicago church committee that asked for a proclamation of emancipation. He has just said that he wants to know the will of Providence, and that if God would reveal his will to others he might reveal it directly to him."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "House Divided prints an excerpt adapted from Basler. Original Sources prints the Jameson text. The two copies agree on this sentence."
   changes_over_life: []
-  coder_notes: "Coder's call: CHRIST rather than below the bar, because the prayer and the living God are in his own voice, with the civic-rhetoric reading named as the alternative. Coder's call: A 0 rather than 1. Coder's call: B stays unknown. The war is not an account of nature. Coder's call: the span is 1863-1865, the addresses, not 1832. The September 1862 meditation on the divine will was not in this volume and was not scored. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: CHRIST rather than below the bar, because the prayer and the living God are in his own voice, with the civic-rhetoric reading named as the alternative. Coder's call: A 0 rather than 1. Coder's call: B 3 at 0.5 under P41 from the 1862 reply, with 2, 4, and below the bar as alternatives. Coder's call: the span stays 1863-1865. The 1862 reply is adult evidence and counts under P31. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -133,17 +143,17 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1863-1865", certainty: 0.7, cites: [{source: S2, locator: "1863"}, {source: S1, locator: "1865"}], how_known: "Same span as working_years."}
   age_at_first_lasting_contribution: {value: 54, certainty: 0.7, cites: [{source: S2, locator: "1809"}, {source: S2, locator: "1863"}], how_known: "1863 minus 1809, no month adjustment (P30)."}
-  first_evidence_of_lio_type_views: {value: "1865: the Second Inaugural (age 56). It states a God with his own purposes. It does not state a law of nature.", certainty: 0.7, cites: [{source: S1, locator: "March 4, 1865"}], how_known: "The address is the evidence read. Earlier speeches were not opened for this."}
-  lio_views_relative_to_major_work: {value: "during major work", rationale: "4 March 1865 is inside 1863-1865.", certainty: 0.7, cites: [{source: S1, locator: "1865"}], how_known: "The address is inside the span. He died on 15 April 1865."}
-  worldview_during_major_work: {value: "In the Second Inaugural he states a living God, the Almighty, who has his own purposes, and he prays in his own voice. He does not say how nature runs.", certainty: 0.7, cites: [{source: S1, locator: "the address"}], how_known: "The address is inside the span."}
+  first_evidence_of_lio_type_views: {value: "1862: these are not the days of miracles, and he must study the plain physical facts.", year: 1862, certainty: 0.5, cites: [{source: S5, locator: "1862"}], how_known: "The reply year. Earlier speeches were not opened for this."}
+  lio_views_relative_to_major_work: {value: "before major work", rationale: "13 September 1862 is before the span that starts in 1863. No change of view is documented.", certainty: 0.5, cites: [{source: S5, locator: "1862"}], how_known: "The reply date."}
+  worldview_during_major_work: {value: "In the Second Inaugural he states a living God, the Almighty, who has his own purposes, and he prays in his own voice. The 1862 reply, before the span, says these are not the days of miracles.", certainty: 0.5, cites: [{source: S1, locator: "the address"}, {source: S5, locator: "days of miracles"}], how_known: "The address is inside the span. The reply is the earlier sentence on miracles."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "no", rationale: "The address is a speech, not a definition-to-consequence system.", certainty: 0.5, cites: [{source: S1, locator: "the address"}], how_known: "Coder's reading."}
   form_acquired: {value: UNKNOWN, how_known: "No geometric form was found."}
   circle_present: {value: "no", rationale: "The Almighty has his own purposes. He is not identified with the world.", certainty: 0.7, cites: [{source: S1, locator: "His own purposes"}], how_known: "His sentence."}
-  reading: "Lane B, as belief, not a finding. A personal God with purposes of his own, distinct from both parties in the war. The fear hypothesis is not applied."
-  notes: "B is unknown, so he is not on the chart. The code and A do not put him there."
+  reading: "Lane B, as belief, not a finding. A personal God with purposes of his own, distinct from both parties in the war. B at 0.5 is not a completed mid-basin case. The fear hypothesis is not applied."
+  notes: "He would plot faded. mid_basin stays below the bar because B is at 0.5."
 
 religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
@@ -215,6 +225,28 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Abraham Lincoln"
+    year: 1862
+    citation: "Lincoln, Abraham. Reply to Emancipation Memorial Presented by Chicago Christians of All Denominations, 13 September 1862. House Divided, Dickinson College, excerpt adapted from Roy P. Basler, ed., Collected Works of Abraham Lincoln, 5:420-426. 'These are not, however, the days of miracles.' https://hd.housedivided.dickinson.edu/index.php/node/40405"
+    url: "https://hd.housedivided.dickinson.edu/index.php/node/40405"
+    accessed: 2026-12-26
+    reliability_note: "His reply, read in a college transcription adapted from the Collected Works. Used for B."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, timing]
+  - id: S6
+    type: primary
+    kind: "published work by the subject"
+    author: "Abraham Lincoln"
+    year: 1862
+    citation: "Lincoln, Abraham. Reply to a Committee from the Religious Denominations of Chicago, 13 September 1862. The Writings of Abraham Lincoln, volume 6, edited by J. Franklin Jameson, as printed by Original Sources. The same miracle sentence. https://www.originalsources.com/Document.aspx?DocID=R7UGQSV12JV32QN"
+    url: "https://www.originalsources.com/Document.aspx?DocID=R7UGQSV12JV32QN"
+    accessed: 2026-12-26
+    reliability_note: "A second web copy of the same reply. Used with S5 for the sentence."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Abraham Lincoln
@@ -223,7 +255,7 @@ sources:
 
 ## Summary
 
-Abraham Lincoln was born near Hodgenville, Kentucky, on 12 February 1809 and died in Washington on 15 April 1865 [S2, S3]. In the Second Inaugural of 4 March 1865 he says the Almighty has his own purposes, and he prays in his own voice [S1]. primary_system CHRIST at 0.7. A 0 at 0.7 (alternative 1). B is unknown: the speech is about the war, not the order of nature. D 2 at 0.7. mid_basin is unknown. He would not plot. The chart image was not redrawn.
+Abraham Lincoln was born near Hodgenville, Kentucky, on 12 February 1809 and died in Washington on 15 April 1865 [S2, S3]. In the Second Inaugural of 4 March 1865 he says the Almighty has his own purposes, and he prays in his own voice [S1]. On 13 September 1862 he says these are not the days of miracles, and that he must study the plain physical facts [S5, S6]. primary_system CHRIST at 0.7. A 0 at 0.7 (alternative 1). B 3 at 0.5. D 2 at 0.7. mid_basin stays below the bar. He would plot faded and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -239,7 +271,7 @@ His parents were Thomas Lincoln and Nancy Hanks [S2]. The pages read do not name
 
 ## Adult working worldview
 
-In the Second Inaugural both sides read the same Bible and pray to the same God, and the prayers of both could not be answered. The Almighty has his own purposes [S1]. He then supposes that slavery is an offense which, in the providence of God, must needs come, and that God gives both North and South the war as the woe due to those by whom the offense came [S1]. The supposition was not scored as a law of nature or as a ledger. The close is in his own voice: firmness in the right as God gives us to see the right [S1]. He states the political cause of the war himself, and takes the moral reading from scripture [S1].
+In the Second Inaugural both sides read the same Bible and pray to the same God, and the prayers of both could not be answered. The Almighty has his own purposes [S1]. He then supposes that slavery is an offense which, in the providence of God, must needs come, and that God gives both North and South the war as the woe due to those by whom the offense came [S1]. The supposition was not scored as a law of nature or as a ledger. It is the alternative 2 on B. The close is in his own voice: firmness in the right as God gives us to see the right [S1]. He states the political cause of the war himself, and takes the moral reading from scripture [S1]. In 1862 he says these are not the days of miracles [S5, S6]. B is 3 at 0.5.
 
 ## Heritage (context only)
 
@@ -251,13 +283,14 @@ The span used is 1863 to 1865. He was 54 in 1863 [S2]. The address is 4 March 18
 
 ## Lane B notes (labeled belief model)
 
-A personal God with purposes of his own. Not the circle. Belief, not a finding. B is unknown, so he is not on the chart.
+A personal God with purposes of his own. Not the circle. Belief, not a finding. He would plot faded.
 
 ## Open questions
 
-The 1862 meditation was not in this volume. A letter that names a denomination, or that says how nature runs, could move the code or B.
+A letter that names a denomination. A sentence that says nature has no exceptions, which could move B from 3 toward 4.
 
 ## Research log
 
 - 2026-12-08: Read the Second Inaugural in Gutenberg eBook 2659 (Lapsley, volume 7) and the 1911 Britannica article on Wikisource. Read the National Park Service page for the dates and the office. Did not open the 1862 meditation or the first inaugural.
+- 2026-12-26: Read the 13 September 1862 reply in the House Divided excerpt and in the Original Sources printing of the Jameson text. The miracle sentence agrees. B scored 3 at 0.5 under P41.
 ---

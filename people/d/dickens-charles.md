@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-08)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-08
-  last_updated: 2026-12-08
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-08, by: "Grok Bot", summary: "Record created. Life from Britannica and the Dickens Project chronology. Three letters in the 1880 Letters, volume 2 (Gutenberg eBook 25853): to Frank Stone, 13 December 1858; to Henry Dickens, 15 October 1868; to Edward Dickens, 1868. primary_system CHRIST at 0.7. A 0 at 0.7. B UNKNOWN. D 1 at 0.7. C BELOW_THRESHOLD. E UNKNOWN. mid_basin UNKNOWN. Would not plot. The novels were not scored. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "Checked Household Words, 17 January 1852, New Discoveries in Ghosts. Later notes attribute the piece to Henry Morley. B stays unknown. Would not plot."}
 
 identity:
   id: dickens-charles
@@ -88,7 +89,7 @@ worldview:
     - {code: CLTHEI, reason: "Against as the code: a personal Saviour is in the letters. He does not say God breaks the course of nature. The confession he names is the Christian religion from Christ."}
   lio_axes:
     A_locus: {value: 0, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "our Saviour"}, {source: S1, locator: "from Christ Himself"}], how_known: "The 1868 letters to Henry and to Edward, and the 1858 letter to Stone. Private letters, so not 1.0.", alternatives: [{value: 1, note: "Nothing in the letters places God inside the world. If prayer is read as God at work in events, the letters do not say that.", cites: [{source: S1, locator: "private prayers"}]}], rationale: "Transcendent pole: he bows before the character of our Saviour, and he impresses the Christian religion as it came from Christ. The world is not said to be that Christ."}
-    B_cause: {value: UNKNOWN, how_known: "The letters of 13 December 1858, 25 October 1864, 15 October 1868, and the 1868 letter to Edward were read for this point. They speak of the New Testament, the Saviour, the Church's quarrels, and prayer. They do not say how nature runs, and they do not mention a miracle in events. He is not a scientist (P30). Not guessed."}
+    B_cause: {value: UNKNOWN, how_known: "The letters of 13 December 1858, 25 October 1864, 15 October 1868, and the 1868 letter to Edward were read for this point. They speak of the New Testament, the Saviour, the Church's quarrels, and prayer. They do not say how nature runs, and they do not mention a miracle in events. The Household Words piece of 17 January 1852, New Discoveries in Ghosts, says spectres are not supernatural. Two later scholarly notes attribute that piece to Henry Morley, so it is not scored as Dickens's sentence (P42). He is not a scientist (P30). Not guessed."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "The 25 October 1864 letter mocks the churches' many forms of consignment to eternal damnation. That is an attack on their articles, not his own ledger. Not guessed."}
     D_authority: {value: 1, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "one unfailing guide"}, {source: S1, locator: "13 December 1858"}], how_known: "The letters. Alternative 2 if men's private judgment is a second domain beside the book.", alternatives: [{value: 2, note: "He wants the Church to allow discussion and private judgment, and he sets aside the interpretations of men. If that judgment is a domain the book does not rule, D is 2.", cites: [{source: S1, locator: "private judgment"}]}], rationale: "The New Testament is the one unfailing guide, and the sufficient guide in itself. He sets aside the interpretations and inventions of men, and he refuses to force the Old Testament into alliance with it. The book leads. He does not say observation outranks it."}
     E_scope: {value: UNKNOWN, how_known: "The letters do not say whether the same natural rules hold for every kind of thing. Salvation and the churches' damnation articles are not scored on E (P7)."}
@@ -261,4 +262,5 @@ A sentence on law or miracle. The unpublished account of the New Testament he wr
 ## Research log
 
 - 2026-12-08: Read the 1858 letter to Stone, the 1864 letter to Cerjat, and the 1868 letters to Henry and Edward in Gutenberg eBook 25853. Read the Britannica scholars article and the Dickens Project chronology. Did not open the novels or the will.
+- 2026-12-26: Read Household Words, 17 January 1852, New Discoveries in Ghosts. Later notes attribute the piece to Henry Morley. Not scored as Dickens. B stays unknown.
 ---
