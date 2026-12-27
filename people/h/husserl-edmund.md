@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. A 1 at 0.7 from the 21 April 1938 letter to Ingarden: God has received him in grace and allowed him to die. B stays below the bar. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 3 at 0.5. Ideas I, section 58, says the material world can be determined as the appearance of a physical nature standing under exact natural laws. He does not say the laws have no exceptions. A stays 1. Would plot faded and hollow. mid_basin stays below the bar because B is at 0.5."}
 
 identity:
   id: husserl-edmund
@@ -86,11 +87,11 @@ worldview:
     - {code: JUDA, reason: "Against for the adult years: the biography says he was baptized in 1886. The family is heritage."}
   lio_axes:
     A_locus: {value: 1, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "21 April 1938"}], how_known: "One quotation of the letter, so not 1.0. The 1968 book was not opened.", alternatives: [{value: 0, note: "If a God who receives him in grace and allows him to die is a person outside the world, A is 0. The letter does not say outside.", cites: [{source: S2, locator: "Gnaden"}]}], rationale: "Leans to a personal God. He says God has received him and has allowed him to die. He does not say that God is outside the world, and he does not identify God with the world."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist under P30. The letter is about his death, not about whether physical events have exceptions.", note: "Logical Investigations was not opened for a sentence on events."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S4, locator: "section 58"}], how_known: "Scored on the account of nature (P6). He is not a scientist under P30. Ideas I, section 58, says the material world can be determined as the appearance of a physical nature standing under exact natural laws. He does not say the laws have no exceptions, so not 4. Certainty 0.5 because the sentence sits inside a section that then suspends the question of God, and because the English is a translation read in a web PDF. Alternative BELOW_THRESHOLD if the sentence only reports what the mathematical sciences determine, and is not his account of how events go. Alternative 2 if the unfinished teleology, and the ground that is not a thingly cause, is a live exception in events.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'can be determined' only describes the sciences, B stays below the bar. The same section says natural-scientific explanations according to natural laws do not finish the teleology.", cites: [{source: S4, locator: "section 58"}]}, {value: 2, note: "If the ground asked for after the laws is a live action in events, B is 2. He says that ground does not have the sense of a thingly causal cause.", cites: [{source: S4, locator: "thingly causal cause"}]}], rationale: "Leans LIO, on nature: physical nature stands under exact natural laws. The later question of a ground is not stated as a break in those laws. Not B 4, because he does not rule exceptions out."}
     C_ledger: {value: UNKNOWN, how_known: "Grace at death is not a stated judgment of persons."}
     D_authority: {value: UNKNOWN, how_known: "The letter does not say what settles a question."}
     E_scope: {value: UNKNOWN, how_known: "No statement that the rules differ for a group (P7)."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1. B is below the bar. The false branch that uses A at most 1 needs B at most 1. B is not scored.", note: "He would not plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1 at 0.7. B is 3 at 0.5. The true branch needs both at 0.7 (P4).", note: "He would plot faded and hollow. If B later reaches 0.7, the true branch would be available, because A is 1 and the alternative 0 is also at most 1."}
   statements:
     - text: "Gott hat mich in Gnaden aufgenommen. Er hat mich erlaubt, zu sterben."
       cites: [{source: S2, locator: "p. LXXXVIII of the 1968 Ingarden letters, as quoted"}]
@@ -101,9 +102,18 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-12-12
       note: "The German is the sentence in the article. In English: God has received me in grace. He has allowed me to die. A 1906 note that says 'O God' and asks for divine assistance was seen in another paper and was not used. A blog's English of the 1919 Metzger letter was not used."
+    - text: "At the same time, as far as its material substratum is concerned, this very world can be determined as the “appearance” of a physical nature, standing under exact natural laws, in the theoretical thinking of the mathematical natural sciences."
+      cites: [{source: S4, locator: "section 58"}]
+      date: "1913"
+      context: "Ideas, First Book, section 58, after he has said the reduced world constitutes itself as a correlate of consciousness. He is describing how that world can be determined, before he asks for a ground that is not a thingly cause."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "Read in Dahlstrom's English of the 1913 text, in a web PDF. The German was not compared. The curly quotes are the PDF's."
   changes_over_life:
     - {value: "Baptized in the Evangelical Church on 26 April 1886, before Logical Investigations.", certainty: 0.7, cites: [{source: S1, locator: "1886"}], how_known: "Drummond."}
-  coder_notes: "Coder's call: A is 1, not 0, because the letter does not say God is outside the world. B stays below the bar. He would not plot. The 1968 letter book was not opened. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A is 1, not 0, because the letter does not say God is outside the world. Coder's call: B 3 at 0.5 from Ideas I, section 58. The exact-laws sentence is his account of physical nature, and the suspension of God in the same section is why the certainty stays at 0.5. He would plot faded and hollow. The 1968 letter book was not opened. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -116,9 +126,9 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1900-1938", certainty: 0.7, cites: [{source: S1, locator: "1900"}, {source: S1, locator: "1938"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 41, certainty: 0.7, cites: [{source: S1, locator: "1859"}, {source: S1, locator: "1900"}], how_known: "1900 minus 1859, no month adjustment (P30)."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 1. No axis is at 3 or 4 with certainty 0.7."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The letter is inside the span and is not a LIO-type score.", certainty: 0.7, cites: [{source: S2, locator: "1938"}], how_known: "The letter date."}
-  worldview_during_major_work: {value: "The letter is dated 21 April 1938, inside the span.", certainty: 0.7, cites: [{source: S2, locator: "21 April 1938"}], how_known: "The article."}
+  first_evidence_of_lio_type_views: {value: "Ideas, First Book, section 58: physical nature standing under exact natural laws.", year: 1913, certainty: 0.5, cites: [{source: S4, locator: "1913"}], how_known: "The translator's note dates the original publication to 1913. Logical Investigations was not opened for an earlier sentence. Earlier works not read."}
+  lio_views_relative_to_major_work: {value: "during major work", rationale: "1913 is inside the span that starts in 1900.", certainty: 0.5, cites: [{source: S4, locator: "1913"}], how_known: "The publication year. Earlier works not read."}
+  worldview_during_major_work: {value: "Ideas I is 1913, and the letter is dated 21 April 1938, both inside the span.", certainty: 0.7, cites: [{source: S4, locator: "1913"}, {source: S2, locator: "21 April 1938"}], how_known: "The translation note and the article."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
@@ -153,9 +163,11 @@ review:
   data_quality_flags:
     - "The 1968 Ingarden letter book was not opened. The German sentence was read as quoted in a journal."
     - "Life dates are from one dictionary, read in a web copy of the book."
+    - "Ideas I, section 58, was read in Dahlstrom's English, in a web PDF. The German was not compared."
   open_questions:
-    - "A sentence on whether physical events have exceptions. That would move B."
+    - "The German of Ideas I, section 58, if opened, would confirm the exact-laws sentence."
     - "The 1968 book, if opened, would confirm the letter page."
+    - "Logical Investigations, if opened, might date an earlier sentence on events."
 
 sources:
   - id: S1
@@ -188,6 +200,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: "published work by the subject"
+    author: "Edmund Husserl"
+    year: 1913
+    citation: "Husserl, Edmund. Ideas for a Pure Phenomenology and Phenomenological Philosophy. First Book. Translated by Daniel O. Dahlstrom. Indianapolis: Hackett, 2014. Section 58, 'The transcendence of God suspended.' Original: Ideen zu einer reinen Phänomenologie, Erstes Buch. Tübingen: Niemeyer, 1913. Web PDF. https://attachments.are.na/4500418/1714f887abed7c84ccc795cab21c73c9.pdf"
+    url: "https://attachments.are.na/4500418/1714f887abed7c84ccc795cab21c73c9.pdf"
+    accessed: 2026-12-26
+    reliability_note: "Dahlstrom's translation of the 1913 text, read in a web PDF. The German was not compared. Used for B."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, timing]
 ---
 
 # Edmund Husserl
@@ -196,7 +219,7 @@ sources:
 
 ## Summary
 
-Edmund Husserl was born in Prossnitz on 8 April 1859 and died on 27 April 1938 [S1]. *Logical Investigations* appeared in 1900 [S1]. On 21 April 1938 he wrote to Roman Ingarden that God had received him in grace and had allowed him to die [S2]. primary_system is CHRIST. A is 1 at 0.7. B stays below the bar. He would not plot. The chart image was not redrawn.
+Edmund Husserl was born in Prossnitz on 8 April 1859 and died on 27 April 1938 [S1]. *Logical Investigations* appeared in 1900 [S1]. On 21 April 1938 he wrote to Roman Ingarden that God had received him in grace and had allowed him to die [S2]. In Ideas I, section 58, he says the material world can be determined as the appearance of a physical nature standing under exact natural laws [S4]. primary_system is CHRIST. A is 1 at 0.7. B is 3 at 0.5. He would plot faded and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -212,7 +235,7 @@ Assimilated Jewish parents, and a father the biography calls not devout [S1]. Th
 
 ## Adult working worldview
 
-The last letter addresses a God who receives him and allows him to die [S2]. A is 1, because the letter does not say that God is outside the world. The letter is about his death, not about whether physical events have exceptions, so B stays below the bar. mid_basin stays below the bar because B is unset.
+The last letter addresses a God who receives him and allows him to die [S2]. A is 1, because the letter does not say that God is outside the world. Ideas I says physical nature stands under exact natural laws [S4]. B is 3 at 0.5. mid_basin stays below the bar because B is at 0.5. He would plot faded and hollow.
 
 ## Heritage (context only)
 
@@ -220,7 +243,7 @@ The Jewish family and the 1886 baptism are the heritage and the change [S1]. Not
 
 ## Timing
 
-He was 41 in 1900 [S1]. No axis is at 3 or 4 with certainty 0.7.
+He was 41 in 1900 [S1]. The exact-laws sentence is 1913, inside the span [S4]. Earlier works were not read for an earlier sentence.
 
 ## Lane B notes (labeled belief model)
 
@@ -228,8 +251,9 @@ The lasting work is a logic [S1]. The letter does not identify God with the worl
 
 ## Open questions
 
-A sentence on physical events, which would move B. The 1968 letter book was not opened.
+The German of Ideas I, section 58. The 1968 letter book was not opened.
 
 ## Research log
 
 - 2026-12-12: Read Drummond's dictionary in a web copy for the life, the 1886 baptism, and the 1900 book. Read Ghigi's article for the German of the 21 April 1938 letter. The 1968 book was not opened. A 1906 note and a blog's English of the 1919 Metzger letter were not used.
+- 2026-12-26: Read Ideas I, section 58, in Dahlstrom's English, in a web PDF. B moved to 3 at 0.5. The German was not compared. Logical Investigations was not opened.
