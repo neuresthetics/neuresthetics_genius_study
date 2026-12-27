@@ -302,5 +302,5 @@ A sentence that places God outside the world, or that says the resurrection happ
 
 ## Research log
 
-- 2026-12-26: Read the Nobel autobiographical note, the Optica article, and the archive compilation page. The oral history was not opened.
+- 2026-12-26: Read the Nobel autobiographical note, the Optica article, and the archive compilation page [S2]. The oral history was not opened.
 - 2026-12-26: Opened the 1996 Bancroft oral history and Schawlow's answers in Cosmos, Bios, Theos. A moved to 1 at 0.5. The code moved to CHRIST at 0.5. B stayed 3 at 0.5.
