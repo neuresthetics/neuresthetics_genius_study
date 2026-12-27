@@ -1,6 +1,13 @@
 # Changelog
 
 
+## 2026-12-26 — Core drafts and chart refresh (Grok Bot)
+
+- More core records were added on this branch, including Ptolemy, Cicero, Giuseppe Verdi, Paul Feyerabend, and Arnold Toynbee. Ptolemy would plot faded: the Almagest preface says the first cause can be thought of as an invisible and motionless deity, completely separated from perceptible reality, and B is 3 at 0.5 from the astronomy. Cicero, Verdi, Feyerabend, and Toynbee would not plot.
+- Evans-Pritchard's Theories of Primitive Religion was opened. The natural-law sentence is about primitive usage. B stays below the bar.
+- Al-Tabari's Rosenthal preface was re-read. The sun and the moon run constantly. B stays below the bar.
+- The score charts were regenerated on 2026-12-26. 139 plotted (68 dark, 71 faded) and 311 not scorable. Core coded 437 / 441. Person files 450. Validator run at wrap-up. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided. Frost's mid_basin was not decided either. Kepler was left as-is.
+
 ## 2026-12-14 — Frost and Evans-Pritchard (Grok Bot)
 
 - Robert Frost added from Thompson's Selected Letters (chronology and the Untermeyer letters of 11 January 1916 and 27 October 1917) and Accidentally on Purpose in In the Clearing. A 1 at 0.7. B 2 at 0.7. CHRIST at 0.5 because the Elliott page was not opened. mid_basin has no branch and was not decided. He would plot, dark and hollow. The chart image was not redrawn.
