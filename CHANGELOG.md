@@ -3,10 +3,11 @@
 
 ## 2026-12-26 — Core drafts and chart refresh (Grok Bot)
 
-- More core records were added on this branch, including Ptolemy, Cicero, Giuseppe Verdi, Paul Feyerabend, and Arnold Toynbee. Ptolemy would plot faded: the Almagest preface says the first cause can be thought of as an invisible and motionless deity, completely separated from perceptible reality, and B is 3 at 0.5 from the astronomy. Cicero, Verdi, Feyerabend, and Toynbee would not plot.
-- Evans-Pritchard's Theories of Primitive Religion was opened. The natural-law sentence is about primitive usage. B stays below the bar.
-- Al-Tabari's Rosenthal preface was re-read. The sun and the moon run constantly. B stays below the bar.
-- The score charts were regenerated on 2026-12-26. 139 plotted (68 dark, 71 faded) and 311 not scorable. Core coded 437 / 441. Person files 450. Validator run at wrap-up. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided. Frost's mid_basin was not decided either. Kepler was left as-is.
+- 166 core records were added on this branch. Five of the new records would plot, all faded: Alain Badiou, Arthur Schawlow, Murray Gell-Mann, Pierre Duhem, and Ptolemy. Ptolemy: the Almagest preface says the first cause can be thought of as an invisible and motionless deity, completely separated from perceptible reality, and B is 3 at 0.5 from the astronomy. The other 161 new records would not plot.
+- Existing files that newly plot: Desmond Tutu (B 3 at 0.7; dark), bell hooks (B 2 at 0.7; dark), Edith Stein (B 2 at 0.7; dark), Walt Whitman (B 4 at 0.7; dark), Abraham Lincoln (B 3 at 0.5; faded), Edmund Husserl (B 3 at 0.5; faded), Aldous Huxley (B 3 at 0.5; faded), W.V.O. Quine (A 4 at 0.5; faded), and Jean-Paul Sartre (B 3 at 0.5; faded). hooks and Stein have mid_basin TODO: A is at most 1 and B is 2, so the test has no branch. That was not decided.
+- Checks that did not settle B or A: Evans-Pritchard (Theories of Primitive Religion, Nuer Religion, Azande), al-Tabari (Rosenthal preface), Mary Douglas (Purity and Danger), Anthony Leggett, Allen Newell, Charles Dickens, and Simone de Beauvoir. Kripke, Rodin, and Boccaccio were not reopened. Kepler was left as-is.
+- Four core names still have no person file: Epictetus, Giordano Bruno, Pierre Bourdieu, and Vilfredo Pareto.
+- The score charts were regenerated on 2026-12-26. 139 plotted (68 dark, 71 faded) and 311 not scorable. Core coded 437 / 441. Person files 450. Validator 450/450 person files, plus the template. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided. Frost's mid_basin was not decided either.
 
 ## 2026-12-14 — Frost and Evans-Pritchard (Grok Bot)
 
