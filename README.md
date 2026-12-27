@@ -26,12 +26,12 @@ Most talk about genius and belief leans on anecdotes or summary labels. Here the
 | Item | Status |
 |---|---|
 | Roster people | 1,380: 441 core, 33 provisional, 17 review, 889 new names still need a status |
-| People coded (of core) | 269 / 441 (draft, unreviewed) |
+| People coded (of core) | 437 / 441 (draft, unreviewed) |
 | Belief systems sourced | 77 / 77 (P46; plus 0 sourced, unscored; 0 stubs) |
 | Decisions settled | 65 / 65 |
 | Audits | Early work: 9 blind lens runs on four claim packets — see [reports/audit_2026-10-02.md](reports/audit_2026-10-02.md). Stage 3 person batches and belief-system batches S1–S12 were each blind-audited with fixes applied. Rulings live in [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md); batch-by-batch history is in [CHANGELOG.md](CHANGELOG.md). |
 | Latest tag | `v8.0-alpha` (prerelease) |
-| Next steps | Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. It supersedes open PRs #6, #7, and #8, which are not merged. Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. Fourteen new core records were added on 2026-12-07, including Marcus Aurelius, Benjamin Franklin, Seneca, Abdus Salam, and Alessandro Volta. On 2026-12-08 Marcus Aurelius's B fell below the bar, Seneca's eternal-law paragraph was re-read and kept. Florence Nightingale, John Dewey, Walt Whitman, Ayn Rand, Mark Twain, and Charles Dickens were added. On 2026-12-08 Salam's laws sentence was read in his 1980 speech, Seneca's Natural Questions 2.45 moved A from 3 to 4, Mill's Logic scored B at 3, Hurston was added from Dust Tracks, and Lincoln was added from the Second Inaugural. The score charts were regenerated on 2026-12-08. The face strip and brain-mountain image were left as they were. On 2026-12-12 Jocelyn Bell Burnell, Frank Wilczek, Rita Levi-Montalcini, Thomas Nagel, Abraham Maslow, Alasdair MacIntyre, Hilary Putnam, Hans Eysenck, and Emile Durkheim were added. Maslow's where-God axis stays below the bar. MacIntyre's mid_basin has no branch because B is 2. The score charts were regenerated on 2026-12-12. The face strip and the brain-mountain image were left as they were. Later on 2026-12-12 Edmund Husserl was added. He would not plot: the 21 April 1938 letter says God has received him in grace, which is a locus, and it is not a statement about physical events. Edith Stein was added. She would not plot: the 1936 book says that from God's point of view nothing in her life is accidental, which is a locus, and it is not a statement about physical events. Linus Torvalds, Ahmed Zewail, Anthony Leggett, Desmond Tutu, Maria Gaetana Agnesi, Eric Kandel, W.V.O. Quine, bell hooks, Saul Kripke, Albrecht von Haller, Aldous Huxley, Auguste Rodin, Giovanni Boccaccio, Andrea Palladio, and Allen Newell were added. Agnesi, Haller, and Palladio would plot dark. Newell would not plot: the world governed by physics is B 3 at 0.5, and apostate Christian is not a locus. Palladio's mid_basin is true at 0.7: the world is a machine whose motion preserves itself, completed by one word. Torvalds, Zewail, and Kandel would plot faded. Leggett, Tutu, Quine, hooks, Kripke, Huxley, Rodin, and Boccaccio would not plot: a needed axis stays unsettled. Huxley's where-God axis is 2, transcendent and immanent at once. Haller's mid_basin stays below the bar because one reading of motion derived from God is B 2. Agnesi's mid_basin stays below the bar because one reading of providence is B 2. Simon Schaffer was added. He would not plot: he says he is an atheist, and he does not say whether events have exceptions. mid_basin is false because A is 4. John Dupré was added. He would plot faded: a refusal of deities is A 4 at 0.5, and B is 3 at 0.5 because that refusal is not a stated ban on every exception. Antonin Scalia was added. He would plot dark, on the interventionist side: Christ was God, and miracles are not to be ruled out, while visible possession is no longer common. mid_basin is false. Mary Douglas was added. She would not plot: in 1987 she says God looks after himself, and she does not say whether events have exceptions. Al-Tabari was added. He would not plot: the History preface confesses one God, creator, with no partner, and it does not say whether events have exceptions. Albert Hofmann was added. He would plot faded: being one with God as the comprehensive reality is A 2, because the promise he adopts still names a Father, and B is 3 at 0.5 from the chemistry. Hurston's 1942 religion chapter was checked in a transcription and the scores stayed. Salam's 1989 page 251 is still unread. The score charts were regenerated again on 2026-12-12 after these people were added. They show 124 plotted (63 dark, 61 faded) and 158 not scorable. The face strip and the brain-mountain image were left as they were. Augustine mid_basin under P4 remains open. Revised rubric has not started. Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md). |
+| Next steps | Schema 1.4 on this branch carries primary_domain, contribution.era_bucket, and religion_conformity together. It supersedes open PRs #6, #7, and #8, which are not merged. Jason lifted the P50 freeze on 2026-12-06 at 7:09 PM Pacific. The 2026-10-21 text is kept as history. Fourteen new core records were added on 2026-12-07, including Marcus Aurelius, Benjamin Franklin, Seneca, Abdus Salam, and Alessandro Volta. On 2026-12-08 Marcus Aurelius's B fell below the bar, Seneca's eternal-law paragraph was re-read and kept. Florence Nightingale, John Dewey, Walt Whitman, Ayn Rand, Mark Twain, and Charles Dickens were added. On 2026-12-08 Salam's laws sentence was read in his 1980 speech, Seneca's Natural Questions 2.45 moved A from 3 to 4, Mill's Logic scored B at 3, Hurston was added from Dust Tracks, and Lincoln was added from the Second Inaugural. The score charts were regenerated on 2026-12-08. The face strip and brain-mountain image were left as they were. On 2026-12-12 Jocelyn Bell Burnell, Frank Wilczek, Rita Levi-Montalcini, Thomas Nagel, Abraham Maslow, Alasdair MacIntyre, Hilary Putnam, Hans Eysenck, and Emile Durkheim were added. Maslow's where-God axis stays below the bar. MacIntyre's mid_basin has no branch because B is 2. The score charts were regenerated on 2026-12-12. The face strip and the brain-mountain image were left as they were. Later on 2026-12-12 Edmund Husserl was added. He would not plot: the 21 April 1938 letter says God has received him in grace, which is a locus, and it is not a statement about physical events. Edith Stein was added. She would not plot: the 1936 book says that from God's point of view nothing in her life is accidental, which is a locus, and it is not a statement about physical events. Linus Torvalds, Ahmed Zewail, Anthony Leggett, Desmond Tutu, Maria Gaetana Agnesi, Eric Kandel, W.V.O. Quine, bell hooks, Saul Kripke, Albrecht von Haller, Aldous Huxley, Auguste Rodin, Giovanni Boccaccio, Andrea Palladio, and Allen Newell were added. Agnesi, Haller, and Palladio would plot dark. Newell would not plot: the world governed by physics is B 3 at 0.5, and apostate Christian is not a locus. Palladio's mid_basin is true at 0.7: the world is a machine whose motion preserves itself, completed by one word. Torvalds, Zewail, and Kandel would plot faded. Leggett, Tutu, Quine, hooks, Kripke, Huxley, Rodin, and Boccaccio would not plot: a needed axis stays unsettled. Huxley's where-God axis is 2, transcendent and immanent at once. Haller's mid_basin stays below the bar because one reading of motion derived from God is B 2. Agnesi's mid_basin stays below the bar because one reading of providence is B 2. Simon Schaffer was added. He would not plot: he says he is an atheist, and he does not say whether events have exceptions. mid_basin is false because A is 4. John Dupré was added. He would plot faded: a refusal of deities is A 4 at 0.5, and B is 3 at 0.5 because that refusal is not a stated ban on every exception. Antonin Scalia was added. He would plot dark, on the interventionist side: Christ was God, and miracles are not to be ruled out, while visible possession is no longer common. mid_basin is false. Mary Douglas was added. She would not plot: in 1987 she says God looks after himself, and she does not say whether events have exceptions. Al-Tabari was added. He would not plot: the History preface confesses one God, creator, with no partner, and it does not say whether events have exceptions. Albert Hofmann was added. He would plot faded: being one with God as the comprehensive reality is A 2, because the promise he adopts still names a Father, and B is 3 at 0.5 from the chemistry. Hurston's 1942 religion chapter was checked in a transcription and the scores stayed. Salam's 1989 page 251 is still unread. The score charts were regenerated again on 2026-12-12 after these people were added. They show 124 plotted (63 dark, 61 faded) and 158 not scorable. The face strip and the brain-mountain image were left as they were. On 2026-12-14 Robert Frost and E. E. Evans-Pritchard were added. Frost would plot dark and hollow: there is one God, still One, and the universe is rings that had a purpose from the first, so B is 2. mid_basin has no branch and was not decided. Evans-Pritchard would not plot: the 1973 essay says he is a Catholic, and divine support in his dangers is not an account of nature. The score charts were not regenerated. The person files would show 125 plotted (64 dark, 61 faded) and 159 not scorable. The face strip and the brain-mountain image were left as they were. On 2026-12-26, 166 core records were added. Five of the new records would plot faded: Badiou, Schawlow, Gell-Mann, Duhem, and Ptolemy. Ptolemy would plot faded: the Almagest preface says the first cause can be thought of as an invisible and motionless deity, and B is 3 at 0.5 from the astronomy. Tutu, hooks, Stein, and Whitman newly plot dark. Lincoln, Husserl, Huxley, Quine, and Sartre newly plot faded. Evans-Pritchard's Theories of Primitive Religion and al-Tabari's preface were re-read, and B stayed below the bar. Four core names still have no file: Epictetus, Bruno, Bourdieu, and Pareto. The score charts were regenerated on 2026-12-26. They show 139 plotted (68 dark, 71 faded) and 311 not scorable. The face strip and the brain-mountain image were left as they were. Augustine mid_basin under P4 remains open. Frost's mid_basin was not decided. Revised rubric has not started. Details: [docs/OPEN_DECISIONS.md](docs/OPEN_DECISIONS.md), [CHANGELOG.md](CHANGELOG.md). |
 
 <!-- END GENERATED: progress -->
 
@@ -50,94 +50,183 @@ python3 scripts/make_figures.py --fullweight # sensitivity view only
 
 ![Draft person scores: where coded people fall on where God is against how things happen, with no region marked](figures/people_cause_locus.png)
 
-The image is the drawing regenerated on 2026-12-12. It shows 124 plotted people, 63 dark and 61 faded. The caption below is computed from the person files. Drafts only, not a result. The face strip above and the brain-mountain image at the end were left as they were.
+The image was regenerated on 2026-12-26. It shows 139 plotted people, 68 dark and 71 faded. The caption below is computed from the person files. Drafts only, not a result. The face strip above and the brain-mountain image at the end were left as they were.
 
 <!-- BEGIN GENERATED: people_chart_caption -->
-*Draft person scores: where God is (up the chart) against how things happen (across the chart). No region is marked. Plotted: the 124 coded people with both axes scored; every plotted person is B_cause 1, 2, 3 or 4. **Interview voice (P43):** Igor Stravinsky (A 0, B 2) rests on interview statements of disputed wording (for Stravinsky, the Craft books), capped at 0.5 and drawn faded; 11 plotted people score left of B 3 (Augustine, Eddington, Hegel, Ibn Khaldun, James, MacIntyre, Nagel, Pascal, Scalia, Stravinsky, Twain). **Not scorable yet:** 158 coded people lack a score on at least one axis (46 with no A_locus score, 43 with no B_cause score, 69 with neither; the value is UNKNOWN or BELOW_THRESHOLD). They are not plotted and are left out of every count here. These are unreviewed, hand-picked drafts, not a sample, and there is no base rate for any era, so the chart shows only where these people fall, not a pattern or a rate. Each surname sits next to its dot. A faded dot is a less certain score (below 0.7 on at least one axis).*
+*Draft person scores: where God is (up the chart) against how things happen (across the chart). No region is marked. Plotted: the 139 coded people with both axes scored; every plotted person is B_cause 1, 2, 3 or 4. **Interview voice (P43):** Igor Stravinsky (A 0, B 2) rests on interview statements of disputed wording (for Stravinsky, the Craft books), capped at 0.5 and drawn faded; 14 plotted people score left of B 3 (Augustine, Eddington, Frost, Hegel, hooks, Ibn Khaldun, James, MacIntyre, Nagel, Pascal, Scalia, Stein, Stravinsky, Twain). **Not scorable yet:** 311 coded people lack a score on at least one axis (83 with no A_locus score, 44 with no B_cause score, 184 with neither; the value is UNKNOWN or BELOW_THRESHOLD). They are not plotted and are left out of every count here. These are unreviewed, hand-picked drafts, not a sample, and there is no base rate for any era, so the chart shows only where these people fall, not a pattern or a rate. Each surname sits next to its dot. A faded dot is a less certain score (below 0.7 on at least one axis).*
 <!-- END GENERATED: people_chart_caption -->
 
 #### Including weaker scores (sensitivity view)
 
-The main person chart above fades any dot with certainty below 0.7, so you can see what rests on firmer ground. The full-weight image below is the 2026-12-12 drawing of those **124 people** at full weight — including the **61** whose best public evidence only clears 0.5 — while hollow rings still mark a single source. The face strip and the brain-mountain image were not redrawn.
+The main person chart above fades any dot with certainty below 0.7, so you can see what rests on firmer ground. The full-weight image below is the 2026-12-26 drawing of those **139 people** at full weight — including the **71** whose best public evidence only clears 0.5 — while hollow rings still mark a single source. The face strip and the brain-mountain image were not redrawn.
 
 That view is not a claim that weak evidence equals strong evidence. It is an illustration: the cloud of placements does not vanish when you stop visually discounting soft scores. It also marks a hard stop. Analysis is "enough" here when further reading would not move someone onto the grid or change a rule — only deepen a footnote. Complete coverage of every remembered genius is impossible; honest gaps are part of the work. Drafts only — no results yet. Lane A stays descriptive.
 
-![Same 124 people at full weight: certainty fade removed; hollow ring still marks a single source](figures/people_cause_locus_fullweight.png)
+![Same 139 people at full weight: certainty fade removed; hollow ring still marks a single source](figures/people_cause_locus_fullweight.png)
 
-*Full-weight sensitivity view of the 124 plotted people (61 would be faded on the main chart). Fade off; hollow = single source. Not a result. Regenerated on 2026-12-12 with `python3 scripts/make_figures.py --fullweight`.*
+*Full-weight sensitivity view of the 139 plotted people (71 would be faded on the main chart). Fade off; hollow = single source. Not a result. Regenerated on 2026-12-26 with `python3 scripts/make_figures.py --fullweight`.*
 
 <details>
-<summary><strong>People not yet on the chart</strong> (158 — click to expand)</summary>
+<summary><strong>People not yet on the chart</strong> (311 — click to expand)</summary>
 
-The 158 coded people below are not on the chart because at least one axis has no settled score yet — either no public own-voice claim was found, or the best evidence never clears the bar. They are left out of every chart count. One line each; regenerate with `python3 scripts/progress_status.py`. Drafts only — no results yet.
+The 311 coded people below are not on the chart because at least one axis has no settled score yet — either no public own-voice claim was found, or the best evidence never clears the bar. They are left out of every chart count. One line each; regenerate with `python3 scripts/progress_status.py`. Drafts only — no results yet.
 
 <!-- BEGIN GENERATED: not_scorable -->
-- **Abraham Lincoln** — No settled score for how nature runs; where-God score is in place.
+- **A.R. Radcliffe-Brown** — No settled score for where God is or how nature runs.
+- **Aaron Ciechanover** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Abraham Maslow** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Abu al-Qasim al-Zahrawi** — No settled score for where God is; nature-side score is in place.
 - **Ada Yonath** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Adam Przeworski** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Adele Goldberg** — No settled score for where God is or how nature runs.
+- **Adi Shamir** — No settled score for where God is or how nature runs.
 - **Akira Kurosawa** — Where God sits and how nature runs both never clear the evidence bar.
+- **Al-Baladhuri** — No settled score for where God is or how nature runs.
+- **Al-Masudi** — No settled score for where God is or how nature runs.
 - **Al-Tabari** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Alain Touraine** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Alan Baker** — No settled score for where God is; how nature runs never clears the evidence bar.
+- **Alan Gewirth** — No settled score for where God is or how nature runs.
+- **Alan Hodgkin** — No settled score for where God is; nature-side score is in place.
 - **Alan Turing** — Where God sits never clears the evidence bar; nature-side score is in place.
-- **Aldous Huxley** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Albert Sabin** — No settled score for where God is; nature-side score is in place.
+- **Albert Schweitzer** — No settled score for how nature runs; where-God score is in place.
+- **Aleksandr Prokhorov** — No settled score for where God is; nature-side score is in place.
 - **Alexander Fleming** — No settled score for where God is; nature-side score is in place.
 - **Alexander Graham Bell** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Alexander Hamilton** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Alexander Koyre** — No settled score for where God is or how nature runs.
+- **Alexei Abrikosov** — No settled score for where God is; nature-side score is in place.
+- **Alfred Adler** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Alfred Binet** — No settled score for where God is; nature-side score is in place.
+- **Alfred Gell** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Alfred Hitchcock** — No settled score for where God is or how nature runs.
+- **Alfred Kroeber** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Alfred Nobel** — No settled score for where God is or how nature runs.
 - **Alfred North Whitehead** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Alfred Schutz** — No settled score for where God is or how nature runs.
+- **Alfred Stepan** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Alfred Wegener** — No settled score for where God is; nature-side score is in place.
+- **Allan MacLeod Cormack** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Allen Newell** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Amartya Sen** — No settled score for how nature runs; where-God score is in place.
+- **Amedeo Avogadro** — No settled score for where God is; nature-side score is in place.
+- **Amos Tversky** — No settled score for where God is; nature-side score is in place.
+- **Anaximander** — No settled score for where God is; how nature runs never clears the evidence bar.
 - **Andreas Vesalius** — No settled score for where God is; nature-side score is in place.
+- **Andrei Kolmogorov** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Andrei Sakharov** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Andrei Tarkovsky** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Andrew Huxley** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Andrew Wiles** — No settled score for where God is; how nature runs never clears the evidence bar.
+- **Andy Grove** — No settled score for where God is; how nature runs never clears the evidence bar.
+- **Andy Warhol** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Angela Davis** — No settled score for where God is or how nature runs.
+- **Anna Freud** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Anna Tsing** — No settled score for where God is or how nature runs.
+- **Annemarie Mol** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Annie Jump Cannon** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Anthony Giddens** — No settled score for where God is or how nature runs.
 - **Anthony Leggett** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Antoine Lavoisier** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Antoni Gaudi** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Antonio Gramsci** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Apollonius of Perga** — No settled score for where God is; how nature runs never clears the evidence bar.
+- **Appian** — No settled score for where God is or how nature runs.
 - **Archimedes** — No settled score for where God is; nature-side score is in place.
+- **Arend Lijphart** — No settled score for where God is or how nature runs.
+- **Arieh Warshel** — No settled score for where God is; nature-side score is in place.
+- **Arjun Appadurai** — No settled score for where God is or how nature runs.
 - **Arnold Schoenberg** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Arnold Toynbee** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Arnold van Gennep** — No settled score for where God is or how nature runs.
+- **Arrian** — No settled score for where God is or how nature runs.
+- **Artemisia Gentileschi** — No settled score for where God is or how nature runs.
+- **Arthur McDonald** — No settled score for where God is; nature-side score is in place.
+- **Arthur Samuel** — No settled score for where God is or how nature runs.
+- **Arthur Schlesinger Jr.** — No settled score for how nature runs; where-God score is in place.
+- **Arvid Carlsson** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Ashoka** — Where God sits and how nature runs both never clear the evidence bar.
+- **Atreya** — No settled score for where God is; how nature runs never clears the evidence bar.
 - **Auguste Rodin** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Barbara McClintock** — No settled score for where God is; nature-side score is in place.
-- **bell hooks** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Basho** — No settled score for where God is or how nature runs.
 - **Bill Gates** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Brahmagupta** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Bruno Latour** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Caravaggio** — No settled score for where God is or how nature runs.
 - **Carl Jung** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Carl Rogers** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Carl Sagan** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Caroline Herschel** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Charaka** — No settled score for where God is; how nature runs never clears the evidence bar.
 - **Charles Dickens** — No settled score for how nature runs; where-God score is in place.
+- **Charles Taylor** — No settled score for how nature runs; where-God score is in place.
+- **Charles Tilly** — No settled score for where God is or how nature runs.
 - **Chien-Shiung Wu** — No settled score for where God is; nature-side score is in place.
 - **Chinua Achebe** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Cicero** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Claude Debussy** — Where God sits and how nature runs both never clear the evidence bar.
 - **Claude Lévi-Strauss** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Claude Monet** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Clifford Geertz** — No settled score for where God is or how nature runs.
 - **Confucius** — No settled score for how nature runs; where-God score is in place.
 - **Dante Alighieri** — How nature runs never clears the evidence bar; where-God score is in place.
 - **David Hilbert** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **David Lindberg** — No settled score for where God is or how nature runs.
+- **David Noble** — No settled score for where God is or how nature runs.
 - **Demis Hassabis** — Where God sits never clears the evidence bar; nature-side score is in place.
-- **Desmond Tutu** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Derek Parfit** — How nature runs never clears the evidence bar; where-God score is in place.
 - **Dmitri Mendeleev** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Donald MacKenzie** — No settled score for where God is or how nature runs.
 - **Donatello** — No settled score for where God is or how nature runs.
+- **Donna Haraway** — No settled score for how nature runs; where-God score is in place.
 - **Dorothy Hodgkin** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Duke Ellington** — How nature runs never clears the evidence bar; where-God score is in place.
-- **Edith Stein** — How nature runs never clears the evidence bar; where-God score is in place.
-- **Edmund Husserl** — How nature runs never clears the evidence bar; where-God score is in place.
+- **E. E. Evans-Pritchard** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Edmund Leach** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Edward Grant** — No settled score for where God is or how nature runs.
+- **Edward Jenner** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Edward Witten** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Edwin Hubble** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **El Greco** — No settled score for where God is or how nature runs.
+- **Eli Whitney** — No settled score for where God is or how nature runs.
+- **Elinor Ostrom** — No settled score for where God is or how nature runs.
+- **Elizabeth Blackburn** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Emily Dickinson** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Emmanuel Le Roy Ladurie** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Emmy Noether** — No settled score for where God is; nature-side score is in place.
 - **Enrico Fermi** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Euclid** — No settled score for where God is; nature-side score is in place.
+- **Evelyn Fox Keller** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Farid ud-Din Attar** — No settled score for where God is or how nature runs.
 - **Ferdinand de Saussure** — No settled score for where God is or how nature runs.
+- **Fernand Braudel** — No settled score for where God is or how nature runs.
 - **Frank Lloyd Wright** — No settled score for how nature runs; where-God score is in place.
 - **Franz Kafka** — Where God sits and how nature runs both never clear the evidence bar.
 - **Franz Schubert** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Fredrik Barth** — No settled score for where God is or how nature runs.
 - **Frida Kahlo** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Fritz Haber** — No settled score for where God is; nature-side score is in place.
 - **Fyodor Dostoevsky** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Gabriel García Márquez** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Geoffrey Chaucer** — No settled score for where God is or how nature runs.
 - **Geoffrey Hinton** — No settled score for how nature runs; where-God score is in place.
 - **George Orwell** — No settled score for how nature runs; where-God score is in place.
+- **Georges Duby** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Georgia O'Keeffe** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Giovanni Boccaccio** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Giuseppe Verdi** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Gordon Moore** — No settled score for where God is or how nature runs.
 - **Grace Hopper** — No settled score for where God is or how nature runs.
 - **Gregor Mendel** — No settled score for where God is; nature-side score is in place.
 - **Grigori Perelman** — No settled score for where God is or how nature runs.
 - **Guglielmo Marconi** — No settled score for how nature runs; where-God score is in place.
+- **Hafez** — No settled score for where God is or how nature runs.
 - **Hannah Arendt** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Hans Bethe** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Hedy Lamarr** — No settled score for where God is or how nature runs.
+- **Helen Longino** — No settled score for where God is or how nature runs.
 - **Henri Matisse** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Henri Poincaré** — No settled score for where God is; nature-side score is in place.
 - **Henrietta Swan Leavitt** — Where God sits never clears the evidence bar; nature-side score is in place.
@@ -145,90 +234,154 @@ The 158 coded people below are not on the chart because at least one axis has no
 - **Herbert Simon** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Hippocrates** — No settled score for where God is; how nature runs never clears the evidence bar.
 - **Homer** — No settled score for where God is or how nature runs.
+- **Homi Bhabha** — No settled score for where God is; nature-side score is in place.
+- **Hua Tuo** — No settled score for where God is; how nature runs never clears the evidence bar.
 - **Hypatia** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Ibn al-Haytham (Alhazen)** — No settled score for where God is; nature-side score is in place.
+- **Ibn al-Nafis** — No settled score for where God is; nature-side score is in place.
 - **Ibn Battuta** — No settled score for how nature runs; where-God score is in place.
+- **Immanuel Wallerstein** — No settled score for where God is or how nature runs.
+- **Imre Lakatos** — No settled score for where God is or how nature runs.
+- **Irène Joliot-Curie** — No settled score for where God is; nature-side score is in place.
 - **Ivan Pavlov** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **J. Robert Oppenheimer** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **J.M.W. Turner** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Jacob Burckhardt** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Jacques Derrida** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Jacques Le Goff** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **James Coleman** — No settled score for where God is or how nature runs.
 - **James Joyce** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Jami** — No settled score for how nature runs; where-God score is in place.
 - **Jane Austen** — How nature runs never clears the evidence bar; where-God score is in place.
-- **Jean-Paul Sartre** — No settled score for how nature runs; where-God score is in place.
 - **Johann Sebastian Bach** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Johannes Brahms** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Johannes Gutenberg** — No settled score for where God is or how nature runs.
+- **John Bardeen** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **John Hedley Brooke** — No settled score for where God is or how nature runs.
 - **John Maynard Keynes** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **John McCarthy** — No settled score for how nature runs; where-God score is in place.
 - **John Milton** — No settled score for how nature runs; where-God score is in place.
 - **John Nash** — No settled score for where God is or how nature runs.
 - **John Stuart Mill** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **John von Neumann** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Jorge Amado** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Jorge Luis Borges** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Joseph Lister** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Joseph-Louis Lagrange** — No settled score for where God is; nature-side score is in place.
 - **Judith Butler** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Jurgen Habermas** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Kalidasa** — No settled score for where God is or how nature runs.
+- **Karen Barad** — No settled score for where God is; nature-side score is in place.
+- **Karl Popper** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Katharine Park** — No settled score for where God is or how nature runs.
 - **Katherine Johnson** — No settled score for how nature runs; where-God score is in place.
+- **Langston Hughes** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Lawrence Kohlberg** — No settled score for where God is or how nature runs.
 - **Le Corbusier** — No settled score for where God is or how nature runs.
+- **Leon Battista Alberti** — No settled score for where God is or how nature runs.
+- **Leopold von Ranke** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Li Shizhen** — No settled score for where God is; nature-side score is in place.
 - **Lise Meitner** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Londa Schiebinger** — No settled score for where God is or how nature runs.
+- **Lorraine Daston** — No settled score for where God is or how nature runs.
+- **Lucien Febvre** — No settled score for where God is or how nature runs.
 - **Ludwig Mies van der Rohe** — No settled score for where God is or how nature runs.
 - **Ludwig van Beethoven** — How nature runs never clears the evidence bar; where-God score is in place.
 - **Mahatma Gandhi** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Manuel Castells** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Marc Bloch** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Marcel Proust** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Marcus Aurelius** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Margaret Rossiter** — No settled score for where God is or how nature runs.
 - **Marie Curie** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Mario Biagioli** — No settled score for where God is or how nature runs.
 - **Martin Heidegger** — Where God sits and how nature runs both never clear the evidence bar.
 - **Marvin Minsky** — No settled score for how nature runs; where-God score is in place.
 - **Mary Douglas** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Mary Jackson** — No settled score for where God is or how nature runs.
 - **Mary Shelley** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Maryam Mirzakhani** — No settled score for where God is or how nature runs.
+- **Michael Polanyi** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Michel Foucault** — Where God sits and how nature runs both never clear the evidence bar.
 - **Michelangelo** — No settled score for how nature runs; where-God score is in place.
 - **Miguel de Cervantes** — Where God sits and how nature runs both never clear the evidence bar.
 - **Miles Davis** — No settled score for where God is or how nature runs.
 - **Milton Friedman** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Nancy Cartwright** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Nelson Mandela** — No settled score for how nature runs; where-God score is in place.
 - **Niccolò Machiavelli** — Where God sits and how nature runs both never clear the evidence bar.
+- **Niklas Luhmann** — No settled score for where God is or how nature runs.
+- **Nikolaus Otto** — No settled score for where God is or how nature runs.
+- **Octavio Paz** — Where God sits and how nature runs both never clear the evidence bar.
+- **Orson Welles** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Pablo Picasso** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Pamela Long** — No settled score for where God is or how nature runs.
 - **Parmenides** — No settled score for where God is or how nature runs.
 - **Paul Cézanne** — No settled score for how nature runs; where-God score is in place.
 - **Paul Dirac** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Paul Edwards** — No settled score for where God is or how nature runs.
+- **Paul Feyerabend** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Paul Samuelson** — No settled score for where God is or how nature runs.
+- **Peter Debye** — No settled score for where God is; nature-side score is in place.
+- **Peter Galison** — No settled score for where God is or how nature runs.
+- **Philip Kitcher** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Plotinus** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Pyotr Ilyich Tchaikovsky** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Pythagoras** — Where God sits and how nature runs both never clear the evidence bar.
+- **R.G. Collingwood** — Where God sits and how nature runs both never clear the evidence bar.
 - **Rachel Carson** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Randall Collins** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Raphael** — No settled score for where God is or how nature runs.
 - **Rembrandt** — No settled score for where God is or how nature runs.
 - **Richard Wagner** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Robert Burns Woodward** — No settled score for where God is; nature-side score is in place.
+- **Robert Goddard** — No settled score for where God is or how nature runs.
 - **Robert Koch** — No settled score for where God is; nature-side score is in place.
+- **Robert Merton** — No settled score for where God is or how nature runs.
+- **Robert Noyce** — No settled score for where God is or how nature runs.
+- **Robert Putnam** — No settled score for where God is or how nature runs.
 - **Roger Penrose** — Where God sits never clears the evidence bar; nature-side score is in place.
+- **Ronald Numbers** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Rudolf Clausius** — No settled score for where God is; nature-side score is in place.
 - **Rumi** — Where God sits and how nature runs both never clear the evidence bar.
 - **Salvador Dalí** — No settled score for where God is or how nature runs.
 - **Samuel Morse** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Sana'i** — No settled score for where God is or how nature runs.
+- **Sandra Harding** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Saul Kripke** — Where God sits and how nature runs both never clear the evidence bar.
+- **Seymour Martin Lipset** — No settled score for where God is or how nature runs.
 - **Siddhartha Gautama** — Where God sits and how nature runs both never clear the evidence bar.
 - **Simon Schaffer** — How nature runs never clears the evidence bar; where-God score is in place.
 - **Simone de Beauvoir** — No settled score for how nature runs; where-God score is in place.
 - **Socrates** — No settled score for how nature runs; where-God score is in place.
+- **Sophie Germain** — Where God sits never clears the evidence bar; nature-side score is in place.
 - **Srinivasa Ramanujan** — Where God sits and how nature runs both never clear the evidence bar.
 - **Steve Jobs** — Where God sits never clears the evidence bar; no settled score for how nature runs.
+- **Steven Shapin** — No settled score for where God is or how nature runs.
 - **Sun Tzu** — No settled score for where God is; how nature runs never clears the evidence bar.
 - **Sushruta** — No settled score for where God is; how nature runs never clears the evidence bar.
 - **Søren Kierkegaard** — How nature runs never clears the evidence bar; where-God score is in place.
 - **Terence Tao** — No settled score for where God is; nature-side score is in place.
+- **Theda Skocpol** — No settled score for where God is or how nature runs.
+- **Thomas Hughes** — No settled score for where God is or how nature runs.
+- **Thomas Kuhn** — No settled score for where God is or how nature runs.
+- **Thomas More** — No settled score for how nature runs; where-God score is in place.
 - **Tim Berners-Lee** — No settled score for how nature runs; where-God score is in place.
+- **Tiruvalluvar** — No settled score for where God is or how nature runs.
 - **Toni Morrison** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Trevor Pinch** — No settled score for where God is or how nature runs.
 - **Vera Rubin** — No settled score for where God is; nature-side score is in place.
+- **Victor Turner** — Where God sits never clears the evidence bar; no settled score for how nature runs.
 - **Vincent van Gogh** — No settled score for how nature runs; where-God score is in place.
 - **Vint Cerf** — No settled score for where God is; nature-side score is in place.
 - **Virgil** — Where God sits and how nature runs both never clear the evidence bar.
 - **Virginia Woolf** — No settled score for how nature runs; where-God score is in place.
-- **W.V.O. Quine** — No settled score for where God is; nature-side score is in place.
-- **Walt Whitman** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Walter Alvarez** — No settled score for where God is; nature-side score is in place.
+- **Wiebe Bijker** — No settled score for where God is or how nature runs.
 - **Willard Libby** — No settled score for where God is; nature-side score is in place.
 - **William Shakespeare** — No settled score for where God is or how nature runs.
 - **Wolfgang Amadeus Mozart** — How nature runs never clears the evidence bar; where-God score is in place.
+- **Zeno of Citium** — Where God sits and how nature runs both never clear the evidence bar.
 - **Évariste Galois** — No settled score for where God is or how nature runs.
 <!-- END GENERATED: not_scorable -->
 
@@ -260,7 +413,7 @@ The 158 coded people below are not on the chart because at least one axis has no
 
 ## Religion conformity
 
-This is a count of the public record on the person files. It does not change the LIO scores. The drawing below was regenerated on 2026-12-12 from the 282 person files. The tables below are counted from the 282 person files.
+This is a count of the public record on the person files. It does not change the LIO scores. The drawing below was regenerated on 2026-12-26 from the 450 person files. The tables below are counted from the 450 person files.
 
 The question is narrow. Many people on the chart have a public religious affiliation or stance. Do the words and acts in the file match that affiliation, and does the file document a risk for dissent in their place and time?
 
@@ -274,55 +427,55 @@ Three fields sit on each person, under `religion_conformity`. Rules and threshol
 
 Lane B holds a separate hypothesis, and it can fail: people stated a public affiliation because violence or ostracism made dissent costly, and documented words or acts diverged from that affiliation where the cost was high. The counts below do not test it. It would fail if, among people with documented high or severe pressure, mixed or divergent gaps were not more common than among people with documented low pressure; or if the gaps sat mainly where dissent was safe; or if people under severe pressure were aligned, with no contrary document. A thin record (`unknown`) counts neither for nor against it. On this pass, low pressure is 0 and severe pressure is one person (Socrates, whose affiliation is unknown), so the comparison cannot be run.
 
-`unknown` in the 282-file count below: stated affiliation 77 of 282; conformity pressure 271 of 282; practice gap 109 of 282. A further 29 stated affiliations are `none_stated` (checked, and nothing stated), which is not the same as `unknown`.
+`unknown` in the 450-file count below: stated affiliation 199 of 450; conformity pressure 436 of 450; practice gap 258 of 450. A further 40 stated affiliations are `none_stated` (checked, and nothing stated), which is not the same as `unknown`.
 
 ### Stated affiliation
 
 | label | n | % |
 |---|---:|---:|
-| christian_catholic | 23 | 8.2 |
-| christian_protestant | 19 | 6.7 |
-| christian_orthodox | 2 | 0.7 |
-| christian_other | 18 | 6.4 |
-| jewish | 4 | 1.4 |
-| muslim | 11 | 3.9 |
-| hindu | 5 | 1.8 |
-| buddhist | 0 | 0 |
+| christian_catholic | 31 | 6.9 |
+| christian_protestant | 23 | 5.1 |
+| christian_orthodox | 2 | 0.4 |
+| christian_other | 19 | 4.2 |
+| jewish | 6 | 1.3 |
+| muslim | 12 | 2.7 |
+| hindu | 5 | 1.1 |
+| buddhist | 1 | 0.2 |
 | confucian | 0 | 0 |
 | daoist | 0 | 0 |
-| other_stated | 42 | 14.9 |
-| secular | 42 | 14.9 |
-| mixed | 10 | 3.5 |
-| none_stated | 29 | 10.3 |
-| unknown | 77 | 27.3 |
-| **total** | **282** | **100** |
+| other_stated | 42 | 9.3 |
+| secular | 57 | 12.7 |
+| mixed | 13 | 2.9 |
+| none_stated | 40 | 8.9 |
+| unknown | 199 | 44.2 |
+| **total** | **450** | **100** |
 
 ### Conformity pressure
 
 | level | n | % |
 |---|---:|---:|
 | low | 0 | 0 |
-| moderate | 7 | 2.5 |
-| high | 3 | 1.1 |
-| severe | 1 | 0.4 |
-| unknown | 271 | 96.1 |
-| **total** | **282** | **100** |
+| moderate | 9 | 2.0 |
+| high | 4 | 0.9 |
+| severe | 1 | 0.2 |
+| unknown | 436 | 96.9 |
+| **total** | **450** | **100** |
 
-The eleven documented pressures are Galileo, Rita Levi-Montalcini, and William of Ockham (high), Socrates (severe), and Hume, Kepler, Noether, Rousseau, Spinoza, Tolstoy, and van Gogh (moderate).
+The fourteen documented pressures are Galileo, Rita Levi-Montalcini, Thomas More, and William of Ockham (high), Socrates (severe), and Hume, Jami, Kepler, Noether, Ronald Numbers, Rousseau, Spinoza, Tolstoy, and van Gogh (moderate).
 
 ### Practice gap
 
 | gap | n | % |
 |---|---:|---:|
-| aligned | 146 | 51.8 |
-| mixed | 27 | 9.6 |
+| aligned | 159 | 35.3 |
+| mixed | 33 | 7.3 |
 | divergent | 0 | 0 |
-| unknown | 109 | 38.7 |
-| **total** | **282** | **100** |
+| unknown | 258 | 57.3 |
+| **total** | **450** | **100** |
 
 ![Stated affiliation by practice gap](figures/religion_conformity_stated_x_gap.png)
 
-*Stated affiliation by practice gap. The drawing was regenerated on 2026-12-12 from the 282 person files. The tables above are the 282-file count. Drafts only, not a result.*
+*Stated affiliation by practice gap. The drawing was regenerated on 2026-12-26 from the 450 person files. The tables above are the 450-file count. Drafts only, not a result.*
 
 ### Needs a second reading
 

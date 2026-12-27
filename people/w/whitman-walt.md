@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-08)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-08
-  last_updated: 2026-12-08
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-08, by: "Grok Bot", summary: "Record created. Life from Britannica and the Library of Congress. Song of Myself 48 and Miracles read in Gutenberg eBook 1322. primary_system BELOW_THRESHOLD. A 3 at 0.7 (alt 4). B BELOW_THRESHOLD. E BELOW_THRESHOLD. C BELOW_THRESHOLD. D UNKNOWN. mid_basin false at 0.7. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 4 at 0.7. The 1855 preface says the vital laws inclose all that happens, and that any special miracle is inadmissible. P40, alternative below the bar. mid_basin stays false because A is 3. Would plot dark and hollow."}
 
 identity:
   id: whitman-walt
@@ -85,11 +86,11 @@ worldview:
     - {code: ATHE, reason: "Against: he beholds God in objects and is at peace about God and about death."}
   lio_axes:
     A_locus: {value: 3, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "Song of Myself 48"}], how_known: "A published poem in his name, read as a Gutenberg copy, so not 1.0. The speaker is the poet's 'I' in a book he signed. It is not marked as a character he disowns. Alternative 4 if God in every object is identity with the world.", alternatives: [{value: 4, note: "If 'in every object' and in every face is God identical with the world, A is 4. He also says he does not understand God, and he finds letters signed by God's name.", cites: [{source: S1, locator: "in every object"}]}], rationale: "LIO lean: God is in every object, in the day, and in faces, including his own. Limited exception: he does not understand God, and the letters dropped in the street are signed by God's name, which is not a sentence that God and the world are the same thing. Not A 0."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on his account of nature (P6). He is not a scientist (P30). The poem Miracles says he knows of nothing else but miracles, and that every hour, every cubic inch, the sea, the fishes, and the waves are miracles, and asks what stranger miracles there are. That spreads the word over ordinary events. It does not state a law, and it does not state an exception to a law. Not scored."}
+    B_cause: {value: 4, basis: written_profession, certainty: 0.7, cites: [{source: S7, locator: "vital laws inclose all"}, {source: S7, locator: "special miracle"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). The 1855 preface says the whole theory of the supernatural departs as a dream, that the vital laws inclose all that has happened, happens, or shall happen, and that any special miracle of affairs or persons is inadmissible. P40: a stated necessity that rules out exceptions is B 4, at most 0.7, with BELOW_THRESHOLD as the alternative. The page is a Gutenberg copy, so not 1.0. The poem Miracles still calls ordinary events miracles. That poem was left below the bar. The preface is the score. Alternative 3 if 'unspeakably perfect miracles' keeps a miracle inside the laws rather than ruling exceptions out.", alternatives: [{value: BELOW_THRESHOLD, note: "P40 names this alternative. If the preface is only a poet's manifesto, and the laws are not a claim that events cannot have exceptions, B stays below the bar.", cites: [{source: S7, locator: "soul of the poet"}]}, {value: 3, note: "If calling every motion and every spear of grass a miracle keeps a miracle in the account, B is 3. He says a special miracle is inadmissible, and that the vital laws inclose all.", cites: [{source: S7, locator: "perfect miracles"}]}], rationale: "LIO pole: what happens is inclosed by the vital laws, and a special miracle is inadmissible. The word miracle is then given back to ordinary events. Not a limited exception. The poem Miracles was not the score."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "He says he is at peace about God and about death. That is not a scored ledger of reward, punishment, or impersonal consequence."}
     D_authority: {value: UNKNOWN, how_known: "The poems read do not set revelation against observation. He is not a scientist, and silence is not a score (P19)."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Scored on the world's order (P7). Miracles puts the same word on hours, space, the sea, insects, and stars. That is one word, not a statement that the same natural rules govern them. No in-group exemption is stated. Not scored."}
-  mid_basin: {value: false, certainty: 0.7, cites: [{source: S1, locator: "Song of Myself 48"}], how_known: "A is 3 at 0.7. The false branch uses A only (P10). B is below the bar and is not the cap.", rationale: "Not a mid-basin theist. God is in the objects, not a transcendent person at A 0 or 1."}
+  mid_basin: {value: false, certainty: 0.7, cites: [{source: S1, locator: "Song of Myself 48"}], how_known: "A is 3 at 0.7. The false branch uses A only (P10).", rationale: "Not a mid-basin theist. God is in the objects, not a transcendent person at A 0 or 1.", note: "B is 4 at 0.7. He would plot dark and hollow."}
   statements:
     - text: "I hear and behold God in every object, yet understand God not in the least"
       cites: [{source: S1, locator: "Song of Myself, section 48"}]
@@ -115,8 +116,17 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-08
       note: "Gutenberg eBook 1322. Not used to score B. The word is spread over ordinary events."
+    - text: "The whole theory of the supernatural, and all that was twined with it or educed out of it, departs as a dream. What has ever happen'd—what happens, and whatever may or shall happen, the vital laws inclose all. They are sufficient for any case and for all cases—none to be hurried or retarded—any special miracle of affairs or persons inadmissible in the vast clear scheme where every motion and every spear of grass, and the frames and spirits of men and women and all that concerns them, are unspeakably perfect miracles, all referring to all, and each distinct and in its place."
+      cites: [{source: S7, locator: "vital laws inclose all"}]
+      date: "1855"
+      context: "Preface to the first issue of Leaves of Grass, Brooklyn. The paragraph is about the poet and the faith of knowledge. The sentences on the supernatural and the vital laws are in his own prose."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "Gutenberg eBook 8813, Complete Prose Works. The heading dates the preface 1855."
   changes_over_life: []
-  coder_notes: "Coder's call: the Song of Myself 'I' is his published voice, not a disowned character (P42 is for fiction and a character's words). Coder's call: no code reaches 0.5. Coder's call: B is below the bar because 'miracle' in that poem is the ordinary world, not a break in a stated law. The Gutenberg file's edition year is not on the title page. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: the Song of Myself 'I' is his published voice, not a disowned character (P42 is for fiction and a character's words). Coder's call: no code reaches 0.5. Coder's call: B 4 at 0.7 from the 1855 preface under P40. The poem Miracles stays unused for the score. The Gutenberg file's edition year is not on the title page. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -129,9 +139,9 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1855-1892", certainty: 0.7, cites: [{source: S2, locator: "1855"}, {source: S3, locator: "1892"}], how_known: "See working_years. Death is 26 March 1892."}
   age_at_first_lasting_contribution: {value: 36, certainty: 0.7, cites: [{source: S2, locator: "1819; 1855"}], how_known: "1855 minus 1819, no month adjustment (P30)."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 3, which is an LIO-type score, but the Gutenberg file does not date Song of Myself 48. The first edition is 1855 and the deathbed text is 1891-92. The section was not checked in the 1855 printing. Earlier works not read. No year is entered."}
-  lio_views_relative_to_major_work: {value: "unclear", rationale: "The lines are in Leaves of Grass, which is the span, but the section was not dated inside that span.", certainty: 0.5, cites: [{source: S1, locator: "Song of Myself 48"}], how_known: "The 1855 text of this section was not opened."}
-  worldview_during_major_work: {value: "In the Leaves of Grass text read here, he beholds God in every object and calls ordinary hours and the sea miracles.", certainty: 0.5, cites: [{source: S1, locator: "section 48; Miracles"}], how_known: "The edition year of the Gutenberg file is not on the title page, so the placement inside 1855-1892 is the book's span, not a dated section."}
+  first_evidence_of_lio_type_views: {value: "1855 preface: the vital laws inclose all, and any special miracle is inadmissible.", year: 1855, certainty: 0.7, cites: [{source: S7, locator: "1855"}], how_known: "The preface heading dates the text 1855. Song of Myself 48 was still not dated inside the span."}
+  lio_views_relative_to_major_work: {value: "during major work", rationale: "The 1855 preface is the start of the span.", certainty: 0.7, cites: [{source: S7, locator: "1855"}], how_known: "The preface year."}
+  worldview_during_major_work: {value: "In the Leaves of Grass text read here, he beholds God in every object. In the 1855 preface he says the vital laws inclose all that happens, and that a special miracle is inadmissible.", certainty: 0.7, cites: [{source: S1, locator: "section 48"}, {source: S7, locator: "1855"}], how_known: "The poem and the preface."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
@@ -167,7 +177,8 @@ review:
     - "Emerson's sentence is broken off in the Britannica extract. The letter was not opened."
   open_questions:
     - "The 1855 text of Song of Myself, if section 48 is not in it, would move the year of the lines."
-    - "A prose sentence that identifies God with Nature, or that states a law, could move the code or B."
+    - "A prose sentence that identifies God with Nature could move the code."
+    - "Whether the 1855 preface still stands in the later printings of Complete Prose Works."
 
 sources:
   - id: S1
@@ -230,6 +241,17 @@ sources:
     reliability_note: "The study roster, and the study's own rule for the PANT code."
     source_quality: "study roster"
     used_for: [review, worldview]
+  - id: S7
+    type: primary
+    kind: "published work by the subject"
+    author: "Walt Whitman"
+    year: 1855
+    citation: "Whitman, Walt. Preface, 1855, to the first issue of Leaves of Grass. Complete Prose Works. Project Gutenberg eBook 8813. 'the vital laws inclose all'; 'any special miracle of affairs or persons inadmissible.' https://www.gutenberg.org/files/8813/8813-h/8813-h.htm"
+    url: "https://www.gutenberg.org/files/8813/8813-h/8813-h.htm"
+    accessed: 2026-12-26
+    reliability_note: "His prose, read in a Gutenberg copy. The heading dates the preface 1855. Used for B."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, timing]
 ---
 
 # Walt Whitman
@@ -238,7 +260,7 @@ sources:
 
 ## Summary
 
-Walt Whitman, in full Walter Whitman, was born in West Hills, New York, on 31 May 1819 and died in Camden, New Jersey, on 26 March 1892 [S2, S4]. Leaves of Grass first appeared in 1855 [S2, S3]. In Song of Myself 48 he says he hears and beholds God in every object and does not understand God [S1]. primary_system is below the bar. A 3 at 0.7 (alternative 4). B is below the bar. mid_basin is false. He would not plot. The chart image was not redrawn.
+Walt Whitman, in full Walter Whitman, was born in West Hills, New York, on 31 May 1819 and died in Camden, New Jersey, on 26 March 1892 [S2, S4]. Leaves of Grass first appeared in 1855 [S2, S3]. In Song of Myself 48 he says he hears and beholds God in every object and does not understand God [S1]. In the 1855 preface he says the vital laws inclose all that happens, and that any special miracle is inadmissible [S7]. primary_system is below the bar. A 3 at 0.7 (alternative 4). B 4 at 0.7. mid_basin is false. He would plot dark and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -254,7 +276,7 @@ A students article says he was the second of six children [S5]. The household re
 
 ## Adult working worldview
 
-Song of Myself 48 puts God in every object, in the day, and in faces, and says he does not understand God [S1]. That is not the circle the PANT rule requires, and it is not a church confession, so no code is scored [S1]. The poem Miracles calls ordinary hours, space, and the sea miracles, and asks what stranger miracles there are [S1]. That does not state a law or an exception to a law, so B is not scored.
+Song of Myself 48 puts God in every object, in the day, and in faces, and says he does not understand God [S1]. That is not the circle the PANT rule requires, and it is not a church confession, so no code is scored [S1]. The poem Miracles calls ordinary hours, space, and the sea miracles, and asks what stranger miracles there are [S1]. That poem was not the score. The 1855 preface says the vital laws inclose all, and that a special miracle is inadmissible [S7]. B is 4 at 0.7.
 
 ## Heritage (context only)
 
@@ -262,7 +284,7 @@ No birth religion is named in the pages read.
 
 ## Timing
 
-The span used is 1855 to 1892. He was 36 in 1855 [S2]. The Gutenberg file does not date section 48, so the year of those lines is not entered.
+The span used is 1855 to 1892. He was 36 in 1855 [S2]. The preface is dated 1855 [S7]. The Gutenberg poetry file does not date section 48.
 
 ## Lane B notes (labeled belief model)
 
@@ -270,9 +292,10 @@ God in the objects, not stated as one substance with Nature [S1]. Not the mid-ba
 
 ## Open questions
 
-Whether section 48 is in the 1855 printing. A prose sentence that identifies God with Nature, or that states a law, could move the code or B.
+Whether section 48 is in the 1855 printing. A prose sentence that identifies God with Nature could move the code.
 
 ## Research log
 
 - 2026-12-08: Read Gutenberg eBook 1322 (Song of Myself 48 and Miracles), the Britannica scholars article, the Library of Congress May 31 note, the National Park Service page, and the Britannica students note on the family. Did not open the 1855 printing or Emerson's letter. Did not score a worldview code.
+- 2026-12-26: Read the 1855 preface in Gutenberg eBook 8813. The vital-laws sentence and the special-miracle sentence are in that preface. B scored 4 at 0.7 under P40.
 ---

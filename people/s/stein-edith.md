@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created from the 2002 English of Finite and Eternal Being. A 0 at 0.7: God's point of view, and a life pre-designed in providence. B stays below the bar. The claim is about her life, not physical events. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 2 at 0.7. The essay Spirituality of the Christian Woman says God can intervene by miracles in the normal course of external natural occurrences. A stays 0. mid_basin has no branch, because A is at most 1 and B is 2, and was not decided. She would plot dark and hollow."}
 
 identity:
   id: stein-edith
@@ -76,7 +77,7 @@ worldview:
   working_years: {value: "1936-1942", certainty: 0.7, cites: [{source: S1, locator: "1936"}, {source: S1, locator: "1942"}], how_known: "From the dated preface to her death. The 1931 Potency and Act was the earlier draft and was not used to start the span."}
   nominal_affiliations:
     - {value: "The preface says she had found the way to Christ and his church. The sketch says she was baptized in 1922 and later entered the Carmel in Cologne.", certainty: 0.7, cites: [{source: S1, locator: "Christ and his church"}], how_known: "The author's preface and the sketch in the same volume."}
-  self_described_science_religion_relation: {value: "She says that from God's point of view nothing in her life is accidental. She does not say whether physical events, as a system, have exceptions.", certainty: 0.7, cites: [{source: S1, locator: "p. 113"}], how_known: "The meditation on providence. It is about her life."}
+  self_described_science_religion_relation: {value: "She says God can intervene by miracles in the normal course of external natural occurrences. She does not say how science stands to that claim.", certainty: 0.7, cites: [{source: S3, locator: "miracles"}], how_known: "The essay, her words, in the ICS English. The German was not opened."}
   primary_system: {value: CHRIST, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "Christ and his church"}, {source: S1, locator: "p. 113"}], how_known: "She names Christ and his church, and she writes of God's providence. One English translation of the German, so not 1.0. The German was not opened.", alternatives: [{value: CLASS_THEISM, note: "If the code follows the eternal divine I and not the church she names, the code is classical theism. She names the church.", cites: [{source: S1, locator: "I am"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system in the pages used."}
   candidate_codes_considered:
@@ -85,11 +86,11 @@ worldview:
     - {code: JUDA, reason: "Against for the adult years: the sketch says she left the Jewish faith as a teenager and was baptized in 1922. The family faith is heritage."}
   lio_axes:
     A_locus: {value: 0, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "p. 113"}], how_known: "One translation, so not 1.0. She writes of God's point of view, the all-seeing eye of God, and divine providence. The divine I is an eternal act, not a thing in the world.", alternatives: [{value: 1, note: "If God's point of view is not a person outside the world, A is 1. She does not say outside in those words. The eternal act is not identified with the world.", cites: [{source: S1, locator: "divine I"}]}], rationale: "At the transcendent pole. A personal God who sees and whose plan holds her life. Not the world."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). She is not a scientist (P30). 'Nothing is accidental' is said of her life, from God's point of view, not of physical events. The ontology of being was not used as a law of nature.", note: "Page 113 is a meditation on providence in a life."}
+    B_cause: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S3, locator: "miracles"}], how_known: "Scored on the account of nature (P6). She is not a scientist (P30). The essay says God can intervene by miracles in the normal course of external natural occurrences. That is a normal course, and a stated intervention in it. The page is a web copy of the ICS English, so not 1.0. Alternative 1 if the intervention is the ordinary course and the normal course is only the human limit. Alternative 3 if the parenthesis is only a comparison for education and not her account of events.", alternatives: [{value: 1, note: "If miracles are how external events ordinarily go, B is 1. She calls the course normal, and the miracle an intervention in it.", cites: [{source: S3, locator: "normal course"}]}, {value: 3, note: "If the miracle clause is only an analogy for forming the soul, and not a claim about external events, B is 3 or stays below the bar. The clause says external natural occurrences.", cites: [{source: S3, locator: "external natural occurrences"}]}], rationale: "Mixed. There is a normal course of external natural occurrences, and God can intervene in it by miracles. The exception is stated, and it is not limited to one past event. Not B 3, because the intervention is left open as something God can do."}
     C_ledger: {value: UNKNOWN, how_known: "The light of glory is hoped for. A stated judgment of persons was not the sentence used."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "faith and theology"}], how_known: "She says reason should not bar out what faith and theology make visible, and she also uses phenomenological analysis. Neither cancels the other in the pages read.", alternatives: [{value: 1, note: "If faith is the final authority and the analysis only serves it, D is 1. She keeps the analysis.", cites: [{source: S1, locator: "natural reason"}]}], rationale: "D 2. Faith informs the question of the first existent. The method of the book is still an analysis of being."}
     E_scope: {value: UNKNOWN, how_known: "Providence over her life is not a statement that the rules differ for a group across physical events (P7)."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0. B is below the bar. The false branch that uses A at most 1 needs B at most 1. B is not scored.", note: "She would not plot."}
+  mid_basin: {value: TODO, how_known: "A is 0 at 0.7, and the alternative 1 is also at most 1. B is 2 at 0.7. The test has no branch for A at most 1 with B at 2 (P4, P6). Not scored true or false.", note: "She would plot dark and hollow. mid_basin was not decided."}
   statements:
     - text: "What did not lie in my plan lay in God's plan. And the more often such things happen to me the more lively becomes in me the conviction of my faith that—from God's point of view—nothing is accidental, that my entire life, even in the most minute details, was pre-designed in the plans of divine providence and is thus for the all-seeing eye of God a perfect coherence of meaning."
       cites: [{source: S1, locator: "p. 113"}]
@@ -100,9 +101,17 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-12
       note: "The 2002 Reinhardt English, read in a web copy of the ICS volume. The German was not opened. Line breaks were joined."
+    - text: "God, who has given nature, can transform it in a manner which turns it from its natural course of development (just as He can intervene by His miracles in the normal course of external natural occurrences)."
+      cites: [{source: S3, locator: "miracles"}]
+      context: "Spirituality of the Christian Woman, in the section on woman's formation. She has said that nature and freedom set limits on education, and she then says those limits do not bind God."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "Read on the EWTN page, which says the text is taken from ICS Collected Works, volume 2, Essays on Woman, 1987. The German was not opened. The essay's own year was not on the page."
   changes_over_life:
     - {value: "The sketch says she left the Jewish faith as a teenager and was baptized Catholic in 1922, before the 1936 book.", certainty: 0.7, cites: [{source: S1, locator: "1922"}], how_known: "The sketch. The teenage years are not the scored view (P29)."}
-  coder_notes: "Coder's call: A is 0 from the providence passage. B stays below the bar because the passage is about her life, not physical events. She would not plot. The German was not opened. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A is 0 from the providence passage. Coder's call: B 2 at 0.7 from the essay on miracles in the normal course of external events. mid_basin has no branch and was not decided. She would plot dark and hollow. The German was not opened. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -115,9 +124,9 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1936-1942", certainty: 0.7, cites: [{source: S1, locator: "1936"}, {source: S1, locator: "1942"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 45, certainty: 0.7, cites: [{source: S1, locator: "1891"}, {source: S1, locator: "1936"}], how_known: "1936 minus 1891, no month adjustment (P30)."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 0. No axis is at 3 or 4 with certainty 0.7."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The 1936 book is the span and is not a LIO-type score.", certainty: 0.7, cites: [{source: S1, locator: "1936"}], how_known: "The preface."}
-  worldview_during_major_work: {value: "The providence passage is in the 1936 book, inside the span.", certainty: 0.7, cites: [{source: S1, locator: "p. 113"}], how_known: "The book."}
+  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 0 and B is 2. No axis is at 3 or 4."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "No axis is scored at 3 or 4.", certainty: 0.7, cites: [{source: S3, locator: "miracles"}], how_known: "The pages read."}
+  worldview_during_major_work: {value: "The providence passage is in the 1936 book. The miracle sentence is in an essay whose own year was not on the page read. No change of view is documented.", certainty: 0.5, cites: [{source: S1, locator: "p. 113"}, {source: S3, locator: "miracles"}], how_known: "The book and the essay."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
@@ -154,7 +163,9 @@ review:
     - "The German was not opened. The scored wording is Reinhardt's 2002 English, read in a web copy."
     - "Life dates are from the edition's biographical sketch, one source."
   open_questions:
-    - "A sentence on whether physical events, not only her life, have exceptions. That would move B."
+    - "The German of the miracle sentence, if opened, would confirm the English."
+    - "The essay's own year, if a page used here states it."
+    - "mid_basin has no branch for A 0 and B 2. That decision is not made here."
 
 sources:
   - id: S1
@@ -177,6 +188,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: primary
+    kind: "published work by the subject"
+    author: "Edith Stein"
+    citation: "Stein, Edith. 'Spirituality of the Christian Woman.' English text on EWTN. The page says the text is taken from The Collected Works of Edith Stein, Volume Two, Essays on Woman. Washington: ICS Publications, 1987. https://www.ewtn.com/catholicism/library/edith-stein-10180"
+    url: "https://www.ewtn.com/catholicism/library/edith-stein-10180"
+    accessed: 2026-12-26
+    reliability_note: "Her essay in English, read on a web page. The German was not opened. Used for B."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, timing]
 ---
 
 # Edith Stein
@@ -185,7 +206,7 @@ sources:
 
 ## Summary
 
-Edith Stein was born in Breslau in 1891 and died at Auschwitz-Birkenau on 9 August 1942 [S1]. *Finite and Eternal Being* is dated 1 September 1936 [S1]. In it she says that what was not in her plan was in God's, and that from God's point of view nothing in her life is accidental [S1]. primary_system is CHRIST. A is 0 at 0.7. B stays below the bar. She would not plot. The chart image was not redrawn.
+Edith Stein was born in Breslau in 1891 and died at Auschwitz-Birkenau on 9 August 1942 [S1]. *Finite and Eternal Being* is dated 1 September 1936 [S1]. In it she says that what was not in her plan was in God's, and that from God's point of view nothing in her life is accidental [S1]. In an essay on Christian women she says God can intervene by miracles in the normal course of external natural occurrences [S3]. primary_system is CHRIST. A is 0 at 0.7. B is 2 at 0.7. mid_basin has no branch and was not decided. She would plot dark and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -201,7 +222,7 @@ The sketch says a practicing Jewish family and a teenage abandonment of that fai
 
 ## Adult working worldview
 
-She writes of God's point of view and of a life pre-designed in providence [S1]. A is 0. The passage is about her life, not about whether physical events have exceptions, so B stays below the bar. mid_basin stays below the bar because B is unset.
+She writes of God's point of view and of a life pre-designed in providence [S1]. A is 0. The essay says God can intervene by miracles in the normal course of external natural occurrences [S3]. B is 2. mid_basin has no branch and was not decided. She would plot dark and hollow.
 
 ## Heritage (context only)
 
@@ -217,8 +238,9 @@ The work is an ontology [S1]. She does not identify God with the world [S1]. Bel
 
 ## Open questions
 
-A sentence on physical events, which would move B. The German was not opened.
+The German of the miracle sentence. The essay's year. mid_basin was not decided.
 
 ## Research log
 
 - 2026-12-12: Read the 2002 English in a web copy, including the biographical sketch, the preface dated 1 September 1936, and the providence passage at p. 113. The German was not opened.
+- 2026-12-26: Read the EWTN English of Spirituality of the Christian Woman. The miracle sentence moved B to 2 at 0.7. The German was not opened. The essay's own year was not on the page.

@@ -1,6 +1,20 @@
 # Changelog
 
 
+## 2026-12-26 — Core drafts and chart refresh (Grok Bot)
+
+- 166 core records were added on this branch. Five of the new records would plot, all faded: Alain Badiou, Arthur Schawlow, Murray Gell-Mann, Pierre Duhem, and Ptolemy. Ptolemy: the Almagest preface says the first cause can be thought of as an invisible and motionless deity, completely separated from perceptible reality, and B is 3 at 0.5 from the astronomy. The other 161 new records would not plot.
+- Existing files that newly plot: Desmond Tutu (B 3 at 0.7; dark), bell hooks (B 2 at 0.7; dark), Edith Stein (B 2 at 0.7; dark), Walt Whitman (B 4 at 0.7; dark), Abraham Lincoln (B 3 at 0.5; faded), Edmund Husserl (B 3 at 0.5; faded), Aldous Huxley (B 3 at 0.5; faded), W.V.O. Quine (A 4 at 0.5; faded), and Jean-Paul Sartre (B 3 at 0.5; faded). hooks and Stein have mid_basin TODO: A is at most 1 and B is 2, so the test has no branch. That was not decided.
+- Checks that did not settle B or A: Evans-Pritchard (Theories of Primitive Religion, Nuer Religion, Azande), al-Tabari (Rosenthal preface), Mary Douglas (Purity and Danger), Anthony Leggett, Allen Newell, Charles Dickens, and Simone de Beauvoir. Kripke, Rodin, and Boccaccio were not reopened. Kepler was left as-is.
+- Four core names still have no person file: Epictetus, Giordano Bruno, Pierre Bourdieu, and Vilfredo Pareto.
+- The score charts were regenerated on 2026-12-26. 139 plotted (68 dark, 71 faded) and 311 not scorable. Core coded 437 / 441. Person files 450. Validator 450/450 person files, plus the template. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided. Frost's mid_basin was not decided either.
+
+## 2026-12-14 — Frost and Evans-Pritchard (Grok Bot)
+
+- Robert Frost added from Thompson's Selected Letters (chronology and the Untermeyer letters of 11 January 1916 and 27 October 1917) and Accidentally on Purpose in In the Clearing. A 1 at 0.7. B 2 at 0.7. CHRIST at 0.5 because the Elliott page was not opened. mid_basin has no branch and was not decided. He would plot, dark and hollow. The chart image was not redrawn.
+- E. E. Evans-Pritchard added from Britannica Kids, Encyclopedia.com, and Lee's quotations of the 1973 New Blackfriars essay. CHRIST at 0.7. A 1 at 0.7. B stays below the bar. He would not plot. The journal pages were not opened.
+- Counts if the charts were refreshed, without redrawing them: 125 plotted (64 dark, 61 faded) and 159 not scorable. Core coded 271 / 441. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided. Frost's mid_basin was not decided either.
+
 ## 2026-12-12 — Bell Burnell, Wilczek, Levi-Montalcini, Nagel (Grok Bot)
 
 - Jocelyn Bell Burnell added from the 2013 Backhouse Lecture and the BBC Belief transcript. CHRIST at 0.5. A 1 at 0.7. B 3 at 0.5. She would plot, faded. The Nature paper was not opened.

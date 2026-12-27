@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
+    - {date: 2026-12-26, by: "Grok Bot", summary: "The Rosenthal preface was re-read in a web PDF. The sun and the moon run constantly, and time is measured by their running. He does not say whether events have exceptions. B stays below the bar. Would not plot."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from Waines's Britannica article body. A 0 at 0.7 from the History preface in Rosenthal's English: he confesses one God, creator, with no partner, whom circumstances do not change. B stays below the bar. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -242,3 +243,4 @@ The Arabic preface, if the English departs from it. A sentence on whether the co
 ## Research log
 
 - 2026-12-12: Read Waines's Britannica article body, skipping the AI Top Questions, and the text layer of Rosenthal's English preface. The Arabic was not opened. Page images were not viewed.
+- 2026-12-26: Re-read the Rosenthal preface in a web PDF of volume 1. The sun and the moon run constantly. Time is measured by their running. Neither sentence says whether events have exceptions. B stays below the bar. The chart image was not redrawn.

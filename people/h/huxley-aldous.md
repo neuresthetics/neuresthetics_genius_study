@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Britannica article body, not the Top Questions. A 2 at 0.7 from The Minimum Working Hypothesis: the Ground is at once transcendent and immanent. B below the bar: the Dharma is a way of life, not a law of events. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 3 at 0.5. The Perennial Philosophy says Providence usually appears to work by wholly natural means, and that very exceptionally the divine Mind may act directly, so that the working appears miraculous. The hedges keep the certainty at 0.5. mid_basin stays below the bar. Would plot faded and hollow."}
 
 identity:
   id: huxley-aldous
@@ -81,7 +82,7 @@ worldview:
   working_years: {value: "1921-1962", certainty: 0.5, cites: [{source: S1, locator: "1921"}, {source: S1, locator: "1962"}], how_known: "From Crome Yellow to Island. Certainty 0.5 because an untitled book in 1916 may start the span earlier. The essay is inside the span. He died in 1963."}
   nominal_affiliations:
     - {value: "In the essay he writes for those of us who are not members of an organized church by birth, and who have found that humanism and nature-worship are not enough.", certainty: 0.7, cites: [{source: S2, locator: "organized church"}], how_known: "The essay. An editor's later claim that he was initiated was not used. It is not his sentence."}
-  self_described_science_religion_relation: {value: "He defines natural science as research into sense-experience, and religion as research into spiritual experience. He does not say whether physical events have exceptions.", certainty: 0.7, cites: [{source: S2, locator: "natural science"}], how_known: "The essay."}
+  self_described_science_religion_relation: {value: "He defines natural science as research into sense-experience, and religion as research into spiritual experience. In The Perennial Philosophy he says Providence usually appears to work by wholly natural means, and very exceptionally by a direct act that appears miraculous.", certainty: 0.7, cites: [{source: S2, locator: "natural science"}, {source: S4, locator: "wholly natural means"}], how_known: "The essay and the book. The book sentence is hedged with may and appear."}
   primary_system: {value: PANENT, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "transcendent and immanent"}], how_known: "His sentence keeps a Ground that is the principle of all manifestations and is at once transcendent and immanent. That is a divine reality that includes the world and exceeds it (PANENT, S6). Not HINDU as the code: he says he is not a member of an organized church, and Brahman is one name in a list. Not PANT: the Ground is unmanifested and transcendent, not only the world. Certainty 0.7 because HINDU is the live alternative and the magazine issue was not opened.", alternatives: [{value: HINDU, note: "Brahman and Dharma are in the list, and the essay was printed for Vedanta and the West. If that context is the working tradition, the code is HINDU. He lists several names and refuses a church.", cites: [{source: S2, locator: "Brahman"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "Clear Light of the Void is another name in the same list, not a second system he keeps beside the Ground."}
   candidate_codes_considered:
@@ -93,11 +94,11 @@ worldview:
     - {code: DEISM, reason: "Against: he does not reject a way or a Ground that can be known and become identical with. He is not stating a creator known only by reason (P27)."}
   lio_axes:
     A_locus: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "transcendent and immanent"}], how_known: "The magazine issue was not opened, and the alternative is named, so not 1.0. He states both poles in one sentence.", alternatives: [{value: 1, note: "If transcendent is the locus and immanent is only presence in the manifestations, A is 1. He says at once.", cites: [{source: S2, locator: "at once"}]}], rationale: "Mixed: the Ground is transcendent and immanent at once, the unmanifested principle of all manifestations. Not only outside the world, and not only the world. Becoming identical with it is the human end in the next sentence, not a second locus."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). Natural science is defined as research into sense-experience. The Law or Dharma is a way to the final end, humility and love, and he says it accounts for the facts of history. That is not a statement that physical events run by law or by a break in law.", note: "The Dharma sentence was the passage checked."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S4, locator: "wholly natural means"}], how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The Perennial Philosophy says the physical situations willed by Providence may be arranged by the Mind that sustains the universe, in which case Providence will appear to do its work by wholly natural means, or else, very exceptionally, the divine Mind may act directly, in which case the workings will appear miraculous. Certainty 0.5 because the verbs are may and appear, and because the page is an unofficial web copy. Alternative BELOW_THRESHOLD if the passage is only a presumption. Alternative 2 if very exceptional direct action is a live exception rather than a limited one.", alternatives: [{value: BELOW_THRESHOLD, note: "If may and appear mean he is only drawing an analogy from psychical research, B stays below the bar.", cites: [{source: S4, locator: "may be presumed"}]}, {value: 2, note: "If a direct divine act on the universe is a live part of how events go, B is 2. He says very exceptionally.", cites: [{source: S4, locator: "very exceptionally"}]}], rationale: "Leans LIO, on nature: the ordinary appearance is wholly natural means, and the miraculous appearance is the stated rare exception. Not B 4, because the exception is stated. Not B 2 as the value, because he says very exceptionally."}
     C_ledger: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S2, locator: "we get exactly what we ask for"}], how_known: "The disasters are the consequence of keeping the ego, not the sentence of a judging person. Certainty 0.5 because the alternative is live.", alternatives: [{value: 4, note: "If there is no ledger at all, only a final end, C is 4. He says we get what we ask for, inevitably.", cites: [{source: S2, locator: "inevitably"}]}], rationale: "Leans LIO: wars and the other disasters are what follows from not mortifying the ego. No judge is named. The limit is that a final end is still stated, so it is not scored as none."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "natural science"}, {source: S2, locator: "religion is also research"}], how_known: "Two researches, each with its own field.", alternatives: [{value: 3, note: "If the minimum hypothesis is only a tool and the spiritual research can look through dogma, D is 3.", cites: [{source: S2, locator: "looking through their dogmas"}]}], rationale: "D 2: sense-experience is the field of natural science, and nonsensuous experience is the field of the religious research. Church dogma, he says, makes most people find only what they were taught. Neither field is said to cancel the other."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether the same rules cover every kind of being (P7). The historical disasters are on C."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "B is below the bar. The true branch is not available (P4).", note: "A is 2, which also has no true branch, but B is the axis under the bar."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "B is scored only at 0.5, under the test's 0.7 bar. A is 2, which also has no true branch (P4).", note: "He would plot faded."}
   statements:
     - text: "That there is a Godhead, Ground, Brahman, Clear Light of the Void, which is the unmanifested principle of all manifestations. That the Ground is at once transcendent and immanent."
       cites: [{source: S2, locator: "minimum working hypothesis"}]
@@ -108,8 +109,17 @@ worldview:
       verified_against: "scholarly edition"
       verified_on: 2026-12-12
       note: "The reprint says the essay later appeared in a character's notebook in Time Must Have a Stop (1945). The score uses the essay, not the novel. The Vedanta and the West issue was not opened. 1945 may be late."
+    - text: "Analogously the physical situations willed by a divine Providence may be arranged by the perpetually creating Mind that sustains the universe—in which case Providence will appear to do its work by wholly natural means; or else, very exceptionally, the divine Mind may act directly on the universe from the outside, as it were—in which case the workings of Providence and the gifts of grace will appear to be miraculous."
+      cites: [{source: S4, locator: "wholly natural means"}]
+      date: "1945"
+      context: "The Perennial Philosophy, after he compares the acts of a human mind with the sustaining of the universe. The sentence is his, not one of the anthology quotations."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "Read on the Huxley Archive page of the book. The printed edition was not compared. The em dash is the page's."
   changes_over_life: []
-  coder_notes: "Coder's call: A is 2 because he says both. B stays below the bar. He would not plot. The editor's sentence that he believed in God, and the editor's report of an initiation, are not his words and are not scored. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A is 2 because he says both. Coder's call: B 3 at 0.5 from The Perennial Philosophy. Wholly natural means is the ordinary appearance, and the miraculous appearance is very exceptional. The hedges keep 0.5. He would plot faded. The editor's sentence that he believed in God, and the editor's report of an initiation, are not his words and are not scored. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -122,16 +132,16 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1921-1962", certainty: 0.5, cites: [{source: S1, locator: "1921"}, {source: S1, locator: "1962"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 27, certainty: 0.5, cites: [{source: S1, locator: "1894"}, {source: S1, locator: "1921"}], how_known: "1921 minus 1894, no month adjustment (P30). Certainty 0.5 because the year may be 1916, which would make him 22."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 2, not 3 or 4. No earlier sentence at 3 or 4 was read."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The essay is inside 1921-1962 and does not score 3 or 4.", certainty: 0.7, cites: [{source: S2, locator: "1945"}], how_known: "The essay."}
-  worldview_during_major_work: {value: "The essay is the Ground that is transcendent and immanent, inside the span. Brave New World was not opened for a different view. No reversal was read.", certainty: 0.7, cites: [{source: S2, locator: "the Ground"}], how_known: "The novel of 1932 was not opened."}
+  first_evidence_of_lio_type_views: {value: "The Perennial Philosophy: Providence appears to work by wholly natural means, and very exceptionally a direct divine act appears miraculous.", year: 1945, certainty: 0.5, cites: [{source: S4, locator: "wholly natural means"}], how_known: "The sentence scores B at 3. Earlier works were not read for an earlier sentence, so 0.5. Earlier works not read."}
+  lio_views_relative_to_major_work: {value: "during major work", rationale: "1945 is inside 1921-1962. The B score is 3 at 0.5.", certainty: 0.5, cites: [{source: S4, locator: "wholly natural means"}], how_known: "The book. Earlier works not read."}
+  worldview_during_major_work: {value: "The essay is the Ground that is transcendent and immanent, inside the span. The Perennial Philosophy of the same year is the nature sentence. Brave New World was not opened for a different view. No reversal was read.", certainty: 0.7, cites: [{source: S2, locator: "the Ground"}, {source: S4, locator: "1945"}], how_known: "The novel of 1932 was not opened."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "no", rationale: "The lasting work is the novel and the essays, not a formal system.", certainty: 0.7, cites: [{source: S1, locator: "Brave New World"}], how_known: "The article. Lane B only."}
   form_acquired: {value: UNKNOWN, how_known: "No childhood formal system is dated."}
   circle_present: {value: "yes", rationale: "The Ground is immanent as well as transcendent, the principle of the manifestations, and he says a person can become identical with it.", certainty: 0.7, cites: [{source: S2, locator: "immanent"}], how_known: "The essay. Lane B only. Not a finding."}
-  reading: "Lane B, as belief, not a finding. A Ground that is both beyond and in the manifestations, without a stated law of events, is not a completed mid-basin case. The fear hypothesis is not applied."
+  reading: "Lane B, as belief, not a finding. A Ground that is both beyond and in the manifestations, with B at 3 only at 0.5, is not a completed mid-basin case. The fear hypothesis is not applied."
   notes: "The novel's reuse of the essay was not scored as the character's speech."
 
 religion_conformity:
@@ -162,7 +172,8 @@ review:
     - "An editor says he was initiated and that he believed in God. Those sentences are not his."
   open_questions:
     - "The Vedanta and the West issue and year, if the wording differs from the reprint."
-    - "The Perennial Philosophy, if a sentence there states a law of events. That would move B."
+    - "Compare the Perennial Philosophy sentences with a printed edition. The web copy was not checked against one."
+    - "An earlier book, if it states the same view of natural means and rare miracle. That could raise the certainty of the year."
     - "Brave New World was not opened."
 
 sources:
@@ -196,6 +207,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: "published work by the subject"
+    author: "Aldous Huxley"
+    year: 1945
+    citation: "Huxley, Aldous. The Perennial Philosophy. 1945. Chapter passage on Providence, natural means, and miracle. Read on the Huxley Archive page. https://huxleyarchive.org/Non-fiction/BOOKS/The%20Perennial%20Philosophy%20T.html"
+    url: "https://huxleyarchive.org/Non-fiction/BOOKS/The%20Perennial%20Philosophy%20T.html"
+    accessed: 2026-12-26
+    reliability_note: "His book, read in an unofficial web copy. The printed edition was not compared. The B score stays at 0.5 for that reason and for the hedges in the sentence."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, timing]
 ---
 
 # Aldous Huxley
@@ -204,7 +226,7 @@ sources:
 
 ## Summary
 
-Aldous Leonard Huxley was born in Godalming on 26 July 1894 and died in Los Angeles on 22 November 1963 [S1]. Brave New World is 1932 [S1]. In The Minimum Working Hypothesis he says the Ground is at once transcendent and immanent [S2]. primary_system is PANENT. A is 2 at 0.7. B is below the bar. He would not plot. The chart image was not redrawn.
+Aldous Leonard Huxley was born in Godalming on 26 July 1894 and died in Los Angeles on 22 November 1963 [S1]. Brave New World is 1932 [S1]. In The Minimum Working Hypothesis he says the Ground is at once transcendent and immanent [S2]. primary_system is PANENT. A is 2 at 0.7. B is 3 at 0.5 from The Perennial Philosophy [S4]. He would plot faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -220,7 +242,7 @@ The scientific family and the blindness are the article's account [S1]. They do 
 
 ## Adult working worldview
 
-The essay is a minimum hypothesis for people who are not members of an organized church [S2]. The Ground is the unmanifested principle of all manifestations, transcendent and immanent at once [S2]. That is A 2. The Dharma is a way to the final end, and he ties it to the disasters of history [S2]. It is not a law of physical events. B stays below the bar.
+The essay is a minimum hypothesis for people who are not members of an organized church [S2]. The Ground is the unmanifested principle of all manifestations, transcendent and immanent at once [S2]. That is A 2. In The Perennial Philosophy he says Providence usually appears to work by wholly natural means, and that very exceptionally a direct divine act appears miraculous [S4]. That is B 3 at 0.5. He would plot faded.
 
 ## Heritage (context only)
 
@@ -228,16 +250,17 @@ The English family is the article's account [S1]. It does not set the code.
 
 ## Timing
 
-The span used is 1921 to 1962, at 0.5. He was 27 in 1921 if that year holds [S1]. The essay is inside the span. No axis is at 3 or 4.
+The span used is 1921 to 1962, at 0.5. He was 27 in 1921 if that year holds [S1]. The 1945 book is inside the span. B at 3 is the LIO-type view, at 0.5.
 
 ## Lane B notes (labeled belief model)
 
-The novels are not a formal system [S1]. The Ground is in the manifestations as well as beyond them [S2]. Not a completed mid-basin case. Belief, not a finding.
+The novels are not a formal system [S1]. The Ground is in the manifestations as well as beyond them [S2]. A is 2, so this is not a mid-basin case. Belief, not a finding.
 
 ## Open questions
 
-The magazine issue. A law of events in The Perennial Philosophy. Brave New World was not opened.
+The magazine issue. A printed edition of The Perennial Philosophy. Brave New World was not opened.
 
 ## Research log
 
 - 2026-12-12: Read the Britannica article body, skipping the Top Questions, and the reprint of The Minimum Working Hypothesis. Did not open the Vedanta and the West issue, the novel, or The Perennial Philosophy.
+- 2026-12-26: Read the Huxley Archive page of The Perennial Philosophy. The Providence sentence was used for B. The printed edition was not compared.

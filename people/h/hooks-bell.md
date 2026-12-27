@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Britannica article body. The spirit essay is Lion's Roar, 1 March 1998. primary_system CHRIST at 0.7, secondary BUDDH at 0.7. A 1 at 0.7 (alt 2). B BELOW_THRESHOLD: mystery in nature is not a law of events. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 2 at 0.7. All About Love (1999) says forces beyond human desire or will alter circumstances and guide us, and she calls those forces divine spirit. She also says sufferings do not magically end. mid_basin has no branch and was not decided. Would plot dark and hollow."}
 
 identity:
   id: hooks-bell
@@ -89,11 +90,11 @@ worldview:
     - {code: DEISM, reason: "Against: she prays and cites scripture. She does not reject revelation (P27)."}
   lio_axes:
     A_locus: {value: 1, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "holy spirit"}, {source: S2, locator: "mystical force"}], how_known: "The essay. A holy spirit she will not deny, and a mystical force in the universe that calls and touches with divine spirit. Nature shows the mystery. She does not say the spirit is the world.", alternatives: [{value: 2, note: "If the mystical force in the universe, seen everywhere in nature, is the spirit and also the world, A is 2.", cites: [{source: S2, locator: "in the universe"}]}], rationale: "Leans interventionist: a holy spirit and a divine force that can call a person, not identical with the world. Nature is where she sees the mystery. The pole is not bare, because the force is in the universe she looks at."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). She is not a scientist (P30). 'The wonder of that which could not be accounted for by human reason' is mystery, not a law and not a miracle in physical events. Prayer for the right words is not a statement about nature. The childhood tent meeting is not the adult account.", note: "The mystery sentence and the prayer for words were the passages checked."}
+    B_cause: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S4, locator: "alter circumstances"}], how_known: "Scored on the account of nature (P6). She is not a scientist (P30). All About Love says forces beyond human desire or will alter circumstances and guide us, and she calls those forces divine spirit. The same chapter says sufferings do not magically end. The book was read in an unofficial web copy, so not 1.0. Alternative 1 if altering circumstances is the ordinary course and the magic sentence is only about grief. Alternative 3 if alter means only an inner change and not a change in events.", alternatives: [{value: 1, note: "If divine spirit altering circumstances is how events ordinarily go, B is 1. She also says sufferings do not magically end.", cites: [{source: S4, locator: "do not magically end"}]}, {value: 3, note: "If alter and guide are only spiritual direction, and circumstances are not physical events, B is 3. The sentence says circumstances.", cites: [{source: S4, locator: "alter circumstances"}]}], rationale: "Mixed. Divine spirit alters circumstances and guides persons. Suffering does not vanish by magic. She does not state a law of nature, and she does not put every event under a break in law. That is B 2."}
     C_ledger: {value: UNKNOWN, how_known: "Grace, fulfillment, and sacredness of daily life are in the essay. A ledger of reward or punishment of persons is not."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "human reason"}, {source: S2, locator: "scriptural admonition"}], how_known: "She says the mystery in nature could not be accounted for by human reason, and she prays a scriptural line for her words. Reason does not retire the spirit, and the verse does not retire what she sees. Alternative 1 if scripture and spirit outrank the failure of reason.", alternatives: [{value: 1, note: "If the holy spirit and the scriptural prayer outrank observation, and reason's failure is the point, D is 1.", cites: [{source: S2, locator: "let the words of my mouth"}]}], rationale: "D 2: reason cannot account for the mystery she sees in nature, and she still uses a scriptural prayer for the work of words. Neither is said to cancel the other."}
     E_scope: {value: UNKNOWN, how_known: "Scored on the world's order (P7). The essay's sacredness of all life is a moral and spiritual claim. It does not say whether physical events have an in-group exemption. That claim, if it is a ledger, would be C."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1 at 0.7. B is below the bar. The true branch needs B at least 3 at 0.7. The false branches need A at least 3, or A at most 1 with B at most 1. B is not a scored 1.", note: "B is the axis under the bar."}
+  mid_basin: {value: TODO, how_known: "A is 1 at 0.7 and B is 2 at 0.7. The test has no branch for A at most 1 with B at 2 (P4, P6). Not scored true or false.", note: "The alternative B 1 would meet the false branch if it were the value. It is not the value. Not decided here."}
   statements:
     - text: "On my way to becoming feminist thinker, writer, and cultural critic I walked further and further away from father and son, but my steps always drew me closer to holy spirit. Its presence could never be rejected or denied. Everywhere I turned in nature I could see and feel the mystery — the wonder of that which could not be accounted for by human reason."
       cites: [{source: S2, locator: "holy spirit"}]
@@ -113,9 +114,27 @@ worldview:
       verified_against: "primary transcription"
       verified_on: 2026-12-12
       note: "The meeting is childhood. The essay states the belief as one she carried."
+    - text: "When I speak of the spiritual, I refer to the recognition within everyone that there is a place of mystery in our lives where forces that are beyond human desire or will alter circumstances and/or guide and direct us. I call these forces “divine spirit.”"
+      cites: [{source: S4, locator: "alter circumstances"}]
+      date: "1999"
+      context: "All About Love, the chapter on spiritual life. She is defining the spiritual before she says that sufferings do not magically end."
+      axes: [B_cause, A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "Read in an Internet Archive PDF of the book. The printed edition was not compared. The curly quotes are the PDF's."
+    - text: "Our sufferings do not magically end; instead we are able to wisely alchemically recycle them."
+      cites: [{source: S4, locator: "do not magically end"}]
+      date: "1999"
+      context: "The same chapter, after she says people hope pain will miraculously disappear."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-26
+      note: "The limit on the magic reading. Same PDF."
   changes_over_life:
     - {value: "She says that on the way to the feminist work she walked farther from father and son and closer to holy spirit, and that in young adulthood she prayed for the right words.", certainty: 0.7, cites: [{source: S2, locator: "father and son"}], how_known: "The essay. The holy spirit is the phase scored. The walk away from father and son is the limit inside that phase, not a second score."}
-  coder_notes: "Coder's call: CHRIST primary and BUDDH secondary, because the essay states both and leads with the holy spirit. Coder's call: A 1, not 2, because she does not say the spirit is the world. Coder's call: B below the bar. Mystery that reason cannot account for is not a law of events. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: CHRIST primary and BUDDH secondary, because the essay states both and leads with the holy spirit. Coder's call: A 1, not 2, because she does not say the spirit is the world. Coder's call: B 2 at 0.7 from All About Love. Divine spirit alters circumstances, and sufferings do not magically end. mid_basin stays TODO. The test has no branch. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -128,8 +147,8 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1981-2012", certainty: 0.7, cites: [{source: S1, locator: "1981"}, {source: S1, locator: "2012"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 29, certainty: 0.7, cites: [{source: S1, locator: "1952"}, {source: S1, locator: "1981"}], how_known: "1981 minus 1952, no month adjustment (P30)."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "No axis is scored at 3 or 4. A is 1. B is below the bar. D is 2."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The 1998 essay is inside the span and does not score 3 or 4.", certainty: 0.7, cites: [{source: S2, locator: "1998"}], how_known: "The essay."}
+  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "No axis is scored at 3 or 4. A is 1. B is 2. D is 2."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The 1998 essay and the 1999 book are inside the span and do not score 3 or 4.", certainty: 0.7, cites: [{source: S2, locator: "1998"}, {source: S4, locator: "1999"}], how_known: "The essay and the book."}
   worldview_during_major_work: {value: "The 1998 essay is inside 1981-2012. It is the spirit and the Buddhist practice scored here. No later reversal was read.", certainty: 0.7, cites: [{source: S2, locator: "1998"}, {source: S1, locator: "2012"}], how_known: "The later books were not opened for a change of view."}
 
 lane_b:
@@ -137,7 +156,7 @@ lane_b:
   geometric_form_present: {value: "no", rationale: "The lasting work is feminist and cultural criticism, not a definition-to-consequence account of nature.", certainty: 0.7, cites: [{source: S1, locator: "feminist"}], how_known: "The article body. Lane B only."}
   form_acquired: {value: "unclear", certainty: 0.7, cites: [{source: S1, locator: "English literature"}], how_known: "Literary study is recorded. A geometric training is not."}
   circle_present: {value: "partly", rationale: "She sees mystery in nature and a holy spirit she will not deny. She does not say they are one thing.", certainty: 0.7, cites: [{source: S2, locator: "in nature"}], how_known: "The essay. Lane B only."}
-  reading: "Lane B, as belief, not a finding. A holy spirit beside an unscored course of nature is not a completed mid-basin case. The fear hypothesis is not applied."
+  reading: "Lane B, as belief, not a finding. A holy spirit that alters circumstances, with B at 2, is not a completed mid-basin case. The fear hypothesis is not applied."
   notes: "The tent meeting is childhood. The adult sentences are in the same essay."
 
 religion_conformity:
@@ -167,7 +186,8 @@ review:
     - "Ain't I a Woman and the later books were not opened. The scores are from the 1998 essay."
     - "The Lion's Roar page was read. The print magazine was not in hand."
   open_questions:
-    - "A sentence that says whether events in nature run by law or by a break in law. That would move B."
+    - "mid_basin has no branch (A 1 at 0.7, B 2 at 0.7). Not decided here."
+    - "Compare the All About Love sentences with a printed edition. The web copy was not checked against one."
     - "The name of the home church, if a page states it. That would move the affiliation off mixed only if the Buddhist practice is then a second period."
 
 sources:
@@ -201,6 +221,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: "published work by the subject"
+    author: "bell hooks"
+    year: 1999
+    citation: "hooks, bell. All About Love: New Visions. New York: William Morrow, 1999. Chapter on spiritual life: divine spirit alters circumstances; sufferings do not magically end. Read as an Internet Archive PDF. https://archive.org/details/all-about-love-new-visions-bell"
+    url: "https://archive.org/details/all-about-love-new-visions-bell"
+    accessed: 2026-12-26
+    reliability_note: "Her book, read in an unofficial web copy. The printed edition was not compared. Scores that rest on it stay at 0.7."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # bell hooks
@@ -209,7 +240,7 @@ sources:
 
 ## Summary
 
-bell hooks, Gloria Jean Watkins, was born in Hopkinsville, Kentucky, on 25 September 1952, and died in Berea on 15 December 2021 [S1]. Ain't I a Woman was published in 1981 [S1]. In a 1998 essay she says she walked farther from father and son and closer to holy spirit, and that nature showed her a mystery reason could not account for [S2]. primary_system CHRIST at 0.7, with BUDDH secondary. A 1 at 0.7. B is below the bar. She would not plot. The chart image was not redrawn.
+bell hooks, Gloria Jean Watkins, was born in Hopkinsville, Kentucky, on 25 September 1952, and died in Berea on 15 December 2021 [S1]. Ain't I a Woman was published in 1981 [S1]. In a 1998 essay she says she walked farther from father and son and closer to holy spirit, and that nature showed her a mystery reason could not account for [S2]. primary_system CHRIST at 0.7, with BUDDH secondary. A 1 at 0.7. In All About Love she says divine spirit alters circumstances, and that sufferings do not magically end [S4]. B 2 at 0.7. mid_basin has no branch. She would plot dark and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -225,7 +256,7 @@ She was baptized in the name of the father, the son, and the holy spirit, and sh
 
 ## Adult working worldview
 
-She says the holy spirit's presence could not be denied, and that everywhere in nature she saw a mystery human reason could not account for [S2]. She also describes Buddhist mindfulness as a way of hearing that mystery, and she prayed a scriptural line for the right words [S2]. The mystery is not a law of events, and the prayer is for words, so B stays below the bar.
+She says the holy spirit's presence could not be denied, and that everywhere in nature she saw a mystery human reason could not account for [S2]. She also describes Buddhist mindfulness as a way of hearing that mystery, and she prayed a scriptural line for the right words [S2]. The 1998 mystery is not a law of events. In All About Love she says forces beyond human desire or will alter circumstances, and she calls those forces divine spirit. She also says sufferings do not magically end [S4]. B is 2. mid_basin stays TODO. The test has no branch.
 
 ## Heritage (context only)
 
@@ -241,8 +272,9 @@ The work is criticism, not a geometric account of nature [S1]. She does not say 
 
 ## Open questions
 
-A sentence on law or a break in law. The name of the home church.
+mid_basin has no branch. A printed edition of All About Love. The name of the home church.
 
 ## Research log
 
 - 2026-12-12: Read the Britannica article body and the Lion's Roar essay of 1 March 1998. Did not open Ain't I a Woman or the later books. Did not use a computer-generated transcript of a television conversation.
+- 2026-12-26: Read the spiritual-life chapter of All About Love in an Internet Archive PDF. The sentences on divine spirit altering circumstances, and on sufferings not ending by magic, score B at 2. The printed edition was not compared.
