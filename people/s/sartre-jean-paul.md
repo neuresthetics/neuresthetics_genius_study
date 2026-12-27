@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA2)"
-  model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
+  model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-26
   change_log:
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from unknown to 3 at 0.5. Being and Nothingness says the questioner is not subject to the causal order of the world, and that as an object in the world he is subject to gravitation and to causes from universal determinism. Freedom is the stated exception (P30). He does not say nature has no exceptions, so not 4. A stays 4 at 0.7. mid_basin stays false. Would plot faded and hollow."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA2, order P32: F 3, rank 187). Basics from Britannica (Wilfrid Desan, signed; scholars edition, read in full) and SEP 'Jean-Paul Sartre' (Reynolds and Renaudie, rev. 2026). Lasting work: Nausea (1938; SEP 'highly influential'; Britannica 'a most original ... piece of work') and Being and Nothingness (1943; Britannica 'a philosopher of remarkable originality and depth'; SEP 'his most famous philosophical book', what 'remains alive'); span 1938–1943 by publication (P30 #1), age 33. Own words: the public lecture Existentialism Is a Humanism (given late 1945, published 1946), two years after the span (P20 cap 0.5), read in an unofficial web copy of Mairet's translation (marxists.org; 0.7 cap, §7): 'Atheistic existentialism, of which I am a representative ...'; 'we only mean to say that God does not exist'. primary_system EXIST 0.5 (written_profession, P20), alt ATHE, as for de Beauvoir (systems/EXIST.md does not split atheist from theist existentialism); A 4 at 0.5, alt BELOW_THRESHOLD; not a scientist, B UNKNOWN; C, D, E UNKNOWN; mid_basin BELOW_THRESHOLD (P10). Not plotted (B UNKNOWN). Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #176, F3 rank 187). Needs: A faded single-source; B UNKNOWN. Dual bio: Britannica Desan (S1) + Wikipedia EN (S5, P50). Primary: Being and Nothingness Barnes (S6, IA OCR of Philosophical Library / Washington Square Press) — Part Four Ch. 2 III: 'the idea of God is contradictory and we lose ourselves in vain. Man is a useless passion' (in-span 1943); Introduction contingency / de trop of being-in-itself (ontology, not P16). Existentialism Is a Humanism (S3) kept as after-span corroboration. The Words / Les Mots Frechtman Braziller 1964 (S7, IA OCR): baptized Catholic; raised Catholic; 'He never looked at me again'; 'He vegetated in me for a while, then He died' (post-span autobiography, P20). P47 source_quality on S1–S7. A_locus 4 @0.5 → 4 @0.7 (written_profession; drop BELOW_THRESHOLD alt — BN unconditional contradiction of God resolves lecture 'even if God existed'; unofficial BN/lecture + Words retrospective keep 0.7 not 1.0); support: corroborated (S6+S3+S7). B_cause stays UNKNOWN (not a scientist; BN contingency/de trop is ontology of being-in-itself, not a P16 statement of exceptionless physical order; P41 not stretched). primary_system EXIST @0.5 alt ATHE unchanged. mid_basin BELOW_THRESHOLD → false @0.7 (A≥3 branch, P10). Chart-moving NO (still unplotted: B UNKNOWN). Nausea / The Flies character speech not scored for A (P42). No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -106,7 +107,7 @@ worldview:
       cites: [{source: S6, locator: "Part Four Ch. 2 III ('idea of God is contradictory')"}, {source: S3, locator: "para. on 'abandonment'"}, {source: S7, locator: "pp. 101–102"}]
       how_known: "BN (1943, during span) in author's philosophical voice asserts the idea of God is contradictory (IA OCR of Barnes translation — archive scan / unofficial, 0.7 cap). Lecture (1945, after span) corroborates 'God does not exist' (P20). Words (1964) retrospective childhood end of felt God (P20). Unofficial copies keep the score at 0.7, not 1.0."
       rationale: "No God (A 4): BN — 'the idea of God is contradictory and we lose ourselves in vain. Man is a useless passion'; lecture — 'we only mean to say that God does not exist'; Words — God 'died' / 'He never looked at me again'. Create-pass named alternative BELOW_THRESHOLD (lecture 'even if God existed that would make no difference') dropped: BN asserts contradiction unconditionally; the lecture line sets the ethical question aside, not a theist option. Nausea / The Flies not used for A (P42 character/drama speech)."
-    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30). BN Introduction on contingency of being-in-itself ('Uncreated, without reason for being… de trop for eternity') is ontology of being, not a P16 statement of the exceptionless order of physical nature (coder's call). P41 not stretched from denying God as Ens causa sui. Nausea Roquentin contingency is character speech (P42)."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.5, support: single, cites: [{source: S8, locator: "causal order of the world"}, {source: S8, locator: "subject to gravitation"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). In Being and Nothingness he says the questioner is not subject to the causal order of the world, and that as an object in the world he is subject to gravitation, with causes originating in universal determinism. Freedom is the stated exception, so B 3 (P30). He does not say physical events have no exceptions, so not 4. Certainty 0.5 because the copy is an archive OCR, and because the earlier reading left the contingency lines unscored. Alternative 4 if the causal order is read as exceptionless and freedom is not a break in events. Alternative BELOW_THRESHOLD if these sentences only set up the freedom argument and are not his account of how events go. The Introduction lines on contingency and de trop stay unscored.", alternatives: [{value: 4, note: "If the causal order of the world and universal determinism are an exceptionless account, and freedom is not an exception in events, B is 4. He does not say there are no exceptions.", cites: [{source: S8, locator: "causal order of the world"}]}, {value: BELOW_THRESHOLD, note: "If the causal-order sentences are only the setting for the claim that consciousness escapes determinism, B stays below the bar.", cites: [{source: S8, locator: "subject to gravitation"}]}], rationale: "Leans LIO, on nature: the world has a causal order, and a body in it is subject to gravitation. The stated limit is freedom, which he places outside that causal series. Not B 4. Not B 2: the exception he states is the one free consciousness, not a run of miracles."}
     C_ledger: {value: UNKNOWN, how_known: "Lead: 'useless passion' / no Ens causa sui may bear on C; not scored at this reading."}
     D_authority: {value: UNKNOWN, how_known: "Lead: man 'is nothing else but what he makes of himself' (S3); not scored."}
     E_scope: {value: UNKNOWN, how_known: "Not read (P7)."}
@@ -157,6 +158,24 @@ worldview:
       verified_against: "archive scan (OCR only)"
       verified_on: 2026-10-24
       note: "IA OCR of Braziller 1964 Frechtman; corroborates lifelong atheism assumed in BN, not sole warrant for A during the span."
+    - text: "he is not subject to the causal order of the world; he detaches himself from Being."
+      cites: [{source: S8, locator: "causal order of the world"}]
+      date: "1943"
+      context: "Being and Nothingness, Barnes translation, the chapter on the question. He has just said the questioner must be able to dissociate himself from the causal series which constitutes being."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "archive scan (OCR only)"
+      verified_on: 2026-12-26
+      note: "Read in the Internet Archive OCR of a Barnes printing. The printed page was not compared."
+    - text: "in so far as I am also an object in the world, subject to gravitation, they are my possibilities."
+      cites: [{source: S8, locator: "subject to gravitation"}]
+      date: "1943"
+      context: "The same book, the vertigo example. He has just said he conceives causes originating in universal determinism."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "archive scan (OCR only)"
+      verified_on: 2026-12-26
+      note: "Same OCR. The line break in the scan falls inside 'object'."
     - text: "Indignation saved me. I flew into a rage against so crude an indiscretion, I blasphemed, I muttered like my grandfather: \"God damn it, God damn it, God damn it.\" He never looked at me again."
       cites: [{source: S7, locator: "pp. 101–102"}]
       date: "1964"
@@ -168,7 +187,7 @@ worldview:
       note: "As above; childhood recollection in post-span autobiography."
   changes_over_life:
     - {value: "Baptized and raised Catholic; childhood end of felt relation to God; remained an atheist (BN; lecture; Words)", year: 1943, certainty: 0.7, cites: [{source: S7, locator: "pp. 97–102"}, {source: S6, locator: "Part Four Ch. 2 III"}, {source: S3, locator: "abandonment"}], how_known: "Words for childhood; BN for adult philosophical denial during the span."}
-  coder_notes: "Coder's call. B left UNKNOWN rather than P41 B 3@0.5 from denying Ens causa sui / contingency of being — those lines are ontology of being-in-itself and the failed project of becoming God, not exceptionless natural law (P16). Nausea and The Flies unread for authorial non-character voice (P42). No fallacy_catalog (Jason)."
+  coder_notes: "Coder's call. B is 3 at 0.5 from the causal-order and gravitation sentences. The contingency and de trop lines stay unscored: they are ontology of being-in-itself, not a law of events (P16). Nausea and The Flies unread for authorial non-character voice (P42). He would plot faded and hollow."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -191,7 +210,7 @@ lane_b:
   form_acquired: {value: "unclear", certainty: 0.5, cites: [{source: S1, locator: "text"}], how_known: "Not applicable to BN's method as scored here."}
   circle_present: {value: "no", rationale: "Idea of God contradictory; no God as source or end (S6, S3).", certainty: 0.7, cites: [{source: S6, locator: "Part Four Ch. 2 III"}], how_known: "Coder's reading of BN."}
   reading: "Secular atheist existentialism; mid_basin false via A 4."
-  notes: "Lane B only. Not plotted (B_cause UNKNOWN)."
+  notes: "Lane B only. B is now scored. The chart image was not redrawn in this edit."
 
 religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
@@ -293,6 +312,17 @@ sources:
     reliability_note: "Primary autobiography after the span; IA OCR of Frechtman Braziller 1964. Used for heritage, childhood faith, and corroboration of lifelong atheism (P20)."
     source_quality: "archive scan (OCR only)"
     used_for: [childhood, heritage, worldview]
+  - id: S8
+    type: primary
+    kind: "published work by the subject"
+    author: "Jean-Paul Sartre (trans. Hazel E. Barnes)"
+    year: 1956
+    citation: "Sartre, Jean-Paul. Being and Nothingness. Trans. Hazel E. Barnes. Internet Archive OCR: https://archive.org/stream/in.ernet.dli.2015.69160/2015.69160.Jean-paul-Sartre-Being-And-Nothingness_djvu.txt. The causal-order sentence and the gravitation sentence were read here."
+    url: "https://archive.org/stream/in.ernet.dli.2015.69160/2015.69160.Jean-paul-Sartre-Being-And-Nothingness_djvu.txt"
+    accessed: 2026-12-26
+    reliability_note: "Archive OCR of a Barnes printing. The printed page was not compared. A different scan from S6."
+    source_quality: "archive scan (OCR only)"
+    used_for: [worldview]
 ---
 
 # Jean-Paul Sartre
@@ -301,7 +331,7 @@ sources:
 
 ## Summary
 
-Jean-Paul Sartre (1905–1980), French philosopher and writer [S1]. Deepen D1: primary_system EXIST (0.5, alt ATHE); **A 4 at 0.7** (corroborated); B UNKNOWN; **mid_basin false** at 0.7. Not plotted (B UNKNOWN).
+Jean-Paul Sartre (1905–1980), French philosopher and writer [S1]. primary_system EXIST (0.5, alt ATHE); **A 4 at 0.7** (corroborated); **B 3 at 0.5**; **mid_basin false** at 0.7. He would plot faded and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -317,7 +347,7 @@ Baptized Catholic; raised with Catholic instruction and a Protestant grandfather
 
 ## Adult working worldview
 
-BN (1943): 'the idea of God is contradictory… Man is a useless passion' [S6]. Lecture (1945): 'Atheistic existentialism, of which I am a representative'; 'God does not exist' [S3]. Words (1964): God 'died' in childhood; 'He never looked at me again' [S7]. BN contingency / de trop of being-in-itself is ontology, not scored for B [S6].
+BN (1943): 'the idea of God is contradictory… Man is a useless passion' [S6]. Lecture (1945): 'Atheistic existentialism, of which I am a representative'; 'God does not exist' [S3]. Words (1964): God 'died' in childhood; 'He never looked at me again' [S7]. BN says the questioner is not subject to the causal order of the world, and that as an object in the world he is subject to gravitation [S8]. B is 3 at 0.5. The contingency lines stay unscored [S6].
 
 ## Heritage (context only)
 
@@ -329,7 +359,7 @@ First lasting contribution 1938, at 33 [S1]. BN 1943 during 1938–1943 span.
 
 ## Lane B notes (labeled belief model)
 
-Everything in this section is Lane B: labeled belief, not a finding. No circle [S6]. B_cause UNKNOWN (no P16 nature-order statement).
+Everything in this section is Lane B: labeled belief, not a finding. No circle [S6]. B is 3 at 0.5 from the causal-order sentences [S8].
 
 ## Open questions
 
@@ -340,3 +370,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No circle [
 
 - 2026-10-19: Read Britannica (Desan); SEP; the 1945 lecture (web copy).
 - 2026-10-24: Deepen D1 — BN Barnes IA OCR (God contradictory; contingency/de trop); Words Frechtman IA OCR (baptism, childhood God); Wikipedia dual bio; A 4@0.7; B UNKNOWN; mid false.
+- 2026-12-26: A second Barnes OCR of Being and Nothingness was read for the causal-order sentence and the gravitation sentence. B moved to 3 at 0.5. The printed page was not compared. He would plot faded and hollow.
