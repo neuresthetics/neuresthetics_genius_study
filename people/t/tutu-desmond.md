@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note. God from the 1984 Nobel lecture. primary_system CHRIST at 0.7 (alt CLTHEI). A 0 at 0.7 (alt 1). B BELOW_THRESHOLD: the lecture endows the land and states a moral law of persons, not how physical events run. C 2 at 0.7. D 2 at 0.7. E UNKNOWN. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 3 at 0.7. The 8 March 2010 Council on Foreign Relations transcript says a suspension of the law of gravity for one falling baby would end as chaos, not a universe. He does not say the laws have no exception, so not 4. The talk is after 1984. No change of view is documented, so it counts for the span (P31). mid_basin true at 0.7. Would plot dark and hollow."}
 
 identity:
   id: tutu-desmond
@@ -80,7 +81,7 @@ worldview:
   working_years: {value: "1978-1984", certainty: 0.7, cites: [{source: S2, locator: "1978"}, {source: S1, locator: "1984"}], how_known: "From the Council office to the Nobel lecture, the latest dated public text in the pages read. He died in 2021. Later sermons were not opened."}
   nominal_affiliations:
     - {value: "Ordained priest in 1960. Dean of St. Mary's Cathedral, Johannesburg, in 1975. Bishop of Lesotho, 1976-1978. General Secretary of the South African Council of Churches from 1978.", certainty: 0.7, cites: [{source: S2, locator: "ordained as a priest"}], how_known: "The biographical note. The word Anglican is not in the note or the lecture. The offices are."}
-  self_described_science_religion_relation: {value: UNKNOWN, how_known: "The lecture states a creator God, a moral universe, and the Bible's standard for peace. It does not state how physical science stands to that God."}
+  self_described_science_religion_relation: {value: "In the 2010 conversation he says that if God suspended the law of gravity for a baby falling from a window, the baby would float, and the result would be chaos, not a universe. He does not say God never acts. He says God gave persons a freedom that God does not cancel by intervening in each wrong choice.", certainty: 0.7, cites: [{source: S4, locator: "law of gravity"}], how_known: "(interview) The Council on Foreign Relations transcript of 8 March 2010. The tape was not heard."}
   primary_system: {value: CHRIST, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "image of God"}, {source: S1, locator: "Jesus Christ"}], how_known: "The lecture is a public Christian confession: God the creator, human beings in the image of God, the Bible as the standard for peace, and humanity measured by Jesus Christ. He holds the offices in the biographical note. Not CLASS_THEISM: no argument from the world to a philosophical first cause. Alternative CLTHEI if the creator and the kingdom are read as popular intervention.", alternatives: [{value: CLTHEI, note: "A personal God who creates, calls, and will reign is the neighboring code. The lecture does not state miracles or petition in nature.", cites: [{source: S1, locator: "God calls us"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
@@ -90,11 +91,11 @@ worldview:
     - {code: DEISM, reason: "Against: he does not reject revelation. He quotes the Bible and Revelation as the vision that will be fulfilled (P27)."}
   lio_axes:
     A_locus: {value: 0, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "image of God"}, {source: S1, locator: "sitteth upon the throne"}], how_known: "The lecture is his public text, so the basis ceiling is 1.0. A named alternative keeps it at 0.7. He adopts the Revelation picture of God on the throne as the vision that will be fulfilled, and he says human beings are created in the image of God.", alternatives: [{value: 1, note: "If the throne sentence is only the biblical quotation and his own sentences are a creator without a stated place outside the world, A is 1. He says the vision will be fulfilled.", cites: [{source: S1, locator: "Rev. 6:9ff"}]}], rationale: "Interventionist pole: a personal God, creator, in whose image persons are made, whom he worships, and whom the adopted vision seats upon the throne. Not an immanent identity with the world."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). 'Richly endowed by God with wonderful natural resources' gives the land's goods as God's gift. 'The law of our being' is the moral claim that persons are made for one another, which is not a law of physical events. Neither states whether the ordinary course of nature has exemptions. Not scored.", note: "The endowment sentence and the law-of-our-being sentence were the passages checked."}
+    B_cause: {value: 3, basis: recorded_interview, certainty: 0.7, cites: [{source: S4, locator: "law of gravity"}], how_known: "(interview) Scored on the account of nature (P6). He is not a scientist (P30). One conversation, so not 1.0. He says a suspension of the law of gravity for one falling baby would leave that baby floating, and the result would be chaos, not a universe. He does not say the laws have no exception. Alternative 4 if the chaos sentence is read as a ban on every exception. Alternative 2 if the resurrection, which he has named elsewhere as putting the issue beyond doubt, is a live break in the ordinary course. That other interview was not used as the score.", alternatives: [{value: 4, note: "If 'not being a universe' means the laws cannot be suspended at all, B is 4. He does not say that. He says what would follow if God did suspend them.", cites: [{source: S4, locator: "chaos"}]}, {value: 2, note: "If a stated resurrection is a recurring exception beside the laws, B is 2. The 2010 talk does not name the resurrection.", cites: [{source: S4, locator: "law of gravity"}]}], rationale: "Leans LIO on nature. Ordinary falling is under a law of gravity, and suspending that law for one case would unmake the universe into chaos. He does not state that there is no exception, so not 4. He does not treat miracle as how ordinary events go, so not 2."}
     C_ledger: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "moral universe"}, {source: S1, locator: "law of our being"}], how_known: "The lecture. Alternative 1 if the recoil on the oppressor is God's punishment of persons. Alternative 3 if it is only impersonal consequence and the God-clauses are worship rather than the ledger.", alternatives: [{value: 1, note: "He says it is the universe of the God we worship, and that oppressors are hoisted with their own petard. If that petard is God's punishment, C is 1.", cites: [{source: S1, locator: "petard"}]}], rationale: "Mixed: a moral universe under the God he worships, and consequences he states as recoil and as self-destruction when the law of our being is broken. The racial justice in the lecture is this ledger, not E (P7). Not C 0, and not C 4."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S1, locator: "The Bible knows"}, {source: S1, locator: "apartheid"}], how_known: "The Bible is his standard for what peace is. The observed facts of apartheid are the case he applies it to. Alternative 1 if the Bible outranks those facts.", alternatives: [{value: 1, note: "If 'the Bible knows nothing about peace without justice' means revelation defines the question and the facts cannot correct it, D is 1.", cites: [{source: S1, locator: "The Bible knows"}]}], rationale: "D 2: scripture has the say on what peace and justice are, and the public facts are the case he argues. He does not say the facts may overrule the Bible, and he does not say the Bible may overrule a fact of nature. The two domains in the lecture are the moral standard and the political facts."}
     E_scope: {value: UNKNOWN, how_known: "Scored on the world's order (P7). The lecture's exclusions are political and moral: land, education, the law of persons. Those go to C. No sentence says that physical events differ for an in-group."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 at 0.7, and the alternative 1 is also at most 1. B is below the bar, so it is not a scored 3 or above and not a scored 1 or below. The test has no true or false branch (P4).", note: "B is the axis under the bar."}
+  mid_basin: {value: true, certainty: 0.7, cites: [{source: S1, locator: "image of God"}, {source: S4, locator: "law of gravity"}], how_known: "A is 0 at 0.7, and the alternative 1 is also at most 1. B is 3 at 0.7, and the alternative 4 is also at least 3. The alternative 2 would miss the true branch. The value and the named alternatives that stay on the scored side meet the test (P4, P30).", note: "He would plot dark and hollow. B rests on one transcript."}
   statements:
     - text: "When will we learn that human beings are of infinite value because they have been created in the image of God, and that it is a blasphemy to treat them as if they were less than this and to do so ultimately recoils on those who do this?"
       cites: [{source: S1, locator: "image of God"}]
@@ -122,9 +123,18 @@ worldview:
       kind: "written profession (public)"
       verified_against: "primary transcription"
       verified_on: 2026-12-12
-      note: "God as the giver of the land's goods. Not a statement of the ordinary course of nature. It is why B stays below the bar."
+      note: "God as the giver of the land's goods. Not a statement of the ordinary course of nature. The 2010 talk is the B score."
+    - text: "Well, let’s suspend the laws of gravity [...] baby hurtling down to the ground and possibly smashing her head and dying. God says, yes, okay, and the baby doesn’t go down because the law of gravity has been suspended for that baby. Now, that’s lovely for the baby and her family. But what about the rest of us, I mean, because the baby will start floating in the air. But it would end up not being a universe, it would end up being a chaos."
+      cites: [{source: S4, locator: "law of gravity"}]
+      date: "2010-03-08"
+      context: "A Conversation with Desmond Tutu, Council on Foreign Relations, 8 March 2010. He is answering why God does not intervene in suffering. The transcript marks one phrase as inaudible. That phrase is not quoted."
+      axes: [B_cause]
+      kind: "recorded interview"
+      verified_against: "primary transcription"
+      verified_on: 2026-12-26
+      note: "(interview) The Council's transcript. The recording was not heard. The cut is the inaudible mark."
   changes_over_life: []
-  coder_notes: "Coder's call: CHRIST, not CLTHEI, because the lecture does not state miracles in nature. Coder's call: A 0 with 1 as the alternative, because he adopts the throne vision. Coder's call: B below the bar. The endowment and the law of our being were checked and are not an account of physical events. Coder's call: the racial exclusions go to C, not E. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: CHRIST, not CLTHEI, because the lecture does not state miracles in nature. Coder's call: A 0 with 1 as the alternative, because he adopts the throne vision. Coder's call: B 3 at 0.7 from the 2010 gravity sentences, not 4, because he does not say there is no exception. The talk is after the listed span. No change of view is documented, so it counts (P31). Coder's call: the racial exclusions go to C, not E. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -137,16 +147,16 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1978-1984", certainty: 0.7, cites: [{source: S2, locator: "1978"}, {source: S1, locator: "1984"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 47, certainty: 0.7, cites: [{source: S2, locator: "1931"}, {source: S2, locator: "1978"}], how_known: "1978 minus 1931, no month adjustment (P30). The birth day is unknown."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "No axis is scored at 3 or 4. A is 0. B is below the bar. C and D are 2."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The lecture is inside the span and does not score 3 or 4 on any axis.", certainty: 0.7, cites: [{source: S1, locator: "1984"}], how_known: "The lecture."}
-  worldview_during_major_work: {value: "The 1984 lecture is inside the span. It is the Christian confession scored here. No earlier or later shift was read.", certainty: 0.7, cites: [{source: S1, locator: "1984"}], how_known: "The sermon volumes listed in the note were not opened."}
+  first_evidence_of_lio_type_views: {value: "2010: the Council on Foreign Relations conversation (age 79)", certainty: 0.5, cites: [{source: S4, locator: "2010"}], how_known: "B is 3. The lecture of 1984 was checked and did not score B. Earlier sermons were not opened. Earlier works not read."}
+  lio_views_relative_to_major_work: {value: "after major work", rationale: "The listed span ends in 1984. The gravity sentences are 2010.", certainty: 0.7, cites: [{source: S4, locator: "2010"}, {source: S1, locator: "1984"}], how_known: "The two dates. Later books were not added to the span."}
+  worldview_during_major_work: {value: "The 1984 lecture is inside the span and is the Christian confession. The 2010 talk is after that span. No change of view is documented between them, so the talk counts for the span (P31).", certainty: 0.7, cites: [{source: S1, locator: "1984"}, {source: S4, locator: "2010"}], how_known: "The sermon volumes listed in the note were not opened."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "no", rationale: "The public work is a moral and political argument, not a definition-to-consequence account of nature.", certainty: 0.7, cites: [{source: S1, locator: "the lecture"}], how_known: "The lecture. Lane B only."}
   form_acquired: {value: "unclear", certainty: 0.7, cites: [{source: S2, locator: "theology"}], how_known: "Theological study is recorded. A geometric training is not."}
   circle_present: {value: "no", rationale: "The God of the lecture creates persons in his image and is worshipped. He is not identified with the world.", certainty: 0.7, cites: [{source: S1, locator: "image of God"}], how_known: "The lecture. Lane B only."}
-  reading: "Lane B, as belief, not a finding. A transcendent God, with nature's course unscored, is not a completed mid-basin case. The fear hypothesis is not applied."
+  reading: "Lane B, as belief, not a finding. A transcendent God, and a nature whose laws he will not have suspended for one case, is the mid-basin shape. The fear hypothesis is not applied."
   notes: "The apartheid facts are in the lecture. They are not a score on E."
 
 religion_conformity:
@@ -177,8 +187,10 @@ review:
     - "The word Anglican is not in the lecture or the note. The affiliation label stays christian_other."
     - "Birth is the year only. Death is one added line, and the place is missing."
     - "Hope and Suffering and Crying in the Wilderness, listed in the note, were not opened."
+    - "The 2010 transcript marks one phrase in the gravity paragraph as inaudible. That phrase was not quoted. The recording was not heard."
+    - "A 2009 interview in which he speaks of the resurrection was seen only in a magazine page's paraphrase and was not used as a score."
   open_questions:
-    - "A sermon or a page that says whether events in nature run by law or by miracle. That would move B."
+    - "Open a sermon or a book page that names the resurrection beside the laws of nature. That could move B from 3 toward 2."
     - "A page that names the denomination. That would move stated_affiliation from christian_other."
     - "The place of death."
 
@@ -213,6 +225,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: other
+    author: "Desmond Tutu"
+    year: 2010
+    citation: "Tutu, Desmond. A Conversation with Desmond Tutu. Council on Foreign Relations, 8 March 2010. Transcript. https://www.cfr.org/event/conversation-desmond-tutu"
+    url: "https://www.cfr.org/event/conversation-desmond-tutu"
+    accessed: 2026-12-26
+    reliability_note: "The Council's transcript of his remarks. One phrase in the gravity paragraph is marked inaudible and was not quoted. The recording was not heard."
+    source_quality: "primary / own words"
+    used_for: [worldview, timing]
 ---
 
 # Desmond Tutu
@@ -221,7 +244,7 @@ sources:
 
 ## Summary
 
-Desmond Tutu was born in Klerksdorp, Transvaal, in 1931, and died on 26 December 2021 [S2]. From 1978 he was General Secretary of the South African Council of Churches, and in 1984 he gave the Nobel Peace Prize lecture [S2, S1]. The lecture says human beings are created in the image of God, and that God endowed the land [S1]. primary_system CHRIST at 0.7. A 0 at 0.7 (alternative 1). B is below the bar. He would not plot. The chart image was not redrawn.
+Desmond Tutu was born in Klerksdorp, Transvaal, in 1931, and died on 26 December 2021 [S2]. From 1978 he was General Secretary of the South African Council of Churches, and in 1984 he gave the Nobel Peace Prize lecture [S2, S1]. The lecture says human beings are created in the image of God, and that God endowed the land [S1]. primary_system CHRIST at 0.7. A 0 at 0.7 (alternative 1). In a 2010 conversation he says suspending the law of gravity for one falling baby would end as chaos, not a universe [S4]. B 3 at 0.7 (interview). mid_basin true at 0.7. He would plot dark and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -237,7 +260,7 @@ His father was a teacher [S2]. The childhood church is not stated. The adult off
 
 ## Adult working worldview
 
-He says persons are of infinite value because they are created in the image of God, and that to treat them as less recoils on the one who does it [S1]. He says God created us for fellowship, and that we break the law of our being at our peril [S1]. He says the land is richly endowed by God [S1]. He adopts the vision of God on the throne as what will be fulfilled [S1]. The law of our being is a moral claim about persons. The endowment is the land's goods as God's gift. Neither says whether the ordinary course of nature has exemptions, so B stays below the bar.
+He says persons are of infinite value because they are created in the image of God, and that to treat them as less recoils on the one who does it [S1]. He says God created us for fellowship, and that we break the law of our being at our peril [S1]. He says the land is richly endowed by God [S1]. He adopts the vision of God on the throne as what will be fulfilled [S1]. The law of our being is a moral claim about persons. The endowment is the land's goods as God's gift. In 2010 he says that if God suspended the law of gravity for a falling baby, the baby would float, and the result would be chaos, not a universe [S4]. He does not say the laws have no exception. B is 3.
 
 ## Heritage (context only)
 
@@ -245,16 +268,17 @@ The note records the public description used in the offices. It does not state a
 
 ## Timing
 
-The span used is 1978 to 1984. He was 47 in 1978 [S2]. The lecture is inside the span. No axis is at 3 or 4.
+The span used is 1978 to 1984. He was 47 in 1978 [S2]. The lecture is inside the span. The 2010 talk is after it, and no change of view is documented, so it counts [S4]. B is 3.
 
 ## Lane B notes (labeled belief model)
 
-The lecture is a moral argument, not a geometric account of nature [S1]. The God he states is not the world [S1]. Not a completed mid-basin case. Belief, not a finding.
+The lecture is a moral argument, not a geometric account of nature [S1]. The God he states is not the world [S1]. The 2010 talk is the account of the laws [S4]. Belief, not a finding.
 
 ## Open questions
 
-A sentence on law or miracle in nature. The denomination's name. The place of death.
+A page that sets the resurrection beside the laws of nature. The denomination's name. The place of death.
 
 ## Research log
 
 - 2026-12-12: Read the Nobel lecture of 11 December 1984 and the Nobel biographical note. Did not open Crying in the Wilderness, Hope and Suffering, or The Rainbow People of God.
+- 2026-12-26: Read the Council on Foreign Relations transcript of 8 March 2010. The gravity sentences score B at 3. A 2009 magazine interview on the resurrection was not used. Made for Goodness was not opened.
