@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-26
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the editors' note on the 1987 Lancaster interview. A 1 at 0.7: a personal God who looks after himself and can make the work come out. B stays below the bar. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-26, by: "Grok Bot", summary: "Purity and Danger, chapter 4, was opened in a web PDF. The miracle passage describes what believers in the miracle-believing ages of Christianity held. It is not her account of whether events have exceptions. B stays below the bar. She still would not plot."}
 
 identity:
   id: douglas-mary
@@ -89,7 +90,7 @@ worldview:
     - {code: PANT, reason: "Against: other people's religions do not affect God himself. God is not those practices, and not said to be the world."}
   lio_axes:
     A_locus: {value: 1, basis: recorded_interview, certainty: 0.7, cites: [{source: S1, locator: "look after Himself"}], how_known: "(interview) One interview, so not 1.0. She speaks of God as a person who looks after himself and can make the work come out. She does not say he is outside the world.", alternatives: [{value: 0, note: "If God himself, untouched by what other religions do to him, is a person outside the world, A is 0. She does not say outside.", cites: [{source: S1, locator: "God himself"}]}], rationale: "Leans to a personal God. He does not need to be defended. He looks after himself. She trusts him to make the results come out. Not placed outside the world in so many words, and not identified with the world."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "(interview) Scored on the account of nature (P6). She is not a scientist (P30). The interview does not say whether physical events run by law or by a break in law. Pollution and taboo are cultural categories in the book she is discussing, and that book was not opened.", note: "The God sentences were the passage checked."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "(interview) Scored on the account of nature (P6). She is not a scientist (P30). The interview does not say whether physical events run by law or by a break in law. Purity and Danger, chapter 4, was opened. The miracle passage describes what the mass of believers in the miracle-believing ages of Christianity held: that miracle could erupt anywhere. It does not say that this is her account of how events go.", note: "The God sentences and the miracle chapter were the passages checked."}
     C_ledger: {value: UNKNOWN, how_known: "Trusting God to make the work come out is not a stated judgment of persons."}
     D_authority: {value: 2, basis: recorded_interview, certainty: 0.7, cites: [{source: S1, locator: "do the questions"}], how_known: "(interview) She holds the anthropological questions in suspense and still trusts God with the result. Neither cancels the other.", alternatives: [{value: 1, note: "If the faith is the authority and the questions are only the job, D is 1. She says she holds particular commitments in suspense while she does the questions.", cites: [{source: S1, locator: "in suspense"}]}], rationale: "D 2: the questions are asked, and God is trusted with how they come out. Observation is not ranked above God, and God is not used to stop the questions."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7)."}
@@ -220,8 +221,9 @@ The work is an anthropology of pollution and symbols [S1]. She does not identify
 
 ## Open questions
 
-A sentence on whether physical events have exceptions, which would move B. Purity and Danger was not opened.
+A sentence of her own on whether physical events have exceptions, which would move B. The miracle chapter of Purity and Danger describes other people's beliefs.
 
 ## Research log
 
 - 2026-12-12: Read the 2022 printing of the 7 November 1987 Lancaster interview, including the editors' life note. A 2006 YouTube caption was not used. Purity and Danger was not opened.
+- 2026-12-26: Opened chapter 4 of Purity and Danger in a web PDF. The miracle passage is about believers in miracle-believing ages. B stays below the bar.
