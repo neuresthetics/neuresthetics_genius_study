@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the NPR transcript of the 24 March 1953 testimony. He says he has written religious poems, poems about Christ, and prayers, and that his own feeling is not what the poem is taken to mean. He does not place God and he does not deny God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. A stays below the bar: the childhood revival in The Big Sea is off the adult score, and the 1953 testimony calls Goodbye, Christ a satire on racketeering in religion. B UNKNOWN. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -262,3 +263,4 @@ An adult sentence that places God or denies God. A sentence on physical events.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article, the Salvation chapter, and the NPR transcript of the 1953 testimony. Goodbye, Christ was read in secondary quotations and was not used as a confession, because the 1953 testimony gives his own account of the poem.
+- 2026-12-31: Re-read the 1953 testimony. Religious poems and prayers. A stays below the bar.

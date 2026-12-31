@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read a transcription of the 19 January 1929 New York Times interview. He says he is not an atheist, and that he is not a follower of any particular creed. Any religion that fosters the social sense is good. He does not place God and he does not deny God. A stays below the bar. Scores unchanged. Would not plot. The Times page image was not opened."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica scholars and Encyclopedia.com. In Social Interest he says the best conception hitherto gained for the elevation of humanity is the idea of God, and that every one conceives of God in a different way. That praises the idea. It does not place a God or deny one. A stays below the bar. B stays unknown. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -85,7 +86,7 @@ worldview:
     - {code: ATHE, reason: "Against: he does not deny God in the pages read."}
     - {code: AGNOS, reason: "He says he is not discussing whether the ideas are right or wrong. That is a limit on the chapter, not a suspension of judgment on God."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The idea of God is praised as a conception of perfection. He says every one conceives of God in a different way. He does not say where God is, or that there is no God. A stays below the bar.", note: "The Social Interest sentence was the passage checked."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The idea of God is praised as a conception of perfection. He says every one conceives of God in a different way. In 1929 he says he is not an atheist and not a follower of any particular creed. He does not say where God is, or that there is no God. A stays below the bar.", note: "Not an atheist is not a locus."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under the P35 addendum: individual psychology, as Britannica describes it, is an interpretive theory of the psyche, not a listed laboratory result. The pages read do not say whether events have exceptions."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on divine reward or punishment was scored."}
     D_authority: {value: UNKNOWN, how_known: "The religion sentences rank social usefulness. They do not rank revelation against observation."}
@@ -110,8 +111,17 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "He declines to say whether the ideas are right or wrong. That does not settle A."
+    - text: "I am not an atheist, nor am I a follower of any particular creed. I believe that any religion that helps foster the social sense, the sense of social solidarity in the individual, that teaches him that all men are brothers, is good."
+      cites: [{source: S6, locator: "I am not an atheist"}]
+      date: "1929-01-19"
+      context: "Interview at the Gramercy Park Hotel, printed in The New York Times. He has just spoken of criminals who want to play with the power of life and death, to be God."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "(interview) Read in a transcription that says it was checked against the Times page image. The page image was not opened here. Not used to score A."
   changes_over_life: []
-  coder_notes: "Coder's call: A stays below the bar. The idea of God is treated as a conception. B stays unknown. He would not plot. The 1929 newspaper interview was not opened."
+  coder_notes: "Coder's call: A stays below the bar. The idea of God is treated as a conception. The 1929 interview says he is not an atheist and not a follower of any creed. B stays unknown. He would not plot."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -216,6 +226,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S6
+    type: primary
+    kind: other
+    author: "Alfred Adler"
+    year: 1929
+    citation: "Adler, Alfred. Interview. 'Adler Lays Crime to Inferiority Idea.' The New York Times, 19 January 1929, p. 22. Transcription at https://adler.school/archivo/adler/entrevistas/original/1929-01-19%20Adler%20Lays%20Crime%20to%20Inferiority%20Idea"
+    url: "https://adler.school/archivo/adler/entrevistas/original/1929-01-19%20Adler%20Lays%20Crime%20to%20Inferiority%20Idea"
+    accessed: 2026-12-31
+    reliability_note: "A transcription that says it was checked against the Times page image. The page image was not opened here. Used as a check. Not used to score an axis."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Alfred Adler
@@ -224,7 +245,7 @@ sources:
 
 ## Summary
 
-Alfred Adler was born on 7 February 1870 and died on 28 May 1937 in Aberdeen [S1] [S2]. He published the organ-inferiority study in 1907 and The Neurotic Constitution in 1912 [S1] [S2]. In Social Interest he calls the idea of God the best conception hitherto gained for the elevation of humanity [S4]. A stays below the bar. B stays unknown. He would not plot. The chart image was not redrawn.
+Alfred Adler was born on 7 February 1870 and died on 28 May 1937 in Aberdeen [S1] [S2]. He published the organ-inferiority study in 1907 and The Neurotic Constitution in 1912 [S1] [S2]. In Social Interest he calls the idea of God the best conception hitherto gained for the elevation of humanity [S4]. In 1929 he says he is not an atheist and not a follower of any particular creed [S6]. A stays below the bar. B stays unknown. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -261,3 +282,4 @@ A sentence that places God or denies God.
 ## Research log
 
 - 2026-12-26: Read Britannica scholars, Encyclopedia.com, What Life Should Mean to You, and Social Interest. The idea-of-God sentence did not settle A. B stays unknown. The chart image was not redrawn.
+- 2026-12-31: Read a transcription of the 1929 Times interview. Not an atheist, and not a follower of any creed. A stays below the bar.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Herald-Times profile reprinted by The Swedish Wire. She says neither parent was particularly religious, that she attended a Protestant church as a child, and that she spent weekends in a kosher home. Those sentences are childhood and family. They do not place or deny God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica Kids and the Nobel autobiographical note. A UNKNOWN: neither page gives a sentence of hers on God. B UNKNOWN: the lasting work is institutional analysis, and no statement on physical events was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -86,7 +87,7 @@ worldview:
     - {code: CHRIST, reason: "Not stated on the pages used."}
     - {code: JUDA, reason: "Not stated on the pages used. A family story seen in search was not used, because those pages were not the life sources."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article and the Nobel autobiographical note. Neither says where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article and the Nobel autobiographical note. Neither says where God is, or that there is no God. The 2009 Herald-Times profile says she attended a Protestant church as a child. That is childhood (P29), and it does not place God.", cites: [{source: S4, locator: "Protestant church"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). Coder's call: she is not a scientist under P30, because the listed lasting contribution is an analysis of institutions for collective action. Governing the Commons was not opened for a sentence on whether physical events have exceptions. No such sentence was on the pages used."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -180,6 +181,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: secondary
+    kind: other
+    author: "Herald-Times, reprinted by The Swedish Wire"
+    citation: "Herald-Times. 'The story of non-economist Elinor Ostrom.' Reprinted by The Swedish Wire, 9 December 2009. https://www.swedishwire.com/economy/1985-the-story-of-non-economist-elinor-ostrom"
+    url: "https://www.swedishwire.com/economy/1985-the-story-of-non-economist-elinor-ostrom"
+    accessed: 2026-12-31
+    reliability_note: "A newspaper profile. The childhood church and the kosher weekends are reported as her recollection. Used as a check. Not used to score an axis."
+    source_quality: "other"
+    used_for: [worldview, childhood]
 ---
 
 # Elinor Ostrom
@@ -225,3 +236,4 @@ A sentence of hers on God. Governing the Commons.
 ## Research log
 
 - 2026-12-26: Read Britannica Kids and the Nobel autobiographical note. Neither page gives a sentence on God. The book was not opened.
+- 2026-12-31: Read the Herald-Times profile. Childhood church and kosher weekends. A stays UNKNOWN.
