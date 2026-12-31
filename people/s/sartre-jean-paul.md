@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA2)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B stays 3. Certainty moves from 0.5 to 0.7. A second Barnes copy agrees on the causal-order sentence and the gravitation sentence. Freedom remains the stated exception (P30). He does not say nature has no exceptions, so not 4. A stays 4 at 0.7. mid_basin stays false. Would plot dark and hollow. The two copies are the same translation, so B stays single-source."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from unknown to 3 at 0.5. Being and Nothingness says the questioner is not subject to the causal order of the world, and that as an object in the world he is subject to gravitation and to causes from universal determinism. Freedom is the stated exception (P30). He does not say nature has no exceptions, so not 4. A stays 4 at 0.7. mid_basin stays false. Would plot faded and hollow."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA2, order P32: F 3, rank 187). Basics from Britannica (Wilfrid Desan, signed; scholars edition, read in full) and SEP 'Jean-Paul Sartre' (Reynolds and Renaudie, rev. 2026). Lasting work: Nausea (1938; SEP 'highly influential'; Britannica 'a most original ... piece of work') and Being and Nothingness (1943; Britannica 'a philosopher of remarkable originality and depth'; SEP 'his most famous philosophical book', what 'remains alive'); span 1938–1943 by publication (P30 #1), age 33. Own words: the public lecture Existentialism Is a Humanism (given late 1945, published 1946), two years after the span (P20 cap 0.5), read in an unofficial web copy of Mairet's translation (marxists.org; 0.7 cap, §7): 'Atheistic existentialism, of which I am a representative ...'; 'we only mean to say that God does not exist'. primary_system EXIST 0.5 (written_profession, P20), alt ATHE, as for de Beauvoir (systems/EXIST.md does not split atheist from theist existentialism); A 4 at 0.5, alt BELOW_THRESHOLD; not a scientist, B UNKNOWN; C, D, E UNKNOWN; mid_basin BELOW_THRESHOLD (P10). Not plotted (B UNKNOWN). Draft, not reviewed."}
@@ -107,7 +108,7 @@ worldview:
       cites: [{source: S6, locator: "Part Four Ch. 2 III ('idea of God is contradictory')"}, {source: S3, locator: "para. on 'abandonment'"}, {source: S7, locator: "pp. 101–102"}]
       how_known: "BN (1943, during span) in author's philosophical voice asserts the idea of God is contradictory (IA OCR of Barnes translation — archive scan / unofficial, 0.7 cap). Lecture (1945, after span) corroborates 'God does not exist' (P20). Words (1964) retrospective childhood end of felt God (P20). Unofficial copies keep the score at 0.7, not 1.0."
       rationale: "No God (A 4): BN — 'the idea of God is contradictory and we lose ourselves in vain. Man is a useless passion'; lecture — 'we only mean to say that God does not exist'; Words — God 'died' / 'He never looked at me again'. Create-pass named alternative BELOW_THRESHOLD (lecture 'even if God existed that would make no difference') dropped: BN asserts contradiction unconditionally; the lecture line sets the ethical question aside, not a theist option. Nausea / The Flies not used for A (P42 character/drama speech)."
-    B_cause: {value: 3, basis: written_profession, certainty: 0.5, support: single, cites: [{source: S8, locator: "causal order of the world"}, {source: S8, locator: "subject to gravitation"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). In Being and Nothingness he says the questioner is not subject to the causal order of the world, and that as an object in the world he is subject to gravitation, with causes originating in universal determinism. Freedom is the stated exception, so B 3 (P30). He does not say physical events have no exceptions, so not 4. Certainty 0.5 because the copy is an archive OCR, and because the earlier reading left the contingency lines unscored. Alternative 4 if the causal order is read as exceptionless and freedom is not a break in events. Alternative BELOW_THRESHOLD if these sentences only set up the freedom argument and are not his account of how events go. The Introduction lines on contingency and de trop stay unscored.", alternatives: [{value: 4, note: "If the causal order of the world and universal determinism are an exceptionless account, and freedom is not an exception in events, B is 4. He does not say there are no exceptions.", cites: [{source: S8, locator: "causal order of the world"}]}, {value: BELOW_THRESHOLD, note: "If the causal-order sentences are only the setting for the claim that consciousness escapes determinism, B stays below the bar.", cites: [{source: S8, locator: "subject to gravitation"}]}], rationale: "Leans LIO, on nature: the world has a causal order, and a body in it is subject to gravitation. The stated limit is freedom, which he places outside that causal series. Not B 4. Not B 2: the exception he states is the one free consciousness, not a run of miracles."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.7, support: single, cites: [{source: S9, locator: "causal order of the world"}, {source: S9, locator: "subject to gravitation"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). In Being and Nothingness he says the questioner is not subject to the causal order of the world, and that as an object in the world he is subject to gravitation, with causes originating in universal determinism. Freedom is the stated exception, so B 3 (P30). He does not say physical events have no exceptions, so not 4. The cleaner Barnes copy agrees with the archive copy on both sentences, so the earlier OCR hold at 0.5 is lifted. The score cites the cleaner copy. The archive copy is the same translation, so it is not a second independent source and support stays single. Named alternatives keep the score at 0.7, not 1.0. Alternative 4 if the causal order is read as exceptionless and freedom is not a break in events. Alternative BELOW_THRESHOLD if these sentences only set up the freedom argument and are not his account of how events go. The Introduction lines on contingency and de trop stay unscored.", alternatives: [{value: 4, note: "If the causal order of the world and universal determinism are an exceptionless account, and freedom is not an exception in events, B is 4. He does not say there are no exceptions.", cites: [{source: S9, locator: "causal order of the world"}]}, {value: BELOW_THRESHOLD, note: "If the causal-order sentences are only the setting for the claim that consciousness escapes determinism, B stays below the bar.", cites: [{source: S9, locator: "subject to gravitation"}]}], rationale: "Leans LIO, on nature: the world has a causal order, and a body in it is subject to gravitation. The stated limit is freedom, which he places outside that causal series. Not B 4. Not B 2: the exception he states is the one free consciousness, not a run of miracles."}
     C_ledger: {value: UNKNOWN, how_known: "Lead: 'useless passion' / no Ens causa sui may bear on C; not scored at this reading."}
     D_authority: {value: UNKNOWN, how_known: "Lead: man 'is nothing else but what he makes of himself' (S3); not scored."}
     E_scope: {value: UNKNOWN, how_known: "Not read (P7)."}
@@ -159,23 +160,23 @@ worldview:
       verified_on: 2026-10-24
       note: "IA OCR of Braziller 1964 Frechtman; corroborates lifelong atheism assumed in BN, not sole warrant for A during the span."
     - text: "he is not subject to the causal order of the world; he detaches himself from Being."
-      cites: [{source: S8, locator: "causal order of the world"}]
+      cites: [{source: S8, locator: "causal order of the world"}, {source: S9, locator: "causal order of the world"}]
       date: "1943"
       context: "Being and Nothingness, Barnes translation, the chapter on the question. He has just said the questioner must be able to dissociate himself from the causal series which constitutes being."
       axes: [B_cause]
       kind: "written profession (public)"
-      verified_against: "archive scan (OCR only)"
-      verified_on: 2026-12-26
-      note: "Read in the Internet Archive OCR of a Barnes printing. The printed page was not compared."
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "The Internet Archive OCR and a second web PDF of the Barnes translation agree on this sentence. The printed page was not compared."
     - text: "in so far as I am also an object in the world, subject to gravitation, they are my possibilities."
-      cites: [{source: S8, locator: "subject to gravitation"}]
+      cites: [{source: S8, locator: "subject to gravitation"}, {source: S9, locator: "subject to gravitation"}]
       date: "1943"
       context: "The same book, the vertigo example. He has just said he conceives causes originating in universal determinism."
       axes: [B_cause]
       kind: "written profession (public)"
-      verified_against: "archive scan (OCR only)"
-      verified_on: 2026-12-26
-      note: "Same OCR. The line break in the scan falls inside 'object'."
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "The two Barnes copies agree. The archive line break inside 'object' is not in the second copy."
     - text: "Indignation saved me. I flew into a rage against so crude an indiscretion, I blasphemed, I muttered like my grandfather: \"God damn it, God damn it, God damn it.\" He never looked at me again."
       cites: [{source: S7, locator: "pp. 101–102"}]
       date: "1964"
@@ -187,7 +188,7 @@ worldview:
       note: "As above; childhood recollection in post-span autobiography."
   changes_over_life:
     - {value: "Baptized and raised Catholic; childhood end of felt relation to God; remained an atheist (BN; lecture; Words)", year: 1943, certainty: 0.7, cites: [{source: S7, locator: "pp. 97–102"}, {source: S6, locator: "Part Four Ch. 2 III"}, {source: S3, locator: "abandonment"}], how_known: "Words for childhood; BN for adult philosophical denial during the span."}
-  coder_notes: "Coder's call. B is 3 at 0.5 from the causal-order and gravitation sentences. The contingency and de trop lines stay unscored: they are ontology of being-in-itself, not a law of events (P16). Nausea and The Flies unread for authorial non-character voice (P42). He would plot faded and hollow."
+  coder_notes: "Coder's call. B is 3 at 0.7 from the causal-order and gravitation sentences, now agreed by two Barnes copies. The contingency and de trop lines stay unscored: they are ontology of being-in-itself, not a law of events (P16). Nausea and The Flies unread for authorial non-character voice (P42). He would plot dark and hollow."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -320,8 +321,19 @@ sources:
     citation: "Sartre, Jean-Paul. Being and Nothingness. Trans. Hazel E. Barnes. Internet Archive OCR: https://archive.org/stream/in.ernet.dli.2015.69160/2015.69160.Jean-paul-Sartre-Being-And-Nothingness_djvu.txt. The causal-order sentence and the gravitation sentence were read here."
     url: "https://archive.org/stream/in.ernet.dli.2015.69160/2015.69160.Jean-paul-Sartre-Being-And-Nothingness_djvu.txt"
     accessed: 2026-12-26
-    reliability_note: "Archive OCR of a Barnes printing. The printed page was not compared. A different scan from S6."
+    reliability_note: "Archive OCR of a Barnes printing. The printed page was not compared. A different scan from S6. The causal-order and gravitation sentences agree with S9."
     source_quality: "archive scan (OCR only)"
+    used_for: [worldview]
+  - id: S9
+    type: primary
+    kind: "published work by the subject"
+    author: "Jean-Paul Sartre (trans. Hazel E. Barnes)"
+    year: 1956
+    citation: "Sartre, Jean-Paul. Being and Nothingness. Trans. Hazel E. Barnes. Web PDF: https://www.dhspriory.org/kenny/PhilTexts/Sartre/BeingAndNothingness.pdf. The causal-order sentence is on the page numbered 24 in that file. The gravitation sentence is in the vertigo paragraph of the same translation."
+    url: "https://www.dhspriory.org/kenny/PhilTexts/Sartre/BeingAndNothingness.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A second web copy of the Barnes translation. Used with S8 to confirm the two B sentences. Not an independent translation, and not a publisher page image."
+    source_quality: "unofficial web copy"
     used_for: [worldview]
 ---
 
@@ -331,7 +343,7 @@ sources:
 
 ## Summary
 
-Jean-Paul Sartre (1905–1980), French philosopher and writer [S1]. primary_system EXIST (0.5, alt ATHE); **A 4 at 0.7** (corroborated); **B 3 at 0.5**; **mid_basin false** at 0.7. He would plot faded and hollow. The chart image was not redrawn.
+Jean-Paul Sartre (1905–1980), French philosopher and writer [S1]. primary_system EXIST (0.5, alt ATHE); **A 4 at 0.7** (corroborated); **B 3 at 0.7**; **mid_basin false** at 0.7. He would plot dark and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -347,7 +359,7 @@ Baptized Catholic; raised with Catholic instruction and a Protestant grandfather
 
 ## Adult working worldview
 
-BN (1943): 'the idea of God is contradictory… Man is a useless passion' [S6]. Lecture (1945): 'Atheistic existentialism, of which I am a representative'; 'God does not exist' [S3]. Words (1964): God 'died' in childhood; 'He never looked at me again' [S7]. BN says the questioner is not subject to the causal order of the world, and that as an object in the world he is subject to gravitation [S8]. B is 3 at 0.5. The contingency lines stay unscored [S6].
+BN (1943): 'the idea of God is contradictory… Man is a useless passion' [S6]. Lecture (1945): 'Atheistic existentialism, of which I am a representative'; 'God does not exist' [S3]. Words (1964): God 'died' in childhood; 'He never looked at me again' [S7]. BN says the questioner is not subject to the causal order of the world, and that as an object in the world he is subject to gravitation [S8, S9]. B is 3 at 0.7. The contingency lines stay unscored [S6].
 
 ## Heritage (context only)
 
@@ -359,7 +371,7 @@ First lasting contribution 1938, at 33 [S1]. BN 1943 during 1938–1943 span.
 
 ## Lane B notes (labeled belief model)
 
-Everything in this section is Lane B: labeled belief, not a finding. No circle [S6]. B is 3 at 0.5 from the causal-order sentences [S8].
+Everything in this section is Lane B: labeled belief, not a finding. No circle [S6]. B is 3 at 0.7 from the causal-order sentences [S8, S9].
 
 ## Open questions
 
@@ -371,3 +383,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No circle [
 - 2026-10-19: Read Britannica (Desan); SEP; the 1945 lecture (web copy).
 - 2026-10-24: Deepen D1 — BN Barnes IA OCR (God contradictory; contingency/de trop); Words Frechtman IA OCR (baptism, childhood God); Wikipedia dual bio; A 4@0.7; B UNKNOWN; mid false.
 - 2026-12-26: A second Barnes OCR of Being and Nothingness was read for the causal-order sentence and the gravitation sentence. B moved to 3 at 0.5. The printed page was not compared. He would plot faded and hollow.
+- 2026-12-31: A second web PDF of the Barnes translation was read. The causal-order sentence and the gravitation sentence agree with the archive copy. B stays 3. Certainty moves to 0.7. The two copies are one translation, so the score stays single-source. He would plot dark and hollow. The printed page was not compared.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Philosophy Now interview of 2019 read. He says the world has many threads of order, and he sets that against the assumption of a single unique set of laws. He does not say events have no exceptions, and he does not deny that events follow order. A and B stay at 0.5. He would plot faded."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Library of Congress authority and his Exeter page. A 4 at 0.5: he refuses deities. B 3 at 0.5: that refusal is not paired with a no-exception law (P41). Would plot faded. Draft, not reviewed."}
 
 identity:
@@ -256,3 +257,4 @@ The date of the 3:16 interview. Opening *Darwin's Legacy* might carry a sharper 
 ## Research log
 
 - 2026-12-12: Read the Library of Congress authority, the Lancaster biography, his Exeter page, and the 3:16 interview. *The Disorder of Things* and *Darwin's Legacy* were not opened.
+- 2026-12-31: Read the Philosophy Now interview, issue 133. He describes threads of order and rejects a single unique set of laws. B stays 3 at 0.5. A stays 0.5. He would plot faded.

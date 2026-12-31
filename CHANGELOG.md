@@ -1,6 +1,14 @@
 # Changelog
 
 
+## 2026-12-31 — Faded-point review (Grok Bot)
+
+- Jean-Paul Sartre: B stays 3. Certainty moves from 0.5 to 0.7. A second Barnes copy of Being and Nothingness agrees on the causal-order sentence and the gravitation sentence. The two copies are one translation, so B stays single-source. He would plot dark and hollow.
+- Rita Levi-Montalcini: B stays 3. Certainty moves from 0.5 to 0.7. The 15 May 2005 El País interview says evolution was not directed by a divine being, and that humans stand above the laws of causality that led here. Interview ceiling 0.7. She also calls herself agnostic in that interview. A was not rescored under P38, because the Times sentence is "I cannot believe in God." She would plot dark and hollow.
+- Edward Jenner: B stays 3 at 0.5. The basis moves from the vaccination work to the letter to Miss Calcraft, printed by Baron: the laws of nature are immutable. One private letter cannot clear the 0.7 bar. He would plot faded.
+- John Dupré and Albert Hofmann were re-read. Dupré's 2019 Philosophy Now interview rejects a single unique set of laws and does not state an exceptionless order. Hofmann's essay says natural science inquires into the laws that govern the material universe, and that this picture is only half of reality. Both stay faded.
+- Counts if the charts were refreshed, without redrawing them: 149 plotted (73 dark, 76 faded) and 305 not scorable. The face strip and the brain-mountain image were left as they were. README counts were not changed. Augustine's mid_basin under P4 was not decided. Frost, bell hooks, Edith Stein, Bruno, Polanyi, and More were not decided. Dante's alternative B 2 was not decided.
+
 ## 2026-12-31 — Remaining core records and chart refresh (Grok Bot)
 
 - The four remaining core records were added: Epictetus, Giordano Bruno, Pierre Bourdieu, and Vilfredo Pareto. Epictetus would plot faded: A 3 at 0.5 and B 3 at 0.5, from SEP and Britannica under P49, because the Discourses are Arrian's record (P42). Bruno would plot faded: A 2 at 0.5, God in things and a hidden light beyond the world, and B 3 at 0.5 from SEP's reconstruction of inviolable laws. Bourdieu and Pareto would not plot.

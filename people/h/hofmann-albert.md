@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "The essay Natural Science and the Mystical World View was read in the MAPS English. He says natural science inquires into the laws that govern the material universe, and that this picture is only the material half of reality. He does not say events have no exceptions. B stays 3 at 0.5. A stays 2 at 0.7. He would plot faded."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from Pallardy's Britannica article body. A 2 at 0.7 from the 1980 English of LSD: My Problem Child: one with God as the comprehensive reality, and the Gospel promise he adopts still names a Father. B 3 at 0.5 from the chemistry (P35), not from that paragraph. Would plot faded. Draft, not reviewed."}
 
 identity:
@@ -236,3 +237,4 @@ The German paragraph, if Ott's English departs from it. A sentence of his on whe
 ## Research log
 
 - 2026-12-12: Read Pallardy's Britannica article body, skipping the Top Questions and the Quick Facts, and the text layer of the 1980 English of LSD: My Problem Child. The German 1979 printing was not opened. Page images were not viewed.
+- 2026-12-31: Read the MAPS English of Natural Science and the Mystical World View. He describes laws that govern the material universe, and he says that picture is only half of reality. B stays 3 at 0.5. He would plot faded.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B stays 3. Certainty moves from 0.5 to 0.7, and the basis moves from inference from the work to the 2005 El País interview. She says human evolution was not directed by a divine being, and that the neocortex has placed humans above the laws of causality that led here. That is a lawful causal order with one stated human exception (P30). She does not say nature has no exceptions, so not 4. Interview ceiling 0.7. A stays 4 at 0.7. In the same interview she calls herself agnostic. P38 was not applied, because the Times sentence is 'I cannot believe in God' and not 'I do not believe in God'. That reading is left for Jason. mid_basin stays false. Would plot dark and hollow."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from her Nobel autobiography. The Nerve Growth Factor year is from La Repubblica (1951). God from the 2009 Times interview, reposted, and the 2006 Repubblica interview. primary_system ATHE at 0.5 (alt AGNOS). A 4 at 0.7 (alt BELOW_THRESHOLD). B 3 at 0.5 from the work (P35, alt 4). C, D, E BELOW_THRESHOLD. mid_basin false at 0.7. Would plot, faded and hollow. Draft, not reviewed."}
 
 identity:
@@ -92,7 +93,7 @@ worldview:
     - {code: CHRIST, reason: "Against: the Pontifical Academy is an honor. She says the pope's remark did not convince her as a scientist, and she cannot believe in God."}
   lio_axes:
     A_locus: {value: 4, basis: recorded_interview, certainty: 0.7, cites: [{source: S3, locator: "I cannot"}], how_known: "(interview) The Times text, read in a repost, so not above the interview ceiling. She denies belief in God and then denies a rewarding deity who holds people. What remains, she says, is the message of a life, not a soul. Alternative below the bar if the denial is only of that one deity.", alternatives: [{value: BELOW_THRESHOLD, note: "The second sentence is about a deity who rewards, punishes, and holds. If the first sentence is only a lead-in to that picture, she has not stated a locus for every use of the word God.", cites: [{source: S3, locator: "rewards and punishes"}]}], rationale: "LIO pole: she says she cannot believe in God, and she refuses a deity outside the world who rewards, punishes, and holds people. She says what lives on is not a soul. No transcendent person is left in the account she accepts."}
-    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S2, locator: "Nerve Growth Factor"}, {source: S3, locator: "as a scientist"}], how_known: "Scored on her account of nature (P6). She is a scientist: the Nerve Growth Factor is a result about a living system (P30). The interviews do not say that nature has no exceptions. P35: B 3 at 0.5, alternative 4, not 4. 'Human behaviour is not merely a result of genes' is about behavior and the environment. It is not scored as an exception in physical law.", alternatives: [{value: 4, note: "P35: the discovery does not say whether she allows one exception.", cites: [{source: S3, locator: "Nerve Growth Factor"}]}], rationale: "Leans LIO by the rule for a scientist's working science when she has not stated a no-exception claim. The growth factor is a natural cause of nerve growth. She does not say the order has no exceptions, and she does not put a god into that order."}
+    B_cause: {value: 3, basis: recorded_interview, certainty: 0.7, cites: [{source: S5, locator: "leyes de causalidad"}, {source: S5, locator: "ente divino"}], how_known: "(interview) Scored on her account of nature (P6). She is a scientist (P30). In the 2005 El País interview she says human evolution was not a development directed by a divine being, and that the neocortex has led humans to stand above the laws of causality that brought them here. The causal laws are the order. Standing above them is the stated human exception, so B 3 (P30). She does not say nature has no exceptions, so not 4. The interview ceiling is 0.7. The page is the newspaper's own interview. Alternative 4 if standing above those laws is a claim about human history and not a break in events. Alternative BELOW_THRESHOLD if the sentence only says culture outruns the evolutionary causes and is not an account of how events go. The 2005 interview is after the 1951 span. No change of view is documented, so it counts (P31).", alternatives: [{value: 4, note: "If 'por encima de las leyes de causalidad' only means that human culture is no longer only the evolutionary history, and not that events have an exception, B is 4. She does not say there are no exceptions.", cites: [{source: S5, locator: "leyes de causalidad"}]}, {value: BELOW_THRESHOLD, note: "If the causal-laws sentence is only the close of the evolution answer, and not her account of how events go, B stays below the bar.", cites: [{source: S5, locator: "ente divino"}]}], rationale: "Leans LIO, on nature: causal laws led the evolutionary course, and no divine being directed it. The stated limit is the human neocortex, which she places above those laws. Not B 4. Not B 2: the exception she states is that human standing, not a run of miracles."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "She cannot believe in a deity who rewards and punishes. That rejects one ledger. She does not state what, if anything, stands in its place, beyond saying that the message of a life remains. Not scored."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "She says a papal remark on condoms did not convince her as a scientist. One remark is not a map of which domain outranks the other. She also names good relations with the popes. Not scored."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "She speaks of the human brain, genes, and the environment of a child. That is not a statement that the same rules govern stars, insects, and humans, and it is not an in-group exception in nature. Working science is not scored as E (P19). The racial laws are not an account of nature."}
@@ -116,8 +117,26 @@ worldview:
       verified_against: "newspaper interview"
       verified_on: 2026-12-12
       note: "(interview) Her Italian, as printed. She is not orthodox, she never goes to synagogue, she is totally lay, she received no religious education, and her father told them to be free thinkers."
+    - text: "No se ha tratado de un desarrollo dirigido por un ente divino. Nos hemos desarrollado como otros animales; algunos han adquirido ciertas capacidades, nosotros hemos conseguido la neocorteza, y eso nos ha llevado a dominar el planeta y a situarnos por encima de las leyes de causalidad que nos han conducido hasta aquí."
+      cites: [{source: S5, locator: "leyes de causalidad"}]
+      date: "2005-05-15"
+      context: "El País interview with Enric González, in her home in Rome. Asked whether the human neocortex was luck or chance. She has just said that people are not directed."
+      axes: [B_cause]
+      kind: "recorded interview"
+      verified_against: "newspaper interview"
+      verified_on: 2026-12-31
+      note: "(interview) Her Spanish, as printed on the El País page. In English: it was not a development directed by a divine being. We developed like other animals. Some acquired certain capacities. We obtained the neocortex, and that has led us to dominate the planet and to stand above the laws of causality that have brought us here."
+    - text: "Yo soy agnóstica. Laica y agnóstica. Lo demás no lo tengo en cuenta."
+      cites: [{source: S5, locator: "agnóstica"}]
+      date: "2005-05-15"
+      context: "The same interview, after she says she is not Catholic and is outside any religion. The interviewer's next question asks whether he may call her a Spinozist, and she says yes."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "newspaper interview"
+      verified_on: 2026-12-31
+      note: "(interview) Not used to lower A. P38's wording is a published 'I do not believe in God' together with an agnostic self-description. The scored Times sentence is 'I cannot believe in God.' Whether the 2005 label should cap A is left open."
   changes_over_life: []
-  coder_notes: "Coder's call: ATHE at 0.5, not AGNOS, because she says she cannot believe in God rather than that she does not know. Coder's call: A 4 at the interview ceiling, with the narrower deity-sentence kept as the alternative. Coder's call: B 3 at 0.5 under P35. The 2006 and 2009 interviews are long after 1951. No reversal is documented, so P31 lets them count. The childhood absence of religious instruction is not the adult score. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: ATHE at 0.5, not AGNOS, because she says she cannot believe in God rather than that she does not know. Coder's call: A 4 at the interview ceiling, with the narrower deity-sentence kept as the alternative. The 2005 agnostic self-description is recorded and not used to apply P38. Coder's call: B 3 at 0.7 from the 2005 causal-laws sentence, with the human exception under P30. The 2005, 2006, and 2009 interviews are long after 1951. No reversal is documented, so P31 lets them count. The childhood absence of religious instruction is not the adult score. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -219,6 +238,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: other
+    author: "Enric González"
+    year: 2005
+    citation: "González, Enric. Interview with Rita Levi-Montalcini. 'Vivimos dominados por impulsos de bajo nivel, como hace 50.000 años.' El País, 15 May 2005. https://elpais.com/diario/2005/05/15/domingo/1116129153_850215.html"
+    url: "https://elpais.com/diario/2005/05/15/domingo/1116129153_850215.html"
+    accessed: 2026-12-31
+    reliability_note: "The newspaper's own interview page. Her answers are printed in the first person. Used for B, and for the agnostic self-description that is not used to rescore A."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Rita Levi-Montalcini
@@ -227,7 +257,7 @@ sources:
 
 ## Summary
 
-Rita Levi-Montalcini was born in Turin on 22 April 1909 and died on 30 December 2012 [S1]. In 1951, in St. Louis, she saw the effect later called the Nerve Growth Factor [S2]. In 2006 she said she was totally lay [S2]. In 2009 she said she cannot believe in God [S3]. primary_system ATHE at 0.5. A 4 at 0.7. B 3 at 0.5, from the work. mid_basin false. She would plot, faded and hollow. The chart image was not redrawn.
+Rita Levi-Montalcini was born in Turin on 22 April 1909 and died on 30 December 2012 [S1]. In 1951, in St. Louis, she saw the effect later called the Nerve Growth Factor [S2]. In 2005 she said evolution was not directed by a divine being, and that humans stand above the laws of causality that led here [S5]. In 2006 she said she was totally lay [S2]. In 2009 she said she cannot believe in God [S3]. primary_system ATHE at 0.5. A 4 at 0.7. B 3 at 0.7 (interview). mid_basin false. She would plot, dark and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -243,7 +273,7 @@ She grew up in Turin with no religious instruction, and she says the family did 
 
 ## Adult working worldview
 
-In La Repubblica she says she is not orthodox, does not go to synagogue, is totally lay, and was told to be a free thinker [S2]. In the Times she says she envies those who believe in God but cannot, and that she cannot believe in a deity who rewards, punishes, and holds people. What lives on, she says, is the message, not a soul [S3]. The growth factor is a result about nerves. She does not say whether nature has an exception. B stays at 0.5 [S2, S3].
+In La Repubblica she says she is not orthodox, does not go to synagogue, is totally lay, and was told to be a free thinker [S2]. In the Times she says she envies those who believe in God but cannot, and that she cannot believe in a deity who rewards, punishes, and holds people. What lives on, she says, is the message, not a soul [S3]. In El País she says the evolutionary development was not directed by a divine being, and that the neocortex has placed humans above the laws of causality that led here [S5]. B is 3 at 0.7. She also calls herself agnostic in that interview [S5]. A is not lowered on that label in this pass.
 
 ## Heritage (context only)
 
@@ -255,13 +285,14 @@ The span used is 1951. She was 42 [S1, S2]. The interviews are 2006 and 2009. No
 
 ## Lane B notes (labeled belief model)
 
-She does not identify a God with the world [S3]. The discovery is an experiment, not a geometric system in the pages read [S2]. Belief, not a finding.
+She does not identify a God with the world [S3]. The discovery is an experiment, not a geometric system in the pages read [S2]. B now rests on her causal-laws sentence, not on the discovery alone [S5]. Belief, not a finding.
 
 ## Open questions
 
-The Times site, if the repost differs. The autobiography book, if the denial is earlier. A sentence on exceptions in living nature would move B.
+The Times site, if the repost differs. The autobiography book, if the denial is earlier. Whether the 2005 self-description as agnostic, beside the Times sentence 'I cannot believe in God', should cap A under P38. That was not decided here.
 
 ## Research log
 
 - 2026-12-12: Read the Nobel autobiographical sketch, the 16 April 2006 Repubblica interview, and the repost of Richard Owen's Times article of 27 April 2009. Did not open In Praise of Imperfection, the 1951 papers, or the Times site itself. Did not use the Odifreddi interview. The word atheist was not in the pages read.
+- 2026-12-31: Read the 15 May 2005 El País interview. B moves from inference at 0.5 to 3 at 0.7 on her causal-laws sentence. She calls herself agnostic in that interview. A was not rescored. She would plot dark and hollow.
 ---
