@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch E)"
-  model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
+  model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B moves from below the bar to 3 at 0.7. Monarchia II.iv adopts Thomas: a miracle is what God does outside the order commonly instituted in things, and it is the immediate working of the First Cause without secondary agents. The same chapter says God worked miracles for the Roman empire: the shield that fell in Numa's time, the goose on the Capitol, the hail that stopped Hannibal, and Cloelia's crossing of the Tiber. Convivio III.vii.16 says the principal foundation of the faith is the miracles of the Crucified and of the saints. That is a normal order with those miracles as the stated exception. A stays 0 at 0.7. mid_basin is true at 0.7. He would plot dark. The Commedia was not scored. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch E, order P32: F 5, rank 20). Basics from Britannica (Quinones). Worldview from Monarchia III.xvi in Prue Shaw's edition and English translation (Dante Online, Società Dantesca Italiana). The Commedia's speakers, including the pilgrim, are characters and are not used. Not a scientist. CHRIST 0.7; A 0 (0.7); B 3 (0.5); D 2 (0.7); mid_basin BELOW_THRESHOLD. Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Audit fix (fallacy_catalog audit of 2332880, run 1): B_cause 3 (0.5) -> BELOW_THRESHOLD (alternative 4); Mon. III.xvi.12-13 is political and God acts through the order of the heavens, so no stated exception. mid_basin stays BELOW_THRESHOLD. Drops off the person chart."}
@@ -107,10 +108,16 @@ worldview:
       rationale: "God is 'the prince of the universe', who 'alone chooses' the emperor and is 'ruler over all things spiritual and temporal': a transcendent person outside the world. Alternative 1 (the simple God of III.xvi.15), so 0.7."
       how_known: "Two independent scholarly English translations of Monarchia III.xvi (Shaw Dante Online; Henry 1904) agree on the transcendent-ruler wording; alternative named."
     B_cause:
-      value: BELOW_THRESHOLD
-      cites: [{source: S2, locator: "Mon. III.xvi.12–13; I.xii.1–6"}, {source: S5, locator: "Book III ch. XVI (order of this world follows the order of the heavens; God alone elects)"}, {source: S6, locator: "Convivio IV.4–5 (divine providence and Rome)"}]
-      how_known: "Deepen 2026-10-24: III.xvi order passage corroborated by Henry; I.xii and Convivio IV.4–5 opened. Still too weak/indirect for a scored B (P19)."
-      note: "Named alternative 4 (lawful order with no stated exception): III.xvi says the world's disposition follows the circling heavens that God 'preordained' to 'bind all things in due order', and 'God alone chooses' the emperor through that order — politics, not a miracle/exception in nature (prior audit; Henry confirms the same wording). I.xii free will is 'free judgment in matters of volition' and the 'greatest gift given by God to human nature' for political/moral freedom under monarchy — not a Descartes-style carve-out from natural law (distinguish P30 free-will B 3). Convivio IV.4–5 special providence of Rome is historical election for the Incarnation, not an account of physical nature's miracles. Keep 3 only if a stated miracle or clear free-will-vs-nature carve-out is found in a non-fiction treatise."
+      value: 3
+      basis: written_profession
+      certainty: 0.7
+      support: corroborated
+      cites: [{source: S2, locator: "Mon. II.iv.1–4, 11"}, {source: S5, locator: "Book II ch. IV"}, {source: S6, locator: "Convivio III.vii.16"}]
+      how_known: "Scored on the account of nature (P6). He is not a scientist (P30). Monarchia II.iv is his own treatise. He adopts Thomas's definition: a miracle is what God does outside the order commonly instituted in things, and it is the immediate working of the First Cause without secondary agents. He then says God worked miracles for the Roman empire, and he names the shield, the goose, the hail, and Cloelia's crossing. Shaw and Henry are two English translations of that chapter. Convivio III.vii.16, a separate work, says the principal foundation of the faith is the miracles of the Crucified and of the saints. Certainty 0.7 because an alternative is named. Support corroborated (P48): Monarchia and Convivio are independent works."
+      alternatives:
+        - {value: 2, note: "If the Roman miracles and the saints' miracles are a live, recurring part of how events go, and not a limited set of past signs, B is 2. He does not say those miracles were the last of their kind.", cites: [{source: S2, locator: "Mon. II.iv.4–10"}, {source: S6, locator: "Convivio III.vii.16"}]}
+        - {value: BELOW_THRESHOLD, note: "If adopting Thomas's definition is only a borrowed premise for a political argument, and the Roman portents are history rather than his account of nature, B stays below the bar. He states the definition in his own argument and says God worked those miracles.", cites: [{source: S2, locator: "Mon. II.iv.1"}]}
+      rationale: "Leans LIO, on nature: there is an order commonly instituted in things, and God ordained all things in the beauty of that order. The stated exception is the miracle, which he defines as outside that order and as the immediate working of the First Cause. He affirms miracles of Christ, of the saints, and for Rome. Not B 4: he affirms those miracles. Not B 2 as the value: he treats the miracles as signs outside the normal order, not as the ordinary course. The earlier III.xvi heavens-order passage still does not itself state the exception; II.iv does."
     C_ledger: {value: UNKNOWN, how_known: "Not treated in the prose chapters read; the Commedia's afterlife is a poem's fiction and is not used."}
     D_authority:
       value: 2
@@ -121,7 +128,7 @@ worldview:
       rationale: "Two domains each with its own authority (P27 anchor): philosophy and the Emperor for 'temporal happiness', revelation and the Pontiff for 'eternal life'. Indirect on observation as such, so 0.7."
       how_known: "Shaw + Henry; two-guides passage dual-translated."
     E_scope: {value: UNKNOWN, how_known: "Scored on the world's order (P7); nothing scored beyond the political/heavens disposition already used under B."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A_locus 0 at 0.7, but B_cause is BELOW_THRESHOLD (P4, §6)."}
+  mid_basin: {value: true, certainty: 0.7, cites: [{source: S2, locator: "Mon. III.xvi.12–13"}, {source: S2, locator: "Mon. II.iv.1"}], how_known: "P4: A is 0, at most 1, and B is 3, both at 0.7. The true branch uses both axes (P6, P10). B's alternative 2 is not on the same side of the test, and is named on B."}
   statements:
     - text: "Now these two kinds of happiness must be reached by different means, as representing different ends. For we attain the first through the teachings of philosophy, provided that we follow them putting into practice the moral and intellectual virtues; whereas we attain the second through spiritual teachings which transcend human reason, provided that we follow them putting into practice the theological virtues, i.e. faith, hope and charity."
       cites: [{source: S2, locator: "Mon. III.xvi.8"}, {source: S5, locator: "Book III ch. XVI (Henry parallel: teachings of philosophy / revelation)"}]
@@ -156,9 +163,36 @@ worldview:
       verified_against: "scholarly edition"
       verified_on: 2026-10-24
       axes: [B_cause]
-      note: "Supports researching B; does not by itself raise B above BELOW_THRESHOLD (moral/political freedom, not a stated exception to physical lawfulness)."
+      note: "Supports researching B; does not by itself raise B. The exception is stated in Monarchia II.iv, not in this free-will chapter."
+    - text: "Moreover whatever is brought to full realization with the aid of miracles is willed by God, and consequently comes about by right. And it is clear that this is true because, as Thomas says in his third book Contra Gentiles, a miracle is something done by divine intervention outside the normal order in our created world."
+      cites: [{source: S2, locator: "Mon. II.iv.1"}]
+      date: "1321"
+      context: "Monarchia II.iv, opening the argument that the Roman empire was helped by miracles. Shaw's English. The Latin, in the same edition's reading as printed by Bibliotheca Augustana, is: miraculum est quod praeter ordinem in rebus communiter institutum divinitus fit."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Shaw, Società Dantesca Italiana digital edition. Henry 1904 renders the definition: a miracle is something done by God beyond the commonly established order of things."
+    - text: "It was utterly fitting that he who ordained all things from eternity in harmonious order should operate in this manner: that just as he would, when visibile, perform miracles as testimony for invisible things, so he should, while still invisible, perform them as testimony for visible things."
+      cites: [{source: S2, locator: "Mon. II.iv.11"}]
+      date: "1321"
+      context: "The close of the same chapter, after the shield, the goose, the hail, and Cloelia. Shaw's spelling 'visibile' is kept."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Henry: He who foresaw all things from the beginning, and ordained them in the beauty of His order."
+    - text: "con ciò sia cosa che principalissimo fondamento de la fede nostra siano miracoli fatti per colui che fu crucifisso - lo quale creò la nostra ragione, e volle che fosse minore del suo potere -, e fatti poi nel nome suo per li santi suoi"
+      cites: [{source: S6, locator: "Convivio III.vii.16"}]
+      date: "1307"
+      context: "Convivio III.vii, explaining how the lady Philosophy aids faith. The miracles of the Crucified and of the saints are the principal foundation of the faith. The lady is then called a visible miracle that makes the others believable."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Italian Wikisource of Trattato terzo. The critical edition was not compared. Kline's English agrees: the principal foundations for our faith are miracles, performed by one who was crucified, and by the saints, later, in his name."
   changes_over_life: []
-  coder_notes: "Deepen 2026-10-24: Commedia still unused for axes (fictional speakers). A and D now dual-translated (Shaw + Henry). B researched via I.xii and Convivio IV.4–5; stays BELOW (alt 4). Britannica live 403 this pass — S1 claims rest on 2026-10-15 read plus Wikipedia dual-source for basics."
+  coder_notes: "Coder's call: B 3 at 0.7 from Monarchia II.iv and Convivio III.vii.16. The Commedia was still not scored. A stays 0 at 0.7. mid_basin is true at 0.7. He would plot dark. Alternative B 2 if the miracles are read as a live recurring exception. Draft, not reviewed."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -171,9 +205,9 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1293–1321", certainty: 0.5, cites: [{source: S1, locator: "dates"}, {source: S4, locator: "Works"}], how_known: "Vita nuova (c. 1293) to the Commedia (range end 1321, his death year) (P29, P30)."}
   age_at_first_lasting_contribution: {value: 28, certainty: 0.5, cites: [{source: S1, locator: "dates"}, {source: S4, locator: "birth c. 1265; Vita Nuova c. 1293"}], how_known: "1293 − 1265 = 28 (P30); circa year, so 0.5."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "B is BELOW_THRESHOLD and Monarchia is undated; A 0 and D 2 are LIO-type but the treatise date is disputed (P27/P39)."}
-  lio_views_relative_to_major_work: {value: "unclear", certainty: 0.5, cites: [{source: S2, locator: "Mon. III.xvi"}], how_known: "Monarchia undated."}
-  worldview_during_major_work: {value: "CHRIST", certainty: 0.7, cites: [{source: S2, locator: "Mon. III.xvi"}, {source: S5, locator: "Book III ch. XVI"}], how_known: "As coded."}
+  first_evidence_of_lio_type_views: {value: "Convivio III.vii.16: the principal foundation of the faith is the miracles of the Crucified and of the saints. Monarchia II.iv defines a miracle as outside the order commonly instituted in things.", year: 1307, certainty: 0.5, cites: [{source: S6, locator: "Convivio III.vii.16"}, {source: S2, locator: "Mon. II.iv.1"}], how_known: "The Convivio year is the usual dating, held with that date's caveat. Monarchia is undated; the death year bounds it."}
+  lio_views_relative_to_major_work: {value: "during major work", rationale: "The Convivio falls inside the 1293-1321 span. B is 3, an LIO-type score on how nature runs, with miracles as the stated exception.", certainty: 0.5, cites: [{source: S6, locator: "Convivio III.vii.16"}], how_known: "The Convivio dating is the usual one, not a date printed on the Wikisource page."}
+  worldview_during_major_work: {value: "CHRIST. In the Convivio he treats the miracles of Christ and the saints as the foundation of the faith. In Monarchia II.iv he defines a miracle as outside the order commonly instituted in things, and he says God worked miracles for Rome.", certainty: 0.7, cites: [{source: S2, locator: "Mon. II.iv.1"}, {source: S6, locator: "Convivio III.vii.16"}, {source: S5, locator: "Book III ch. XVI"}], how_known: "The treatises. The Commedia was not used."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
@@ -209,7 +243,8 @@ review:
   open_questions:
     - "Date Monarchia more tightly (scholarly debate)."
     - "Open a baptism / parish record if available for religious_heritage certainty."
-    - "If a non-fiction treatise states miracles in nature or a clear free-will-vs-celestial-necessitation carve-out, reopen B."
+    - "A critical text of Convivio III.vii.16, checked against the Wikisource Italian."
+    - "Whether the Roman miracles and the saints' miracles are a limited past exception or a live recurring exception. The score takes the limited reading, with 2 named."
 
 sources:
   - id: S1
@@ -226,11 +261,11 @@ sources:
     type: primary
     kind: "scholarly edition"
     author: "Dante Alighieri; ed. and trans. Prue Shaw"
-    citation: "Dante Alighieri. Monarchia. Ed. and trans. Prue Shaw. Società Dantesca Italiana digital edition (2nd ed., 2019), Book I ch. xii; Book III ch. xvi."
+    citation: "Dante Alighieri. Monarchia. Ed. and trans. Prue Shaw. Società Dantesca Italiana digital edition (2nd ed., 2019), Book I ch. xii; Book II ch. iv; Book III ch. xvi."
     url: "https://www.danteonline.it/monarchia/"
-    accessed: 2026-10-24
+    accessed: 2026-12-31
     source_quality: "scholarly edition or monograph"
-    reliability_note: "Critical edition on the official site of the Società Dantesca Italiana. III.xvi re-confirmed 2026-10-24; I.xii opened this deepen for free will / B."
+    reliability_note: "Critical edition on the official site of the Società Dantesca Italiana. II.iv opened 2026-12-31 in Shaw's English. The Latin definition was checked against Bibliotheca Augustana and the Latin Library, which are unofficial copies of the treatise."
     used_for: [worldview, timing, lane_b, contribution]
   - id: S3
     type: secondary
@@ -256,21 +291,21 @@ sources:
     type: primary
     kind: "scholarly edition"
     author: "Dante Alighieri; ed. and trans. Aurelia Henry"
-    citation: "Dante Alighieri. The De Monarchia of Dante Alighieri. Ed. with translation and notes by Aurelia Henry. Boston and New York: Houghton, Mifflin and Company, 1904. Book III, chapter XVI. Project Gutenberg HTML (ebook 33896); also Online Library of Liberty PDF."
+    citation: "Dante Alighieri. The De Monarchia of Dante Alighieri. Ed. with translation and notes by Aurelia Henry. Boston and New York: Houghton, Mifflin and Company, 1904. Book II, chapter IV; Book III, chapter XVI. Project Gutenberg HTML (ebook 33896)."
     url: "https://www.gutenberg.org/files/33896/33896-h/33896-h.htm"
-    accessed: 2026-10-24
+    accessed: 2026-12-31
     source_quality: "scholarly edition or monograph"
-    reliability_note: "Independent 1904 English translation (not Shaw). Used to corroborate Monarchia III.xvi A/D wording and the heavens-order B passage. Gutenberg HTML opened this pass."
+    reliability_note: "Independent 1904 English translation (not Shaw). Used to corroborate Monarchia III.xvi and the miracle chapter II.iv. Gutenberg HTML opened 2026-12-31."
     used_for: [worldview]
   - id: S6
     type: primary
     kind: "scholarly edition"
     author: "Dante Alighieri; trans. Richard Lansing"
-    citation: "Dante Alighieri. The Convivio. Trans. Richard Lansing. Book IV, chapters 4–5 (divine providence and Rome), via Digital Dante / Lansing text reprint opened 2026-10-24."
-    url: "https://digitaldante.columbia.edu/text/library/the-convivio/"
-    accessed: 2026-10-24
-    source_quality: "scholarly edition or monograph"
-    reliability_note: "Standard modern English translation; Digital Dante chapter pages were thin/JS shells this pass — IV.4–5 wording taken from the Lansing text as reprinted at rapeutation.com/cult.danteconvivio4.htm (unofficial mirror of the same translation). Used only to research B (special providence of Rome); not scored for axes."
+    citation: "Dante Alighieri. Convivio, Trattato terzo, chapter vii. Italian Wikisource. https://it.wikisource.org/wiki/Convivio/Trattato_terzo Also A. S. Kline, The Convivio, Book III, Poetry in Translation. Lansing's English of Book IV, chapters 4-5, remains the earlier providence check."
+    url: "https://it.wikisource.org/wiki/Convivio/Trattato_terzo"
+    accessed: 2026-12-31
+    source_quality: "unofficial web copy"
+    reliability_note: "III.vii.16 was read in the Italian Wikisource of Trattato terzo and in Kline's English. The critical edition was not compared. Book IV.4-5 was the earlier check and did not itself score B."
     used_for: [worldview, contribution]
 ---
 
@@ -280,7 +315,7 @@ sources:
 
 ## Summary
 
-Dante (c. 1265–1321), Florentine poet of *La vita nuova* (c. 1293) and the *Commedia* (c. 1308–21) [S1; S4]. In *Monarchia* he sets two ends, reached by philosophy and by revelation [S2; S5]. Draft deepen: CHRIST 0.7; A 0 at 0.7 **corroborated** (Shaw + Henry); B BELOW_THRESHOLD (alt 4); D 2 at 0.7 corroborated; mid_basin BELOW_THRESHOLD; chart unplotted.
+Dante (c. 1265–1321), Florentine poet of *La vita nuova* (c. 1293) and the *Commedia* (c. 1308–21) [S1; S4]. In *Monarchia* he sets two ends, reached by philosophy and by revelation [S2; S5]. In *Monarchia* II.iv he defines a miracle as outside the order commonly instituted in things, and he says God worked miracles for Rome [S2; S5]. Draft: CHRIST 0.7; A 0 at 0.7 corroborated; B 3 at 0.7 corroborated; D 2 at 0.7 corroborated; mid_basin true at 0.7. He would plot dark.
 
 ## Life and work
 
@@ -296,7 +331,7 @@ Lesser nobility; parents Alighiero and Bella; met Beatrice at nine [S1; S4]. Bru
 
 ## Adult working worldview
 
-Two ends, two guides; God as prince of the universe chooses the emperor through the preordained order of the heavens [S2; S5]. Free will is the principle of political freedom (*Mon.* I.xii) [S2]. *Commedia* unused for axes.
+Two ends, two guides; God as prince of the universe chooses the emperor through the preordained order of the heavens [S2; S5]. Free will is the principle of political freedom (*Mon.* I.xii) [S2]. A miracle is outside the order commonly instituted in things, and God worked miracles for Rome and, in the *Convivio*, through Christ and the saints [S2; S5; S6]. *Commedia* unused for axes.
 
 ## Heritage (context only)
 
@@ -312,9 +347,10 @@ Everything in this section is Lane B: labeled belief, not a finding. Scholastic 
 
 ## Open questions
 
-- Date *Monarchia*; baptism record; non-fiction miracle / free-will-vs-nature carve-out for B.
+- Date *Monarchia*; baptism record; a critical text of *Convivio* III.vii.16.
 
 ## Research log
 
 - 2026-10-15: Read Britannica and *Monarchia* III.xvi (Shaw, Dante Online).
 - 2026-10-24: Deepen — re-read Shaw III.xvi; opened Shaw I.xii; Henry 1904 III.xvi (Gutenberg); Convivio IV.4–5 Lansing; Wikipedia EN dual-source. Britannica 403.
+- 2026-12-31: Opened Monarchia II.iv in Shaw and in Henry, and Convivio III.vii.16 in Italian and in Kline. B moves from below the bar to 3 at 0.7. mid_basin is true at 0.7. He would plot dark.
