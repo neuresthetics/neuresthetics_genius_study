@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA9)"
-  model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
+  model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B moves from below the bar to 3 at 0.7. In the signed discourse He Must Increase; I Must Decrease, from Three Upbuilding Discourses of 1844, he says an aged woman becoming pregnant is contrary to the order of nature, and that a pure virgin bearing a child by the power of God is above the order of nature. That is an order of nature with the virgin birth as the stated exception. A stays 0 at 0.7. mid_basin is true at 0.7. He would plot dark and hollow. The pseudonymous books were not scored. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #205/228, F 3, rank 218): score A from signed Upbuilding Discourses / journals if clear; leave UNKNOWN/BELOW if still thin; do not force plot. Re-read SEP Lippitt/Evans (S1). Own-voice signed: Two Upbuilding Discourses 1843 via Hong quotations on Wikiquote (S4) — 'Every Good and Every Perfect Gift Is from Above' (James 1:17); expectancy 'not in the world but in God'. The Unchangeableness of God (delivered 1851, published 1855; Lowrie tr., S3) — 'In His omnipotence He created this visible world — and made Himself invisible'; 'father of lights' dwelling above, unchanged. Works of Love 1847 (Hong via Storm commentary quotations, S5) — signed Christian deliberations; 'God in heaven'; God as middle term. primary CHRIST scholarly_reconstruction 0.5 → written_profession 0.7. A UNKNOWN→0 @0.7 written_profession, support corroborated (S3+S4; P48); P42: Anti-Climacus / Sickness Unto Death still unused for A. B UNKNOWN→BELOW_THRESHOLD (not a scientist, P30; omnipotent-intervention language in S3 is theological, not a clear account of nature's lawfulness vs special cases at ≥0.5). Mid BELOW. Not plotted. P47 source_quality on all. No fallacy_catalog; figures not refreshed. Draft, not reviewed."}
     - {date: 2026-10-20, by: "Grok Bot", summary: "AA9 audit fixes: span certainty 0.7 (weakest-work rule); note that the P42 pseudonym treatment rests on analogy."}
@@ -108,11 +109,21 @@ worldview:
       rationale: "Transcendent personal Creator (A 0): God created the visible world and remains distinct from it; Father of lights above; expectancy and gifts from God, not from the world. Alternative 1: strong inwardness / God as middle term in Works of Love could be read toward immanent presence without collapsing Creator into creation."
       alternatives:
         - {value: 1, note: "God as middle term / inward presence to the single individual (Works of Love), without world=God.", cites: [{source: S5, locator: "Works of Love — God as middle term"}]}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Deepen D1: not a scientist (P30). S3 states omnipotent presence in every event and readiness to change everything — intervening special causation in theological discourse, not a clear scored account of nature's lawfulness vs special cases at ≥0.5 (P6/P19). Leave thin; do not force plot."}
+    B_cause:
+      value: 3
+      basis: written_profession
+      certainty: 0.7
+      support: single
+      cites: [{source: S6, locator: "Tre opbyggelige Taler 1844, Han skal voxe"}]
+      how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The signed discourse of 1844 says an aged woman becoming pregnant is contrary to the order of nature, and that a pure virgin bearing a child by the power of God is above the order of nature. Read in the SKS Danish. The Hong English of the same discourse agrees and is not a second source, so support is single (P48). Certainty 0.7 because an alternative is named. The Unchangeableness of God still says God changes the visible world as one shifts a garment; that sentence is about God's unchangeableness, and the 1844 discourse is the one that states the order of nature."
+      alternatives:
+        - {value: 2, note: "If what is above the order of nature is a live power of God, and not one past birth, B is 2. The discourse does not say the virgin birth was the last event of that kind.", cites: [{source: S6, locator: "over Naturens Orden"}]}
+        - {value: BELOW_THRESHOLD, note: "If the sentence only compares two biblical births and does not state his account of how events go, B stays below the bar. He names the order of nature and places the virgin birth above it.", cites: [{source: S6, locator: "mod Naturens Orden"}]}
+      rationale: "Leans LIO, on nature: there is an order of nature. Sarah's pregnancy is contrary to that order, and he still treats it as the lesser marvel. The virgin birth by the power of God is above the order of nature. That is the stated exception. Not B 4: he affirms that birth. Not B 2 as the value: he treats the birth as above the order, not as the ordinary course."
     C_ledger: {value: UNKNOWN, how_known: "Not scored this pass."}
     D_authority: {value: UNKNOWN, how_known: "Not scored this pass."}
     E_scope: {value: UNKNOWN, how_known: "Not scored this pass."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "B_cause is BELOW_THRESHOLD, so the P4 test cannot be applied (Pavlov / Herschel pattern; P19)."}
+  mid_basin: {value: true, certainty: 0.7, cites: [{source: S3, locator: "The Unchangeableness of God"}, {source: S6, locator: "over Naturens Orden"}], how_known: "P4: A is 0, at most 1, and B is 3, both at 0.7. The true branch uses both axes (P6, P10). B's alternative 2 is not on the same side of the test, and is named on B."}
   statements:
     - text: "In His omnipotence He created this visible world — and made Himself invisible. He clothed Himself in the visible world as in a garment; He changes it as one who shifts a garment — Himself unchanged. … He speaks of a 'father of lights', who dwells above, with whom there is no variableness, not even the shadow of any change. He speaks of good and perfect gifts that come to us from above, from this father…"
       cites: [{source: S3, locator: "The Unchangeableness of God (Lowrie tr.)"}]
@@ -157,9 +168,18 @@ worldview:
       kind: "written profession (public)"
       verified_against: "unofficial web copy"
       verified_on: 2026-10-24
+    - text: "His origin was as marvelous as the origin of the one whose coming he proclaimed, but the difference here again was the same as the difference between the marvel that an aged woman becomes pregnant, which is contrary to the order of nature, and that a pure virgin bears a child by the power of God, which is above the order of nature."
+      cites: [{source: S6, locator: "Tre opbyggelige Taler 1844, Han skal voxe, jeg skal blive mindre"}, {source: S7, locator: "He Must Increase; I Must Decrease"}]
+      date: "1844"
+      context: "Signed discourse from Three Upbuilding Discourses (1844). Distinguishes what is contrary to the order of nature from what is above the order of nature. The pseudonymous books were not used."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "SKS Danish: 'hvad der er mod Naturens Orden' and 'hvad der er over Naturens Orden'. Hong English agrees. The Princeton print was not compared with the web copy."
 
   changes_over_life: []
-  coder_notes: "Deepen D1: P42 — prefer signed discourses; Anti-Climacus unused for A. Lane A public-record only. B left BELOW (thin theological intervention language, not a nature account). Do not force plot. Unchangeableness 1851 delivery is just after span end 1850; P31 allows it; 1843 discourses already carry A within span."
+  coder_notes: "P42: signed discourses only; Anti-Climacus unused. B is 3 at 0.7 from the 1844 discourse on the order of nature. Unchangeableness 1851 delivery is just after span end 1850; P31 allows it; 1843 discourses already carry A within span."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -174,14 +194,14 @@ timing:
   age_at_first_lasting_contribution: {value: 30, certainty: 0.7, cites: [{source: S1, locator: "1. Life and Works"}], how_known: "1843 − 1813 = 30 (P30 year difference)."}
   first_evidence_of_lio_type_views: {value: "1843", certainty: 0.7, cites: [{source: S4, locator: "Two Upbuilding Discourses, 1843"}], how_known: "Signed Two Upbuilding Discourses (May 1843) place expectancy in God not the world; James 1:17 gift discourse."}
   lio_views_relative_to_major_work: {value: "during major work", certainty: 0.7, cites: [{source: S4, locator: "1843 discourses"}, {source: S5, locator: "Works of Love 1847"}], how_known: "Signed discourses inside the 1843–1850 span; 1851 Unchangeableness counts under P31."}
-  worldview_during_major_work: {value: "CHRIST; A 0; B BELOW_THRESHOLD", certainty: 0.7, cites: [{source: S4, locator: "1843"}, {source: S5, locator: "1847"}, {source: S3, locator: "1851"}], how_known: "Equals deepen D1 coding."}
+  worldview_during_major_work: {value: "CHRIST; A 0; B 3. In 1844 he says the virgin birth by the power of God is above the order of nature.", certainty: 0.7, cites: [{source: S4, locator: "1843"}, {source: S6, locator: "1844"}, {source: S5, locator: "1847"}], how_known: "The signed discourses. The pseudonymous books were not used."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "no", rationale: "Existence, faith, inwardness (S1); no geometric form claimed.", certainty: 0.5, cites: [{source: S1, locator: "text"}], how_known: "Coder's reading."}
   form_acquired: {value: UNKNOWN, how_known: "Not applicable."}
   circle_present: {value: "unclear", rationale: "Not assessed for a circle claim.", certainty: 0.5, cites: [{source: S1, locator: "text"}], how_known: "Coder's reading."}
-  reading: "Lane B unused: A scored; B/mid BELOW; no H1 timing claim."
+  reading: "Lane B unused: A and B are scored; the mid-basin result is the Lane A test; no H1 timing claim."
   notes: ""
 
 religion_conformity:
@@ -210,7 +230,8 @@ review:
     - "A rests on unofficial-web copies of Hong/Lowrie translations (S3, S4); Hong print not opened this pass."
     - "Span end 1850 vs 1855; Unchangeableness delivered 1851 (P31)."
     - "Point of View unity contested among scholars (S1); CHRIST still fits signed discourses."
-    - "B BELOW: no clear nature account; not a scientist."
+    - "B rests on one signed discourse. The Hong print was not compared with the web copy."
+    - "Whether the virgin birth is a limited past exception or a live power above the order of nature. The score takes the limited reading, with 2 named."
   open_questions:
     - "Optional: corroborate A against Hong print / SKS Danish of Eighteen Upbuilding Discourses."
     - "Span end: 1850 or 1855?"
@@ -267,11 +288,31 @@ sources:
     source_quality: "unofficial web copy"
     reliability_note: "Secondary commentary hosting substantial Hong quotations from the signed Works of Love; used for CHRIST written_profession and A alt 1 (God as middle term)."
     used_for: [worldview, contribution]
+  - id: S6
+    type: primary
+    kind: "scholarly edition"
+    author: "Søren Kierkegaard"
+    citation: "Kierkegaard, Søren. Tre opbyggelige Taler (1844), discourse 'Han skal voxe, jeg skal blive mindre.' Søren Kierkegaards Skrifter. Det Kongelige Bibliotek text portal. https://tekster.kb.dk/text/sks-3t44-txt-root"
+    url: "https://tekster.kb.dk/text/sks-3t44-txt-root"
+    accessed: 2026-12-31
+    source_quality: "scholarly edition or monograph"
+    reliability_note: "The SKS text of the 1844 discourses. The sentence on the order of nature was read on that page."
+    used_for: [worldview]
+  - id: S7
+    type: primary
+    kind: "published work by the subject"
+    author: "Søren Kierkegaard (tr. Howard V. Hong and Edna H. Hong)"
+    citation: "Kierkegaard, Søren. 'He Must Increase; I Must Decrease,' in Eighteen Upbuilding Discourses. Trans. Howard V. Hong and Edna H. Hong. Princeton University Press, 1990. Web copy at https://www.uecf.net/books/eighteen-upbuilding-discourses/chapter22.html"
+    url: "https://www.uecf.net/books/eighteen-upbuilding-discourses/chapter22.html"
+    accessed: 2026-12-31
+    source_quality: "unofficial web copy"
+    reliability_note: "Hong English of the same discourse, read in a web copy. The Princeton printing was not compared. Used with the Danish, not as a second source."
+    used_for: [worldview]
 ---
 
 ## Summary
 
-Søren Kierkegaard (1813–1855), Danish philosopher and theologian [S1]. Deepen D1: CHRIST 0.7 (written_profession, signed Upbuilding Discourses / Works of Love / Unchangeableness of God); A 0 @0.7 (corroborated S3+S4; P42 signed only); B BELOW_THRESHOLD; mid BELOW. Not plotted.
+Søren Kierkegaard (1813–1855), Danish philosopher and theologian [S1]. CHRIST 0.7 from the signed discourses. A 0 at 0.7 corroborated. B 3 at 0.7 from the 1844 discourse on the order of nature [S6]. mid_basin true at 0.7. He would plot dark and hollow.
 
 ## Life and work
 
@@ -287,7 +328,7 @@ University of Copenhagen [S1]. Lutheran / Moravian upbringing [S1].
 
 ## Adult working worldview
 
-Christian written profession in signed discourses [S3–S5]. A 0: personal Creator / Father of lights distinct from the world [S3, S4]. B unscored (BELOW). Anti-Climacus unused for A (P42).
+Christian written profession in signed discourses [S3–S5]. A 0: personal Creator / Father of lights distinct from the world [S3, S4]. B 3: the virgin birth by the power of God is above the order of nature [S6]. Anti-Climacus unused for the axes (P42).
 
 ## Heritage (context only)
 
@@ -299,7 +340,7 @@ Lutheran (with Moravian influence) [S1].
 
 ## Lane B notes (labeled belief model)
 
-Everything in this section is Lane B: labeled belief, not a finding. Unused this pass (B/mid BELOW).
+Everything in this section is Lane B: labeled belief, not a finding. The mid-basin result is the Lane A test, not a Lane B finding.
 
 ## Open questions
 
@@ -308,6 +349,7 @@ Everything in this section is Lane B: labeled belief, not a finding. Unused this
 
 ## Research log
 
+- 2026-12-31: Opened Tre opbyggelige Taler 1844 on the SKS text portal, and the Hong English of He Must Increase; I Must Decrease. B moves from below the bar to 3 at 0.7. mid_basin is true at 0.7. He would plot dark and hollow.
 - 2026-10-24: Deepen D1 — SEP re-read; Unchangeableness of God (Lowrie, S3); Two Upbuilding Discourses Hong via Wikiquote (S4); Works of Love Hong via Storm (S5). CHRIST → 0.7 written_profession; A → 0 @0.7 corroborated; B/mid → BELOW. Person file only local commit; drafts/deepen_kierkegaard-soren.md untracked; no figures/; no fallacy_catalog.
 - 2026-10-20: AA9 audit fixes: span certainty 0.7 (weakest-work rule); note that the P42 pseudonym treatment rests on analogy.
 - 2026-10-20: Read SEP (Lippitt and Evans, 2023).
