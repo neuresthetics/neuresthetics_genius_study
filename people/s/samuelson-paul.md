@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA8; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Chicago School conversation PDF. He says he cannot say 'my old religion', although he was trained by the Jesuits, and the next sentences are about economic libertarians. The religion phrase is a metaphor for Chicago economics. It does not place or deny God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA8, order P32: F 3, rank 209). Sources: Britannica (scholars edition, unsigned, read in full) and NobelPrize.org facts page (read in full). Lasting work: the textbook Economics (1948), 'considered a classic' (S1) and 'the world's best selling economic textbook' (S2). Span 1948, age 33. Foundations of Economic Analysis (1947), the multiplier–accelerator model and revealed preference are 'of particular influence' (S1) but undated in the sources read or not called lasting; recorded as major works. Economist, not a scientist (Friedman precedent). Worldview: no own words read; born into a Jewish family that emigrated from Poland (S2). primary_system UNKNOWN; A UNKNOWN; B UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #196/228, F3 rank 209). Goals: any first-person religion/nature statements; keep silence if none; do not force plot. Dual bio Wikipedia EN (S4, P50). Opened My Life Philosophy / policy credos (S5, USP reprint of Szenberg Eminent Economists 1992 / American Economist 1983): ethics of underdog / 'easy faith' = liberal Weltanschauung; Machian HOW as only WHY = scientific methodology (thermodynamics), not a theistic creed or P16 nature-order profession. Atlantic 2009 interview (S6): 'cafeteria Keynesian' explained via cafeteria-Catholic metaphor — economics doctrine pick-and-choose, not personal Catholicism. Chicago School conversation (Hammond 1997/2010, S7): Knight 'flaming atheist' is about Knight; 'I can't say my old religion, although I was trained by the Jesuits' = Chicago-economics metaphor. Infinite MIT oral history: Saint Peter / heaven joke about making economics mathematical — joke only. Own words on family as 'upwardly mobile Jewish immigrants from Poland' (S4 quoting him; S2). No adult ATHE/AGNOS/JUDA/CHRIST self-description found. primary/A stay UNKNOWN (researched silence; metaphors and heritage rejected as codes, P19). B UNKNOWN (not a scientist, P30/Friedman; economics ≠ natural science for B unless clear P16 line — none). mid UNKNOWN. Not plotted. Chart-moving NO. P47 on S1–S7. No fallacy_catalog. No figures/. Draft, not reviewed."}
@@ -289,3 +290,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Mathematica
 
 - 2026-10-19: Read Britannica (scholars edition); Nobel facts.
 - 2026-10-24: Deepen D1. Wikipedia EN dual bio; My Life Philosophy (USP); Atlantic interview; Chicago School conversation excerpts; Infinite MIT Saint Peter joke (unused). Silence kept. No figures/. No fallacy_catalog.
+- 2026-12-31: Re-read the Chicago School conversation. The 'old religion' sentence is a metaphor for Chicago economics. A stays UNKNOWN.

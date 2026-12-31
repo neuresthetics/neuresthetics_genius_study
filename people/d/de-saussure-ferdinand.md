@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z8; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Joseph's 2016 essay 'Saussure's value(s)'. Joseph says the Calvinist upbringing is not something Saussure wrote about. That is the biographer's report, not a sentence of Saussure's. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #159, F 3, rank 167). Needs: hunt own-voice; keep UNKNOWN if silent; do not force plot. Hunted Course in General Linguistics (Baskin / archive.org OCR of student-note compilation, S6): Dieu and religion appear only as linguistic examples (mordieu etymology; 'Dieu est bon' syntagm) or as ethnic/civilizational context — not a personal creed; CLG is editors' reconstruction from student notes, not a book in his hand. Hutton & Joseph 1998 (S7) print his 29 Jul 1907 Journal de Genève review of Oltramare (La théosophie brahmanique): own words distinguishing scholarly Indian 'theosophy' from Blavatsky occultism — clears the create-note theosophy lead as scholarly interest, not a belief code. EPHE prosopo (S5) and Wikipedia (S4, P50 with Britannica): Genevan Protestant aristocracy / Calvinist heritage confirmed as context only. No baptism or parish profession found for him. Joseph OUP 2012 still unread in full (family crisis 'economic and religious reasons' remains a review lead). Not a scientist (P30; Lévi-Strauss). primary/A/B/C/D/E/mid stay UNKNOWN; CHRIST heritage lead only. Not plotted. P47 source_quality on S1–S7. Chart-moving NO. No fallacy_catalog. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch Z8, order P32: F 3, rank 167). Source: Britannica (body). No own words on religion read; Calvinist Genevan family per a review of Joseph's biography (S3, context only). Not a scientist (linguistics as social and interpretive theory; Lévi-Strauss precedent, Z6). primary_system UNKNOWN (lead CHRIST, heritage only); A, B, C, D, E UNKNOWN; mid_basin UNKNOWN. Span 1878–1911, age 21. Not plotted. Draft, not reviewed."}
@@ -88,7 +89,7 @@ worldview:
   candidate_codes_considered:
     - {code: CHRIST, reason: "Lead only: Calvinist Genevan family (S3/S5); heritage context, not opened as primary_system."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "No own-voice locus statement (P19). CLG (S6) uses Dieu/Church only as linguistic or ethnic examples; 1907 Oltramare review (S7) is scholarly classification, not a God-locus claim."}
+    A_locus: {value: UNKNOWN, how_known: "No own-voice locus statement (P19). CLG (S6) uses Dieu/Church only as linguistic or ethnic examples; 1907 Oltramare review (S7) is scholarly classification, not a God-locus claim. Joseph (S8) says the Calvinist upbringing is not something Saussure wrote about."}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist: linguistics here is social and interpretive theory of language, not testable claims about natural systems (P30; Lévi-Strauss, Z6). No statement on nature found in CLG hunt or secondary bios."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing found."}
     D_authority: {value: UNKNOWN, how_known: "Nothing found."}
@@ -157,6 +158,7 @@ review:
     - "No own words scoring religion after CLG and Oltramare-review hunt."
     - "CLG is a student-note / editorial reconstruction (1916), not a book in his hand."
     - "Joseph OUP 2012 full biography still unread."
+    - "Joseph 2016 says Saussure did not write about his Calvinist upbringing. That is the biographer's report."
   open_questions:
     - "Joseph, Saussure (OUP 2012) full text for private letters and the family crisis 'for economic and religious reasons'."
     - "Une vie en lettres, 1866–1913 (Mejía Quijano ed., 2014) for any creed wording."
@@ -233,6 +235,16 @@ sources:
     reliability_note: "Quotes Saussure's Journal de Genève review of Oltramare (29 Jul 1907) at length; scholarly article, not a creed source. Clears theosophy as personal belief."
     source_quality: "scholarly edition or monograph"
     used_for: [worldview]
+  - id: S8
+    type: secondary
+    kind: "journal article"
+    author: "John E. Joseph"
+    citation: "Joseph, John E. 'Saussure's value(s).' Recherches sémiotiques / Semiotic Inquiry 34 (2016). Prepublication PDF. https://www.pure.ed.ac.uk/ws/portalfiles/portal/27610181/Saussure_s_Value_s_prepub.pdf"
+    url: "https://www.pure.ed.ac.uk/ws/portalfiles/portal/27610181/Saussure_s_Value_s_prepub.pdf"
+    accessed: 2026-12-31
+    reliability_note: "The biographer's essay. Used for his statement that Saussure did not write about the Calvinist upbringing. Not a sentence of Saussure's, and not used to score an axis."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 ## Summary
@@ -275,3 +287,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 
 - 2026-10-19: Read Britannica; a review of Joseph.
 - 2026-10-24 (deepen D1, queue #159): Wikipedia EN (P50, rev 1374534704); EPHE prosopo; CLG Baskin OCR (Dieu/religion hunt negative for creed); Hutton & Joseph 1998 Oltramare/Blavatsky quotes; Literary Review / NBN Calvinist-upbringing framing (biographer only); Britannica 403 on re-fetch. Kept all worldview UNKNOWN. P47 on S1–S7. No fallacy_catalog. No figures/.
+- 2026-12-31: Read Joseph 2016. He says Saussure did not write about the Calvinist upbringing. A stays UNKNOWN.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z8; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Dupuy's hospital chapter. The 25 May 1832 letter warns Chevalier that conversion efforts are vain. The 29 May letter takes heaven to witness. The priest refusal is reported by the abbé Demante. None of these places or denies God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #158, F 3, rank 166). Needs: hunt own-voice; keep UNKNOWN if silent; do not force plot. Read Dupuy 1896 (Wikisource full text / NUMDAM ASENS; S3): mother Adélaïde-Marie remained a lifelong professing Christian who reduced religion to a moral envelope — MacTutor's 'imparted her own scepticism' is a tertiary paraphrase that contradicts Dupuy, so the AGNOS lead is weakened, not confirmed. Own letter to Chevalier of 25 May 1832 rejects Saint-Simonian 'conversion' efforts ('la vanité de tes efforts'); not a statement about God (Z8 lead kept, now with Dupuy quote). Deathbed refusal of a priest is Dupuy/Wikipedia reported account, not own words — cannot score (CODING_GUIDE §1 / reported speech). 'Je prends le ciel à témoin' in the 29 May farewell is a figurative oath, not theology. No own-voice locus, nature-order, or afterlife statement found. Not a scientist (P30 pure algebra). primary/A/B/C/D/E/mid stay UNKNOWN; not plotted. P50 Wikipedia dual bio (S4). P47 source_quality on S1–S4. Chart-moving NO. No fallacy_catalog. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z8 audit fix (v8's call on the auditor's advice): 1832 Chevalier letter added as a non-scoring lead in coder_notes. Values unchanged."}
@@ -86,7 +87,7 @@ worldview:
   candidate_codes_considered:
     - {code: AGNOS, reason: "Former lead from MacTutor mother-scepticism paraphrase; contradicted by Dupuy (S3); kept only as a weak lead, not opened."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "No own-voice locus statement (P19). Deathbed priest refusal is reported speech (S3/S4); Chevalier letter targets Saint-Simonism, not God."}
+    A_locus: {value: UNKNOWN, how_known: "No own-voice locus statement (P19). Deathbed priest refusal is reported speech (S3/S4); Chevalier letter targets Saint-Simonism, not God. Re-read 2026-12-31: 'Je prends le ciel à témoin' is an oath formula, not a locus."}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (pure algebra; P30, Knuth/Tao/Noether precedents), and no statement on nature found (P16, P19). Deepen D1 found none in Dupuy letters."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing found."}
     D_authority: {value: UNKNOWN, how_known: "Nothing found."}
@@ -239,4 +240,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 ## Research log
 
 - 2026-10-24 (deepen D1, queue #158): Dupuy 1896 Wikisource (mother Christian; 25 May Chevalier convert letter; priest refusal report); Wikipedia EN (P50, rev 1381816610); MacTutor re-checked; encyclopedia.com/DSB-style silent on creed; Britannica 403. Kept all worldview UNKNOWN. P47 on S1–S4. No fallacy_catalog. No figures/.
+- 2026-12-31: Re-read Dupuy's hospital chapter. Conversion refused; heaven invoked as witness; priest refusal reported. A stays UNKNOWN.
 - 2026-10-19: Read MacTutor.
