@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 6
+  record_version: 7
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch W)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read SEP Pythagoras. Huffman still says he wrote nothing, and that knowledge of his views comes from later reports. The Golden Verses remain a later compilation, not his text. Reported speech does not score A or B. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: religious_heritage_by_birth / baptism / catechism / family_religion TODO→UNKNOWN (no explicit birth-religion line; refuse milieu invention). Chart-moving NO."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch X (gs_a1ff932_X run 1): (XW3) era_bucket 'before -500' (0.5) -> UNKNOWN: under a strict P39 his adult life (ca. 570–490 BCE) crosses the -500 edge, and P39 has no candidate-year clause (corrects the batch W PY4 advice; Gautama treated alike). Not plotted either way."}
@@ -251,3 +252,4 @@ Everything in this section is Lane B: labeled belief, not a finding. A moralized
 
 - 2026-10-19: Read SEP Pythagoras (Huffman).
 - 2026-10-24: Deepen D1. Re-read SEP Pythagoras (revision still 5 Feb 2024) and SEP Pythagoreanism (5 Mar 2024); Wikipedia EN dual bio. Attribution: Riedweg writing claim rejected; consensus wrote nothing. Kept honest BELOW. Wrote drafts/deepen_pythagoras.md (untracked).
+- 2026-12-31: Re-read SEP Pythagoras. He still wrote nothing. Scores unchanged.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch D)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the French nature-religion paragraph as reprinted by 4'33 magazine. He still says a man in an abbot's robe is not nearer to God, and he calls contemplation of nature prayer. God stays distinct from Nature. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch D, order P32: F 5, rank 18). Basics and works from Britannica (Lockspeiser). Worldview: the 1911 Excelsior interview with Henry Malherbe, read only as quoted in English in Vallas (1933), pp. 224–225 (archive.org scan). Not a scientist. primary_system BELOW_THRESHOLD (PANT fails the two-part test); A, B, D BELOW_THRESHOLD; C, E UNKNOWN; mid_basin BELOW_THRESHOLD. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #18, F5 rank 18). P47 source_quality on every source. Dual-sourced birth/death (S1+S2) → 1.0. French of Malherbe Excelsior interview corroborated via unofficial web reprint (S4; wording matches Vallas English; Gallica Excelsior still blocked). Added Bizet Comœdia 18 May 1911 line via Lesure Monsieur Croche p. 305 as cited secondhand (S5). Baptism 1864-07-31 and parents filled (S2+S6). A_locus stays BELOW_THRESHOLD: French keeps «près de Dieu» separate from Nature → PANT part 1 still fails; Bizet «pas … catholique ou croyant» rejects practice/belief without locating God. B_cause stays BELOW_THRESHOLD (not a scientist; beauty/spectacle language ≠ law/exception, P16). primary_system stays BELOW_THRESHOLD; AGNOS considered from Bizet, not chosen (no suspension; still speaks of God, prayer, Christian faith in the Martyre mix). Chart: still unplotted. Lockspeiser Life and Mind and Lesure full editions unread. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -294,3 +295,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form unclea
 
 - 2026-10-15: Read Britannica (Lockspeiser) and Vallas 1933 (archive.org OCR, pp. 224–225). Wikiquote used only as a lead.
 - 2026-10-24: Deepen D1. Re-read Vallas OCR (birth, parents, baptismal godparents, death). French Malherbe paragraph via 4'33 magazine (S4). Bizet line via Lesure p. 305 as cited in scholarly literature (S5). Wikipedia EN/FR for baptism date and dual-source place of death. Gallica Cloudflare 403; Lockspeiser IA borrow-only / 401. Validated; person-file commit only.
+- 2026-12-31: Re-read the 4'33 reprint of the nature-religion paragraph. God is still named apart from Nature. A stays below the bar.

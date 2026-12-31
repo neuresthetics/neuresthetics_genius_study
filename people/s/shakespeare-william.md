@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 5
+  record_version: 6
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch M)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-17
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Wikipedia page on his religious views. It reprints the will preamble and reports Kastan's view that the formula may have been conventional by 1616. The plays and sonnets remain character or persona speech. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Record created (stage 3 batch M, order P32: F 5, rank 81). Basics from Britannica (John Russell Brown, Terence Spencer and others, signed; Wayback copies; body only). No worldview statement in his own voice was read: the plays and poems are character or persona speech (P42), and the will's religious preamble was not read. All worldview fields UNKNOWN; mid_basin UNKNOWN (P19). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Batch M audit fixes (/workspace/genius_study_audit/gs_159d60d_M/run1/, run 1: 16 hold, 3 weaken): will read (Folger, PROB 1/4); by v8's ruling on RQ1 (on the auditor's advice) its formulaic preamble is lawyer drafting, not his statement (P42); 'only merits of Jesus Christ' recorded under nominal_affiliations as context. A stays UNKNOWN."}
@@ -336,3 +337,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form/circle
 - 2026-10-17: Read Britannica (Brown, Spencer et al.) in Wayback copies; live page and newest snapshot not available.
 - 2026-10-17 (batch M audit fixes): read the will on Shakespeare Documented (Folger; TNA PROB 1/4); preamble recorded as context under nominal_affiliations (P42, v8's ruling on RQ1 (on the auditor's advice)).
 - 2026-10-24 (deepen D1, queue #80): Wayback Britannica; Wikipedia main + Religious views; Folger Venus/Lucrece dedications; Steggle 2024 via Bristol; Kastan via Modern Philology review. A/B stay UNKNOWN. No fallacy_catalog.
+- 2026-12-31: Re-read the Wikipedia religious-views page. The will preamble is still treated as possibly formulaic. A stays unknown.
