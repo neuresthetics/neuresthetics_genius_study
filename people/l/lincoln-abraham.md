@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-08)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-08
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
     - {date: 2026-12-08, by: "Grok Bot", summary: "Record created. Life from the 1911 Britannica and the National Park Service page. The Second Inaugural of 4 March 1865 read in the Lapsley Papers, Gutenberg eBook 2659. primary_system CHRIST at 0.7. A 0 at 0.7 (alt 1). B UNKNOWN: the speech is about the war, not the order of nature. C and E not scored from the supposition. D 2 at 0.7. mid_basin UNKNOWN. He would not plot. Draft, not reviewed."}
+    - {date: 2026-12-31, by: "Grok Bot", summary: "The 31 July 1846 handbill was read. He says that in early life he was inclined to the Doctrine of Necessity, and that he has left off arguing it for more than five years. That is not scored as the working view. The Collected Works text of the 1862 reply agrees on the miracle sentence. B stays 3 at 0.5 under P41. He would plot faded and hollow."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from unknown to 3 at 0.5. The 13 September 1862 reply says these are not the days of miracles, and that he must study the plain physical facts. He does not say nature has no exceptions, so P41, alternative 4. The Second Inaugural supposition that God gives the war is the alternative 2. mid_basin stays below the bar because B is at 0.5. Would plot faded and hollow."}
 
 identity:
@@ -293,4 +294,5 @@ A letter that names a denomination. A sentence that says nature has no exception
 
 - 2026-12-08: Read the Second Inaugural in Gutenberg eBook 2659 (Lapsley, volume 7) and the 1911 Britannica article on Wikisource. Read the National Park Service page for the dates and the office. Did not open the 1862 meditation or the first inaugural.
 - 2026-12-26: Read the 13 September 1862 reply in the House Divided excerpt and in the Original Sources printing of the Jameson text. The miracle sentence agrees. B scored 3 at 0.5 under P41.
+- 2026-12-31: Read the 31 July 1846 handbill on the Papers of Abraham Lincoln site. He says he left off the Doctrine of Necessity. It was not scored. The 1862 reply was also read in the Collected Works. B stays 3 at 0.5. He would plot faded.
 ---

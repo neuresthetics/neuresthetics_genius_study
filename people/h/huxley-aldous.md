@@ -2,14 +2,15 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Britannica article body, not the Top Questions. A 2 at 0.7 from The Minimum Working Hypothesis: the Ground is at once transcendent and immanent. B below the bar: the Dharma is a way of life, not a law of events. Would not plot. Draft, not reviewed."}
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B moves from 3 to 2, still at 0.5. Chapter 23 of The Perennial Philosophy says the exponents of that philosophy are convinced that miracles do happen, and that psychic healing is in steady supply. The earlier sentence still says a direct divine act is very exceptional. The two passages disagree on how often miracles enter events, so certainty stays 0.5 and 3 stays the alternative. A stays 2 at 0.7. mid_basin stays below the bar. He would plot faded."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 3 at 0.5. The Perennial Philosophy says Providence usually appears to work by wholly natural means, and that very exceptionally the divine Mind may act directly, so that the working appears miraculous. The hedges keep the certainty at 0.5. mid_basin stays below the bar. Would plot faded and hollow."}
 
 identity:
@@ -94,7 +95,7 @@ worldview:
     - {code: DEISM, reason: "Against: he does not reject a way or a Ground that can be known and become identical with. He is not stating a creator known only by reason (P27)."}
   lio_axes:
     A_locus: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "transcendent and immanent"}], how_known: "The magazine issue was not opened, and the alternative is named, so not 1.0. He states both poles in one sentence.", alternatives: [{value: 1, note: "If transcendent is the locus and immanent is only presence in the manifestations, A is 1. He says at once.", cites: [{source: S2, locator: "at once"}]}], rationale: "Mixed: the Ground is transcendent and immanent at once, the unmanifested principle of all manifestations. Not only outside the world, and not only the world. Becoming identical with it is the human end in the next sentence, not a second locus."}
-    B_cause: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S4, locator: "wholly natural means"}], how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The Perennial Philosophy says the physical situations willed by Providence may be arranged by the Mind that sustains the universe, in which case Providence will appear to do its work by wholly natural means, or else, very exceptionally, the divine Mind may act directly, in which case the workings will appear miraculous. Certainty 0.5 because the verbs are may and appear, and because the page is an unofficial web copy. Alternative BELOW_THRESHOLD if the passage is only a presumption. Alternative 2 if very exceptional direct action is a live exception rather than a limited one.", alternatives: [{value: BELOW_THRESHOLD, note: "If may and appear mean he is only drawing an analogy from psychical research, B stays below the bar.", cites: [{source: S4, locator: "may be presumed"}]}, {value: 2, note: "If a direct divine act on the universe is a live part of how events go, B is 2. He says very exceptionally.", cites: [{source: S4, locator: "very exceptionally"}]}], rationale: "Leans LIO, on nature: the ordinary appearance is wholly natural means, and the miraculous appearance is the stated rare exception. Not B 4, because the exception is stated. Not B 2 as the value, because he says very exceptionally."}
+    B_cause: {value: 2, basis: written_profession, certainty: 0.5, cites: [{source: S4, locator: "miracles do happen"}, {source: S4, locator: "wholly natural means"}], how_known: "Scored on the account of nature (P6). He is not a scientist (P30). Chapter 23 of The Perennial Philosophy says the exponents of that philosophy are convinced that miracles do happen, and that the miracles now in greatest demand are those of psychic healing, of which there is the steadest supply. An earlier chapter says a direct divine act is very exceptional and only appears miraculous. The two passages do not agree on how often miracles enter events, so certainty stays 0.5. The page is an unofficial web copy. Alternative 3 if the chapter 23 sentence only reports the tradition, and the earlier sentence's 'very exceptionally' is his own limit. Alternative BELOW_THRESHOLD if both passages are only reports of other people's views.", alternatives: [{value: 3, note: "If 'very exceptionally' is his own limit, and chapter 23 only describes the tradition he is expounding, B is 3. Chapter 23 says the exponents are convinced that miracles do happen, and he writes as one of those exponents.", cites: [{source: S4, locator: "very exceptionally"}]}, {value: BELOW_THRESHOLD, note: "If both passages only report other people's views of miracle, B stays below the bar.", cites: [{source: S4, locator: "miracles do happen"}]}], rationale: "Mixed, on nature: he says miracles do happen, and that psychic healing is in steady supply. The earlier sentence still allows wholly natural means as the ordinary appearance. Not B 3 as the value, because chapter 23 does not keep miracle as a rare exception. Not B 1: he does not say events are mostly interventions."}
     C_ledger: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S2, locator: "we get exactly what we ask for"}], how_known: "The disasters are the consequence of keeping the ego, not the sentence of a judging person. Certainty 0.5 because the alternative is live.", alternatives: [{value: 4, note: "If there is no ledger at all, only a final end, C is 4. He says we get what we ask for, inevitably.", cites: [{source: S2, locator: "inevitably"}]}], rationale: "Leans LIO: wars and the other disasters are what follows from not mortifying the ego. No judge is named. The limit is that a final end is still stated, so it is not scored as none."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "natural science"}, {source: S2, locator: "religion is also research"}], how_known: "Two researches, each with its own field.", alternatives: [{value: 3, note: "If the minimum hypothesis is only a tool and the spiritual research can look through dogma, D is 3.", cites: [{source: S2, locator: "looking through their dogmas"}]}], rationale: "D 2: sense-experience is the field of natural science, and nonsensuous experience is the field of the religious research. Church dogma, he says, makes most people find only what they were taught. Neither field is said to cancel the other."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether the same rules cover every kind of being (P7). The historical disasters are on C."}
@@ -118,8 +119,17 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "Read on the Huxley Archive page of the book. The printed edition was not compared. The em dash is the page's."
+    - text: "Because they have had experience of the spiritual life and its by-products, the exponents of the Perennial Philosophy are convinced that miracles do happen, but regard them as things of little importance, and that mainly negative and anti-spiritual."
+      cites: [{source: S4, locator: "miracles do happen"}]
+      date: "1945"
+      context: "The Perennial Philosophy, chapter 23, The Miraculous. He has just quoted teachers who warn against seeking miracles. The next sentence says the miracles now in greatest demand are those of psychic healing, of which there is the steadest supply."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Read in the Huxley Archive PDF of the book. The printed edition was not compared. The scan breaks the line after 'happen, but'."
   changes_over_life: []
-  coder_notes: "Coder's call: A is 2 because he says both. Coder's call: B 3 at 0.5 from The Perennial Philosophy. Wholly natural means is the ordinary appearance, and the miraculous appearance is very exceptional. The hedges keep 0.5. He would plot faded. The editor's sentence that he believed in God, and the editor's report of an initiation, are not his words and are not scored. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A is 2 because he says both. Coder's call: B 2 at 0.5. Chapter 23 says miracles do happen. The earlier sentence says a direct act is very exceptional, so 3 stays the alternative and certainty stays 0.5. He would plot faded. The editor's sentence that he believed in God, and the editor's report of an initiation, are not his words and are not scored. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -212,10 +222,10 @@ sources:
     kind: "published work by the subject"
     author: "Aldous Huxley"
     year: 1945
-    citation: "Huxley, Aldous. The Perennial Philosophy. 1945. Chapter passage on Providence, natural means, and miracle. Read on the Huxley Archive page. https://huxleyarchive.org/Non-fiction/BOOKS/The%20Perennial%20Philosophy%20T.html"
-    url: "https://huxleyarchive.org/Non-fiction/BOOKS/The%20Perennial%20Philosophy%20T.html"
-    accessed: 2026-12-26
-    reliability_note: "His book, read in an unofficial web copy. The printed edition was not compared. The B score stays at 0.5 for that reason and for the hedges in the sentence."
+    citation: "Huxley, Aldous. The Perennial Philosophy. 1945. Chapter 2 on Providence, natural means, and miracle, and chapter 23, The Miraculous. Read in the Huxley Archive PDF. https://huxleyarchive.org/Non-fiction/BOOKS/The%20perennial%20philosophy.pdf"
+    url: "https://huxleyarchive.org/Non-fiction/BOOKS/The%20perennial%20philosophy.pdf"
+    accessed: 2026-12-31
+    reliability_note: "His book, read in an unofficial web PDF. The printed edition was not compared. The B score stays at 0.5 because chapter 2 and chapter 23 do not agree on how often miracles enter events."
     source_quality: "unofficial web copy"
     used_for: [worldview, timing]
 ---
@@ -226,7 +236,7 @@ sources:
 
 ## Summary
 
-Aldous Leonard Huxley was born in Godalming on 26 July 1894 and died in Los Angeles on 22 November 1963 [S1]. Brave New World is 1932 [S1]. In The Minimum Working Hypothesis he says the Ground is at once transcendent and immanent [S2]. primary_system is PANENT. A is 2 at 0.7. B is 3 at 0.5 from The Perennial Philosophy [S4]. He would plot faded. The chart image was not redrawn.
+Aldous Leonard Huxley was born in Godalming on 26 July 1894 and died in Los Angeles on 22 November 1963 [S1]. Brave New World is 1932 [S1]. In The Minimum Working Hypothesis he says the Ground is at once transcendent and immanent [S2]. primary_system is PANENT. A is 2 at 0.7. B is 2 at 0.5 from The Perennial Philosophy [S4]. He would plot faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -242,7 +252,7 @@ The scientific family and the blindness are the article's account [S1]. They do 
 
 ## Adult working worldview
 
-The essay is a minimum hypothesis for people who are not members of an organized church [S2]. The Ground is the unmanifested principle of all manifestations, transcendent and immanent at once [S2]. That is A 2. In The Perennial Philosophy he says Providence usually appears to work by wholly natural means, and that very exceptionally a direct divine act appears miraculous [S4]. That is B 3 at 0.5. He would plot faded.
+The essay is a minimum hypothesis for people who are not members of an organized church [S2]. The Ground is the unmanifested principle of all manifestations, transcendent and immanent at once [S2]. That is A 2. In The Perennial Philosophy he says Providence usually appears to work by wholly natural means, and that very exceptionally a direct divine act appears miraculous [S4]. Chapter 23 says the exponents of that philosophy are convinced that miracles do happen [S4]. B is 2 at 0.5. He would plot faded.
 
 ## Heritage (context only)
 
@@ -264,3 +274,4 @@ The magazine issue. A printed edition of The Perennial Philosophy. Brave New Wor
 
 - 2026-12-12: Read the Britannica article body, skipping the Top Questions, and the reprint of The Minimum Working Hypothesis. Did not open the Vedanta and the West issue, the novel, or The Perennial Philosophy.
 - 2026-12-26: Read the Huxley Archive page of The Perennial Philosophy. The Providence sentence was used for B. The printed edition was not compared.
+- 2026-12-31: Read chapter 23 of the Huxley Archive PDF. It says miracles do happen. B moves from 3 to 2, still at 0.5, with 3 as the alternative. He would plot faded.
