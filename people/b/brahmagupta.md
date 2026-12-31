@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z5)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read an English translation of Brahmasphutasiddhanta I.1-3. Mahadeva causes the creation, endurance, and destruction of the world, and Brahma created the wheel of stars. Those sentences name makers. They do not say where the god is. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #146, F 3, rank 152). Opened Sharma et al. Brahmasphutasiddhanta Sanskrit–Hindi (IA Brahmasphutasiddhanta, S4) Goladhyaya: verses naming Varahamihira, Srishena, Aryabhata, Vishnucandra; lokaviruddham … veda-smriti-samhita-bahyam; Rahu-caused eclipses defended so homa/japa/snana fruits stand; sruti/samhita/smriti agreement; then shadow-diameter reconciliation. Al-Biruni's 'first chapter' is Goladhyaya (ch. 21), not madhyama ch. 1. Sengupta Khandakhadyaka (S5) opened: computational, no Rahu/Veda profession. Sachau LIX re-read (S2). primary HINDU 0.5→0.7; B 2 0.5→0.7 support corroborated (S2+S4; sincerity alt BELOW and P35 alt 3 remain, contested caps ≤0.7); D 1 0.5→0.7; A stays BELOW_THRESHOLD (no locus of the sacred in Sanskrit or Sachau). mid BELOW; not plotted. P47 source_quality on S1–S5. Chart-moving NO. No figures/; no fallacy_catalog. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z5 audit fixes (Z5-10, Z5-11; RQ-Z5-1 answered: B 2 and D 1 stand at 0.5): al-Biruni's sincerity doubt named as an alternative (BELOW_THRESHOLD) under B and D, quoting Sachau vol. 2 p. 110 ('simply in order to mock them, or under the compulsion of some mental derangement') and p. 112 ('a calamitous fate, like that of Socrates'); S2 cites now give pp. 110–112 (the margin 'Page 256/257' is the Arabic page). Values unchanged; not plotted."}
@@ -89,7 +90,7 @@ worldview:
   candidate_codes_considered:
     - {code: HINDU, reason: "Coded at 0.7."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Sachau (S2) 'word of God from the mouth of Brahman' names a revealer; Sanskrit Goladhyaya (S4) binds Veda/Smriti/Samhita as authorities — still no locus of the sacred (heaven/elsewhere vs immanent). Not lifted."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Sachau (S2) 'word of God from the mouth of Brahman' names a revealer; Sanskrit Goladhyaya (S4) binds Veda/Smriti/Samhita as authorities — still no locus of the sacred (heaven/elsewhere vs immanent). Not lifted. An English translation read on 2026-12-31 says Mahadeva causes the creation, endurance, and destruction of the world, and that Brahma created the wheel of stars (S6). Those sentences name makers and do not say where the god is.", cites: [{source: S6, locator: "I, 1"}, {source: S6, locator: "I, 3"}]}
     B_cause:
       value: 2
       basis: written_profession
@@ -256,6 +257,16 @@ sources:
     reliability_note: "Opened this pass; computational handbook — no Rahu/Veda profession found (negative for lifting)."
     source_quality: "scholarly edition or monograph"
     used_for: [contribution, review]
+  - id: S6
+    type: secondary
+    kind: "scholarly edition"
+    author: "Brahmagupta; English translation in the Indian Journal of History of Science supplement"
+    citation: "Brahmagupta. Brahmasphutasiddhanta, chapters I and XXI, English translation with the commentary of Prthudaka. Indian Journal of History of Science 38.3 (2003), supplement. I.1: Mahadeva causes the creation, endurance, and destruction of the world. I.3: the wheel of stars was created by Brahma. https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol38_3_9_Supplement.pdf"
+    url: "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol38_3_9_Supplement.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A scholarly English translation. Used for the opening verses. The makers are named. The locus is not stated."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 ## Summary
@@ -297,4 +308,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 ## Research log
 
 - 2026-10-19: Read MacTutor; Sachau's al-Biruni vol. 2 ch. LIX.
+- 2026-12-31: Read the English translation of I.1-3. A stays below the bar.
 - 2026-10-24: Deepen D1 — Sharma BSS Goladhyaya Sanskrit (S4 IA OCR); Sengupta Khandakhadyaka (S5); Sachau LIX re-read. primary/B/D lifted 0.5→0.7; A held BELOW; chart-moving NO.
