@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch L)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Xenophon, Memorabilia 1.1, in the Marchant translation on Perseus. Socrates is said to have avoided talk of the nature of the universe and of the laws that govern the heavens. That is Xenophon's report, and it refuses the inquiry rather than stating whether events have exceptions. B stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch L, order P32: F 5, rank 73). Basics from Britannica (Richard Kraut), signed body through 'Xenophon'; Top Questions not cited. Socrates wrote nothing; his words survive only as character speech in Plato and Xenophon, and scholars disagree which dialogues convey the historical Socrates (S1), so nothing is scored (P42). primary_system UNKNOWN; A–E UNKNOWN; mid_basin UNKNOWN (P19). First lasting contribution UNKNOWN (undated, P39). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #72, F5 rank 73). Needs: A UNKNOWN; B UNKNOWN; 1 source. Dual bio: Britannica Kraut (S1) + Wikipedia EN (S4) + SEP Socrates Nails (S3) (P50). P47 source_quality on S1–S8. Thin-source / no own writings: Plato Apology and Xenophon are reported speech / character speech (P42 Analects-style addendum); scores rest on scholars' reconstructions (P49), not on dialogue wording alone. A_locus UNKNOWN → 0 @0.5 scholarly_reconstruction (alt 1): SEP Religion and Morality (Hare, S5) and IEP Socrates (Ambury, S6) reconstruct historical Socrates as believing in gods, observant, objecting to the atheism charge, guided by the daimonion and Apollo's Delphic oracle; personal intervening divinities → interventionist pole. Named alt 1: reformed theology (gods perfectly good; reject Homeric immoral myths) still personal and intervening. Support corroborated (S5+S6). Illustrative Fowler Loeb Apology via Perseus (S7 scholarly edition): daimonion 31d; oracle 21a; divine sign 40a — kind reported speech. B_cause stays UNKNOWN: not a scientist (P30); Plato's Socrates denies cosmological inquiry (Apology); Xenophon Memorabilia 1.4 design argument is contested as Xenophon's and not used (P42); no scholarly consensus reconstruction of a P16 nature-order account. primary_system stays UNKNOWN (no listed code fits contested historical Socratic piety; HELLEN is modern reconstructionist paganism). mid_basin stays UNKNOWN (B UNKNOWN, P19). Chart-moving NO (still unplotted). Filled parents, family religion, childhood notes from SEP/Wikipedia. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -311,3 +312,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Circle pres
 
 - 2026-10-15: Read Britannica (Kraut) opening through 'Xenophon'.
 - 2026-10-24 (D1): SEP Socrates (Nails); Wikipedia dual bio; SEP Religion and Morality §1 Socrates; IEP Ambury §1.a.ii; Fowler Loeb Apology 21a/26b/31d/40a via Perseus. A → 0 @0.5 (P49); B UNKNOWN; chart-moving NO. No fallacy_catalog.
+- 2026-12-31: Read Memorabilia 1.1 on Perseus. The refusal of heavenly inquiry does not settle B. He would not plot.
