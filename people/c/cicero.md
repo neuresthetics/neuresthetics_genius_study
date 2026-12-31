@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read De natura deorum 3.95 in the Plasberg Latin. He says that to Velleius Cotta's speech seemed truer, and that to him Balbus's speech seemed nearer to a likeness of the truth. That prefers one speech. It does not say where God is. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica scholars and the 1911 Britannica. At the end of De natura deorum he says Balbus's speech seemed nearer to a likeness of the truth. That prefers one speech. It does not place a God. A stays below the bar. B stays unknown. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -242,3 +243,4 @@ A sentence of his that places a God or denies one.
 ## Research log
 
 - 2026-12-26: Read Britannica scholars, the 1911 Britannica, and the closing sentence of De natura deorum in Rackham. The preference did not settle A. The character speeches were not scored as his. The chart image was not redrawn.
+- 2026-12-31: Re-read 3.95 in the Plasberg Latin. Balbus seemed nearer a likeness of the truth. A stays below the bar.

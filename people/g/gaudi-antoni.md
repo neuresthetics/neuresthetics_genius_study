@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Gaudí Club reprint of Mosén Gil Parés, from El Propagador, June 1927. Parés reports that Gaudí said God had given him the grace to see things clearly, and that in adversity he said God wants it and that a Providence watches over us. Those are the chaplain's reports of his words. Reported speech does not score A alone. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica biography, read in a 2022 archive copy. A BELOW_THRESHOLD: the article says he became increasingly pious and was on his way to vespers, and it quotes no sentence of his on God. B UNKNOWN: architecture is not a theory of natural systems. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -213,3 +214,4 @@ A sentence of his on God. A collected comment of his on nature.
 ## Research log
 
 - 2026-12-26: Read the Britannica biography in a 2022 archive copy.
+- 2026-12-31: Read Parés on Gaudí's reported words about grace and Providence. Reported speech. A stays below the bar.

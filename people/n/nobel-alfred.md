@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Robert Shaplen's New Yorker article of 22 March 1958. Shaplen quotes a letter to a Swedish pastor: to know what one must believe is as impossible as squaring the circle, and what one believes one sees is individual fantasy. The letter itself was not opened. A secondary quotation does not move A off UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. A UNKNOWN: no sentence of his on God was read. A later atheist report was not used. B UNKNOWN: dynamite and the blasting cap are devices (P33). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -214,3 +215,4 @@ A sentence of his on God.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article. A later atheist report was not used.
+- 2026-12-31: Read the New Yorker quotation of the pastor letter. The letter itself was not opened. A stays UNKNOWN.

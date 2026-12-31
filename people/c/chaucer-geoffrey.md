@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z9; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Wikisource text of the Retraction. He asks readers to pray that Christ forgive his gilts, revokes worldly vanities, and thanks Christ for the books of devotion. Scholarship still divides on whether the passage is his sincere profession. It names Christ and asks mercy. It does not place God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #162, F3 rank 170). Hunt: Retraction Middle English read in full (S4 UMSL/standard CT text; present in 28 MSS); scholarship divides on sincerity/authenticity and on whether it is a disavowal vs prayer for intercession (S5 Wikipedia; Herman Chaucer Review 2022 abstract; Harvard Chaucer site) — stays lead, not scored as profession (§3 / P42 / standing deepen rule). Treatise on the Astrolabe prologue + II.4 (S6 Skeat): 'lewd compilatour'; rejects 'observauncez of iudicial matiere and rytes of payens, in which my spirit ne hath no feith' — not locus, not P16 nature-order (Part IV on celestial causes unfinished). Pilgrim speech not coded (P42). primary_system stays UNKNOWN (lead CHRIST); A–E stay UNKNOWN; mid UNKNOWN; not plotted. P47 source_quality on S1–S6. No fallacy_catalog; figures/ untouched. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z9 audit fix (FAIL, P26; RQ-Z9-N1, v8's call on the auditor's advice): the 1387 start was cited to the biography opening, but the only '1387–1400' there is in the Top Questions box. Re-sourced to the Britannica topic article 'The Canterbury Tales' (S3, body read: 'written in Middle English in 1387–1400'). Under RQ-Z9-N1 a scholar's composition range dates a manuscript-era work (P12 start), so the span stays 1387–1400 and age 45. Retraction summary (S3) added as a lead. Not plotted."}
@@ -265,3 +266,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 
 - 2026-10-19: Read Britannica (Lumiansky); Z9 span fix via S3.
 - 2026-10-24 (D1): Retraction full text (S4); Astrolabe Skeat (S6); Wikipedia Retraction debate (S5); Herman 2022 / Harvard Chaucer site skimmed. Scores unchanged. Chart-moving NO.
+- 2026-12-31: Re-read the Retraction. Christ is named and mercy is asked. A stays UNKNOWN.
