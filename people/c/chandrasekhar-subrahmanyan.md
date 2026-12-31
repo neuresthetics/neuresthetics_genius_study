@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 8
+  record_version: 9
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, third batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B stays 3 at 0.5. The basis moves from inference from the work to his own lecture in Truth and Beauty: scientific values consist in the continual recognition of the uniformity of nature, and one form of that quest is the universality of the basic laws. He also says a law's domain can be limited and that science is a perpetual becoming, so this is not a no-exception claim and certainty stays 0.5. A stays 4 at 0.7. He would plot faded."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (third batch, RUNBOOK §1 order). Basics from Britannica, MacTutor, his Nobel autobiography (Les Prix Nobel 1983) and Parker's NAS Biographical Memoir (1997). Worldview from his own words in the AIP interview of 6 October 1987 (Krisciunas): 'he knew I was an atheist'. primary_system ATHE at 0.5 (one oral self-description; no basis type fits a recorded interview, so capped by analogy with the single-letter rule; flagged). A 4 (0.5), B 4 (0.5); C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Rechecked under decision P8 (recorded interviews; schema 1.2). primary_system ATHE: basis scholarly_reconstruction 0.5 → recorded_interview 0.7. A_locus 4: 0.5 → 0.7 (recorded_interview). Self-described relation 0.5 → 0.7. B_cause 4 unchanged at 0.5 (Parker; the interview remark is indirect). mid_basin BELOW_THRESHOLD → false at 0.5 (A ≥ 3 at 0.7; certainty capped by B). Both statements now kind 'recorded interview'. Schema 1.1 → 1.2."}
@@ -136,12 +137,14 @@ worldview:
       rationale: "No transcendent person: he denies any god and any religious sense, so the interventionist pole is absent and whatever order there is lies in the world (LIO pole)."
     B_cause:
       value: 3
-      basis: inference_from_work
+      basis: written_profession
       certainty: 0.5
       support: corroborated
-      cites: [{source: S4, locator: "Copenhagen / Eddington paragraphs"}, {source: S5, locator: "'simple is the seal of the true' passage"}, {source: S11, locator: "Kerr 'exact replica in Nature'"}]
-      how_known: "Still scored on working science (P6/P35): Parker on developing implications of basic physical laws with no special cases against Eddington's 'stars do not behave in that way'. S5 paraphrase and Truth and Beauty Kerr aesthetic (S11) support lawfulness/beauty-matched-to-Nature but do not state no-exception. Support labelled corroborated (S4+S5+S11; P48). P35: B from working science only stays 3 @0.5 with named alternative 4."
-      rationale: "Scored on his account of nature (P6). His work develops the implications of the basic physical laws with no special cases: a white dwarf above the limit must collapse, against Eddington. Kerr solution as exact representation in Nature (S11) and 'simple is the seal of the true' (S5, paraphrased) are aesthetic/truth remarks, not an explicit no-exception claim. Named alternative: 4, if a statement of his own shows no exception (Truth and Beauty pages still unread)."
+      cites: [{source: S12, locator: "uniformity of nature"}, {source: S12, locator: "Universality of the Basic Laws"}, {source: S4, locator: "Copenhagen / Eddington paragraphs"}]
+      how_known: "His own lecture, printed in Truth and Beauty and read in a publisher preview. He says scientific values consist in the continual and increasing recognition of the uniformity of nature, and that one form of that quest is the universality of the basic laws. Parker agrees that the work develops basic laws with no special cases. Certainty stays 0.5: the preview is not the printed book, he says a concept's domain can be limited and that science is a perpetual becoming, and he does not say the laws have no exceptions. Alternative 4 if uniformity of nature is read as exceptionless."
+      rationale: "Leans LIO, on nature: the quest he states is the uniformity of nature and the universality of the basic laws. He does not say those laws cannot fail. Not B 4."
+      alternatives:
+        - {value: 4, note: "If the uniformity of nature means no event falls outside the basic laws, B is 4. He also says a concept's domain can be limited, and that science is a perpetual becoming.", cites: [{source: S12, locator: "uniformity of nature"}]}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "Nothing on judgement, afterlife, karma or moral reckoning in S1–S11. His atheism rules out a divine judge, but not every ledger (for example karma), so C is not inferred from it.", note: "Gap: fuller Wali 1991/1997 pages."}
     D_authority:
       value: 4
@@ -205,9 +208,18 @@ worldview:
       kind: "written profession (public)"
       verified_against: "secondary quotation"
       verified_on: 2026-10-24
-      note: "Aesthetic truth/beauty claim; does not by itself lift B past P35 (no explicit no-exception statement). Primary check pending against Truth and Beauty pages."
+      note: "Aesthetic truth/beauty claim. The B score now also uses the uniformity sentence below."
+    - text: "Scientific values consist in the continual and increasing recognition of the uniformity of nature."
+      cites: [{source: S12, locator: "uniformity of nature"}]
+      date: "1987"
+      context: "Truth and Beauty, the lecture on scientific values, after the division into basic and derived science. The same passage names Universality of the Basic Laws as one form of that quest."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Read in a publisher preview. The printed Chicago pages were not compared."
   changes_over_life: []
-  coder_notes: "Deepen D1 2026-10-24. P8 fix path taken: quotable documents other than paraphrase-only S5 now carry ATHE and A (Wali 1991/1997; Free Inquiry Speaks), with S5 in support. ATHE, AGNOS and HINDU remain stub system files (flag). B stays under P35 until Truth and Beauty (or another own-words law/exception statement) is read in a scholarly edition. Free Inquiry Speaks may reprint Wali interview material — counted as access path / secondary quotation, not as an independent primary. nominal_affiliations empty after research. No fallacy_catalog (Jason)."
+  coder_notes: "Deepen D1 2026-10-24. P8 fix path taken: quotable documents other than paraphrase-only S5 now carry ATHE and A (Wali 1991/1997; Free Inquiry Speaks), with S5 in support. ATHE, AGNOS and HINDU remain stub system files (flag). B basis is now his own uniformity sentence in a publisher preview of Truth and Beauty. Certainty stays 0.5. Free Inquiry Speaks may reprint Wali interview material — counted as access path / secondary quotation, not as an independent primary. nominal_affiliations empty after research. No fallacy_catalog (Jason)."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -391,6 +403,17 @@ sources:
     source_quality: "reference entry"
     reliability_note: "Secondary quotation of the Kerr 'shuddering before the beautiful' passage from Truth and Beauty; book pages unread. Cross-checked against matching extracts (New Scientist; Kerr Fest)."
     used_for: [worldview, contribution]
+  - id: S12
+    type: primary
+    kind: "published work by the subject"
+    author: "S. Chandrasekhar"
+    year: 1987
+    citation: "Chandrasekhar, S. Truth and Beauty: Aesthetics and Motivations in Science. Chicago: University of Chicago Press, 1987. Publisher preview: 'Scientific values consist in the continual and increasing recognition of the uniformity of nature.' https://www.perlego.com/book/1842615/truth-and-beauty-aesthetics-and-motivations-in-science-pdf"
+    url: "https://www.perlego.com/book/1842615/truth-and-beauty-aesthetics-and-motivations-in-science-pdf"
+    accessed: 2026-12-31
+    reliability_note: "A publisher preview of his book. The printed pages were not compared. Used for B."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Subrahmanyan Chandrasekhar
@@ -399,7 +422,7 @@ sources:
 
 ## Summary
 
-Subrahmanyan Chandrasekhar (1910–1995), Indian-born American astrophysicist, found the mass limit for white dwarfs on his 1930 voyage to England and won the 1983 Nobel Prize in Physics [S1, opening; paragraph 3]. Born into a "free-thinking, Tamil-speaking Brahmin family" [S4, opening sentence], he repeatedly called himself an atheist in quotable documents beyond the paraphrase-only AIP interview: the 1987 Chicago Colloquium Gita preface [S8], Wali 1991 p. 304 [S7], and Free Inquiry Speaks [S9]. Deepen D1: **ATHE at 0.7**; **A 4 at 0.7** (corroborated); **B 3 at 0.5** (alternative 4, P35; support corroborated); **D 4 at 0.7** (corroborated; Gita not divine); C and E below threshold; **mid_basin false** at 0.7. Chart: faded filled (A dark enough alone would be dark, but darkness uses min(A,B); B still faded).
+Subrahmanyan Chandrasekhar (1910–1995), Indian-born American astrophysicist, found the mass limit for white dwarfs on his 1930 voyage to England and won the 1983 Nobel Prize in Physics [S1, opening; paragraph 3]. Born into a "free-thinking, Tamil-speaking Brahmin family" [S4, opening sentence], he repeatedly called himself an atheist in quotable documents beyond the paraphrase-only AIP interview: the 1987 Chicago Colloquium Gita preface [S8], Wali 1991 p. 304 [S7], and Free Inquiry Speaks [S9]. Deepen D1: **ATHE at 0.7**; **A 4 at 0.7** (corroborated); **B 3 at 0.5** (his own uniformity sentence; alternative 4; support corroborated); **D 4 at 0.7** (corroborated; Gita not divine); C and E below threshold; **mid_basin false** at 0.7. Chart: faded filled (A dark enough alone would be dark, but darkness uses min(A,B); B still faded).
 
 ## Life and work
 
@@ -415,7 +438,7 @@ His parents taught him at home until he was about twelve [S3, paragraph 2]. Alge
 
 ## Adult working worldview
 
-Quotable own words (secondary quotation; primary check of Wali / Truth and Beauty pending): public lecture preface "I consider myself an atheist" [S8]; biography dialogue "I am not religious in any sense; in fact, I consider myself an atheist" [S7, p. 304]; Free Inquiry Speaks — "No, I am an atheist", Gita "written by man", "definitely as an atheist" [S9]. S5 AIP interview (paraphrase-only) supports and dates the view into the Struve/Yerkes years [S5]. Scores: **A 4 (0.7, corroborated)**; **B 3 (0.5, inference from work; alternative 4, P35)**; **D 4 (0.7, corroborated)**; C and E below threshold; **mid_basin false (0.7)**.
+Quotable own words (secondary quotation; primary check of Wali / Truth and Beauty pending): public lecture preface "I consider myself an atheist" [S8]; biography dialogue "I am not religious in any sense; in fact, I consider myself an atheist" [S7, p. 304]; Free Inquiry Speaks — "No, I am an atheist", Gita "written by man", "definitely as an atheist" [S9]. S5 AIP interview (paraphrase-only) supports and dates the view into the Struve/Yerkes years [S5]. Scores: **A 4 (0.7, corroborated)**; **B 3 (0.5, his own uniformity sentence; alternative 4)**; **D 4 (0.7, corroborated)**; C and E below threshold; **mid_basin false (0.7)**.
 
 ## Heritage (context only)
 
@@ -432,7 +455,7 @@ Everything in this section is Lane B: labeled belief, not a finding. Form presen
 ## Open questions
 
 - Primary check of Wali 1991 p. 304 and Wali 1997 (IA lending).
-- Truth and Beauty pages for a B law/exception statement (P35).
+- The printed Truth and Beauty pages, compared with the publisher preview. A no-exception sentence would still be needed to raise B.
 - 1977 AIP Weart interviews.
 
 ## Research log

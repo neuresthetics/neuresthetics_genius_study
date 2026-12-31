@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-08)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-08
-  last_updated: 2026-12-08
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Three Statements of the Eighties read in the Mark Twain Project edition. He writes that he believes in God the Almighty, that the universe is governed by strict and immutable laws, and that God is not interfering. B moves from 2 to 4, still at 0.5, because the statements are one unpublished manuscript cluster. A stays 0 at 0.5. He would plot faded and hollow. Letters from the Earth was not scored: the law sentences are Satan's."}
     - {date: 2026-12-08, by: "Grok Bot", summary: "Record created. Life from Britannica scholars and the 1911 Britannica on Wikisource. The Turning Point of My Life read in Gutenberg eBook 70. primary_system BELOW_THRESHOLD. A 0 at 0.5 (alt BELOW_THRESHOLD). B 2 at 0.5 (alt 4). D 4 at 0.5. E BELOW_THRESHOLD. C BELOW_THRESHOLD. mid_basin BELOW_THRESHOLD. Would plot, faded. What Is Man is a dialogue and was not scored (P42). Draft, not reviewed."}
 
 identity:
@@ -80,20 +81,20 @@ worldview:
   working_years: {value: "1869-1910", certainty: 0.7, cites: [{source: S2, locator: "1869"}, {source: S1, locator: "the essay"}, {source: S2, locator: "1910"}], how_known: "From The Innocents Abroad to the 1910 essay. He died on 21 April 1910. The period does not run past that year."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The essay does not tie a science to the Deity. The dialogue What Is Man was not scored."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "The 1910 essay speaks of a Deity who issued Adam's temperament as a command, and of a later command the temperament could not obey. He does not confess Christ or a church. He does not say there is no God. He does not reject revelation in so many words. Not CHRIST, not ATHE, not DEISM. The dialogue What Is Man is a character's voice and was not used (P42). No code reaches 0.5."}
+  primary_system: {value: DEISM, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S5, locator: "statement I"}], how_known: "Unpublished manuscript, read in the Mark Twain Project edition. He says the Old and New Testaments were imagined and written by man, and that no line in them was authorized by God. That rejects revelation (P27). One manuscript cluster, so 0.5. Alternative BELOW_THRESHOLD if the conjectural date, or the unpublished status, leaves the code short. The 1910 essay alone did not reject revelation.", alternatives: [{value: BELOW_THRESHOLD, note: "The edition dates the manuscripts only to the early 1880s, and he did not publish them. If that leaves the code short, primary_system stays below the bar.", cites: [{source: S5, locator: "composition note"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system in the essay."}
   candidate_codes_considered:
     - {code: CHRIST, reason: "Against: the essay uses the Deity and Adam. It does not confess Christ or a church."}
     - {code: ATHE, reason: "Against: he writes of a Deity who issued the first command. He does not deny that Deity in the essay."}
-    - {code: DEISM, reason: "Against: P27. The essay does not reject revelation."}
+    - {code: DEISM, reason: "Used at 0.5. The unpublished statements say no line of the Testaments was authorized by God, and that he does not believe in special providences."}
     - {code: DETERM, reason: "Lead only. Circumstance and temperament compel the events. DETERM was not scored. The file does not treat that code as reached from this one essay."}
   lio_axes:
-    A_locus: {value: 0, basis: written_profession, certainty: 0.5, cites: [{source: S1, locator: "the Deity ever issued"}], how_known: "One essay, and the Deity is inside a chain that ends as a joke about the literary guild. Alternative below the bar if the Deity is only a device.", alternatives: [{value: BELOW_THRESHOLD, note: "The Garden of Eden passage is the punch line of a circumstance-chain. If the Deity is a prop in that joke, A is not scored.", cites: [{source: S1, locator: "literary guild"}]}], rationale: "Interventionist pole, at a low certainty: a Deity issued the first command to a human being, Adam's temperament. The world is not said to be that Deity."}
-    B_cause: {value: 2, basis: written_profession, certainty: 0.5, cites: [{source: S1, locator: "law of temperament"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). One essay. The law he states is the law of temperament, which is part of nature, not the whole of it. That is B 2. Alternative 4 if circumstance and temperament are his whole account of events and cannot be broken.", alternatives: [{value: 4, note: "He says the law of temperament cannot be disobeyed and takes precedence of all other authorities, and that circumstance does the planning for us all. If that is an exceptionless order of events, B is 4.", cites: [{source: S1, locator: "CAN'T be obeyed"}]}], rationale: "Lawfulness that covers temperament: the tiger's law is to kill, the sheep's is not to kill, and a later command that violates temperament cannot be obeyed. Circumstance and temperament plan human events. He does not state a law for stars, tides, or stones. Not B 4. Not B 3: no single limited exception is named. The coverage is the part."}
+    A_locus: {value: 0, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S5, locator: "statement I"}, {source: S1, locator: "the Deity ever issued"}], how_known: "The unpublished statements say he believes in God the Almighty, and that God is beyond the reach of injury from him. One manuscript cluster, so 0.5. The 1910 essay still names a Deity, and that essay alone was held at 0.5 because the Deity sits inside a joke. Alternative 1 if goodness manifested in His works is read as a lean rather than a God outside the world.", alternatives: [{value: 1, note: "He says the goodness, justice, and mercy of God are manifested in His works. If that places God in the works, A is 1.", cites: [{source: S5, locator: "statement I"}]}], rationale: "Transcendent pole: he believes in God the Almighty, and he does not identify God with the world. Not A 4."}
+    B_cause: {value: 4, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S5, locator: "statement I"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). The unpublished statements say the universe is governed by strict and immutable laws, that he does not believe in special providences, and that God is not interfering. P40: strict necessity, at most 0.7. One manuscript cluster, so 0.5. Alternative 3 if immutable laws deny special providence without saying every event is exceptionless. The 1910 essay stays the older B 2 reading, which covered temperament only.", alternatives: [{value: 3, note: "If 'strict and immutable laws' and the denial of special providence leave open an unnamed exception, B is 3.", cites: [{source: S5, locator: "statement I"}]}, {value: 2, note: "The 1910 essay states a law of temperament and does not state a law for stars, tides, or stones.", cites: [{source: S1, locator: "law of temperament"}]}], rationale: "LIO pole: the universe is governed by strict and immutable laws, and God is not interfering in the pestilence. Not B 2: the law is said of the universe, not only of temperament."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "Hell fire is named as something that would not move an asbestos temperament. That is not his ledger of reward or punishment. Not guessed."}
     D_authority: {value: 4, basis: written_profession, certainty: 0.5, cites: [{source: S1, locator: "takes precedence"}], how_known: "One essay. Alternative 2 if the Deity's command and the temperament law are two domains.", alternatives: [{value: 2, note: "A Deity issues commands, and temperament has a law. If each keeps its own domain, D is 2. He says the temperament law takes precedence of all other authorities.", cites: [{source: S1, locator: "the Deity"}]}], rationale: "The law of temperament is supreme and takes precedence of all other authorities. A later command, including the command to leave the fruit alone, cannot be obeyed when it violates that law. Revelation or a divine command does not outrank it in the essay."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Scored on the world's order (P7). The law in the essay is the law of temperaments, tiger, sheep, and man. He does not say the same natural rule holds for stars and insects. Not scored from the part."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 at 0.5 and B is 2 at 0.5. The true branch needs both at 0.7, and B 2 is not at least 3. If both certainties were 0.7, A at most 1 with B at 2 would fall between the branches. At 0.5 the test is below the bar (P4)."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 at 0.5 and B is 4 at 0.5. The true branch needs both at 0.7. At 0.5 the test is below the bar (P4)."}
   statements:
     - text: "Adam's TEMPERAMENT was the first command the Deity ever issued to a human being on this planet. And it was the only command Adam would NEVER be able to disobey."
       cites: [{source: S1, locator: "section III"}]
@@ -104,6 +105,24 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-08
       note: "Gutenberg eBook 70. The small capitals in TEMPERAMENT and NEVER are in the file. What Is Man, the dialogue in the same volume, was not quoted."
+    - text: "I believe in God the Almighty."
+      cites: [{source: S5, locator: "statement I"}]
+      date: "1880"
+      context: "Opening of the first unpublished statement. The edition says the decade is conjectural, and 1880 is only the start of that range."
+      axes: [A_locus]
+      kind: "unpublished manuscript"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Mark Twain Project text of the manuscripts under his control. Not published by him."
+    - text: "I do not believe in special providences. I believe that the universe is governed by strict and immutable laws. If one man's family is swept away by a pestilence and another man's spared, it is only the law working: God is not interfering in that small matter, either against the one man or in favor of the other."
+      cites: [{source: S5, locator: "statement I"}]
+      date: "1880"
+      context: "The same unpublished statement, after he has said God has never sent a message or made Himself visible. The edition says the decade is conjectural."
+      axes: [B_cause]
+      kind: "unpublished manuscript"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Letters from the Earth was not quoted. Those law sentences are spoken by Satan."
     - text: "The law of the tiger's temperament is, Thou shalt kill; the law of the sheep's temperament is Thou shalt not kill. To issue later commands requiring the tiger to let the fat stranger alone, and requiring the sheep to imbue its hands in the blood of the lion is not worth while, for those commands CAN'T be obeyed. They would invite to violations of the law of temperament, which is supreme, and takes precedence of all other authorities."
       cites: [{source: S1, locator: "section III"}]
       date: "1910"
@@ -164,7 +183,7 @@ review:
     - "What Is Man is a dialogue in the same Gutenberg volume. It was not scored."
     - "The novels were not opened."
   open_questions:
-    - "A prose page, not a joke, that says whether the Deity is real for him."
+    - "A second manuscript, apart from the Three Statements, that repeats the immutable-law sentence. One cluster keeps B at 0.5."
     - "The printing date of The Turning Point of My Life, if it is not 1910."
 
 sources:
@@ -208,6 +227,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: "scholarly edition"
+    author: "Mark Twain"
+    year: "1880"
+    citation: "Twain, Mark. '[Three Statements of the Eighties].' The Writings of Mark Twain, unpublished manuscripts, Mark Twain Project. Composition date 1880–1885, conjectural. https://www.marktwainproject.org/writings/unpub/texts/mtdp10023/"
+    url: "https://www.marktwainproject.org/writings/unpub/texts/mtdp10023/"
+    accessed: 2026-12-31
+    reliability_note: "Scholarly edition of manuscripts the edition says were under his control. He did not publish them. The decade of composition is conjectural."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Mark Twain
@@ -216,7 +246,7 @@ sources:
 
 ## Summary
 
-Mark Twain, Samuel Langhorne Clemens, was born in Florida, Missouri, on 30 November 1835 and died in Redding, Connecticut, on 21 April 1910 [S2, S3]. In the 1910 essay The Turning Point of My Life he says a Deity's first command was Adam's temperament, and that the law of temperament cannot be disobeyed [S1]. primary_system is below the bar. A 0 at 0.5. B 2 at 0.5. He would plot, faded. The chart image was not redrawn.
+Mark Twain, Samuel Langhorne Clemens, was born in Florida, Missouri, on 30 November 1835 and died in Redding, Connecticut, on 21 April 1910 [S2, S3]. In the 1910 essay The Turning Point of My Life he says a Deity's first command was Adam's temperament, and that the law of temperament cannot be disobeyed [S1]. An unpublished statement, dated by the editors only to the early 1880s, says he believes in God the Almighty and that the universe is governed by strict and immutable laws [S5]. primary_system is DEISM at 0.5. A 0 at 0.5. B 4 at 0.5. He would plot, faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -232,7 +262,9 @@ The 1911 article says his father was a country merchant and that the family move
 
 ## Adult working worldview
 
-In the essay he says circumstance and temperament made his career, and that the first command the Deity issued was Adam's temperament, the only command Adam could never disobey [S1]. The law of a tiger's temperament is to kill, and a later command that breaks that law cannot be obeyed [S1]. That law takes precedence of all other authorities [S1]. The Deity is inside a chain that ends as a joke about the literary guild, so the certainties are 0.5. The dialogue What Is Man, in the same volume, is a character's voice and was not scored [S1].
+In the essay he says circumstance and temperament made his career, and that the first command the Deity issued was Adam's temperament, the only command Adam could never disobey [S1]. The law of a tiger's temperament is to kill, and a later command that breaks that law cannot be obeyed [S1]. That law takes precedence of all other authorities [S1]. The Deity is inside a chain that ends as a joke about the literary guild, so that essay alone stayed at 0.5. The dialogue What Is Man, in the same volume, is a character's voice and was not scored [S1].
+
+The unpublished statements say he believes in God the Almighty, that no line of the Testaments was authorized by God, and that the universe is governed by strict and immutable laws [S5]. He says God is not interfering when one family is swept away and another is spared [S5]. The three statements share one pen, ink, and stationery, and the edition says he may have written them on the same day, so they count as one manuscript cluster and the certainty stays 0.5. Letters from the Earth was not scored: the sentences about automatic law are spoken by Satan.
 
 ## Heritage (context only)
 
@@ -248,9 +280,10 @@ A Deity who commands, and a law of temperament. Not the circle. Belief, not a fi
 
 ## Open questions
 
-A page in his own voice, outside the joke, on whether the Deity is his. The novels were not read.
+A second manuscript that repeats the immutable-law sentence. The novels were not read.
 
 ## Research log
 
 - 2026-12-08: Read The Turning Point of My Life in Gutenberg eBook 70. Did not score the dialogue What Is Man. Read the Britannica scholars article and the 1911 Britannica on Wikisource for the life and for 1869. Did not open the novels.
+- 2026-12-31: Read Three Statements of the Eighties on the Mark Twain Project site. B moves from 2 to 4, still at 0.5. A stays 0 at 0.5. He would plot faded and hollow. Letters from the Earth was not scored.
 ---

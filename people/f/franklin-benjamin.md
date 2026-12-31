@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-08
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B moves from 3 at 0.5 to 2 at 0.7. The 1732 Junto paper says the Deity sometimes interferes by particular Providence and sets aside events of the course of nature. The 19 August 1784 letter to Strahan says the war's success needed the interposition of Providence. Two private documents. Alternative 3 if the later creed's providence is not that particular interference. primary_system moves from below the bar to CLTHEI at 0.7, same two documents. A stays 0 at 0.7. mid_basin becomes TODO: A is at most 1 and B is 2, so the test has no branch. That was not decided. He would plot dark and hollow. Draft, not reviewed."}
     - {date: 2026-12-08, by: "Grok Bot", summary: "Death date no longer one magazine. The Federal Gazette of 19 April 1790 says he died Saturday night, and 17 April 1790 was a Saturday. A Times obituary transcription says 17 April at Philadelphia. The Papers headnote was re-read: the fall 1749 reading is stated, so the first year stays 1749 and 1751 stays the alternative. Scores unchanged."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Stiles letter of 9 March 1790 read (unofficial web copy). Adult creed repeated: one creator, providence, worship, justice in another life. Doubts Jesus's divinity and does not mention revelation, so the youth rejection of revelation stays youth and DEISM still fails P27. A and C raised 0.5 to 0.7 (two private documents; named alternatives cap at 0.7). Franklin Papers headnote: Royal Society reading of the 29 April 1749 lightning letters in fall 1749; Cave pamphlet April 1751 named as the alternative first year. First-lasting year 1771 to 1749. Death 17 April 1790, Philadelphia, from Herschbach 1995. B stays 3 at 0.5. Still would plot, faded. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created from Franklin's Autobiography (Gutenberg eBook 20203, Pine edition) and Pine's introduction. primary_system BELOW_THRESHOLD. A 0 at 0.5 (alt 1). B 3 at 0.5 (alt 2 and alt 4). C 0 at 0.5. D BELOW_THRESHOLD. E UNKNOWN. mid_basin BELOW_THRESHOLD. Would plot faded. Death year not in the pages read. Draft, not reviewed."}
@@ -85,21 +86,21 @@ worldview:
   nominal_affiliations:
     - {value: "He paid an annual subscription for the only Presbyterian minister in Philadelphia, and seldom attended.", years: "Philadelphia years, as told in 1771", certainty: 0.7, cites: [{source: S1, locator: "Presbyterian minister paragraph"}], how_known: "His narrative. Membership is not the code."}
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The pages read do not tie the electrical work to the creed. The youth sentence on Revelation is about morals, and it is in the past tense."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "The 1771 creed and the 9 March 1790 letter to Ezra Stiles state one God, creator, who governs by providence. The 1790 letter was read. It doubts the divinity of Jesus and does not mention revelation. The rejection of Revelation in the autobiography is past tense about youth. P27: he does not reject revelation in the adult texts, so not DEISM. Not CHRIST: doubts about Jesus's divinity, and no adult Christ confession. Not CLTHEI: he does not say God acts against the regular course. Not CLASS_THEISM: no argument to a simple immutable God. No code reaches 0.5."}
+  primary_system: {value: CLTHEI, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S9, locator: "sometimes interferes"}, {source: S10, locator: "Interposition of Providence"}], how_known: "The 1732 paper says the Deity sometimes interferes by particular Providence and sets aside events of the course of nature, and that prayer can be answered. The 1784 letter says the war needed the interposition of Providence. Two private documents. Not 1.0: neither was a published profession, and a named alternative keeps the cap at 0.7. The 1732 paper is before the 1749-1771 span, and the 1784 letter is after it. No change of this view is documented between them (P31). Alternative BELOW_THRESHOLD if the 1732 paper is only a Junto exercise and the later creed's providence is not action beyond the regular course.", alternatives: [{value: BELOW_THRESHOLD, note: "If the 1732 paper does not state the working view, and 'governs by providence' in the creed is not particular intervention, the code stays below the bar.", cites: [{source: S1, locator: "intended creed"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system. The London pamphlet is a youthful piece he later doubted."}
   candidate_codes_considered:
-    - {code: DEISM, reason: "Youth only: at about fifteen he doubted Revelation and called himself a thorough Deist. The 9 March 1790 letter, his last creed, does not mention revelation. It doubts Jesus's divinity and does not dogmatize. P27: declining to reject revelation is not DEISM."}
+    - {code: CLTHEI, reason: "The 1732 paper says God sometimes sets aside the course of nature, and the 1784 letter names an interposition of Providence."}
+    - {code: DEISM, reason: "Youth only: at about fifteen he doubted Revelation and called himself a thorough Deist. The 9 March 1790 letter, his last creed, does not mention revelation. It doubts Jesus's divinity and does not dogmatize. P27: declining to reject revelation is not DEISM. The 1732 paper also rejects a God who never alters the course of nature."}
     - {code: CHRIST, reason: "Presbyterian education and a paid subscription. Not the working creed: he absented himself, and the creed he prints has no Christ."}
-    - {code: CLTHEI, reason: "Lead only. He wants prayer and a God who governs by providence and rewards and punishes. CLTHEI's use_when also needs action against or beyond the regular course. That sentence is not in the pages read."}
     - {code: CLASS_THEISM, reason: "Against: no a-posteriori argument, and he keeps prayer plus reward and punishment. That is not the simple God whose prayer does not change him."}
-    - {code: ATHE, reason: "Against: 'I never doubted, for instance, the existence of the Deity.'"}
+    - {code: ATHE, reason: "Against: 'I never doubted, for instance, the existence of the Deity.' The 1784 letter says the war would have convinced him of a Deity if he had been an atheist."}
   lio_axes:
     A_locus: {value: 0, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "intended creed"}, {source: S6, locator: "9 March 1790, the creed"}], how_known: "Two private documents, the autobiography and the Stiles letter, state a creator of the universe. Both were read as web copies, so not 1.0. Named alternative 1 caps the certainty at 0.7. The letter is after the 1749-1771 span and agrees with the creed, so it counts for the span (P31).", alternatives: [{value: 1, note: "Providence can be read as presence in events. Both texts still say he made or created the world.", cites: [{source: S1, locator: "creed"}, {source: S6, locator: "governs it by his Providence"}]}], rationale: "Interventionist pole: one God who made all things, and in 1790 'Creator of the Universe.' The world is what he made, not what he is."}
-    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S2, locator: "Introduction"}, {source: S1, locator: "creed"}], how_known: "Scientist under P30: the listed electrical result is about a natural system. No statement of exceptionless law was read, so P35: B 3 at 0.5, alternative 4, not 4. The creed's 'governs the world by his providence' does not say miracles are the ordinary course and does not say there are no exceptions. Alternative 2 if that providence is particular governance.", alternatives: [{value: 4, note: "P35: working science cannot separate one stated exception from none.", cites: [{source: S2, locator: "Introduction"}]}, {value: 2, note: "If providence means particular acts, the score is mixed rather than a limited exception.", cites: [{source: S1, locator: "creed"}]}], rationale: "Scored on nature (P6). The electrical identity is lawful investigation of lightning. The creed adds governance by providence and does not state a second, unlimited miraculous course. Not B 4, because he never says nature has no exceptions."}
+    B_cause: {value: 2, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S9, locator: "sets aside the Events"}, {source: S10, locator: "Interposition of Providence"}], how_known: "Scored on his account of nature (P6). The 1732 paper says the Deity sometimes interferes by particular Providence and sets aside events that would otherwise have been produced in the course of nature. The 1784 letter says human means were unequal to the war, and that without the interposition of Providence they must have been ruined. Two private documents, so the private ceiling is 0.7. Not 1.0. A named alternative keeps the same cap. The 1732 paper is before the span and the 1784 letter is after it. The 1771 and 1790 creeds say providence and do not withdraw the interference (P31). Alternative 3 if 'sometimes' is only a rare reserved act, and the course of nature is otherwise the account.", alternatives: [{value: 3, note: "If particular Providence is a rare exception beside an otherwise lawful course, B is 3. The 1732 paper treats that interference as the view that makes prayer reasonable, and it does not call the acts rare.", cites: [{source: S9, locator: "sometimes interferes"}]}], rationale: "Mixed: he keeps a course of nature, and he says particular Providence sometimes sets that course aside. Not B 3: the exceptions are a live part of how events go, including an answered prayer for a nation, and he does not limit them to rare past acts. Not B 4: he rejects a nature that God never alters."}
     C_ledger: {value: 0, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "creed, last sentence"}, {source: S6, locator: "Justice in another Life"}], how_known: "Autobiography and the 1790 letter agree: a future justice for conduct in this life. Web copies, and a named alternative, so 0.7.", alternatives: [{value: 1, note: "The autobiography's 'either here or hereafter' can be read as mostly consequence in this life. The 1790 letter puts the justice in another life.", cites: [{source: S1, locator: "creed"}]}], rationale: "Interventionist pole: a personal ledger. 1790: the soul 'will be treated with Justice in another Life respecting its Conduct in this.'"}
     D_authority: {value: BELOW_THRESHOLD, how_known: "Youth: 'Revelation had indeed no weight with me, as such.' Past tense, about youth (P30). The 9 March 1790 letter was read for this point. It does not mention revelation. It doubts the divinity of Jesus and refuses to dogmatize. That is not a statement that observation outranks revelation, or the reverse. Silence in the adult texts is not D (P19)."}
-    E_scope: {value: UNKNOWN, how_known: "No statement that the same natural rules hold for every kind of thing, and none about an in-group exemption in events (P7, P19). The moral ledger is on C, not E. Working science is not E."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 at 0.7 and B is 3 at 0.5. The true branch needs both at 0.7 or above (P4). B is under that bar."}
+    E_scope: {value: UNKNOWN, how_known: "No statement that the same natural rules hold for every kind of thing was scored (P7, P19). The 1784 letter says Providence interposed for the American cause. Whether that is an in-group exception on the world's order was not scored in this pass. The moral ledger is on C, not E. Working science is not E."}
+  mid_basin: {value: TODO, how_known: "A is 0 at 0.7. B is 2 at 0.7. The true branch needs B at least 3. The false branch for A at most 1 needs B at most 1. The test has no branch for A at most 1 with B 2. That was not decided.", note: "He would plot dark and hollow. The mid_basin TODO is the no-branch case, not a score."}
   statements:
     - text: "That there is one God, who made all things."
       cites: [{source: S1, locator: "intended creed"}]
@@ -160,9 +161,27 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-07
       note: "Does not mention revelation. Not used to score D."
+    - text: "We are then necessarily driven into the fourth Supposition, That the Deity sometimes interferes by his particular Providence, and sets aside the Events which would otherwise have been produc'd in the Course of Nature, or by the Free Agency of Men"
+      cites: [{source: S9, locator: "fourth Supposition"}]
+      date: "1732"
+      context: "Draft of a paper read to the Junto, on the Providence of God in the Government of the World. He has rejected three views in which God never alters the course of nature or free agency."
+      axes: [B_cause]
+      kind: "unpublished manuscript"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Founders Online text of the Papers of Benjamin Franklin, vol. 1. The draft is in his Commonplace Book. Not a published profession."
+    - text: "if it had not been for the Justice of our Cause, and the consequent Interposition of Providence in which we had Faith we must have been ruined. If I had ever before been an Atheist I should now have been convinced of the Being and Government of a Deity."
+      cites: [{source: S10, locator: "Interposition of Providence"}]
+      date: "1784-08-19"
+      context: "Letter to William Strahan, Passy, 19 August 1784. He has said he will not ascribe the American success to any superiority of courage or understanding."
+      axes: [B_cause]
+      kind: "private letter"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Founders Online text of the Papers, vol. 43, from a copy. After the span. It agrees with the 1732 interference, so it counts for the span (P31)."
   changes_over_life:
-    - {value: "At about fifteen he doubted Revelation and called himself a thorough Deist. By 1771 and again on 9 March 1790 he states one creator, providence, worship, and a future justice, and he does not repeat the rejection of revelation. In 1790 he adds doubts about the divinity of Jesus and refuses to dogmatize.", year: "about 15, then 1771 and 1790", certainty: 0.7, cites: [{source: S1, locator: "scarce fifteen; intended creed"}, {source: S6, locator: "9 March 1790"}], how_known: "His own words. The working code follows the adult creed (P20, P30, P31)."}
-  coder_notes: "Coder's call: the 1749 Royal Society reading, not the 1751 pamphlet, is the first public statement (P30). primary_domain physics, with invention and politics as real alternatives. The Stiles letter is an unofficial web copy. The Believers/unbelievers clause was not used. P50 was lifted on 2026-12-06."
+    - {value: "At about fifteen he doubted Revelation and called himself a thorough Deist. By 1771 and again on 9 March 1790 he states one creator, providence, worship, and a future justice, and he does not repeat the rejection of revelation. In 1790 he adds doubts about the divinity of Jesus and refuses to dogmatize. The 1732 paper and the 1784 letter both keep a Providence that interposes.", year: "about 15, then 1732, 1771, 1784, and 1790", certainty: 0.7, cites: [{source: S1, locator: "scarce fifteen; intended creed"}, {source: S6, locator: "9 March 1790"}, {source: S9, locator: "sometimes interferes"}, {source: S10, locator: "Interposition of Providence"}], how_known: "His own words. The working code follows the adult statements (P20, P30, P31)."}
+  coder_notes: "Coder's call: the 1749 Royal Society reading, not the 1751 pamphlet, is the first public statement (P30). primary_domain physics, with invention and politics as real alternatives. The Stiles letter is an unofficial web copy. The Believers/unbelievers clause was not used. B is 2 from the 1732 paper and the 1784 letter. mid_basin is TODO because A is 0 and B is 2, and that no-branch case was not decided. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -213,9 +232,12 @@ review:
     - "Death date: the Federal Gazette (Saturday night before the 19 April 1790 issue) and a Times obituary transcription both give 17 April 1790 in Philadelphia. Herschbach agrees. The Times issue date is not printed on the MacTutor page."
     - "First public year stays 1749. The Papers headnote was re-read on 2026-12-08: the 29 April 1749 letters were read in the Royal Society in the fall of 1749. May 1750 Gentleman's Magazine did not name him. April 1751 is the pamphlet under his name. P30 counts the reading. 1751 stays the alternative, and the P2 bucket still depends on it."
     - "The Stiles letter is an unofficial web copy. A later clause reads Believers there and unbelievers elsewhere. That clause is not quoted."
+    - "The 1732 paper is a Commonplace Book draft. The 1784 letter was read in the Founders Online text of a copy."
   open_questions:
     - "Check the 9 March 1790 letter against the Franklin Papers printing."
     - "A parish or city death record would still be a closer document than the newspapers. The date itself is no longer single-source."
+    - "mid_basin has no branch: A is 0 and B is 2, both at 0.7. That was not decided."
+    - "E was not scored in this pass. The 1784 letter says Providence favored the American cause. Whether that is an in-group exception on the world's order was not decided."
 
 sources:
   - id: S1
@@ -298,6 +320,26 @@ sources:
     reliability_note: "A university transcription of a Times obituary. The issue date is not on the page. Used for the date and the place only. The sentence about the Christian doctrine of the Resurrection is the paper's reading of the epitaph and is not scored."
     source_quality: "reference entry"
     used_for: [basics]
+  - id: S9
+    type: primary
+    kind: other
+    author: "Benjamin Franklin"
+    citation: "Franklin, Benjamin. 'On the Providence of God in the Government of the World,' 1732. Founders Online, National Archives. Papers of Benjamin Franklin, vol. 1, pp. 264-269. https://founders.archives.gov/documents/Franklin/01-01-02-0090"
+    url: "https://founders.archives.gov/documents/Franklin/01-01-02-0090"
+    accessed: 2026-12-31
+    reliability_note: "The Franklin Papers text of the Commonplace Book draft. A draft for the Junto, not a work he published. Private ceiling."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
+  - id: S10
+    type: primary
+    kind: letter
+    author: "Benjamin Franklin"
+    citation: "Franklin, Benjamin. Letter to William Strahan, Passy, 19 August 1784. Founders Online, National Archives. Papers of Benjamin Franklin, vol. 43, pp. 26-31. https://founders.archives.gov/documents/Franklin/01-43-02-0013"
+    url: "https://founders.archives.gov/documents/Franklin/01-43-02-0013"
+    accessed: 2026-12-31
+    reliability_note: "The Franklin Papers text, from a copy. A private letter. Used with the 1732 paper for the interference sentences."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Benjamin Franklin
@@ -306,7 +348,7 @@ sources:
 
 ## Summary
 
-Benjamin Franklin was born in Boston in 1706 [S1] and died in Philadelphia on 17 April 1790 [S7, S8, S5]. The lightning letters were read at the Royal Society in the fall of 1749 [S4]. On 9 March 1790 he repeated a creator-and-providence creed to Ezra Stiles and did not mention revelation [S6]. primary_system is below the bar. A 0 at 0.7 (alternative 1). B 3 at 0.5 (alternatives 2 and 4). C 0 at 0.7. D is below the bar. E is unknown. mid_basin is below the bar because B is 0.5. He would plot, faded. The chart image was not redrawn.
+Benjamin Franklin was born in Boston in 1706 [S1] and died in Philadelphia on 17 April 1790 [S7, S8, S5]. The lightning letters were read at the Royal Society in the fall of 1749 [S4]. On 9 March 1790 he repeated a creator-and-providence creed to Ezra Stiles and did not mention revelation [S6]. A 1732 paper says Providence sometimes sets aside the course of nature [S9]. A 1784 letter says the war needed the interposition of Providence [S10]. primary_system CLTHEI at 0.7. A 0 at 0.7 (alternative 1). B 2 at 0.7 (alternative 3). C 0 at 0.7. D is below the bar. E is unknown. mid_basin is TODO: A is 0 and B is 2, so the test has no branch. He would plot, dark and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -322,7 +364,7 @@ His parents gave him religious impressions in the Dissenting way, and he calls t
 
 ## Adult working worldview
 
-At about fifteen he doubted Revelation and called himself a thorough Deist [S1]. He tells that as youth. In the same book he prints a creed: one God who made all things, who governs by providence, who should be worshipped, and who will reward virtue and punish vice either here or hereafter [S1]. He seldom attended public worship and still paid the Presbyterian minister [S1]. On 9 March 1790 he wrote Ezra Stiles the same shape of creed, creator and providence and a future justice, and he doubted the divinity of Jesus without dogmatizing [S6]. He did not mention revelation. The working code stays below the bar. DEISM needs a rejection of revelation, and the adult texts do not state one [S1, S6]. The electrical result makes him a scientist for B, at 0.5 [S4].
+At about fifteen he doubted Revelation and called himself a thorough Deist [S1]. He tells that as youth. In the same book he prints a creed: one God who made all things, who governs by providence, who should be worshipped, and who will reward virtue and punish vice either here or hereafter [S1]. He seldom attended public worship and still paid the Presbyterian minister [S1]. On 9 March 1790 he wrote Ezra Stiles the same shape of creed, creator and providence and a future justice, and he doubted the divinity of Jesus without dogmatizing [S6]. He did not mention revelation. DEISM needs a rejection of revelation, and the adult texts do not state one [S1, S6]. The 1732 paper says the Deity sometimes interferes and sets aside the course of nature [S9]. The 1784 letter says the war needed the interposition of Providence [S10]. Those two private documents score CLTHEI and B 2, both at 0.7. The electrical result is not what scores B [S4].
 
 ## Heritage (context only)
 
@@ -330,7 +372,7 @@ He tells an English family story and a New England childhood [S1]. The baptism i
 
 ## Timing
 
-The span used here is 1749–1771, age 43 [S4, S1]. If the first year is the 1751 pamphlet, the age is 45 and the fine era bucket moves. The 1790 letter is after the span and agrees with the creed [S6]. No statement scored at 3 or 4 counts as an LIO-type view.
+The span used here is 1749–1771, age 43 [S4, S1]. If the first year is the 1751 pamphlet, the age is 45 and the fine era bucket moves. The 1732 paper is before the span. The 1784 letter and the 1790 letter are after it. No change of the Providence view is documented between them, so they count for the span [S9, S10, S6]. No statement scored at 3 or 4 counts as an LIO-type view.
 
 ## Lane B notes (labeled belief model)
 
@@ -345,4 +387,5 @@ The Franklin Papers printing of the Stiles letter. A parish or city death record
 - 2026-12-07: Read the Gutenberg Pine text of the autobiography (eBook 20203).
 - 2026-12-07: Read the Franklin Papers headnote on Experiments and Observations (Founders Online, April 1751), Herschbach's 1995 chronology for the death, and an unofficial web copy of the 9 March 1790 letter to Ezra Stiles. The Papers printing of that letter was not opened. The Believers clause was not used.
 - 2026-12-08: Re-read the same Papers headnote. The fall 1749 Royal Society reading is stated. May 1750 did not name him. April 1751 is the pamphlet. First year stays 1749. Death: Federal Gazette transcription (Saturday night before 19 April 1790) and a Times obituary transcription (17 April, Philadelphia). The Times resurrection sentence was not scored.
+- 2026-12-31: Read the Franklin Papers texts of the 1732 providence paper and the 19 August 1784 letter to Strahan. B moves from 3 at 0.5 to 2 at 0.7. primary_system moves to CLTHEI at 0.7. mid_basin is TODO and was not decided. He would plot dark and hollow. The chart image was not redrawn.
 ---
