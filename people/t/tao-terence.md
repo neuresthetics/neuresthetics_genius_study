@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Y)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Opened Flavio Vanetti's Corriere della Sera interview of 20 September 2021. Asked whether he believes in God, Tao says he thinks there was a creative entity, and that it then had no active part in evolution. A moves from unknown to 1 at 0.5 (interview). He does not call the entity God in the answer, and the Italian may translate an English reply. DEISM is the candidate and is not coded: he does not reject revelation. B stays 3 at 0.5; the same interview says nature is simple if its fundamentals are not changed. He would plot, faded. mid_basin stays below the bar because both axes are at 0.5. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch Y (gs_7b46f24_Y run 1): (TA7) Solving mathematical problems dated 1992, its first edition (written 1990; MacTutor). Ruling Y3 (v8's call on the auditor's advice): not a scientist; B stays UNKNOWN (recorded under P30). No score changes."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch Y, order P32: F 4, rank 134; roster status provisional). Basics from Britannica (Jeremy John Gray, 18 Oct 2026) and MacTutor (O'Connor and Robertson, December 2023). The Green–Tao theorem dated by its arXiv submission (8 April 2004; Annals of Mathematics 2008). No statement on religion or nature found in a reliable source; web pages offering 'quotes' on his faith are unsourced and not used. Not a scientist (pure mathematics; RQ-Y3). Span 2004 at 0.5. primary_system and all axes UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
@@ -91,27 +92,28 @@ worldview:
   working_years: {value: "2004", certainty: 0.5, cites: [{source: S3, locator: "arXiv math/0404188"}], how_known: "Equals timing.major_work_period."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "Nothing found; Lex and Quanta discuss math vs physics / mathematical reality, not science vs religion as creed."}
-  primary_system: {value: UNKNOWN, how_known: "No own-voice system label. Rejected unsourced 'Quiet Faith' / religious-belief aggregator pages (no verifiable quotes). Blog S7 stays agnostic on a divine-lottery hypothesis as a Bayesian example, not a personal creed. Wikipedia Personal life silent on religion (S8)."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "(interview) The 2021 Corriere interview has him say he thinks there was a creative entity that then had no active part in evolution. That is a lead toward DEISM. He does not reject revelation, so DEISM is not coded (P27). The hedge 'penso' and the Italian wording keep the code below the bar."}
   secondary_system: {value: UNKNOWN, how_known: "None."}
   candidate_codes_considered:
+    - {code: DEISM, reason: "Lead from the 2021 interview: a creative entity that then had no active part in evolution. Not coded: he does not reject revelation (P27), and the answer is hedged."}
     - {code: AGNOS, reason: "Lead only: public silence on creed + blog epistemic agnosticism about a divine sign. Rejected for scoring: no own-voice suspension of judgment on God's existence (CODING_GUIDE / Hilbert AGNOS pattern)."}
     - {code: PLATO, reason: "Lead: Quanta 2024 — mathematical objects feel real; 'it helps to believe it's real' (S6). Rejected as primary_system: working metaphysics of math practice, not a scored religion/system code for this study; also P16 says math Platonism alone does not score B."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Nothing found that places or denies a personal intervening God (P19). Lex 'I have faith' about a physics theory of everything is confidence in scientific progress, not religious faith (S5). Blog S7 does not state a creed. Unsourced web faith quotes rejected."}
+    A_locus: {value: 1, basis: recorded_interview, certainty: 0.5, support: single, cites: [{source: S9, locator: "entità creatrice"}], how_known: "(interview) Asked whether he believes in God, he says he thinks there was a creative entity, and that it then had no active part in evolution. A creator that is not the world leans to the transcendent pole. He does not say the entity is outside the world, and he does not call it God in the answer. Certainty 0.5: one newspaper interview, the verb is 'penso', and the printed text is Italian. Alternative BELOW_THRESHOLD if a hedged creative entity is not a locus. Alternative 0 if a creator with no later part is the full outside pole.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'penso' and the unnamed entity leave the locus unsettled, A stays below the bar.", cites: [{source: S9, locator: "penso"}]}, {value: 0, note: "If a creative entity with no active part in evolution is a person outside the world, A is 0. The answer does not say outside.", cites: [{source: S9, locator: "parte attiva"}]}], rationale: "Leans to a maker distinct from the evolutionary process. Not identified with the world. Not placed outside in so many words, so A is 1."}
     B_cause:
       value: 3
       basis: recorded_interview
       certainty: 0.5
-      support: single
-      cites: [{source: S5, locator: "Nature of reality / Theory of everything chapters (~00:47–01:08): Einstein comprehensibility; universality; laws of physics invariant"}]
+      support: corroborated
+      cites: [{source: S5, locator: "Nature of reality / Theory of everything chapters (~00:47–01:08): Einstein comprehensibility; universality; laws of physics invariant"}, {source: S9, locator: "natura sia semplice"}]
       rationale: "Not a scientist (ruling Y3 / P30): PDE existence results do not give P35. Needs an explicit nature remark (P16). Lex Fridman #472 (S5): endorses Einstein that 'the most incomprehensible thing about the universe is that it is comprehensible'; explains the compressibility of the physical world by universality (simple laws / few parameters emerge; 'bell curve shows up everywhere in nature'); states that 'the laws of physics are translation invariant' (and rotation/time) in explaining Noether. Lawful order of nature, no stated no-exception claim (P40) → B 3 at 0.5, alternative 4 (P16 Hilbert addendum / RQ O2). Quanta S6 math Platonism alone would be BELOW under P16 and is not used to score B."
-      how_known: "(interview) Lex Fridman Podcast #472 transcript (human-generated; published on lexfridman.com). After major-work span 2004 (P20) and P16 alt-4 rule → 0.5. Support single: one interview."
+      how_known: "(interview) Lex Fridman Podcast #472 transcript (human-generated; published on lexfridman.com), and the 2021 Corriere interview, where he says nature is simple if its fundamentals are not changed. After major-work span 2004 (P20) and P16 alt-4 rule → 0.5. Support corroborated: two interviews."
       alternatives:
         - {value: 4, note: "No stated exceptionless law (P40).", cites: [{source: S5, locator: "universality / laws of physics passages"}]}
     C_ledger: {value: UNKNOWN, how_known: "Nothing found (P19)."}
     D_authority: {value: UNKNOWN, how_known: "Nothing found (P19)."}
     E_scope: {value: UNKNOWN, how_known: "Lead: 'everywhere in nature' / invariant laws may bear on E; not scored this pass (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A_locus is UNKNOWN, so P19 takes precedence over B 3 @0.5; mid_basin stays UNKNOWN (cannot apply P4)."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1 and B is 3, but both are at 0.5. The true branch needs both at 0.7 or higher (P4).", note: "He would plot, faded."}
   statements:
     - text: "Yeah, Einstein had a quote like that. 'The most incomprehensible thing about the universe is that it is comprehensible.' … There is actually some possible explanation for that. So there's this phenomenon in mathematics called universality. … [Y]ou just need to know is temperature and pressure and volume, and a few parameters, like five or six, and it models almost everything you need to know about these 10 to 23 or whatever particles. … [T]he central limit theorem that explains why the bell curve shows up everywhere in nature…"
       cites: [{source: S5, locator: "Nature of reality (~00:47:40–00:49:18)"}]
@@ -140,8 +142,26 @@ worldview:
       verified_against: "primary transcription"
       verified_on: 2026-10-24
       note: "Math Platonism about mathematical objects. Documented as rejected path for B under P16 (alone → BELOW_THRESHOLD); B score rests on Lex S5 nature remarks, not this."
+    - text: "Un'entità creatrice penso ci sia stata, però poi non ha avuto parte attiva nell'evoluzione."
+      cites: [{source: S9, locator: "entità creatrice"}]
+      date: "2021-09-20"
+      context: "Corriere della Sera interview by Flavio Vanetti, answering 'Ma lei crede in Dio?'"
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "newspaper interview"
+      verified_on: 2026-12-31
+      note: "The newspaper's Italian text. The English words, if the interview was in English, were not opened."
+    - text: "È sorprendente come la natura sia semplice a patto di non modificarne i fondamentali: se cambi, diventa complicata."
+      cites: [{source: S9, locator: "natura sia semplice"}]
+      date: "2021-09-20"
+      context: "Same interview, answering a remark that if God existed he would be a mathematician."
+      axes: [B_cause]
+      kind: "recorded interview"
+      verified_against: "newspaper interview"
+      verified_on: 2026-12-31
+      note: "A lawful-order remark. It does not state that nature has no exceptions."
   changes_over_life: []
-  coder_notes: "Coder's call. Did not score A or primary from unsourced faith pages. Did not use P35 from NLS/Kakeya (ruling Y3). Did not score B from Quanta Platonism alone (P16). Lex 'faith' about TOE not used for A. Blog divine-lottery stays epistemic. Chart-moving NO. Figures not refreshed. No fallacy_catalog (Jason)."
+  coder_notes: "Coder's call: A 1 at 0.5 from the 2021 interview. The creative-entity sentence is hedged and printed in Italian. DEISM is not coded. B stays 3 at 0.5. He would plot, faded. Figures not refreshed in this check."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -156,15 +176,15 @@ timing:
   age_at_first_lasting_contribution: {value: 29, certainty: 0.5, cites: [{source: S1, locator: "Quick Facts"}], how_known: "2004 − 1975 = 29 (P30); 28 by month."}
   first_evidence_of_lio_type_views: {value: "2025: Lex Fridman #472 nature-of-reality / laws-of-physics remarks (B); Quanta 2024 math Platonism not used for B", year: 2025, certainty: 0.5, cites: [{source: S5, locator: "Nature of reality"}, {source: S6, locator: "platonic passage"}], how_known: "First scored B evidence is Lex 2025 (interview)."}
   lio_views_relative_to_major_work: {value: "after major work", certainty: 0.5, cites: [{source: S5, locator: "podcast"}], how_known: "Lex 2025 after span 2004 (P20)."}
-  worldview_during_major_work: {value: UNKNOWN, how_known: "primary_system UNKNOWN; A UNKNOWN; B evidence is after span."}
+  worldview_during_major_work: {value: "The scored sentences are from 2021 and 2025, after the 2004 span. No change of view is documented.", certainty: 0.5, cites: [{source: S9, locator: "entità creatrice"}], how_known: "The interview is after the span (P20)."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "partly", rationale: "Professional proof culture and definition-to-consequence work across analysis and number theory (S2); a mathematical style, not a theology.", certainty: 0.5, cites: [{source: S2, locator: "Fields Medal paragraphs"}], how_known: "Coder's reading."}
   form_acquired: {value: "through the profession", certainty: 0.5, cites: [{source: S2, locator: "career / Fields paragraphs"}], how_known: "Coder's reading."}
   circle_present: {value: "unclear", rationale: "A UNKNOWN; no scored personal intervening God; nature-order B only.", certainty: 0.5, cites: [{source: S5, locator: "Nature of reality"}], how_known: "Lane B reading; not a finding."}
-  reading: "B 3 @0.5 (interview) lawful nature (Lex); A UNKNOWN; unplotted."
-  notes: "Lane B only. Chart-moving NO."
+  reading: "B 3 at 0.5 (interview) lawful nature; A 1 at 0.5 (interview). He would plot, faded. mid_basin stays below the bar."
+  notes: "Lane B only."
 
 religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
@@ -190,11 +210,11 @@ review:
     - {value: "Whether Lex pedagogical remarks on universality / Noether count as a Hilbert-strength 'lawful order of nature' statement or only science-practice explanation — coded as B 3 @0.5 (P16 addendum); refusing would leave B UNKNOWN", certainty: 0.5, cites: [{source: S5, locator: "Nature of reality / Noether"}], how_known: "Coder's call."}
   data_quality_flags:
     - "B rests on one interview transcript (human-generated); support single; certainty 0.5 (P16/P20)."
-    - "A/primary: public silence; unsourced faith pages rejected."
+    - "A rests on one Italian newspaper interview. The English wording was not opened."
     - "Contribution year taken from arXiv, not from S1 or S2."
   open_questions:
     - "Settled by ruling Y3: not a scientist (no P35 from PDE)."
-    - "Optional: further long-form interviews / blog posts that place or deny God (could firm A or AGNOS)."
+    - "The English wording of the 2021 answer, if the interview was not given in Italian."
     - "Optional: E from 'everywhere in nature' / invariant laws; not scored."
     - "Settled this pass: Lex nature remarks score B; Quanta Platonism alone does not."
 
@@ -279,6 +299,16 @@ sources:
     reliability_note: "Dual-bio second source (P50) for dates/places/native name; Personal life silent on religion."
     source_quality: "reference entry"
     used_for: [identity, basics, childhood, heritage, review]
+  - id: S9
+    type: primary
+    kind: other
+    author: "Terence Tao (interviewed by Flavio Vanetti)"
+    citation: "Vanetti, Flavio. 'Chi è Terence Tao, l'uomo più intelligente del mondo.' Corriere della Sera, 20 September 2021. 'Un'entità creatrice penso ci sia stata, però poi non ha avuto parte attiva nell'evoluzione.' https://www.corriere.it/cronache/21_settembre_20/come-qi-batto-einstein-fisica-faticosa-ea1a3e62-1a48-11ec-bad4-fdee4b3553ca.shtml"
+    url: "https://www.corriere.it/cronache/21_settembre_20/come-qi-batto-einstein-fisica-faticosa-ea1a3e62-1a48-11ec-bad4-fdee4b3553ca.shtml"
+    accessed: 2026-12-31
+    reliability_note: "The newspaper's own interview text. Used for A and for the nature sentence. The Italian may translate an English reply."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Terence Tao
@@ -287,7 +317,7 @@ sources:
 
 ## Summary
 
-Terence Tao (born 1975), Australian-American mathematician, Fields Medal 2006 [S1; S2; S8]. Deepen D1: primary_system UNKNOWN; A UNKNOWN; B 3 @0.5 alt 4 (interview, Lex); mid_basin UNKNOWN. Not plotted. Chart-moving NO.
+Terence Tao (born 1975), Australian-American mathematician, Fields Medal 2006 [S1; S2; S8]. In 2021 he said he thinks there was a creative entity that then had no active part in evolution [S9]. A is 1 at 0.5 (interview). B is 3 at 0.5 (interview). He would plot, faded. mid_basin stays below the bar. The chart image was not redrawn.
 
 ## Life and work
 
@@ -303,7 +333,7 @@ Prodigy; Flinders University from age 14 [S2].
 
 ## Adult working worldview
 
-No own-voice creed for A/primary [S5; S7; S8]. B 3 at 0.5 (interview): Lex remarks on a comprehensible universe, universality, and invariant laws of physics [S5]. Quanta math Platonism not used alone for B (P16) [S6]. Ruling Y3: not a scientist.
+The 2021 interview answers the God question with a creative entity that then had no active part in evolution [S9]. A is 1 at 0.5 (interview). B is 3 at 0.5 (interview) [S5] [S9]. He would plot, faded.
 
 ## Heritage (context only)
 
@@ -315,14 +345,15 @@ Chinese [S2; S8]. Religious heritage UNKNOWN.
 
 ## Lane B notes (labeled belief model)
 
-Everything in this section is Lane B: labeled belief, not a finding. Professional geometric form [S2]; A UNKNOWN; B 3 @0.5 (interview); unplotted.
+Everything in this section is Lane B: labeled belief, not a finding. Professional geometric form [S2]; A 1 at 0.5 (interview); B 3 at 0.5 (interview). He would plot, faded.
 
 ## Open questions
 
 - RQ-Y3 settled (not a scientist).
-- Optional: own-voice A/AGNOS; E from 'everywhere in nature'.
+- The English wording of the 2021 answer. E from 'everywhere in nature'.
 
 ## Research log
 
 - 2026-10-19: Read Britannica (Gray), MacTutor and the Green–Tao arXiv record; searched for statements on religion.
+- 2026-12-31: Opened the Corriere della Sera interview of 20 September 2021. A moves to 1 at 0.5 (interview). He would plot, faded. The chart image was not redrawn.
 - 2026-10-24: Deepen D1. Lex Fridman #472 transcript; Quanta/Joy of Why 2024; blog 'What are the odds?'; Wikipedia dual bio. Rejected unsourced faith pages. Wrote drafts/deepen_tao-terence.md (untracked). No figures refresh. No fallacy_catalog.

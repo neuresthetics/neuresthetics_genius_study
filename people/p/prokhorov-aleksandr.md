@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 2000-2001 interview printed in Voprosy istorii estestvoznaniia i tekhniki and Gubarev's last interview. Neither gives a sentence of his on God. A 2014 Pravoslavie.ru interview is with a different Aleksandr Prokhorov, born 1984, and was not used. A stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note. A UNKNOWN: no sentence of his on God was read. B 3 at 0.5 from the maser and laser work (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -84,7 +85,7 @@ worldview:
     - {code: CHRIST, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Nobel biographical note. It does not say where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Nobel biographical note, the 2000-2001 interview, and Gubarev's last interview. None says where God is, or that there is no God. A 2014 interview on Pravoslavie.ru is with a different man of the same name.", cites: [{source: S3, locator: "the interview"}, {source: S4, locator: "the interview"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "pumping method"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30): the note describes microwave spectroscopy, the molecular oscillator, and the pumping method. No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the maser work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the oscillator work is read as an exceptionless account of that radiation, B is 4. The Nobel note does not say that.", cites: [{source: S1, locator: "molecular oscillator"}]}], rationale: "Leans LIO, from the work alone: the oscillator is given a pumping method and a molecular mechanism. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -169,6 +170,26 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: primary
+    kind: other
+    author: "Aleksandr M. Prokhorov"
+    citation: "Prokhorov, A. M. Interview with A. B. Kozhevnikov and M. V. Mokrova. Voprosy istorii estestvoznaniia i tekhniki, 2003, no. 4. PDF copy. https://history.ubc.ca/wp-content/uploads/sites/23/2020/01/2003_Prokhorov.pdf"
+    url: "https://history.ubc.ca/wp-content/uploads/sites/23/2020/01/2003_Prokhorov.pdf"
+    accessed: 2026-12-31
+    reliability_note: "His interview, in Russian. Searched for a sentence on God or religion. None found."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
+  - id: S4
+    type: primary
+    kind: other
+    author: "Aleksandr M. Prokhorov"
+    citation: "Gubarev, Vladimir. Interview with Academician Aleksandr Prokhorov. 'Samoe interesnoe v zhizni - nauka!' https://www.teachmen-csu.ru/work/Laser_lec/gubarev.html"
+    url: "https://www.teachmen-csu.ru/work/Laser_lec/gubarev.html"
+    accessed: 2026-12-31
+    reliability_note: "A printed interview. Searched for a sentence on God or religion. None found."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Aleksandr Prokhorov
@@ -213,4 +234,5 @@ A sentence of his on God. A dated first publication of the molecular oscillator.
 
 ## Research log
 
+- 2026-12-31: Read the 2003 interview and Gubarev's interview. No sentence on God. A stays unknown. A 2014 interview is with a different Aleksandr Prokhorov.
 - 2026-12-26: Read the Nobel biographical note. The papers were not opened.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Elkan Blout's NAS memoir, Seeman's letter excerpts, and a 1978 Harvard symposium transcript. The memoir and the letters do not give a sentence of his on God. In the symposium transcript he says 'God, why would one bother?' That is an idiom. A moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article by Leo B. Slater and the Nobel biographical note. A UNKNOWN: neither page gives a sentence of his on God. B 3 at 0.5 from the syntheses (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -90,12 +91,12 @@ worldview:
     - {code: CHRIST, reason: "Not stated on the pages used."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article and the Nobel biographical note. Neither says where God is, or that there is no God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1978 symposium transcript has him say 'God, why would one bother?' That is an idiom. It does not say where God is, or that there is no God. The NAS memoir and the letter excerpts do not place or deny God.", note: "The idiom is the evidence, and it is not a locus.", cites: [{source: S4, locator: "God, why would one bother"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "organic synthesis"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the syntheses are B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the syntheses are read as an exceptionless account of those reactions, B is 4. The article does not say that.", cites: [{source: S1, locator: "1951"}]}], rationale: "Leans LIO, from the work alone: the syntheses treat complex molecules as buildable by planned sequences of reactions. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
   statements: []
   changes_over_life: []
   coder_notes: "Coder's call: A and the code stay unknown. Coder's call: B 3 at 0.5 from the work. He would not plot. P50 was lifted on 2026-12-06."
@@ -185,6 +186,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: other
+    author: "Robert Burns Woodward"
+    citation: "Woodward, R. B. Remarks at the Harvard Chemistry Department Alumni Symposium, 6 March 1978. Computer transcript, Science History Institute. 'God, why would one bother?' https://digital.sciencehistory.org/download/lds1gfw/transcript_html"
+    url: "https://digital.sciencehistory.org/download/lds1gfw/transcript_html"
+    accessed: 2026-12-31
+    reliability_note: "A computer transcript of his remarks. The God line is an idiom. Not used to score A."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Robert Burns Woodward
@@ -229,4 +240,5 @@ A sentence of his on God. The papers.
 
 ## Research log
 
+- 2026-12-31: Read the NAS memoir, the letter excerpts, and the 1978 symposium transcript. The God line is an idiom. A moves to below the bar.
 - 2026-12-26: Read the Britannica Kids scholars article by Leo B. Slater and the Nobel biographical note. Neither page gives a sentence on God.
