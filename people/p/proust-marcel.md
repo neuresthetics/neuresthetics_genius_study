@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, deepen D1 queue #191)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Henri Quantin's Aleteia quotation of the September 1915 letter to Lionel Hauser. Proust says he has not the Faith, that he denies nothing, and that he believes in the possibility of everything, and that he has not reached certainty or even Hope. He does not deny God and does not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA6, order P32: F 3, rank 203). Source: Britannica, signed by George Duncan Painter (scholars edition, read in full). Lasting work: À la recherche du temps perdu (1913–27); 'The entire climate of the 20th-century novel was affected' by it (S1). First volume November 1913; the last three volumes are posthumous, so the span ends at his death, 1922 (posthumous rule; P29 never past death). Span 1913–1922, age 42. Worldview: no own words on belief read; S1 reads the novel as 'set in the context of human religious experience', its subject 'salvation' (a critic's reading of fiction, not a profession). Catholic father, Jewish mother (S1). primary_system UNKNOWN; A UNKNOWN; not a scientist; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #191/228, F3 rank 203). Goals: letters/essays own words if any; keep silence if none; do not force plot. Dual bio Wikipedia EN (S3, P50): baptized 5 Aug 1871 Saint-Louis-d'Antin, confirmed, never formally practised; White 'mystical atheist' is biographer label only. Opened de Vendeuvre RHLF 2008 (S4) and Mimouni 2024 (S6) quoting Kolb Corr. XIV p. 218 letter to Lionel Hauser, early Sept 1915 (in-span): 'si je n'ai pas la Foi, comme tu dis, en revanche la préoccupation religieuse n'est jamais absente un jour de ma vie' and refusal to affirm beyond what one believes. Opened Topping ch. 'Religion' in Watt (ed.) Marcel Proust in Context (S5): 1908 letter to Mme Straus denying belief in Heaven (Corr. viii, 278; pre-span, P31); 1906 Lauris consolation-in-prayer line addressee-inflected. Montesquiou May 1896 Catholic-like-father line is heritage identity, not adult creed. Guermantes Way 'highest praise of God… atheist' is novel narrator (P42 unused). L'Irréligion d'État 1892 is political anti-fanaticism, not personal creed. Kolb print volumes unread (secondary quotations only). primary_system UNKNOWN→BELOW_THRESHOLD (leads AGNOS/ATHE/SECHUM; P19). A UNKNOWN→BELOW_THRESHOLD (no Faith ≠ God locus/denial; Joyce pattern). B stays UNKNOWN (not a scientist; P16/P30). mid_basin UNKNOWN. Not plotted. Chart-moving NO. P47 on S1–S6. No fallacy_catalog. No figures/. Draft, not reviewed."}
@@ -102,7 +103,7 @@ worldview:
   lio_axes:
     A_locus:
       value: BELOW_THRESHOLD
-      how_known: "Hauser 1915 states lack of Faith and continuous religious preoccupation without locating God or denying God's existence (S4; S6). Straus 1908 denies Heaven, not God (S5). No first-person 'there is no God' / personal-God / acosmic identity read. Guermantes Way atheist-praise sentence is novel narrator (P42 unused). Not enough to score A 0–4 (P19; Joyce pattern)."
+      how_known: "Hauser 1915 states lack of Faith and continuous religious preoccupation without locating God or denying God's existence (S4; S6). The fuller quotation adds that he denies nothing and believes in the possibility of everything, and that he has not reached certainty (S7). Straus 1908 denies Heaven, not God (S5). No first-person 'there is no God' / personal-God / acosmic identity read. Guermantes Way atheist-praise sentence is novel narrator (P42 unused). Not enough to score A 0–4 (P19; Joyce pattern)."
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30); novelist — P16 only on own-voice nature/physical-world claims. Nothing read on nature's causal order. Contre Sainte-Beuve aesthetic method and Ruskin Gothic symbolism are art, not B."}
     C_ledger: {value: UNKNOWN, how_known: "Straus Heaven denial is a lead against personal afterlife; Bergotte 'not dead forever' novel line unused (P42). Not scored."}
     D_authority: {value: UNKNOWN, how_known: "Hauser refusal to affirm beyond belief is a lead against dogmatic authority; no scored D."}
@@ -145,6 +146,15 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-10-24
       note: "French as Mimouni quotes; Kolb/Lettres print unread."
+    - text: "Si je n'ai pas la foi […], en revanche la préoccupation religieuse n'est jamais absente un jour de ma vie. […] Mais plus on est religieux, moins on ose aller dans l'affirmation, au-delà de ce qu'on croit ; or je ne nie rien, je crois à la possibilité de tout, les objections fondées sur l'existence du Mal, etc. me semblent absurdes, puisque la souffrance seule me semble avoir fait et continue à faire de l'homme un peu plus qu'une brute. Mais de là à la certitude, même à l'Espérance, il y a un long trajet. Je ne l'ai pas encore franchi. Le franchirai-je jamais ?"
+      cites: [{source: S7, locator: "lettre de 1915, quotation"}]
+      date: "1915-09"
+      context: "Fuller quotation of the September 1915 letter to Lionel Hauser, as printed by Henri Quantin. In the 1913-1922 span. Kolb print not opened."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "He denies nothing and has not reached certainty. That is not a denial of God and not a place for God."
   changes_over_life: []
   coder_notes: "Deepen D1 2026-10-24: queue need was A/B UNKNOWN with only Britannica. Own-words hunt found Hauser 1915 (in-span) and Straus 1908 (pre-span) via scholarly secondary quotations — enough to leave UNKNOWN→BELOW on primary and A, not enough to score AGNOS/ATHE or A 0–4 (P19; Joyce pattern). B left UNKNOWN (P16/P30). Guermantes Way atheist-praise and Bergotte immortality lines unused (P42). White 'mystical atheist' unused as biographer label. Kolb Correspondance print and Contre Sainte-Beuve full essay unread. Lane A separate from Lane B geometric labels. No fallacy_catalog (Jason)."
 
@@ -258,6 +268,16 @@ sources:
     reliability_note: "Literary essay with Kolb/Lettres page cites; secondary quotation corroborating S4 on Hauser; Rosny mass line not independently verified in print."
     source_quality: "unofficial web copy"
     used_for: [worldview, childhood]
+  - id: S7
+    type: secondary
+    kind: "other"
+    author: "Henri Quantin"
+    citation: "Quantin, Henri. 'Mauriac et la foi de Proust.' Aleteia, 30 November 2022. https://fr.aleteia.org/2022/11/30/mauriac-et-la-foi-de-proust/"
+    url: "https://fr.aleteia.org/2022/11/30/mauriac-et-la-foi-de-proust/"
+    accessed: 2026-12-31
+    reliability_note: "Essay quoting the 1915 Hauser letter, including 'je ne nie rien, je crois à la possibilité de tout' and the sentence that he has not reached certainty. Kolb Correspondance XIV was not opened. Used as a fuller secondary quotation of the letter already cited from S4 and S6."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Marcel Proust
@@ -280,7 +300,7 @@ Catholic father Adrien; Jewish mother Jeanne Weil; baptized 5 Aug 1871 Saint-Lou
 
 ## Adult working worldview
 
-Hauser Sept 1915 (in-span): no Faith, lifelong religious preoccupation, refuses over-affirmation [S4; S6]. Straus 1908: neither believes in Heaven [S5]. White 'mystical atheist' biographer only [S3]. Novel lines unused (P42). primary and A BELOW_THRESHOLD; B UNKNOWN.
+Hauser Sept 1915 (in-span): no Faith, lifelong religious preoccupation, refuses over-affirmation, denies nothing, and has not reached certainty [S4; S6; S7]. Straus 1908: neither believes in Heaven [S5]. White 'mystical atheist' biographer only [S3]. Novel lines unused (P42). primary and A BELOW_THRESHOLD; B UNKNOWN.
 
 ## Heritage (context only)
 
@@ -303,3 +323,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Circular no
 
 - 2026-10-19: Read Britannica (Painter).
 - 2026-10-24: Deepen D1 — Wikipedia dual bio; de Vendeuvre Cairn Hauser quote; Topping Religion chapter Straus/Lauris; Mimouni Rosny/Hauser corroboration. Kolb print unread. Guermantes atheist-praise unused (P42).
+- 2026-12-31: Read Quantin's quotation of the 1915 letter. He denies nothing. A stays below the bar.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA7; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Marshall's Life and Letters, volume II. The 5 October 1839 journal says the God that made this beautiful world made the world she goes to, and that a beneficent and gentle Power would receive her. A September 1824 journal says the religious feeling that exalted her in happiness deserts her in misery. Both are after the 1818 span. Marshall's own summary that she believed in God is the biographer's. A stays below the bar for 1818. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA7, order P32: F 3, rank 205). Source: Britannica, signed by René Ostberg and Kathleen Kuiper (scholars edition, read in full). Lasting work: Frankenstein; or, The Modern Prometheus (January 1818), 'a seminal work of Romanticism and a Gothic horror classic that is also considered to be one of the first science-fiction novels'; its 'subsequent influence on literature and popular culture cannot be overstated' (S1). Span 1818, age 21 (P30 year difference; S1's 'Only 20 years old' at publication is her exact age, kept as a note). Worldview: no own words on belief read; daughter of the radical philosopher William Godwin and Mary Wollstonecraft (S1); her husband was expelled from Oxford over a pamphlet 'endorsing atheism' (S1), a fact about him, not her. primary_system UNKNOWN; A UNKNOWN; not a scientist; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #193/228, F3 rank 205). Goals: letters/journals own words if any; keep silence if none; do not force plot from Frankenstein theology. Dual bio Wikipedia EN (S3, P50). Scholarly: Airey Religion Around Mary Shelley via Acosta NCGS review (S4) — never held an atheist position; early works (Frankenstein, Last Man) explore absence/malevolence of God as fiction themes; later Christian domesticity. Hogsette Christianity & Literature 2011 (S5) quotes Jones Journal: Dec 1822 'I trust in a hereafter—I have ever done so'; Oct 1822 Power that rules / Providence; Dante 1822 thank-God / Thy-will musing; 5 Oct 1839 'The God that made this beautiful world… beneficent and gentle Power' (all after 1818 span). 1831 Frankenstein Intro 'Creator of the world' / invention-vs-creation is authorial after-span literary framing — not used to score axes. Novel character/theology unused (P42). Archive.org Jones Journal OCR opened for 1814–early London entries — no in-span (1818) first-person creed found; May 1815–July 1816 journal volume lost (Jones preface). Parents' radicalism and Percy's atheist pamphlet remain context (S1). Children's baptism St Giles-in-the-Fields 9 Mar 1818 and her marriage at St Mildred's 30 Dec 1816 are practice/legal facts, not adult creed (S3; Exploring London S6). primary_system UNKNOWN→BELOW_THRESHOLD (leads CLTHEI from after-span journals; CHRIST/DEISM/ATHE leads only; P19). A UNKNOWN→BELOW_THRESHOLD (personal-God / hereafter leads after-span at most A 0 @0.5 — do not force for 1818 span; Joyce/Proust pattern). B stays UNKNOWN (not a scientist; P16/P30). C/D/E UNKNOWN; mid_basin UNKNOWN. Not plotted. Chart-moving NO. P47 source_quality S1–S7. No fallacy_catalog. No figures/. Draft, not reviewed."}
@@ -99,7 +100,7 @@ worldview:
   lio_axes:
     A_locus:
       value: BELOW_THRESHOLD
-      how_known: "After-span journal 'God that made this beautiful world' / 'beneficent and gentle Power' (1839) and Providence / thank-God lines (1822) are personal-God leads (at most A 0 @0.5 after-span with BELOW alt) — not forced onto the 1818 span (P19; Joyce/Proust pattern). No in-span first-person God locus or denial. Frankenstein Creator/creature theology is novel/character (P42 unused). 1831 Intro 'Creator of the world' is after-span literary framing, not scored as A."
+      how_known: "After-span journal 'God that made this beautiful world' / 'beneficent and gentle Power' (1839) and Providence / thank-God lines (1822) are personal-God leads (at most A 0 @0.5 after-span with BELOW alt) — not forced onto the 1818 span (P19; Joyce/Proust pattern). Marshall prints the 1839 journal and a September 1824 journal in which religious feeling deserts her in misery (S8). No in-span first-person God locus or denial. Frankenstein Creator/creature theology is novel/character (P42 unused). 1831 Intro 'Creator of the world' is after-span literary framing, not scored as A. Marshall's sentence that she believed in God is the biographer's."
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30). No own-voice P16 exceptionless-nature / law-and-exception profession read. Vitalism–materialism context and 1831 Intro 'vital warmth' are literary/scientific-discussion report, not scored as B. Do not force B from Frankenstein (P42)."}
     C_ledger: {value: UNKNOWN, how_known: "Dec 1822 'I trust in a hereafter—I have ever done so' (S5) is a strong afterlife lead (after-span); not scored as C for the 1818 working year (P19/P20). Novel afterlife speech unused (P42)."}
     D_authority: {value: UNKNOWN, how_known: "Oct 1838 journal on not being a person of reforming opinions / speaking when it will benefit (S5) is political silence, not a scored religious-authority axis."}
@@ -116,14 +117,14 @@ worldview:
       verified_on: 2026-10-24
       note: "English as Hogsette quotes Jones. Feldman/Scott-Kilvert print unread."
     - text: "The God that made this beautiful world (and I was then at Lerici, surrounded by the most beautiful manifestation of the visible creation) made that into which I go; as there is beauty and love here, such is there, and I felt as if my spirit would when it left my frame be received and sustained by a beneficent and gentle Power."
-      cites: [{source: S5, locator: "Jones 208 (5 Oct 1839)"}]
+      cites: [{source: S5, locator: "Jones 208 (5 Oct 1839)"}, {source: S8, locator: "October 5, 1839"}]
       date: "1839-10-05"
       context: "Journal reflecting on near-death. Long after span. Clearest personal-God / hereafter own words found this pass."
       axes: [A_locus, C_ledger]
       kind: "notebook or diary"
-      verified_against: "secondary quotation"
-      verified_on: 2026-10-24
-      note: "English as Hogsette quotes Jones. Elsewhere Mag reprint of Life and Letters agrees on wording (spot-check)."
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Marshall's Life and Letters prints the same journal. After the 1818 span, so it is not scored onto that year."
     - text: "They say that Providence is shown by the extraction that may be ever made of good from evil… So I am to thank God for making me weak. I might say, 'Thy will be done,' but I cannot applaud the permitter of self-degradation…"
       cites: [{source: S5, locator: "Jones 168 (1822, after reading Dante)"}]
       date: "1822"
@@ -142,6 +143,15 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-10-24
       note: "Unused for axes; recorded to document the hunt."
+    - text: "It is strange that the religious feeling that exalted my emotions in happiness, deserts me in my misery."
+      cites: [{source: S8, locator: "Journal, September 1824"}]
+      date: "1824-09"
+      context: "Journal printed by Marshall, a year after she returned toward England. After the 1818 span."
+      axes: [A_locus]
+      kind: "notebook or diary"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Religious feeling is not a stated place for God. After the span."
   changes_over_life:
     - {value: "Scholarly arc (Airey): early fiction explores divine absence/malevolence; later domestic devotion/charity. After-span journals (1822–1839) affirm God, Providence, hereafter (S5). Early novels unused for Lane A (P42). Not a scored change forcing an 1818 code.", year: 1822, age: 25, certainty: 0.5, cites: [{source: S4, locator: "ch. 2–5 summary"}, {source: S5, locator: "journal cluster"}], how_known: "Secondary scholarly reading + after-span journals."}
   coder_notes: "Deepen D1 2026-10-24: queue need was A/B UNKNOWN with only Britannica. Own-words hunt found after-span Jones Journal quotes via Hogsette (S5) and Airey never-atheist (S4). In-span silence + lost 1815–16 journal + P42 bar on Frankenstein → UNKNOWN→BELOW on primary and A (Proust/Joyce pattern); do not force CLTHEI/A0 for 1818 from 1822–39 journals alone. B left UNKNOWN (P16/P30). Parents' and Percy's beliefs stay context. Feldman/Scott-Kilvert Journals and Bennett Selected Letters print unread (secondary quotations only). Lane A separate from Lane B. No fallacy_catalog (Jason)."
@@ -268,6 +278,16 @@ sources:
     reliability_note: "Primary journal via Jones edition OCR. Preface confirms May 1815–July 1816 volume lost (~432 days). Early 1814–1815 London entries sampled; no creed statements found in sampled span-adjacent pages. Post-1822 reflective entries cited via Hogsette (S5) rather than this OCR (OCR noise / truncation)."
     source_quality: "primary / own words"
     used_for: [worldview, timing]
+  - id: S8
+    type: primary
+    kind: "diary or notebook"
+    author: "Mary Wollstonecraft Shelley; Florence A. Thomas Marshall, editor"
+    citation: "Marshall, Florence A. Thomas. The Life and Letters of Mary Wollstonecraft Shelley, volume II. Project Gutenberg. Journal of 5 October 1839 and journal of September 1824. https://www.gutenberg.org/files/37956/37956-h/37956-h.htm"
+    url: "https://www.gutenberg.org/files/37956/37956-h/37956-h.htm"
+    accessed: 2026-12-31
+    reliability_note: "Gutenberg text of Marshall. The 1839 journal agrees with the wording already quoted from Jones via Hogsette. The September 1824 journal says religious feeling deserts her in misery. Marshall's closing remark that she believed in God and a future state is the biographer's summary, not used to score A for 1818."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 ## Summary
@@ -288,7 +308,7 @@ Little formal schooling; raised in Godwin's radical intellectual household; Dund
 
 ## Adult working worldview
 
-No in-span (1818) first-person creed found. After-span journals (Jones via Hogsette): hereafter trust Dec 1822; God / beneficent Power Oct 1839; Providence struggle 1822 [S5]. Airey: never atheist [S4]. Frankenstein theology unused (P42). primary and A BELOW_THRESHOLD; B UNKNOWN.
+No in-span (1818) first-person creed found. After-span journals: hereafter trust Dec 1822; God / beneficent Power Oct 1839; Providence struggle 1822 [S5; S8]. A September 1824 journal says religious feeling deserts her in misery [S8]. Airey: never atheist [S4]. Frankenstein theology unused (P42). primary and A BELOW_THRESHOLD; B UNKNOWN.
 
 ## Heritage (context only)
 
@@ -311,3 +331,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No scored L
 
 - 2026-10-19: Read Britannica (Ostberg and Kuiper, scholars edition).
 - 2026-10-24 (D1): Wikipedia dual bio (S3); Acosta/Airey (S4); Hogsette PDF Jones quotes (S5); St Giles baptism note (S6); Jones Journal OCR preface + early entries (S7). Frankenstein unused (P42). primary/A UNKNOWN→BELOW; B UNKNOWN. Chart-moving NO. No fallacy_catalog; no figures/.
+- 2026-12-31: Read Marshall volume II. The 1839 God journal is after the span. A stays below the bar for 1818.

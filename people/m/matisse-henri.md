@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA1; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Jack Flam's Matisse on Art web PDF. The 1945 Degand interview has Matisse say God guides his hand, that God does not speak into his ear, and that he trusts in Him. That is after the 1905 span, and it does not place God. The Jazz love passage quotes the Imitation of Christ. Flam notes that Matisse avoided religious references in the 1951 chapel texts, and that a Reuters dispatch claiming he now believed in God was untrue. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #168, F 3, rank 178). Goals: Vence/Jazz primary if available; open A/primary carefully; do not force plot without B. Hunt: Musée Matisse Nice French 1951 letter to Mgr Rémond (Art Sacré juillet–août 1951) — chapel as 'chef-d'œuvre', 'vie consacrée à la recherche de la vérité', 'signification supérieure de ce monument' (commission / masterpiece framing, not creed); bishop-quoted 'Je commence par le profane… j'aboutis au divin' left lead (Rémond via L'Art sacré, not Matisse hand this pass); Flanner New Yorker 1951: once anticlerical, 'known to be not a practicing Catholic' — chapel ≠ doctrine. Jazz re-read Private Print Flam Matisse on Art: French sense via Wikiquote mirror; Répertoire:6 / Schneider 1984 p.710 n.35 'divine pilot' draft variant logged as lead (unpublished notebook, after span). Spurling Unknown Matisse (NYT first chapter): baptized seven days old Le Cateau; confirmed 1881 St-Martin Bohain; raised Republicans and Roman Catholics; later distaste for Catholic upbringing; Hail Marys/Paternosters as nerve-calm (heritage). primary BELOW_THRESHOLD kept (Jazz conditional work-bound belief + refused gratitude; CHRIST/AGNOS leads only; after-span P20). A BELOW kept (helper/agent thin; no locus; after span). B UNKNOWN (not scientist; no nature-order). mid BELOW; not plotted. Chart-moving NO. P47 source_quality; P48; P50 Wikipedia. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA1 audit note: added the Met 'Fauvism' essay (Sabine Rewald, 2004) as S4, corroborating the 1905 Salon d'Automne dating; search-excerpt labels kept. No value changes."}
@@ -95,7 +96,7 @@ worldview:
   lio_axes:
     A_locus:
       value: BELOW_THRESHOLD
-      how_known: "Jazz helper 'who makes me do things that surpass myself' and Répertoire:6 draft 'divine pilot' (Schneider via Flam n.35, unpublished, after span) suggest an agent beyond him, but belief is conditional, gratitude refused, no locus (0 vs 1) stated, and both texts are after the 1905 span (P20). Named reading A 1 does not reach 0.5. Do not force open A."
+      how_known: "Jazz helper 'who makes me do things that surpass myself' and Répertoire:6 draft 'divine pilot' (Schneider via Flam n.35, unpublished, after span) suggest an agent beyond him, but belief is conditional, gratitude refused, no locus (0 vs 1) stated, and both texts are after the 1905 span (P20). The 1945 Degand interview, also after the span, says God guides his hand and that he trusts in Him, and it still does not place God (S10). Named reading A 1 does not reach 0.5. Do not force open A."
       alternatives:
         - {value: 1, note: "Helper/agent beyond the painter (Jazz 'someone'; draft 'divine pilot') — thin, after-span, conditional.", cites: [{source: S3, locator: "Jazz, 'Do I believe in God?'; note 15"}]}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30/P33); no statement on nature or cause-order read. Do not invent B from colour/light talk or chapel fenestration."}
@@ -149,6 +150,15 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-10-24
       note: "Bishop's quotation, not Matisse hand this pass. Lead only — does not open primary or A."
+    - text: "God knows. God guides my hand. Certainly he doesn't speak into my ear, but I trust in Him."
+      cites: [{source: S10, locator: "Interview with Degand, 1945"}]
+      date: "1945"
+      context: "Interview with Léon Degand, printed in Flam's Matisse on Art. After the 1905 span. Answer to a question about projects."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "(interview) English in Flam's collection, read as a web PDF. Trust in a guiding God is not a stated place for God."
   changes_over_life:
     - {value: "Late religious-art commission: Chapelle du Rosaire, Vence (design from c. 1947; consecrated 1951), with 1951 letter to the Bishop of Nice framing the chapel as his masterpiece and a life given to 'recherche de la vérité'. Contemporary profile: not a practicing Catholic, formerly anticlerical (Flanner). Same after-span window as Jazz (1947). Does not split the 1905 span scores (P31); after-span evidence at P20 weight. Heritage Catholic baptism/confirmation ≠ adult code.", year: 1951, certainty: 0.7, cites: [{source: S6, locator: "1951 letter"}, {source: S8, locator: "not practicing Catholic"}, {source: S3, locator: "Jazz 1947"}], how_known: "Museum letter + Flanner + Jazz."}
   coder_notes: "Deepen D1 (#168): Vence letter and Jazz/Flam notes filled; Schneider divine-pilot draft logged; Spurling heritage filled. primary/A stay BELOW; B UNKNOWN; chart-moving NO. Art Sacré page images / 1947 Jazz printing / Schneider monograph pages still blockers. Do not touch figures/. No fallacy_catalog."
@@ -299,6 +309,16 @@ sources:
     reliability_note: "Wiki mirror of French Jazz lines (P50 Wikipedia caution); used only to corroborate sense of S3 Flam English. Not a scored sole source."
     source_quality: "unofficial web copy"
     used_for: [worldview]
+  - id: S10
+    type: primary
+    kind: "published work by the subject"
+    author: "Henri Matisse; Jack Flam, editor"
+    citation: "Flam, Jack, ed. Matisse on Art. Web PDF of the collection, including Jazz (1947) and the 1945 interview with Léon Degand. https://monoskop.org/images/c/ce/Matisse_on_Art_1978.pdf"
+    url: "https://monoskop.org/images/c/ce/Matisse_on_Art_1978.pdf"
+    accessed: 2026-12-31
+    reliability_note: "Web PDF of Flam's collection. Jazz God passage agrees with S3. Degand 1945 interview read in the same PDF. The love passage in Jazz is marked as the Imitation of Christ, so it is quoted text, not his locus. Flam's note says the 1951 chapel texts avoid religious references and that a Reuters claim of renewed faith was untrue."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 ## Summary
@@ -319,7 +339,7 @@ Bohain / Le Cateau; Roman Catholic baptism and 1881 confirmation; Republicans an
 
 ## Adult working worldview
 
-Jazz (1947, after span): 'Do I believe in God? Yes, when I work' — conditional, no gratitude [S3]. Vence 1951 letter: chapel as masterpiece / 'recherche de la vérité' — commission, not creed [S6]; Flanner: not practicing Catholic [S8].
+Jazz (1947, after span): 'Do I believe in God? Yes, when I work' — conditional, no gratitude [S3, S10]. The 1945 Degand interview says God guides his hand and that he trusts in Him, and it does not place God [S10]. Vence 1951 letter: chapel as masterpiece / 'recherche de la vérité' — commission, not creed [S6]; Flanner: not practicing Catholic [S8].
 
 ## Heritage (context only)
 
@@ -343,5 +363,6 @@ Everything in this section is Lane B: labeled belief, not a finding. No data. Do
 ## Research log
 
 - 2026-10-24: Deepen D1 — Musée Matisse Vence letter (FR); Private Print Jazz/Flam notes (divine pilot); Spurling NYT first chapter (baptism/confirmation); Flanner New Yorker 1951 (not practicing); Wikiquote French Jazz mirror. Scores unchanged (BELOW / UNKNOWN). Chart-moving NO.
+- 2026-12-31: Read Flam's Matisse on Art web PDF, including the 1945 Degand interview. God guides his hand; no locus. A stays below the bar.
 - 2026-10-19: AA1 audit note: added the Met 'Fauvism' essay (Sabine Rewald, 2004) as S4, corroborating the 1905 Salon d'Automne dating; search-excerpt labels kept. No value changes.
 - 2026-10-19: Read Britannica (McMullen); Met essay excerpt; Jazz text (Flam).

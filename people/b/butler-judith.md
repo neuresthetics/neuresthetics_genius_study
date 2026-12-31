@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA5)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2010 AVIVA-Berlin answers. She says she is very sceptical of efforts to define or portray any notion of the divine, and that she is probably an agnostic on religious matters. She does not deny God and does not place God. The son's bar-mitzvah remark that he did not believe in God is his voice, not hers. A stays below the bar (P38). Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (skip catch-up 12/13; F3 rank 196). Goals: firm A/primary; do not force plot. Re-opened AVIVA 2010 (S2) and Haaretz/Aloni 2010 (S3) in full; Feminism and Religion / Kile Jones 2014 interview (S5); Wikipedia dual bio (S6, P50); CUP blog Aloni excerpt confirms same conversation as S3. primary_system stays AGNOS @0.5 (recorded_interview): S2 'probably an agnostic' + sceptical of any notion of the divine; after-span P20 and 'probably' hedge keep 0.5; S3/S5 corroborate this-world Jewish ethics without theistic profession (P48 support → corroborated; certainty still 0.5). A_locus stays BELOW_THRESHOLD (P20: agnostic with no stated locus view; afterlife/redemption line is C lead, not A denial). B_cause stays UNKNOWN (P30 theorist/philosopher, not scientist; Feminism&Religion science/sex-assignment remarks are construct debate, not P16 nature-order). C_ledger scored 4 @0.5 from S3 own-voice 'no after world' / 'no hopes in a final redemption' (alt BELOW). mid_basin BELOW. Chart-moving NO. Childhood/heritage/schooling enriched; P47 source_quality on S1–S6. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA5 audit fix (v8's call on the auditor's advice): the 'newspaper interview' label is kept with a note that these are her own emailed answers to an online magazine; Haaretz 2010 interview (Aloni) read in full and added as S3; heritage raised to 0.7."}
@@ -105,7 +106,7 @@ worldview:
   lio_axes:
     A_locus:
       value: BELOW_THRESHOLD
-      how_known: "P20: an agnostic with no stated locus view gets A BELOW_THRESHOLD. S2 sceptical of 'any notion of the divine' is suspension, not explicit denial of a personal intervening God. S3 'no after world' / 'no final redemption' is scored on C_ledger, not A."
+      how_known: "P38: explicit suspension of judgment without stated disbelief stays below the bar. Re-read on 2026-12-31: she is sceptical of efforts to portray any notion of the divine and says she is probably an agnostic (S2). That is not a denial of God and not a place for God. S3 'no after world' / 'no final redemption' is scored on C_ledger, not A. The son's remark that he did not believe in God is his voice."
     B_cause:
       value: UNKNOWN
       how_known: "Not a scientist (P30: philosopher / cultural theorist). No P16 nature-order own-voice in sources read; S5 sex-determination / scientific-paradigm remarks are about social assignment, not lawful nature."
@@ -220,8 +221,8 @@ sources:
     author: "Judith Butler, interviewed by AVIVA-Berlin"
     citation: "'AVIVA-Interview with Judith Butler.' AVIVA-Berlin (2010). https://www.aviva-berlin.de/aviva/content_Interviews.php?id=1427323"
     url: "https://www.aviva-berlin.de/aviva/content_Interviews.php?id=1427323"
-    accessed: 2026-10-24
-    reliability_note: "Her emailed answers as published by the online magazine, read in full (deepen re-read)."
+    accessed: 2026-12-31
+    reliability_note: "Her emailed answers as published by the online magazine, read in full on 2026-10-24 and re-read on 2026-12-31. The agnostic sentence and the scepticism about portraying the divine are unchanged."
     source_quality: "newspaper interview"
     used_for: [childhood, worldview, heritage]
   - id: S3
@@ -307,5 +308,6 @@ Everything in this section is Lane B: labeled belief, not a finding. Theorist, n
 ## Research log
 
 - 2026-10-24: Deepen D1. Re-read AVIVA (S2) and Haaretz/Aloni (S3); opened Feminism and Religion (S5) and Wikipedia (S6, P50). CUP Aloni blog = same conversation as S3. Firm AGNOS/A under P20; score C 4 @0.5; B UNKNOWN. Chart NO. No fallacy_catalog; no figures/.
+- 2026-12-31: Re-read the AVIVA answers. Probably an agnostic; no locus. A stays below the bar.
 - 2026-10-19: AA5 audit fix (v8's call on the auditor's advice): the 'newspaper interview' label is kept with a note that these are her own emailed answers to an online magazine; Haaretz 2010 interview (Aloni) read in full and added as S3; heritage raised to 0.7.
 - 2026-10-19: Read Britannica (Duignan); AVIVA interview.
