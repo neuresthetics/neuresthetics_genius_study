@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B stays 3 at 0.5. The basis moves from the TED talk to The Quark and the Jaguar: whatever actually happens in nature can be described within the framework of science. He does not say there are no exceptions, and 'in a sense' hedges the paranormal sentence, so certainty stays 0.5. The book and the talk agree, so B support is corroborated. A stays 4 at 0.5 from the talk alone. He would plot faded and hollow."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note and the Physics Today obituary. In the 2007 TED talk he says the laws of the particles are valid throughout the universe, that history is the fundamental law plus accidents, and that there is not something supernatural beyond that. A 4 at 0.5. B 3 at 0.5. He would plot faded and hollow. Draft, not reviewed."}
 
 identity:
@@ -90,7 +91,7 @@ worldview:
     - {code: JUDA, reason: "The family origin. Not his adult affiliation."}
   lio_axes:
     A_locus: {value: 4, basis: recorded_interview, certainty: 0.5, support: single, cites: [{source: S4, locator: "there isn't"}], how_known: "(interview) The TED transcript. One talk. Asked, in his report, whether there is something more beyond the physics, he says people presumably mean something supernatural, and 'Anyway, there isn't.' He does not place a God in the world or outside it. Certainty 0.5 because the sentence denies a supernatural addition and does not say there is no God. Alternative BELOW_THRESHOLD if the sentence only refuses an extra ingredient for emergence.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'there isn't' means only that life and mind need no extra ingredient, and not that there is no God, A stays below the bar.", cites: [{source: S4, locator: "there isn't"}]}], rationale: "At the pole of no transcendent person. He says there is not something supernatural beyond the physics. Not a stated place for a God."}
-    B_cause: {value: 3, basis: recorded_interview, certainty: 0.5, support: single, cites: [{source: S4, locator: "fundamental law"}, {source: S4, locator: "chance outcomes"}], how_known: "(interview) Scored on his account of nature (P6). He is a scientist (P30). The talk says the laws of the particles are valid throughout the universe, and that the history of the universe is the fundamental law plus a long series of accidents or chance outcomes. He does not say there are no exceptions, so not 4. The accidents are the stated limit, so B 3. Certainty 0.5 because one talk, and because chance could be read as only quantum probability inside the law. Alternative 4 if the chance outcomes are not exceptions. Alternative 2 if the accidents are live exceptions across nature.", alternatives: [{value: 4, note: "If the chance outcomes are quantum probabilities inside the law, and not exceptions, B is 4. He says the fundamental theory does not include those chance outcomes.", cites: [{source: S4, locator: "chance outcomes"}]}, {value: 2, note: "If the accidents are exceptions that cover a large part of the history, B is 2. He still says the laws are valid throughout the universe.", cites: [{source: S4, locator: "valid throughout the universe"}]}], rationale: "Leans LIO, on nature: particle laws hold throughout the universe, and a fundamental law underlies the regularities. The stated limit is the accidents. Not B 4."}
+    B_cause: {value: 3, basis: written_profession, certainty: 0.5, support: corroborated, cites: [{source: S6, locator: "whatever actually happens"}, {source: S4, locator: "fundamental law"}, {source: S4, locator: "chance outcomes"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30). The Quark and the Jaguar says that if a phenomenon is genuine it cannot be paranormal, that whatever actually happens in nature can be described within the framework of science, and that a confirmed novelty is met by modifying the laws. The TED talk agrees: particle laws hold throughout the universe, and history is the fundamental law plus accidents. He does not say there are no exceptions, so not 4. Certainty stays 0.5: the book says 'in a sense,' the laws are open to revision, and the web PDF was not compared with the 1994 printing. Alternative 4 if 'whatever actually happens' means no event outside law. Alternative 2 if the accidents are live exceptions.", alternatives: [{value: 4, note: "If 'whatever actually happens in nature can be described within the framework of science' means no event falls outside law, B is 4. He also says the laws are modified when something new is confirmed.", cites: [{source: S6, locator: "whatever actually happens"}]}, {value: 2, note: "If the accidents are exceptions that cover a large part of the history, B is 2. He still says the laws are valid throughout the universe.", cites: [{source: S4, locator: "valid throughout the universe"}]}], rationale: "Leans LIO, on nature: whatever happens can be described within science, and the particle laws hold throughout the universe. The stated limits are chance and the revision of laws. Not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "He says beauty is a criterion for choosing a theory, and that experiments that disagreed were wrong. He does not rank revelation against observation."}
     E_scope: {value: 4, basis: recorded_interview, certainty: 0.5, support: single, cites: [{source: S4, locator: "valid throughout the universe"}], how_known: "(interview) Scored on the world's order (P7). He says the laws of these particles are valid throughout the universe. One talk, so 0.5. Alternative BELOW_THRESHOLD if the sentence covers only particle laws and not every kind of being.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'these particles' limits the claim to particle physics, E stays below the bar.", cites: [{source: S4, locator: "valid throughout the universe"}]}], rationale: "At the LIO pole for the world's order: the particle laws are valid throughout the universe. He does not name a hidden exception for a group."}
@@ -132,8 +133,17 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "The Edge print page. Used for the affiliation, not as the A score."
+    - text: "Whatever actually happens in nature can be described within the framework of science."
+      cites: [{source: S6, locator: "whatever actually happens"}]
+      date: "1994"
+      context: "The Quark and the Jaguar, chapter 18, after he asks how a genuine phenomenon can be paranormal. The same paragraph says a confirmed novelty is met by enlarging or modifying the laws."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Read in a web PDF of the Santa Fe Institute Press edition. The 1994 printing was not compared."
   changes_over_life: []
-  coder_notes: "Coder's call: A 4 at 0.5 from 'there isn't' a supernatural something more. B 3 at 0.5 from the fundamental law plus accidents. He would plot faded and hollow. The chart image was not redrawn."
+  coder_notes: "2026-12-31: B basis is now the book, with the talk in support. Value and certainty stay 3 at 0.5. A stays 4 at 0.5 from the talk. He would plot faded and hollow."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -185,6 +195,7 @@ review:
     - "Renormalization-group year: Edge 1953, Physics Today 1954."
   open_questions:
     - "A sentence in which he says there is no God, or that the laws have no exceptions."
+    - "The 1994 printing of The Quark and the Jaguar, compared with the web PDF."
 
 sources:
   - id: S1
@@ -240,6 +251,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S6
+    type: primary
+    kind: "published work by the subject"
+    author: "Murray Gell-Mann"
+    year: 1994
+    citation: "Gell-Mann, Murray. The Quark and the Jaguar. First published 1994. Santa Fe Institute Press edition, chapter 18. 'Whatever actually happens in nature can be described within the framework of science.' Web PDF. https://attachments.are.na/51151010/5a02ecb35b24dcf296548caea43d2175.pdf"
+    url: "https://attachments.are.na/51151010/5a02ecb35b24dcf296548caea43d2175.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A web PDF of the Santa Fe Institute Press edition. The 1994 printing was not compared. Used for B."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Murray Gell-Mann
@@ -248,7 +270,7 @@ sources:
 
 ## Summary
 
-Murray Gell-Mann was born on 15 September 1929 in New York City and died on 24 May 2019 in Santa Fe [S1] [S2]. He worked on the eightfold way, quarks, and quantum chromodynamics [S2]. In a 2007 TED talk he said the particle laws are valid throughout the universe, and that there is not something supernatural beyond the physics [S4]. A is 4 at 0.5. B is 3 at 0.5. He would plot faded and hollow. The chart image was not redrawn.
+Murray Gell-Mann was born on 15 September 1929 in New York City and died on 24 May 2019 in Santa Fe [S1] [S2]. He worked on the eightfold way, quarks, and quantum chromodynamics [S2]. In a 2007 TED talk he said the particle laws are valid throughout the universe, and that there is not something supernatural beyond the physics [S4]. In The Quark and the Jaguar he says whatever actually happens in nature can be described within the framework of science [S6]. A is 4 at 0.5. B is 3 at 0.5. He would plot faded and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -264,7 +286,7 @@ Columbia Grammar, Yale, and MIT [S1] [S2]. The family origin is Jewish [S2].
 
 ## Adult working worldview
 
-He says there is not something supernatural beyond the physics [S4]. He says he would not embrace any religion [S3]. A is 4 at 0.5. B is 3 at 0.5. He would plot faded and hollow.
+He says there is not something supernatural beyond the physics [S4]. He says he would not embrace any religion [S3]. The book says whatever happens in nature can be described within science [S6]. A is 4 at 0.5. B is 3 at 0.5. He would plot faded and hollow.
 
 ## Heritage (context only)
 

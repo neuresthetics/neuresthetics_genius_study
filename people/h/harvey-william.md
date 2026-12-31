@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AB1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B stays 3 at 0.5. The basis moves from inference from the circulation work to his own sentence in De Generatione: nature and the vegetative soul operate in conformity with determinate laws like fate or special commandments, as light things rise and heavy things fall. He does not say there are no exceptions, and 'special commandments' keeps an alternative open, so not 0.7 and not 4. Support on B is now single, because the score rests on that one book. A stays 1 at 0.5. He would plot faded and hollow."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: A_locus support single→corroborated (P48) via D'Arcy Power 1897 (S7) quoting Generation essay 54 Creator-and-Father / Almighty first-cause diction agreeing with Willis S3. B already corroborated. Certainty stays 0.5 (named alt 0). Chart cue: faded hollow→faded filled. No fallacy_catalog; no figures/."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #212/228, F 3, rank 225). Goals: firm B with corroboration; seek any A from De Motu / letters / will; P35 if applicable; do not force plot. Opened Willis 1847 Works via Gutenberg (S3: De Motu fabric-of-nature + De Generatione first-agent / Omnipotent Creator); will text (S4) — P42 formulaic preamble → nominal_affiliations only; Galileo Project Westfall (S5) Anglican; Wikipedia dual-bio (S6). primary_system UNKNOWN → CLASS_THEISM @ 0.5 written_profession (alt CHRIST). A_locus UNKNOWN → 1 @ 0.5 written_profession, support single (alt 0). B_cause stays 3 @ 0.5 inference_from_work (P35); support single → corroborated (S1+S3); alt 4. E UNKNOWN → BELOW_THRESHOLD (P19). mid_basin UNKNOWN → BELOW_THRESHOLD (shape would pass; both axes only 0.5). Will Christ/Maker line not scored (P42). Chart-moving YES: not plotted → faded hollow at next figure refresh (A now scored; B faded; A single → hollow). No fallacy_catalog; figures/ untouched. Draft, not reviewed."}
@@ -110,14 +111,14 @@ worldview:
         - {value: 0, note: "Personal transcendent Creator at the interventionist pole, if Father/Saviour diction outweighs the God/Nature/Soul naming flexibility. Will Saviour diction (S4) is P42 context only — not cited here for score support.", cites: [{source: S3, locator: "Willis p. 370; Creator and Father passage"}, {source: S7, locator: "Creator and Father / Almighty first-cause quote"}]}
     B_cause:
       value: 3
-      basis: inference_from_work
+      basis: written_profession
       certainty: 0.5
-      support: corroborated
-      cites: [{source: S1, locator: "Discovery of circulation"}, {source: S3, locator: "De Motu Cordis, Willis p. 7 (fabric of nature); circulation demonstration chapters"}]
-      how_known: "Scientist (P30). B from lasting working science (circulation) with no own no-exception claim in De Motu, so 3 at 0.5, alternative 4, never 4 (P35). Two independent source ids (Britannica + Willis De Motu) → corroborated (P48)."
-      rationale: "Scored on his account of nature in the lasting contribution (P6, P35). De Motu argues circulation by ocular demonstration, vivisection, and quantitative blood-volume estimates under uniform physiology; he professes 'to learn and to teach anatomy, not from books but from dissections; not from the positions of philosophers but from the fabric of nature' (S3, Willis ~p. 7; S1). Vitalism / anti-mechanism (S1) concerns the kind of cause, not law vs exception. Generation's divine first-agent language (S3) is not used to lift B off P35: it is not the lasting work, and if read as ongoing special divine action in epigenesis would pull toward alt 2, not toward 4. Named alternative: 4, if an own no-exception claim appears."
+      support: single
+      cites: [{source: S3, locator: "De Generatione, determinate laws like fate or special commandments"}]
+      how_known: "His own published sentence in De Generatione, Willis English on Gutenberg. Nature and the vegetative soul operate in conformity with determinate laws like fate or special commandments, in the same way as light things rise and heavy things fall. That is a statement about how natural operations go (P6, P16), so the basis is no longer inference from the circulation work. Certainty stays 0.5: one book, the Gutenberg text was not compared with the printed Willis, and 'special commandments' can be read as a named exception. Alternative 4 if determinate laws like fate rule out every exception. Alternative 2 if God present in every generation is frequent special action."
+      rationale: "Leans LIO, on nature: generation and the rising of light things follow determinate laws. He does not say those laws have no exceptions. Not B 4. Not B 2 as the value: the sentence treats the laws as the ordinary course, and the alternative 2 is the scholarly reading of divine presence in generation, not a sentence that miracles are the ordinary course."
       alternatives:
-        - {value: 4, note: "P35: if an own statement shows exceptionless natural order beyond working-science fabric-of-nature language.", cites: [{source: S3, locator: "De Motu, Willis p. 7"}]}
+        - {value: 4, note: "If 'determinate laws like fate' means no exception at all, B is 4. He also says 'or special commandments,' and he does not say the laws cannot be broken.", cites: [{source: S3, locator: "determinate laws like fate or special commandments"}]}
         - {value: 2, note: "If De Generatione's God-as-present-efficient in every generation is read as frequent special divine action inside nature (scholarly interventionist reading).", cites: [{source: S3, locator: "Willis p. 370; acknowledge God present in production of all animals"}]}
     C_ledger: {value: UNKNOWN, how_known: "Nothing on judgement, afterlife reward, or moral ledger in the sources read (P19). Will's soul-to-Maker line is P42 formula, not scored."}
     D_authority: {value: UNKNOWN, how_known: "No statement on revelation vs observation in the sources read (P19)."}
@@ -150,9 +151,18 @@ worldview:
       kind: "written profession (public)"
       verified_against: "scholarly edition"
       verified_on: 2026-10-24
-      note: "Working-science method claim; does not lift B off P35 (no no-exception / miracle claim). TODO: map Gutenberg ~p. 7 to printed Willis (P30)."
+      note: "Working-science method claim. The B score now rests on the Generation sentence below. TODO: map Gutenberg ~p. 7 to printed Willis (P30)."
+    - text: "But nature, the principle of motion and rest in all things in which it inheres, and the vegetative soul, the prime efficient cause of all generation, move by no acquired faculty which might be designated by the title of skill or foresight, as in our undertakings; but operate in conformity with determinate laws like fate or special commandments—in the same way and manner as light things rise and heavy things descend."
+      cites: [{source: S3, locator: "De Generatione, determinate laws"}]
+      date: "1651"
+      context: "Exercitationes de Generatione Animalium, after he says the skill in the chick is from God, and before the spider and the bee."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Willis English, Project Gutenberg ebook 58857. The printed 1847 page was not compared."
   changes_over_life: []
-  coder_notes: "D1 coder's calls: (1) Will Christ/Maker preamble → nominal_affiliations only (P42), not A/primary. (2) CLASS_THEISM over CHRIST as primary from Generation naming flexibility. (3) B stays P35-capped; Generation interventionist reading logged as B alt 2 only. (4) Chart-moving YES to faded hollow — figures/ not refreshed. Letters unread; Prelectiones Jove/Augustine lines unread this pass (Boyle PMC notes them)."
+  coder_notes: "2026-12-31: B basis is now the Generation sentence on determinate laws. Value and certainty stay 3 at 0.5. D1 coder's calls otherwise stand: will unused for scores (P42); CLASS_THEISM over CHRIST; Generation interventionist reading stays alternative 2."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -199,6 +209,7 @@ review:
   roster_status_reason: {value: "Core in v8 (F 3).", certainty: 0.7, cites: [{source: S2, locator: "roster.csv, rank 225"}], how_known: "Study roster."}
   controversies: []
   data_quality_flags:
+    - "B now rests on one book, De Generatione, in the Gutenberg Willis text. The printed page was not compared."
     - "Deepen D1: A single-source @ 0.5; B corroborated but P35-capped @ 0.5; will unused for scores (P42)."
   open_questions:
     - "Prelectiones anatomie universalis (Jove antiphon; Augustine resurrection line) unread in full."
@@ -284,7 +295,7 @@ sources:
 
 ## Summary
 
-William Harvey (1578–1657), English physician [S1]. Deepen D1 + perpetual 2026-10-25: primary_system CLASS_THEISM @ 0.5; A 1 @ 0.5 corroborated (S3+S7); B 3 @ 0.5 corroborated (P35); mid_basin BELOW_THRESHOLD. Chart cue at next refresh: faded filled. Will unused for scores (P42).
+William Harvey (1578–1657), English physician [S1]. In De Generatione he says nature and the vegetative soul operate in conformity with determinate laws like fate or special commandments [S3]. primary_system CLASS_THEISM at 0.5. A 1 at 0.5. B 3 at 0.5. He would plot faded and hollow. Will unused for scores (P42). The chart image was not redrawn.
 
 ## Life and work
 

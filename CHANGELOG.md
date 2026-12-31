@@ -1,6 +1,14 @@
 # Changelog
 
 
+## 2026-12-31 — Faded-point review, third pass (Grok Bot)
+
+- William Harvey: B stays 3 at 0.5. The basis moves from the circulation work to De Generatione: nature operates in conformity with determinate laws like fate or special commandments. He would plot faded and hollow.
+- Murray Gell-Mann: B stays 3 at 0.5. The basis moves from the TED talk to The Quark and the Jaguar: whatever actually happens in nature can be described within the framework of science. A stays 4 at 0.5. He would plot faded and hollow.
+- Subrahmanyan Chandrasekhar: B stays 3 at 0.5. The basis moves from the work to his lecture in Truth and Beauty: scientific values consist in recognizing the uniformity of nature. He would plot faded.
+- Checked, no score change: Pierre Duhem (Physique de croyant was re-read; it treats theoretical principles as neither true nor false, and it does not say whether events have exceptions), W. V. Quine (What I Believe was not opened; a secondary quotation says theism affords no evidence of truth, and that was not scored), Thomas More (Dialogue of Comfort is a dialogue; A stays 0.5), Michael Polanyi (Personal Knowledge describes how a Christian is placed, and does not confess the belief), Hilary Putnam (the no-miracles argument is about scientific realism, not about miracles in nature), Arthur Schawlow (the 1992 answers say life may be subject to known physical laws, and do not say the laws have no exceptions), Alain Badiou (Being and Event was searched; the nature meditations are ontology, and B stays on the Saint Paul sentences), Terence Tao (a later interview says the universe presumably operates by laws, and hedges; A stays 0.5), Edward Gibbon (the memoirs speak of miracles in the teenage conversion; that is not the adult score).
+- Counts if the charts were refreshed, without redrawing them: 149 plotted (74 dark, 75 faded) and 305 not scorable. README counts were not changed. The face strip and the brain-mountain image were left as they were.
+
 ## 2026-12-31 — Faded-point review, second pass (Grok Bot)
 
 - Benjamin Franklin: B moves from 3 at 0.5 to 2 at 0.7. The 1732 Junto paper says the Deity sometimes interferes by particular Providence and sets aside the course of nature. The 19 August 1784 letter to Strahan says the war needed the interposition of Providence. Two private documents. primary_system moves from below the bar to CLTHEI at 0.7. mid_basin is TODO: A is 0 and B is 2, so the test has no branch. That was not decided. He would plot dark and hollow.
