@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the June 1991 oral history. The Episcopalian sentence is still there. A search of the transcript found no sentence that places God or denies one. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from Dennis's Britannica article body. B 3 at 0.5 from the 1991 lecture: the world is governed by physics, with no stated no-exception (P16). A below the bar: apostate Christian is a departure, not a locus. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Added the June 1991 oral history: he says he is an Episcopalian. The December lecture still says apostate Christian. A stays below the bar. He would not plot."}
 
@@ -268,4 +269,5 @@ A letter that says there is no God, or that physics has no exceptions.
 ## Research log
 
 - 2026-12-12: Read Dennis's Britannica article body, skipping the Top Questions, and the ACM transcript of the 4 December 1991 lecture.
+- 2026-12-31: Re-read the oral history transcript. A stays below the bar.
 - 2026-12-26: Read the Charles Babbage Institute oral history of June 1991. He says he is an Episcopalian. A stays below the bar.

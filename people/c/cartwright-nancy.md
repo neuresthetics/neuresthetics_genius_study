@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2024 Durham answers and a 2026 El Pais interview. Both describe the Calvinist childhood. Neither states an adult creed. Jaeger's 2010 article reports private talks in which she is said to have opposed laws because they need God. That is reported speech. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Wissenschaftskolleg note, the MacArthur page, the British Academy profile, and her 2024 Durham answers. A stays below the bar: No God, No Laws argues that laws of Nature need God, and a footnote leaves open whether God is needed to create the world. B stays below the bar: powers that make events occur are her account of governance, and she does not say whether events have exceptions. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "B moved from below the bar to 2 at 0.7. The 1995 Cogito interview says not much of what happens in the natural world is governed in a systematic way, and that most things that happen cannot be subsumed under a regularity. A stays below the bar. Would not plot."}
 
@@ -92,7 +93,7 @@ worldview:
     - {code: CHRIST, reason: "Against as the working code: the Calvinist upbringing is childhood. The adult pages read do not confess a church."}
     - {code: DEISM, reason: "Against: she does not state a creator known by reason and silent afterward."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The paper says laws of Nature cannot be made sense of without God, and that powers can make sense of order without calling on God. The footnote says this does not settle whether God is necessary to create the world. She does not say where God is, or that there is no God.", note: "A conceptual claim about laws, not a locus."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The paper says laws of Nature cannot be made sense of without God, and that powers can make sense of order without calling on God. The footnote says this does not settle whether God is necessary to create the world. She does not say where God is, or that there is no God. The 2024 and 2026 interviews describe the Calvinist childhood and do not state an adult creed. Jaeger reports private remarks. Reported speech does not settle A.", note: "A conceptual claim about laws, not a locus.", cites: [{source: S6, locator: "without God"}, {source: S5, locator: "staunch Calvinist"}, {source: S9, locator: "private interviews"}, {source: S10, locator: "Calvinist upbringing"}]}
     B_cause: {value: 2, basis: recorded_interview, certainty: 0.7, cites: [{source: S8, locator: "natural world"}], how_known: "(interview) Scored on the account of nature (P6). She is not a scientist under P30. The 1995 interview says not much of what happens in the natural world is governed in a systematic way, and that most things that happen cannot be subsumed under a regularity. That is lawfulness covering only part of nature. Certainty 0.7 because the page is a web PDF. Alternative BELOW_THRESHOLD if the sentences are only about what science can subsume, and not about how events go. Alternative 3 if capacities govern every event and the regularity sentences are only about laws.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'cannot be subsumed' means only that we cannot find the regularity, B stays below the bar. She says most things that happen cannot be subsumed, and that a lot of what happens is interaction we cannot handle.", cites: [{source: S8, locator: "cannot be subsumed"}]}, {value: 3, note: "If capacities govern every event, and the regularity sentences deny only laws, B is 3. She says not much of what happens is governed in a systematic way.", cites: [{source: S8, locator: "systematic way"}]}], rationale: "Mixed. Capacities and nomological machines give regular behaviour in special conditions. Most of what happens is not governed in a systematic way. That is lawfulness over part of nature, not a stated exceptionless order, and not a miracle."}
     C_ledger: {value: UNKNOWN, how_known: "The paper and the life pages do not state a ledger of reward or punishment."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "She endorses an empiricism that bases science on what is given in experience, and she says powers are compatible with that. She does not rank revelation against observation.", note: "The empiricism sentence is the evidence, and it is about science."}
@@ -286,6 +287,28 @@ sources:
     reliability_note: "Her interview answers, read in a web PDF of the 1999 collection. The Cogito issue was not opened. Used for B."
     source_quality: "unofficial web copy"
     used_for: [worldview]
+  - id: S9
+    type: secondary
+    kind: "journal article"
+    author: "Lydia Jaeger"
+    year: 2010
+    citation: "Jaeger, Lydia. 'Nancy Cartwright's Rejection of the Laws of Nature and the Divine Lawgiver.' Science and Christian Belief 22 (2010): 81-86. Reports private interviews of 2002 and 2003. https://www.cis.org.uk/serve.php?filename=scb-22-1-jaeger.pdf"
+    url: "https://www.cis.org.uk/serve.php?filename=scb-22-1-jaeger.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A scholar's article. The atheist remarks are reported from private talks. Not used to score A."
+    source_quality: "scholarly reconstruction"
+    used_for: [worldview]
+  - id: S10
+    type: secondary
+    kind: other
+    author: "Selva Vargas Reátegui"
+    year: 2026
+    citation: "Vargas Reátegui, Selva. 'Nancy Cartwright, philosopher.' El Pais English, 15 August 2026. The Calvinist upbringing is the reporter's sentence. https://english.elpais.com/science-tech/2026-08-15/nancy-cartwright-philosopher-people-distrust-science-because-they-feel-the-system-has-abandoned-them.html"
+    url: "https://english.elpais.com/science-tech/2026-08-15/nancy-cartwright-philosopher-people-distrust-science-because-they-feel-the-system-has-abandoned-them.html"
+    accessed: 2026-12-31
+    reliability_note: "A newspaper interview. The religion sentence is about childhood. No adult creed was stated."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Nancy Cartwright
@@ -330,4 +353,5 @@ A sentence that states her own belief or disbelief. A sentence in the books on e
 
 ## Research log
 
+- 2026-12-31: Re-read the Durham answers. Read the 2026 El Pais interview and Jaeger's 2010 article. A stays below the bar.
 - 2026-12-26: Read the Wissenschaftskolleg note, the MacArthur page, the British Academy profile, the Durham answers, Dupré's Encyclopedia.com entry, and the archived working paper No God, No Laws. The 1983 and 1999 books were not opened. The live SAS-Space PDF redirected and was not retrieved.
