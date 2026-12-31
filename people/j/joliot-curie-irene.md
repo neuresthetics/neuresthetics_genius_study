@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Francis Perrin's Dictionary of Scientific Biography entry on Encyclopedia.com. He says she owed her atheism to her grandfather, a freethinker. That is his word, not a sentence of hers. A moves from unknown to below the bar. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note and the Nobel facts page. No sentence of hers on God was read. A stays unknown. B 3 at 0.5 from the artificial-radioactivity work. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -80,21 +81,29 @@ worldview:
   working_years: {value: "1934-1938", certainty: 0.7, cites: [{source: S1, locator: "1934"}, {source: S1, locator: "1938"}], how_known: "From artificial radioactivity to the neutron work on heavy elements."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The Nobel pages do not state a science-and-religion relation in her voice."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Nobel biographical note, the facts page, and a Musée Curie blog. The blog says she was raised without baptism and that she recognized her grandfather's influence on religious questions. That is upbringing and a later recollection reported by the museum, not a confession of hers read here. No sentence of hers on God was read."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "Perrin says she owed her atheism to her grandfather. That is the biographer's word. No sentence of hers was read that says there is no God. ATHE is the candidate and is not coded from this page alone."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
-    - {code: ATHE, reason: "Later pages call her an atheist. No sentence of hers was read. Not coded."}
+    - {code: ATHE, reason: "Perrin says she owed her atheism to her grandfather. No sentence of hers was read. Not coded."}
     - {code: CHRIST, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "No sentence of hers on where God is, or that there is no God, was read. The Nobel pages do not discuss religion."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Perrin says she owed her atheism to her grandfather, a convinced freethinker, and that it was later expressed as anticlericalism. That is his report. No sentence of hers was read that says where God is, or that there is no God.", note: "The biographer's word is the evidence, and it is not her sentence."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, support: corroborated, cites: [{source: S1, locator: "synthesis of new radioactive elements"}, {source: S2, locator: "created artificially"}], how_known: "Scored on the account of nature (P6). She is a scientist (P30): artificial radioactivity is a result about a natural process. No sentence of hers was read that says the order of nature has no exceptions. P35: the work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the radioactivity work is read as an exceptionless account, B is 4. The Nobel pages do not say that.", cites: [{source: S2, locator: "1934"}]}], rationale: "Leans LIO, from the work alone: artificial production of a radioactive element is a result about nuclear change. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "The pages read do not rank revelation against observation."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). She does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is unknown. The test needs A (P4, P19).", note: "She would not plot."}
-  statements: []
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "She would not plot."}
+  statements:
+    - text: "It was to her grandfather, a convinced freethinker, that Irène owed her atheism, later politically expressed as anticlericalism."
+      cites: [{source: S4, locator: "owed her atheism"}]
+      context: "Francis Perrin, Complete Dictionary of Scientific Biography, hosted by Encyclopedia.com. He is describing her, not quoting her."
+      axes: [A_locus]
+      kind: "reported speech"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "A biographer's report. It cannot score A on its own."
   changes_over_life: []
-  coder_notes: "Coder's call: A stays unknown. No sentence of hers on God was read. B is 3 at 0.5 from the radioactivity work. She would not plot."
+  coder_notes: "Coder's call: A moves from unknown to below the bar. Perrin's atheism line is not her sentence. B is 3 at 0.5 from the radioactivity work. She would not plot."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -143,7 +152,7 @@ review:
     - "The roster spelling is Irene Joliot-Curie. The Nobel pages use Irène."
     - "A Musée Curie blog was read for the upbringing. It was not used as her confession."
   open_questions:
-    - "A sentence of hers on God. That would move A."
+    - "A sentence of hers that denies God, or that places God. Perrin's report does not score A."
     - "A sentence of hers on whether events have exceptions."
 
 sources:
@@ -167,6 +176,16 @@ sources:
     reliability_note: "The Nobel facts page."
     source_quality: "reference entry"
     used_for: [identity, basics, contribution, timing, institutions, collaborators]
+  - id: S4
+    type: secondary
+    kind: encyclopedia
+    author: "Francis Perrin"
+    citation: "Perrin, Francis. 'Joliot-Curie, Irène.' Complete Dictionary of Scientific Biography. Encyclopedia.com. 'It was to her grandfather, a convinced freethinker, that Irène owed her atheism, later politically expressed as anticlericalism.' https://www.encyclopedia.com/people/history/middle-eastern-history-biographies/irene-joliot-curie"
+    url: "https://www.encyclopedia.com/people/history/middle-eastern-history-biographies/irene-joliot-curie"
+    accessed: 2026-12-31
+    reliability_note: "A signed dictionary entry. The atheism line is Perrin's report. Not used to score A."
+    source_quality: "reference entry"
+    used_for: [worldview]
   - id: S3
     type: secondary
     kind: database
@@ -185,7 +204,7 @@ sources:
 
 ## Summary
 
-Irène Joliot-Curie was born on 12 September 1897 in Paris and died there on 17 March 1956 [S1] [S2]. With Frédéric Joliot she produced artificial radioactivity [S1] [S2]. No sentence of hers on God was read. A stays unknown. B is 3 at 0.5 from the work. She would not plot. The chart image was not redrawn.
+Irène Joliot-Curie was born on 12 September 1897 in Paris and died there on 17 March 1956 [S1] [S2]. With Frédéric Joliot she produced artificial radioactivity [S1] [S2]. Perrin says she owed her atheism to her grandfather [S4]. That is not her sentence. A stays below the bar. B is 3 at 0.5 from the work. She would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -201,7 +220,7 @@ Daughter of Pierre and Marie Curie [S1]. Doctor of Science in 1925 [S1].
 
 ## Adult working worldview
 
-The Nobel pages do not state a locus. A stays unknown. B is 3 at 0.5. She would not plot.
+Perrin reports atheism [S4]. No sentence of hers was read. A stays below the bar. B is 3 at 0.5. She would not plot.
 
 ## Heritage (context only)
 
@@ -221,4 +240,5 @@ A sentence of hers on God.
 
 ## Research log
 
+- 2026-12-31: Read Perrin's Dictionary of Scientific Biography entry on Encyclopedia.com. The atheism line is his report. A moves to below the bar.
 - 2026-12-26: Read the Nobel biographical note and the facts page. A Musée Curie blog was read and not used as her confession. A stays unknown. B is 3 at 0.5. The chart image was not redrawn.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Dunikowska's account of a 1926 conversation with Rudolf Stern. Haber is reported to have said he no longer felt any ties to the Jewish religion. That is Stern's recollection, printed by a later writer. It does not place or deny God. A moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids article by William B. Jensen. A UNKNOWN: no sentence of his on God was read. The conversion reported by historians was not used, because those pages were not the life source and no sentence of his was opened. B 3 at 0.5 from the ammonia synthesis (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -78,22 +79,31 @@ worldview:
   working_years: {value: "1908-1933", certainty: 0.7, cites: [{source: S1, locator: "1908"}, {source: S1, locator: "1933"}], how_known: "From the ammonia work to the resignation from the institute in 1933. He died in 1934."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The article does not say how science stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It names a Jewish family of birth and does not give a sentence of his on God. Historians' pages on a conversion were seen in search and were not used: no sentence of his was opened."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "Dunikowska reports that in 1926 he told Rudolf Stern he no longer felt any ties to the Jewish religion. Stern's recollections were not opened. The sentence, as printed, does not confess a church and does not deny God."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: JUDA, reason: "The family of birth. The article does not give an adult confession. Not scored."}
-    - {code: CHRIST, reason: "A conversion is reported by historians whose pages were not used here. Not scored."}
+    - {code: CHRIST, reason: "A baptism is reported. The 1926 recollection, as printed, is about leaving ties to the Jewish religion, not a confession of Christ. Not scored."}
     - {code: ATHE, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not say where God is, or that there is no God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1926 recollection, as printed by Dunikowska, says he no longer felt any ties to the Jewish religion. That is about a tie. It does not say where God is, or that there is no God. Stern's text was not opened.", note: "The printed recollection is the evidence, and it is not a locus."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "ammonia"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the ammonia work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the synthesis is read as an exceptionless account of that reaction, B is 4. The article does not say that, and the papers were not opened.", cites: [{source: S1, locator: "1908"}]}], rationale: "Leans LIO, from the work alone: nitrogen and hydrogen combine under stated physical conditions. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
-  statements: []
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
+  statements:
+    - text: "I considered myself a hundred per cent German and under the impact of philosophy and science, of the whole rational temper of the word, no longer felt any ties to the Jewish religion"
+      cites: [{source: S3, locator: "Jewish religion"}]
+      date: "1926"
+      context: "Dunikowska, reporting a 1926 conversation with Rudolf Stern. The footnote cites Stern, Fritz Haber: Personal Recollections, Leo Baeck Yearbook 8 (1963). Stern's text was not opened. The PDF prints 'word' where the sense may be 'world'."
+      axes: [A_locus]
+      kind: "reported speech"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "Reported speech. It cannot score A on its own."
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay unknown. The Jewish birth is heritage. A conversion reported by historians was not used, because no sentence of his was opened. Coder's call: B 3 at 0.5 from the work. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A moves from unknown to below the bar. The 1926 recollection does not place or deny God. B is 3 at 0.5 from the work. He would not plot."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -146,7 +156,7 @@ review:
     - "The ammonia papers were not opened."
     - "Historians' accounts of a conversion and of a late return were seen in search and were not used. No sentence of his was opened."
   open_questions:
-    - "A sentence of his on God, or on a conversion. That could score A or the code."
+    - "Open Stern's 1963 recollections. A sentence that places or denies God could score A."
     - "Open a paper on the ammonia synthesis for a sentence on whether events have exceptions."
 
 sources:
@@ -160,6 +170,16 @@ sources:
     reliability_note: "A signed Britannica article. One source for the life facts, so those stay at 0.7. Used for the life and the work. Not used for a worldview score."
     source_quality: "reference entry"
     used_for: [identity, basics, contribution, childhood, heritage, timing, institutions, collaborators]
+  - id: S3
+    type: secondary
+    kind: "journal article"
+    author: "Magda Dunikowska and Ludwik Turko"
+    citation: "Dunikowska, Magda, and Ludwik Turko. 'Fritz Haber: The Damned Scientist.' Angewandte Chemie International Edition, 2011. The 1926 recollection is printed from Stern. PDF. https://www.pmf.unizg.hr/_download/repository/10_Dunikowska_Haber.pdf"
+    url: "https://www.pmf.unizg.hr/_download/repository/10_Dunikowska_Haber.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A scholarly article. The 1926 sentence is reported from Stern. Stern's text was not opened. Not used to score A."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
   - id: S2
     type: secondary
     kind: database
@@ -178,7 +198,7 @@ sources:
 
 ## Summary
 
-Fritz Haber was born on 9 December 1868 in Breslau and died on 29 January 1934 in Basel [S1]. By 1908 he had shown that ammonia could be made from nitrogen and hydrogen under high pressure with a catalyst [S1]. No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the work. He would not plot. The chart image was not redrawn.
+Fritz Haber was born on 9 December 1868 in Breslau and died on 29 January 1934 in Basel [S1]. By 1908 he had shown that ammonia could be made from nitrogen and hydrogen under high pressure with a catalyst [S1]. A 1926 recollection says he no longer felt ties to the Jewish religion [S3]. That is reported speech, and it does not place God. A stays below the bar. B is 3 at 0.5 from the work. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -194,7 +214,7 @@ A German Jewish family in Breslau [S1]. That does not set the adult code.
 
 ## Adult working worldview
 
-No sentence of his on God was read. A is unknown. The ammonia work supports B 3 at 0.5. He would not plot.
+The 1926 recollection does not place or deny God [S3]. A stays below the bar. The ammonia work supports B 3 at 0.5. He would not plot.
 
 ## Heritage (context only)
 
@@ -214,4 +234,5 @@ A sentence of his on God. The ammonia papers.
 
 ## Research log
 
+- 2026-12-31: Read Dunikowska and Turko on the 1926 conversation with Stern. Stern's text was not opened. A moves to below the bar.
 - 2026-12-26: Read the Britannica Kids article by William B. Jensen. Historians' pages on a conversion were seen in search and were not used. The papers were not opened.
