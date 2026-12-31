@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch D)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Searched Heath's Works of Archimedes text for god, gods, and divine. No sentence of his on the gods was found. Plutarch's 'divinely possessed' is Plutarch's phrase. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-23, by: "Grok Bot", summary: "Deepen pass D1 (queue #8). P47 source_quality on every source. Added Heath Works of Archimedes (1897; S3 scholarly edition) and Method supplement (1912; S4): own postulates/propositions for statics and hydrostatics (Equilibrium I Posts. 1–7 and Props. 6–7; Floating Bodies I Post. 1 and Prop. 2). B_cause stays 3 @ 0.5 (P16 Hilbert / P35: lawful physical regularities, no no-exception claim) but basis inference_from_work → written_profession; support single → corroborated (S3+S1). A_locus stays UNKNOWN after Heath treatises/prefaces, Method, Sand-Reckoner, MacTutor, and DSB (S5 Clagett via Complete Dictionary of Scientific Biography): no god/divine statement of his. Basics dual-sourced MacTutor+DSB (full_name, birth/death dates and places → 1.0). Chart: still unplotted (A UNKNOWN; B faded @ 0.5). No fallacy_catalog (Jason 2026-10-23). Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch D, order P32: F 5, rank 8). Basics and works from MacTutor (O'Connor and Robertson). No statement by Archimedes on gods, religion or the order of nature was found; the surviving works are mathematical and mechanical treatises. primary_system UNKNOWN; B_cause 3 at 0.5 from working science (P24, P35; alternative 4); A, C, D UNKNOWN; E BELOW_THRESHOLD (P19); mid_basin UNKNOWN. Draft, not reviewed."}
@@ -287,4 +288,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Form presen
 ## Research log
 
 - 2026-10-15: Read MacTutor. Britannica blocked (Cloudflare). Web search for his religious views found nothing citable.
+- 2026-12-31: Searched the Heath Works text for god, gods, and divine. No sentence of his was found. A stays unknown.
 - 2026-10-23: Deepen D1 (queue #8). Heath Works (S3) and Method (S4); DSB via encyclopedia.com (S5). B support single → corroborated; A stays UNKNOWN. P47 labels. No fallacy_catalog (Jason 2026-10-23).
