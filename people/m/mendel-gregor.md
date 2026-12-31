@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z10; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Heredity article that quotes Zumkeller on the sermon notes: the natural and the supernatural must unite. Folia Mendeliana was not opened. The sermon remains an undated secondary quotation. A stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #165, F 3, rank 174). Goals: open A if primary sermon/letters allow; corroborate CHRIST/B; do not force plot without A. Hunt: Orel/Zumkeller Easter Predigtskizze still only as secondary (Der Imkerfreund 1972 / Graney PDF / Wikiquote from 1970 Brno symposium; Folia Mendeliana cited on teaching sites but volumes unread). Undated; Richter/ldysinger place it in abbot/latter years → after 1865 span. Standing rule: do not score A from undated after-span secondary sermon quotes without primary check → A stays UNKNOWN. Lebenslauf 17 Apr 1850 (Mrs Hugo Iltis tr.; ldysinger / Orel quotations): 'His circumstances decided his vocational choice' — own words on economic entry (corroborates BELOW alt; does not reverse CHRIST office+faith reconstruction). Nägeli letters 1866–1873 (Piternick tr., Genetics 1950 / ESP PDF of Correns 1905): 3 July 1870 — Hieracium vs Pisum 'manifestation of a higher, more fundamental, law'; 27 Sept 1870 — Hieracium 'exception' to Gärtner pollen claim 'must find a natural explanation' (anomaly in florets, not a no-miracle / exceptionless-nature claim). B stays 3 @0.5 alt 4 (P35 not lifted to 4); basis → written_profession; support corroborated (Versuche + Nägeli). CHRIST stays @0.5 scholarly_reconstruction (Richter + office; Iltis economic motive now tied to Lebenslauf). E UNKNOWN→BELOW_THRESHOLD (P19 scientist). mid UNKNOWN (no A). Chart-moving NO. P47 source_quality; P48; P49; P50 Wikipedia. No fallacy_catalog; no figures/ (parent refreshes per Jason t223u). Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z10 audit fix (FAIL; v8's call on the auditor's advice, P30 #1): dated by the public readings of 8 February and 8 March 1865 (Sitzungs-Berichte of the same volume), not the 1866 printing. Span 1866 -> 1865, age 44 -> 43. Not plotted."}
@@ -352,3 +353,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Combinatori
 
 - 2026-10-19: Britannica (Olby); DTA Versuche; Richter 2015; Graney sermon excerpt.
 - 2026-10-24 (D1): Nägeli letters (ESP/IA Piternick PDF); Nogler Hieracium PMC; Lebenslauf (ldysinger/Iltis tr.); Wikipedia dual bio; Wikiquote Talk Iltis/Zumkeller; Folia Mendeliana still unread. No figures/.
+- 2026-12-31: Read the Heredity quotation of the sermon notes. Folia Mendeliana was not opened. A stays unknown. He would not plot.

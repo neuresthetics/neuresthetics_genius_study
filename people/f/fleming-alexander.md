@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z2; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Maurois, The Life of Sir Alexander Fleming, in an archive text. The whisper lines are printed as a chapter epigraph and signed Rudyard Kipling. The Oklahoma sentence that God wanted penicillin is introduced as a story he is said to have told, and Maurois says it is probably true. Neither is his own scored sentence. A stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #139): opened Nobel Lecture 'Penicillin' (11 Dec 1945) in primary PDF — chance observation / bacteriologist account; no God, church, faith, or providence. A stays UNKNOWN (V3: Oklahoma God-wanted-penicillin still Maurois second-hand; Christian Heritage 'I thank God' / Kipling-whisper lines remain unverified second-hand). primary_system stays UNKNOWN (CHRIST lead only). B stays 3 @0.5 (P35/P16: Nobel is discovery narrative, not explicit cause-order talk; alt 4 kept; support single→corroborated via S1+S6). mid UNKNOWN; still not plotted. P47 source_quality; P50 Wikipedia EN dual bio (birth/death agree with Britannica). 1929 paper PDF blocked this pass (still bibliographic). No figures/; no fallacy_catalog."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z3 audit note: S5 now cites the PMC record (PMCID PMC2048009; the 1929 article has no PMID or DOI in PubMed Central; the 2001 WHO Bulletin reprint is PMID 11545337) instead of a search link. Values unchanged."}
@@ -298,3 +299,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No data for
 
 - 2026-10-19: Read Britannica (Brown) and searched Maurois's Life.
 - 2026-10-24: Deepen D1 — Nobel Lecture PDF (NobelPrize.org) in full; Wikipedia EN dual bio; 1929 PMC PDF blocked; Christian Heritage / 'I thank God' quotes left unscored (V3).
+- 2026-12-31: Read Maurois chapter 9 and the Oklahoma story. The whisper lines are Kipling. A stays unknown. He would not plot.
