@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B moves from 3 at 0.5 to 2 at 0.7. Tetrabiblos I.3, in Robbins's English, says the heavenly motions follow divine unchangeable destiny, and that earthly change is governed by chance and natural sequence, with some events averted when an opposing cause interferes. Alternative 3 if chance and aversion are only limited exceptions. A stays 1 at 0.5. mid_basin stays below the bar because A is 0.5. He would plot faded. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from MacTutor and Britannica Kids. The Almagest preface, in Toomer's translation, says the first cause of the first motion can be thought of as an invisible and motionless deity, completely separated from perceptible reality. A 1 at 0.5. B 3 at 0.5 from the astronomy. Would plot faded and hollow. Draft, not reviewed."}
 
 identity:
@@ -84,11 +85,11 @@ worldview:
     - {code: ATHE, reason: "Against: the preface treats the unmoved deity as the object of theology."}
   lio_axes:
     A_locus: {value: 1, basis: written_profession, certainty: 0.5, support: single, cites: [{source: S3, locator: "invisible and motionless deity"}], how_known: "Almagest I.1, Toomer. The deity is invisible, motionless, and completely separated from perceptible reality, somewhere up in the highest reaches. The sentence is 'can be thought of as', so not 0.7. Alternative 0 if that separation is the full transcendent pole. Alternative BELOW_THRESHOLD if the sentence only reports Aristotle's scheme.", alternatives: [{value: 0, note: "If completely separated from perceptible reality is a person outside the world, A is 0. The preface says deity, not a person, and the verb is 'can be thought of'.", cites: [{source: S3, locator: "completely separated"}]}, {value: BELOW_THRESHOLD, note: "If the preface only restates Aristotle and does not adopt the deity, A stays below the bar.", cites: [{source: S3, locator: "Aristotle divides"}]}], rationale: "Leans to a transcendent cause. Invisible, motionless, separated from perceptible reality, placed in the highest reaches. Not A 0 as the value: the wording is hypothetical, and the preface does not call the deity a person. Not A 3 or 4: the deity is separated from perceptible reality, not identified with the world."}
-    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, support: corroborated, cites: [{source: S1, locator: "epicycles"}, {source: S2, locator: "regular, uniform, circular motions"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). The Almagest treats the heavenly motions as combinations of regular motions. The preface says the heavens are eternally unchanging. He does not say events have no exceptions, so not 4. P35: the work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the regular circular motions are read as an exceptionless account of the heavens, B is 4. The pages do not say that.", cites: [{source: S2, locator: "uniform, circular motions"}]}], rationale: "Leans LIO, from the work: the planetary theory is a regular account of the heavenly motions. Not a no-exception statement, so not B 4."}
-    C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was scored. The Tetrabiblos was not opened."}
+    B_cause: {value: 2, basis: written_profession, certainty: 0.7, support: single, cites: [{source: S5, locator: "chance and natural sequence"}], how_known: "Scored on the account of nature (P6). Tetrabiblos I.3 says the heavenly motions follow divine unchangeable destiny, and that earthly change is subject to a mutable fate and governed by chance and natural sequence. Events that are not irresistible can be averted. The web copy of Robbins is not 1.0, and a named alternative keeps the cap at 0.7. The Tetrabiblos refers to the Almagest as already written, so it is not earlier than the span. No change of view is documented (P31). Alternative 3 if chance and aversion are limited exceptions inside one lawful order.", alternatives: [{value: 3, note: "If the heavenly destiny is the account, and chance plus aversion are only limited exceptions, B is 3. He says earthly change is governed by chance, and that some events are easily averted.", cites: [{source: S5, locator: "easily averted"}]}], rationale: "Mixed, and lawfulness that covers only part of nature: the heavens move by unchangeable destiny, and earthly events admit chance, a mutable fate, and causes that can interfere. Not B 4: he denies that separate events are fixed by necessity with no other cause able to interfere. Not B 3: chance and aversion are not stated as one limited exception."}
+    C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was scored. Tetrabiblos I.1-3 was read for the account of events, and it does not state a ledger of persons."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.5, cites: [{source: S3, locator: "guesswork than knowledge"}], how_known: "The preface. Mathematics gives sure knowledge. Theology remains a division, and mathematics can help it. Alternative 3 if calling theology guesswork leaves it no say.", alternatives: [{value: 3, note: "If theology as guesswork has no remaining authority, D is 3. He still treats theology as a division that mathematics can help.", cites: [{source: S3, locator: "help theology"}]}], rationale: "D 2: mathematics decides the heavenly theory, and theology keeps the unmoved cause as its object. Neither is said to cancel the other. Certainty 0.5 because the preface ranks kinds of knowledge, and a reading that theology has no say is live."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The preface says mathematics is an attribute of all existing things, mortal and immortal. That is the subject of mathematics, not a statement that one causal order covers every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1 at 0.5. B is 3 at 0.5. The true branch needs both at 0.7 (P4).", note: "He would plot faded and hollow."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1 at 0.5. B is 2 at 0.7. The true branch needs A at 0.7 and B at least 3 (P4). A is under that bar.", note: "He would plot faded. If A later reaches 0.7, the test would have no branch, because B is 2. That was not decided."}
   statements:
     - text: "Now the first cause of the first motion of the universe, if one considers it simply, can be thought of as an invisible and motionless deity; the division [of theoretical philosophy] concerned with investigating this [can be called] 'theology', since this kind of activity, somewhere up in the highest reaches of the universe, can only be imagined, and is completely separated from perceptible reality."
       cites: [{source: S3, locator: "invisible and motionless deity"}]
@@ -108,8 +109,16 @@ worldview:
       verified_against: "scholarly edition"
       verified_on: 2026-12-26
       note: "Same PDF. The sentence ranks theology and physics below mathematics as knowledge."
+    - text: "Rather is it true that the movement of the heavenly bodies, to be sure, is eternally performed in accordance with divine, unchangeable destiny, while the change of earthly things is subject to a natural and mutable fate, and in drawing its first causes from above it is governed by chance and natural sequence."
+      cites: [{source: S5, locator: "Book I, chapter 3"}]
+      context: "Tetrabiblos, Book I, chapter 3, on why foreknowledge can still be useful. The book refers to the Almagest as already given to Syrus. A year is not fixed in the pages read. Robbins's English. He has said that separate events are not fixed by an irrevocable divine command with no other cause able to interfere."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Read in the LacusCurtius copy of Robbins's Loeb translation. The Greek was not compared. A second web copy of the same translation prints 'rate' where this copy prints 'fate'. The two copies are one translation, so B stays single-source."
   changes_over_life: []
-  coder_notes: "Coder's call: A is 1 at 0.5. The deity is separated from perceptible reality, and the sentence is hypothetical. B is 3 at 0.5 from the astronomy. The code stays below the bar. He would plot faded and hollow. The Tetrabiblos was not opened. The chart image was not redrawn."
+  coder_notes: "Coder's call: A is 1 at 0.5. The deity is separated from perceptible reality, and the sentence is hypothetical. B is 2 at 0.7 from Tetrabiblos I.3. The code stays below the bar. He would plot faded. The chart image was not redrawn."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -122,8 +131,8 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "127-150", certainty: 0.5, cites: [{source: S1, locator: "AD 127"}, {source: S2, locator: "about 150 ce"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 50, certainty: 0.5, cites: [{source: S2, locator: "c. 100 ce"}, {source: S2, locator: "about 150 ce"}], how_known: "150 minus 100, no month adjustment (P30). Both years are approximate. If the birth year is 85, the age is 65."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "B is an inference from the work. A is 1, not 3 or 4."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "No statement was scored at 3 or 4. B is an inference.", certainty: 0.7, cites: [{source: S3, locator: "invisible and motionless deity"}], how_known: "The preface."}
+  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "B is 2, not 3 or 4. A is 1, not 3 or 4."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "No statement was scored at 3 or 4. B is 2.", certainty: 0.7, cites: [{source: S5, locator: "chance and natural sequence"}], how_known: "The Tetrabiblos."}
   worldview_during_major_work: {value: "The preface is part of the Almagest, inside the span. The deity sentence is hypothetical.", certainty: 0.5, cites: [{source: S3, locator: "Book I"}], how_known: "The preface."}
 
 lane_b:
@@ -158,9 +167,10 @@ review:
   data_quality_flags:
     - "Birth and death years differ between MacTutor and Britannica Kids."
     - "The preface was read in a web PDF of Toomer's translation. The Greek was not compared."
-    - "The Tetrabiblos was not opened."
+    - "Tetrabiblos I.1-3 was read in Robbins's English. The Greek was not compared. A second web copy of the same translation differs on one word."
   open_questions:
     - "A sentence in the Tetrabiblos, or elsewhere, that confesses the deity in the first person. That could raise A or the code."
+    - "If A later reaches 0.7 while B stays 2, mid_basin would have no branch. That was not decided."
     - "Whether the hypothetical wording should leave A below the bar. The alternative is named."
 
 sources:
@@ -205,6 +215,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Ptolemy, translated by F. E. Robbins"
+    year: 1940
+    citation: "Ptolemy. Tetrabiblos. Translated by F. E. Robbins. Loeb Classical Library. Harvard University Press, 1940. Book I, chapters 1-3. LacusCurtius copy: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1A%2A.html"
+    url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1A%2A.html"
+    accessed: 2026-12-31
+    reliability_note: "Robbins's Loeb translation, read in a web copy. Britannica's scholars article, by Alexander Raymond Jones, attributes the Tetrabiblos to Ptolemy. The Greek was not compared. One translation, so not a second source."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Ptolemy
@@ -213,7 +234,7 @@ sources:
 
 ## Summary
 
-Ptolemy was born in Egypt. MacTutor says about AD 85, and Britannica Kids says about 100 [S1] [S2]. He died at Alexandria. MacTutor says about 165, and Britannica Kids says about 170 [S1] [S2]. The Almagest is the lasting work [S1] [S2]. In the preface he says the first cause of the first motion can be thought of as an invisible and motionless deity, completely separated from perceptible reality [S3]. A is 1 at 0.5. B is 3 at 0.5 from the astronomy. He would plot faded and hollow. The chart image was not redrawn.
+Ptolemy was born in Egypt. MacTutor says about AD 85, and Britannica Kids says about 100 [S1] [S2]. He died at Alexandria. MacTutor says about 165, and Britannica Kids says about 170 [S1] [S2]. The Almagest is the lasting work [S1] [S2]. In the preface he says the first cause of the first motion can be thought of as an invisible and motionless deity, completely separated from perceptible reality [S3]. A is 1 at 0.5. B is 2 at 0.7 from the Tetrabiblos. He would plot faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -229,7 +250,7 @@ The pages say almost nothing of the childhood [S2].
 
 ## Adult working worldview
 
-The deity is invisible, motionless, and separated from perceptible reality [S3]. A is 1 at 0.5. B is 3 at 0.5. He would plot faded and hollow.
+The deity is invisible, motionless, and separated from perceptible reality [S3]. The Tetrabiblos says the heavens follow unchangeable destiny, and that earthly change is governed by chance and natural sequence [S5]. A is 1 at 0.5. B is 2 at 0.7. He would plot faded.
 
 ## Heritage (context only)
 
@@ -250,3 +271,4 @@ A first-person confession of the deity. Whether the hypothetical wording should 
 ## Research log
 
 - 2026-12-26: Read MacTutor, Britannica Kids, and Toomer's Almagest I.1 in a web PDF. The deity sentence scored A at 1 and 0.5. B is from the astronomy. The Tetrabiblos was not opened. The chart image was not redrawn.
+- 2026-12-31: Read Tetrabiblos I.1-3 in Robbins's English, and Britannica's attribution of the book to Ptolemy. B moves from 3 at 0.5 to 2 at 0.7. A stays 1 at 0.5. He would plot faded. The chart image was not redrawn.

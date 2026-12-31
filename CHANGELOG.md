@@ -1,6 +1,13 @@
 # Changelog
 
 
+## 2026-12-31 — Faded-point review, second pass (Grok Bot)
+
+- Benjamin Franklin: B moves from 3 at 0.5 to 2 at 0.7. The 1732 Junto paper says the Deity sometimes interferes by particular Providence and sets aside the course of nature. The 19 August 1784 letter to Strahan says the war needed the interposition of Providence. Two private documents. primary_system moves from below the bar to CLTHEI at 0.7. mid_basin is TODO: A is 0 and B is 2, so the test has no branch. That was not decided. He would plot dark and hollow.
+- Ptolemy: B moves from 3 at 0.5 to 2 at 0.7. Tetrabiblos I.3, in Robbins's English, says the heavens follow unchangeable destiny, and that earthly change is governed by chance and natural sequence. A stays 1 at 0.5. He would plot faded.
+- Checked, no score change: Ahmed Zewail (the 2004 lecture says every observer meets the same natural laws, and he stops before calling entropy a fundamental law), Jocelyn Bell Burnell (the lecture and the BBC interview still do not say the laws have no exceptions), Eric Kandel (the 2018 interview page says it is paraphrased, and he allows some randomness), Edmund Husserl (the German of Ideas I, section 58, agrees with the English, and the section still suspends God), Hans Eysenck (Psychology is About People rejects strong determinism and does not state an exceptionless order), Linus Torvalds (Just for Fun does not state an exceptionless order of nature).
+- Counts if the charts were refreshed, without redrawing them: 149 plotted (74 dark, 75 faded) and 305 not scorable. README counts were not changed. The face strip and the brain-mountain image were left as they were.
+
 ## 2026-12-31 — Faded-point review (Grok Bot)
 
 - Jean-Paul Sartre: B stays 3. Certainty moves from 0.5 to 0.7. A second Barnes copy of Being and Nothingness agrees on the causal-order sentence and the gravitation sentence. The two copies are one translation, so B stays single-source. He would plot dark and hollow.
