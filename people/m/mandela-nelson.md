@@ -7,8 +7,9 @@ record:
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch V)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 25 March 1979 letter to Zindzi in a web copy of Conversations with Myself. He says he does not like miracles that always occur in distant lands, especially if they are not capable of scientific explanation. That is one private letter, and dislike is not a statement that events have no exceptions. B stays unknown. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #120 / F4 rank 121). Goals: raise A if corroborating own-voice locus; keep B UNKNOWN unless true P16; open Long Walk / letters / Methodist speeches. Opened Long Walk to Freedom ebook PDF (S7; ACT Rwanda repository of Little, Brown 1994/95): 'Though I am a Methodist, I would attend each different religious service' (Robben Island); 'I told them that I was a Christian and had always been a Christian' + Christ/moneylenders (Pollsmoor, Washington Times editors visit, mid-1980s event). Methodist Conference Umtata 18 Sep 1994 (S8, Wayback ANC): 'personal home-coming, both in the physical and spiritual sense'; spiritual association with Methodist Church. Methodist Triennial Durban 17 Jul 1998 (S9): 'my church'; 'God who did not tolerate oppression' framed as what religious organisations taught (after span). Villa-Vicencio, The Spirit of Freedom (S10; interviews 1992/early 1993, in-span): 'person and his or her God'; 'humankind made in the image of God. This is a God who, if I understand the Bible correctly, requires us…'. CHRIST 0.5→0.7 (written_profession; support corroborated). A 1 0.5→0.7 (support corroborated; Moria S5 + Villa-Vicencio S10 locus; LWTF Christ-as-agent). B stays UNKNOWN (ruling V1; Scheffler science-bolsters-religion appeal ≠ P16; struggle 'not a miracle' remains political lead). Mid UNKNOWN. Chart-moving NO. P47 on S1–S10. Wikipedia EN (S11, P50). No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch V (gs_982cb8e_V run 1): ruling V1 (v8's call on the auditor's advice; RQ-AU1 does not extend to prayers for peace): MA5, B BELOW_THRESHOLD -> UNKNOWN, readings 1 and 3 kept as leads; MA6, mid_basin BELOW_THRESHOLD -> UNKNOWN. Notes: Forster's 'just an ordinary person' labelled a secondary quotation; primary_system how_known gives the P42 reason the speech counts. Still not plotted."}
@@ -121,7 +122,7 @@ worldview:
       how_known: "Deepen D1: two independent in-span own-voice locus sources (S5 written profession; S10 recorded interview) plus LWTF Christ-as-agent. Distinct source ids → corroborated (P48). Contested (campaign speech + interview-book framing), so 0.7 not 1.0."
       alternatives:
         - {value: BELOW_THRESHOLD, note: "Liturgical / campaign God-talk; humanism reading (S4).", cites: [{source: S4, locator: "'African Christian humanism'"}]}
-    B_cause: {value: UNKNOWN, how_known: "Deepen D1: not a scientist (P30); no own-voice P16 nature-order claim found. Ruling V1 stands: peace prayers ≠ B. Checked and off-point: (1) Moria 'not a miracle' / struggle outcome (S5) — politics, not nature; (2) LWTF Scheffler 'enlisted science to bolster his beliefs' — Mandela found the approach appealing, not a profession that nature is lawful; (3) Villa-Vicencio peace/religion remarks (S10) — morals and struggle, not physical order. Leads unchanged. Coder's call: UNKNOWN."}
+    B_cause: {value: UNKNOWN, how_known: "Deepen D1: not a scientist (P30); no own-voice P16 nature-order claim found. Ruling V1 stands: peace prayers ≠ B. Checked and off-point: (1) Moria 'not a miracle' / struggle outcome (S5) — politics, not nature; (2) LWTF Scheffler 'enlisted science to bolster his beliefs' — Mandela found the approach appealing, not a profession that nature is lawful; (3) Villa-Vicencio peace/religion remarks (S10) — morals and struggle, not physical order; (4) the 25 March 1979 letter to Zindzi says he does not like miracles that always occur in distant lands, especially if they are not capable of scientific explanation. That is one private letter, and dislike of a pulpit tale is not a statement that physical events have no exceptions. Leads unchanged. Coder's call: UNKNOWN."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing on reward and punishment of persons in his own view read (P19); 'attained immortality' is said of the Messiah."}
     D_authority: {value: UNKNOWN, how_known: "Nothing on revelation against observation read (P19)."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Scored on the world's order (P7). Lead only: prayers for blessings on South Africa; 'the Good News ... who chose all of humankind' is about salvation's scope (C, not E)."}
@@ -251,7 +252,7 @@ review:
   open_questions:
     - "Print Little, Brown page numbers for the Robben Island / Pollsmoor faith passages (ebook lacks print pagination)."
     - "Archival prison letters with theological locus (Prison Letters volume skimmed in search only)."
-    - "Any explicit P16 nature-order remark (low prior; not a scientist)."
+    - "Any explicit P16 nature-order remark (low prior; not a scientist). The 1979 letter dislikes distant miracles and does not settle B."
 
 sources:
   - id: S1
@@ -354,6 +355,17 @@ sources:
     reliability_note: "Published interview book; Mandela's answers appear in quotation. In-span (1992/early 1993). Kind = published work by the subject; source_quality nearest newspaper interview for Q&A."
     source_quality: "newspaper interview"
     used_for: [worldview]
+  - id: S12
+    type: primary
+    kind: letter
+    author: "Nelson Mandela"
+    year: 2010
+    citation: "Mandela, Nelson. Letter to Zindzi Mandela, 25 March 1979. Printed in Conversations with Myself. Web PDF: https://ndl.ethernet.edu.et/server/api/core/bitstreams/c0a8091d-e0bd-4011-a422-bfbf0b69401a/content 'My one difficulty about that sermon is that I don't like miracles that always occur in distant lands; especially if they are not capable of scientific explanation.'"
+    url: "https://ndl.ethernet.edu.et/server/api/core/bitstreams/c0a8091d-e0bd-4011-a422-bfbf0b69401a/content"
+    accessed: 2026-12-31
+    reliability_note: "His prison letter, read in an unofficial web PDF of the published selection. The printed page was not compared. One private letter."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
   - id: S11
     type: tertiary
     kind: encyclopedia
@@ -411,3 +423,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 - 2026-10-19: Read Britannica, the Nobel biography and facts, Forster (2014) and the Moria address.
 - 2026-10-24: Deepen D1. Long Walk ebook [S7]; Methodist 1994 [S8] and 1998 [S9]; Villa-Vicencio Spirit of Freedom [S10]; Wikipedia EN [S11]. CHRIST 0.5→0.7; A 1 0.5→0.7; B UNKNOWN. Chart-moving NO.
+- 2026-12-31: Read the 25 March 1979 letter to Zindzi in a web copy of Conversations with Myself [S12]. He dislikes miracles in distant lands that are not capable of scientific explanation. B stays unknown. The chart image was not redrawn.
