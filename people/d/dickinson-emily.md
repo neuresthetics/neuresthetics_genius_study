@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read letter 785 to Louise and Frances Norcross, late November 1882. She says they do not know where her mother is, though so many tell them, and that she believes they shall be cherished by their Maker, the One who gave the earth. Beyond that, all is silence. That is still one private letter. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica scholars and the Poetry Foundation. The 1882 letter to the Norcross cousins says she believes they shall be cherished by their Maker, the One who gave the earth. That is one private letter. A stays below the bar. The poems were not scored. B stays unknown. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -252,3 +253,4 @@ A second letter that places the Maker.
 ## Research log
 
 - 2026-12-26: Read Britannica scholars, the Poetry Foundation page, and the Wikisource letters. The 1882 Maker sentence was found and left below the bar, because it is one private letter. The poems were not scored. A stays below the bar. B stays unknown. The chart image was not redrawn.
+- 2026-12-31: Re-read letter 785. The Maker sentence is still one private letter. A stays below the bar.

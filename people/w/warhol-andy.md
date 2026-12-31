@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Interview magazine reprint of the June 1977 conversation with Glenn O'Brien. Asked whether he believes in God, he says he guesses he does, and that he likes church. Asked whether he ever thinks about God, he says no. The guess does not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica Kids. A stays below the bar: in 1977 he says he guesses he believes in God, and the guess does not place God. B UNKNOWN. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -232,3 +233,4 @@ A sentence that places or denies God. The Philosophy book.
 ## Research log
 
 - 2026-12-26: Read Britannica Kids and the Interview magazine reprint of the June 1977 conversation. The Philosophy book was not opened.
+- 2026-12-31: Re-read the 1977 interview. He guesses he believes in God, and he does not place God. A stays below the bar.
