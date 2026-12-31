@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z9)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2024 Nobel interview transcript. He says belief in God seemed obvious nonsense, and that he was right. He does not state a rule for whether physical events have exceptions. B stays unknown under the standing rule that he is not listed as a scientist. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (skip catch-up 9/13): On Point WBUR 2025-01-10 (S4) corroborates atheist-family / school 'nonsense' own-voice; Wikipedia EN (S5) dual bio (P50). primary ATHE and A 4 stay at 0.5 with support corroborated (S2+S4; P48); after span → P20. B UNKNOWN held (RQ-Z9-1 / P33; no new lasting natural-system theory listed; no P16 own-voice). mid BELOW_THRESHOLD; not plotted. Chart-moving NO. P47 source_quality on all sources."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z9 audit (RQ-Z9-1, v8's call on the auditor's advice): not a scientist as listed; B stays UNKNOWN, not plotted. Leads added: prize motivation 'discoveries and inventions'; interview 'theory' and 'for discovering how the brain worked'."}
@@ -279,3 +280,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No data for
 
 - 2026-10-19: Read NobelPrize.org facts and interview transcript.
 - 2026-10-24: Deepen D1 — On Point WBUR 2025-01-10 transcript (S4); Wikipedia EN dual bio (S5). Searched for further own-voice God/religion and P16 nature-order remarks; no solid P16 found. Taxi-driver "I don't actually think there's a God" remains LinkedIn paraphrase of an unnamed talk — not used. Nobel podcast host paraphrase ("fake news" / "deluded") is third-party — not used to score. RQ-Z9-1 held. Local commit person file only.
+- 2026-12-31: Re-read the Nobel interview. No nature-order sentence. B stays unknown. He would not plot.
