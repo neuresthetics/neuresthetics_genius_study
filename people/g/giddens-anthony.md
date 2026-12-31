@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the BBC transcript of the 1999 Reith lecture on tradition. He says religion is normally associated with faith, a sort of emotional leap into belief, and he discusses fundamentalism as a way of defending belief. He does not say whether he believes in God, where God is, or that there is no God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica and the Berggruen Institute page. A UNKNOWN: no sentence of his on God was read. B UNKNOWN: the listed work is sociology. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -87,7 +88,7 @@ worldview:
     - {code: CHRIST, reason: "Not stated."}
     - {code: ATHE, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "The pages used do not give a sentence of his that says where God is, or that there is no God. The Reith lecture treats religion as a social fact.", note: "The Reith lecture was checked."}
+    A_locus: {value: UNKNOWN, how_known: "Re-read on 2026-12-31. The Reith lecture says religion is normally associated with faith, and it discusses fundamentalism as a way of defending belief (S3). It does not give a sentence of his that says where God is, or that there is no God.", note: "The Reith lecture was checked again."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). The listed lasting contributions are works of sociology, not a theory or result about physical or natural systems (P30). No sentence of his on whether events have exceptions was read."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -241,3 +242,4 @@ A sentence that places or denies God. The birthplace.
 ## Research log
 
 - 2026-12-26: Read Britannica, the Berggruen page, and the 1999 Reith lecture transcript.
+- 2026-12-31: Re-read the Reith lecture. Religion is discussed as other people's faith. A stays UNKNOWN.
