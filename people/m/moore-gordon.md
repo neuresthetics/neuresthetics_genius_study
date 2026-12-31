@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Computer History Museum oral history of 25 January 2008. The transcript has no sentence on God, religion, church, or faith. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article by Michael Aaron Dennis. A UNKNOWN: no sentence of his on God was read. B UNKNOWN: the chip work is treated as engineering, and no statement on whether events have exceptions was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -83,7 +84,7 @@ worldview:
     - {code: CHRIST, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not say where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not say where God is, or that there is no God. The 2008 Computer History Museum oral history, searched 2026-12-31, has no sentence on God.", cites: [{source: S3, locator: "idols or heroes"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). Coder's call: the listed contribution is an observation about chip manufacture, and the 1965 piece was not opened. No statement on whether events have exceptions was read."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -166,6 +167,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: primary
+    kind: other
+    author: "Gordon Moore"
+    year: 2008
+    citation: "Moore, Gordon. Oral history interviewed by Craig Addison. Computer History Museum, 25 January 2008. https://archive.computerhistory.org/resources/text/Oral_History/Moore_Gordon/Moore_Gordon_1.oral_history.2008.102658233.pdf"
+    url: "https://archive.computerhistory.org/resources/text/Oral_History/Moore_Gordon/Moore_Gordon_1.oral_history.2008.102658233.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A transcript of his oral history. Searched for God, religion, church, and faith. None found. Not used to score an axis."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Gordon Moore
@@ -211,3 +223,4 @@ A sentence of his on God. The 1965 article.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article by Michael Aaron Dennis. The 1965 article was not opened.
+- 2026-12-31: Read the 2008 oral history. No sentence on God. A stays UNKNOWN.

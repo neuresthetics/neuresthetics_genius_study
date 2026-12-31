@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Daily Press obituary. It says she was a member of Bethel AME Church and that the funeral was held there. Membership is not a sentence of hers on God. A circulating line, 'I am a Christian with room to spare,' had no source on the page that carried it, and it was not used. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the NASA biography by Margot Lee Shetterly and the NASA history page. Church membership from The Christian Recorder. A UNKNOWN: no sentence of hers on God was read. B UNKNOWN: the boundary-layer reports were not opened, and the NASA pages do not state a new result about nature. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -89,7 +90,7 @@ worldview:
     - {code: ATHE, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the NASA biography, the NASA history page, and The Christian Recorder. None quotes a sentence of hers that says where God is, or that there is no God. A later children's article that says God gave her a mind is the magazine's sentence, not hers, and was not used."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the NASA biography, the NASA history page, and The Christian Recorder. None quotes a sentence of hers that says where God is, or that there is no God. A later children's article that says God gave her a mind is the magazine's sentence, not hers, and was not used. The 2005 obituary records church membership and the funeral at Bethel AME Church. Membership is not a locus.", cites: [{source: S5, locator: "Bethel AME Church"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). The NASA pages name reports on boundary-layer effects. Those reports were not opened. The pages do not state a new theory or result about nature in her words. Katherine Johnson's trajectory work was held not to be a scientist contribution for the same kind of applied calculation. B stays unknown."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -206,6 +207,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: secondary
+    kind: other
+    author: "Daily Press"
+    citation: "Daily Press. Obituary of Mary Winston Jackson. Hampton, February 2005. Reprinted at https://www.legacy.com/us/obituaries/dailypress/name/mary-jackson-obituary?id=29565028"
+    url: "https://www.legacy.com/us/obituaries/dailypress/name/mary-jackson-obituary?id=29565028"
+    accessed: 2026-12-31
+    reliability_note: "A newspaper obituary. Used for church membership and the funeral. Not used to score an axis."
+    source_quality: "other"
+    used_for: [worldview, religion_conformity]
 ---
 
 # Mary Jackson
@@ -251,3 +262,4 @@ A sentence of hers on God. The 1958 report, if it states a result about nature.
 ## Research log
 
 - 2026-12-26: Read the NASA biography, the NASA history page, and The Christian Recorder. A children's magazine sentence about God was not used.
+- 2026-12-31: Read the Daily Press obituary. Church membership. An unsourced Christian quotation was not used. A stays UNKNOWN.

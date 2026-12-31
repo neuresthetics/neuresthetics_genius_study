@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Leslie Berlin's biography in a web PDF. Ann Bowers says neither of them could decide about God, and she reports him saying that some people who believe in God are good and some are not. That is her recollection, not a published sentence of his. A stays UNKNOWN. Scores unchanged. Would not plot. The printed book was not opened."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids students article. A UNKNOWN: no sentence of his on God was read. A later report that he became an agnostic was not used. B UNKNOWN: the integrated circuit is a device (P33). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -81,11 +82,11 @@ worldview:
   primary_system: {value: UNKNOWN, how_known: "Checked the Britannica Kids students article. It does not give a sentence of his on God. A later report that he became an agnostic was seen in search and was not used: it is not his sentence on the page used."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
-    - {code: AGNOS, reason: "A later report. Not his sentence on the page used. Not scored."}
+    - {code: AGNOS, reason: "Bowers says neither of them could decide about God. That is her recollection in Berlin's biography, not a published sentence of his. Not scored."}
     - {code: CHRIST, reason: "Not stated on the page used."}
     - {code: ATHE, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids students article. It does not say where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids students article. It does not say where God is, or that there is no God. Berlin reports Bowers saying they could not decide about God. That is reported speech.", cites: [{source: S3, locator: "could decide about God"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is an inventor under P33. The integrated circuit is a device. No statement on whether events have exceptions was read."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -172,6 +173,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: secondary
+    kind: "scholarly book"
+    author: "Leslie Berlin"
+    citation: "Berlin, Leslie. The Man Behind the Microchip: Robert Noyce and the Invention of Silicon Valley. Oxford University Press, 2005. Web PDF. https://jorgerodriguessimao.com/wp-content/uploads/2009/01/The-Man-Behind-the-Microchip.pdf"
+    url: "https://jorgerodriguessimao.com/wp-content/uploads/2009/01/The-Man-Behind-the-Microchip.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A web PDF of the biography. The printed book was not opened. The God sentences are Bowers's recollection. Not used to score an axis."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Robert Noyce
@@ -217,3 +228,4 @@ A sentence of his on God. A dated source for the circuit year.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids students article. A later agnostic report was not used.
+- 2026-12-31: Read Berlin's biography in a web PDF. Bowers's recollection is reported speech. A stays UNKNOWN.
