@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 2012 La Contra interview. She says that as a scientist she has no faith, and that she does not have to believe all the stories of the Bible. She does not deny God. A stays below the bar. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (catch-up 4/13; F3 rank 138). Goals: firm B; any A; do not force plot. Opened WINA Dec 2016 (S5, Pollak); Principia 16 Mar 2016 (S6); Mètode 18 Jun 2018 (S7); Wikipedia EN dual bio (S8, P50). Native name עדה יונת; birth name Ada Esther Lifshitz. A stays BELOW_THRESHOLD (P20): SINC 2010 + WINA 2016 distance science from biblical origin accounts and joke about Vatican/Darwin 'miracles', but no place/deny of a personal God and no explicit AGNOS suspension. primary_system stays BELOW_THRESHOLD (leads AGNOS, JUDA). B 3 stays @0.5 alt 4: basis inference_from_work → recorded_interview (Mètode: 'this is the law in life, in chemistry and in the world: the structure defines the function'; Nobel bio S2 principles of nature / mechanics guiding the process); support single → corroborated (S7+S2; P48). Certainty held at 0.5 under P16 Hilbert / P35 (no exception / no-exception claim). mid_basin BELOW_THRESHOLD. Chart-moving NO (A BELOW; B faded @0.5). Deceased 31 Aug 2026 (not living). P47 source_quality on S1–S8. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z1 audit fixes (blind audit /workspace/genius_study_audit/gs_8813a47_Z1/run1/): Z1-21: context line rewritten; 'Desconozco' is the interviewer's, not hers. No score changed."}
@@ -98,7 +99,7 @@ worldview:
     - {code: JUDA, reason: "Religious Jewish family (S2). Against: heritage, not her view; nothing read professes it."}
     - {code: ATHE, reason: "Rejected: nothing read denies God; WINA joke about miracles is irony about the Church, not a denial."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) The definition of God is 'above me' (S3, 2010); WINA 2016 does not place or deny a personal intervening God (S5). No locus stated (P20 agnostic rule)."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) The definition of God is 'above me' (S3, 2010). In 2012 she says that as a scientist she has no faith, and that she does not have to believe all the stories of the Bible. She does not deny God. WINA 2016 does not place or deny a personal intervening God (S5). No locus stated (P20)."}
     B_cause:
       value: 3
       basis: recorded_interview
@@ -332,4 +333,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 ## Research log
 
 - 2026-10-19: Read Britannica (Rogers), the Nobel autobiography and the 2010 SINC interview.
+- 2026-12-31: Read the 2012 La Contra interview. No faith as a scientist is not a denial of God. A stays below the bar.
 - 2026-10-24: Deepen D1 — WINA Dec 2016, Principia Mar 2016, Mètode Jun 2018, Wikipedia EN (P50). B basis → recorded_interview, support corroborated; A/primary stay BELOW. No figures/.

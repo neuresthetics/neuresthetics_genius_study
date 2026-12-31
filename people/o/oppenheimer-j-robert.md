@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 6
+  record_version: 7
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, fourth batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 1958 Princeton Seminary transcript. He says he does not use the word God. That is not a denial. A stays below the bar. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (fourth batch, RUNBOOK §1 order). Basics from Britannica (Rouzé) and the Institute for Advanced Study's page. Worldview: no statement of his on God or religion was read in a checkable source. His Los Alamos farewell speech (2 November 1945, Atomic Heritage Foundation excerpts) states a faith in the value of science; his 1965 televised interview (interview) recalls the Bhagavad Gita line at Trinity. primary_system BELOW_THRESHOLD (ETHCUL candidate, stub; HINDU rejected). B 4 at 0.5 from his working science (P6); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. His AIP oral-history interviews carry quotation limits and were not used. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit, batch 4 (two blind runs at b21655b). #164/#165 (run 2): '1965 interview' reworded as an interview recorded c. 1964 for NBC's The Decision to Drop the Bomb, broadcast 5 January 1965; new sources S6 (Paley Center catalogue record T79:0489: NBC, 5 January 1965, producer Fred Freed) and S7 (Wikiquote, a second pointer to the programme); statement date '1965' → '1965-01-05' with the recording date given as unknown (c. 1964); S4 citation, HINDU candidate reason, coder notes and body updated. The words of #165 stay as they are: they follow the audio, with no 'he' before 'takes on' (Wikiquote's 'he' is noted). Not reviewed."}
@@ -373,4 +374,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Form unclea
 ## Research log
 
 - 2026-10-02: Read Britannica (Rouzé), the IAS page, the AHF excerpts of the farewell speech, the AHF 1965 Groueff interview (Manhattan Project organisation only; nothing on religion) and the Atomic Archive's transcript of the NBC clip (broadcast 5 January 1965). Batch 4 lens audit: read the Paley Center catalogue record (S6) and Wikiquote (S7) for the programme and broadcast date. The AIP oral history was not used (quotation limits).
+- 2026-12-31: Read the Princeton Seminary transcript of 25 November 1958. Asked for his concept of God, he says he does not use the word, and that it is the most ambiguous word he knows. That is not a denial. A stays below the bar.
 - 2026-10-24 (D1): Read Bird and Sherwin ch.1 extract (NPR / Lovereading) and the biography's quotation of the autumn 1923 Horgan letter (S8); Joravsky NYRB review of Smith and Weiner (S9); 1932 Frank discipline letter from that edition as widely reprinted (S10). Smith and Weiner IA unused. AIP oral history unused. No fallacy_catalog. No figures/.
