@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the funeral credo printed with the UQAM text of Strange Defeat, dated there 18 March 1943. He refuses Hebrew prayers at his grave, says he does not recognize the credo of an orthodoxy, and affirms that he was born Jewish. He asks whether the tradition of the Hebrew prophets remains a reason to live, believe, and fight. He does not deny God and does not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. In Strange Defeat he says he is Jewish by birth and practices no religion. A BELOW_THRESHOLD: that sentence is about practice, and it does not say there is no God. B UNKNOWN: he is a historian, and no sentence on whether events have exceptions was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -90,7 +91,7 @@ worldview:
     - {code: ATHE, reason: "Not practicing a religion is not a stated denial of God. Not scored."}
     - {code: SECHUM, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "He says he practices no religion, Jewish or any other. That is a statement about practice. It does not say where God is, or that there is no God. The evidence stays below the bar.", note: "The Strange Defeat sentence was the passage checked."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "He says he practices no religion, Jewish or any other. That is a statement about practice. The funeral credo refuses Hebrew prayers and says he does not recognize the credo of an orthodoxy (S4). Neither text says where God is, or that there is no God. The evidence stays below the bar.", note: "The Strange Defeat sentence and the funeral credo were the passages checked."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is a historian, not a scientist under P30. No sentence of his on whether events have exceptions was read. The royal-touch book is a study of a myth, and it was not opened."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -106,6 +107,15 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "Read in the UQAM extract of the 1946 printing. A scholarly edition was not compared. The book was written in 1940 and published after his death."
+    - text: "aucun appel fût fait en mon nom, aux effusions d'une orthodoxie, dont je ne reconnais point le credo."
+      cites: [{source: S4, locator: "ne reconnais point le credo"}]
+      date: "1943-03-18"
+      context: "Funeral credo printed with the UQAM PDF. The printing dates the text 18 March 1943. After the 1924-1940 span. No change of view is documented."
+      axes: [A_locus]
+      kind: "unpublished manuscript"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Refusing an orthodoxy's credo is not a denial of God and not a place for God."
   changes_over_life: []
   coder_notes: "Coder's call: A stays below the bar. Not practicing a religion is not a locus. Coder's call: B stays unknown. He would not plot. P50 was lifted on 2026-12-06."
 
@@ -195,6 +205,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: "published work by the subject"
+    author: "Marc Bloch"
+    citation: "Bloch, Marc. Funeral credo, printed as 'Le testament de Marc Bloch' with the UQAM PDF of L'Etrange defaite. The printing dates the text Clermont-Ferrand, 18 March 1943. https://classiques.uqam.ca/classiques/bloch_marc/etrange_defaite/bloch_defaite.pdf"
+    url: "https://classiques.uqam.ca/classiques/bloch_marc/etrange_defaite/bloch_defaite.pdf"
+    accessed: 2026-12-31
+    reliability_note: "Web PDF of a posthumous printing. Other notices date the credo 1941. The date difference was not settled. Used for the refusal of Hebrew prayers and the sentence that he does not recognize the credo of an orthodoxy."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Marc Bloch
@@ -219,7 +239,7 @@ A French Jewish family, Louis-le-Grand, and the Ecole Normale [S1].
 
 ## Adult working worldview
 
-He says he practices no religion [S2]. A stays below the bar. B is unknown. He would not plot.
+He says he practices no religion [S2]. The funeral credo refuses an orthodoxy's credo and does not deny God [S4]. A stays below the bar. B is unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -235,8 +255,9 @@ The work is history [S1]. No circle was scored. Belief, not a finding.
 
 ## Open questions
 
-A sentence that says there is no God. The 1941 funeral credo.
+A sentence that says there is no God. The date of the funeral credo, 1941 or 1943.
 
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article and the UQAM extract of Strange Defeat.
+- 2026-12-31: Read the funeral credo in the UQAM PDF. No denial of God and no locus. A stays below the bar.

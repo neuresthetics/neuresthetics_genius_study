@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the reprint of the spring 1980 interview with Brice Lalonde. He says God, whom people say is dead for everyone, is coming back to life for the patients who ask about an afterlife, and that God cannot die. The sentence is about other people's return to God. It does not place God and does not deny God. A moves from unknown to below the bar. Scores otherwise unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. A UNKNOWN: no sentence of his on God was read. B UNKNOWN: he is a historian, and no sentence on whether events have exceptions was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -87,15 +88,24 @@ worldview:
     - {code: CHRIST, reason: "Not stated on the page used."}
     - {code: ATHE, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica article. It does not say where God is, or that there is no God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1980 interview says God, said to be dead for everyone, is coming back for people who ask about an afterlife, and that God cannot die (S3). That is a remark about other people's return to God. It does not say where God is, and it does not deny God. A stays below the bar.", note: "The Lalonde interview was the passage checked."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is a historian, not a scientist under P30. The longue duree is a view of historical time. No sentence of his on whether events have exceptions was read. The Mediterranean book was not opened."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A and B are UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
-  statements: []
+  mid_basin: {value: UNKNOWN, how_known: "B is UNKNOWN, so the test cannot be applied (P19). A is below the bar.", note: "He would not plot."}
+  statements:
+    - text: "Dieu, qu'on dit mort pour tout le monde, est en train de revivre pour eux. Ce n'est pas la première fois que Dieu revient. Dieu s'en va et Dieu revient. Dieu ne peut pas mourir."
+      cites: [{source: S3, locator: "Dieu ne peut pas mourir"}]
+      date: "1980"
+      context: "Interview with Brice Lalonde, Le Sauvage, spring 1980. He is describing patients who now ask about the meaning of life and an afterlife. After the 1949-1979 span. No change of view is documented."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "newspaper interview"
+      verified_on: 2026-12-31
+      note: "(interview) Reprint of the published interview. The sentence is about other people's return to God. It does not place God."
   changes_over_life: []
-  coder_notes: "Coder's call: A and B stay unknown. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A stays below the bar. The 1980 sentence does not place God. Coder's call: B stays unknown. He would not plot. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -109,7 +119,7 @@ timing:
   major_work_period: {value: "1949-1979", certainty: 0.7, cites: [{source: S1, locator: "1949"}, {source: S1, locator: "1979"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 47, certainty: 0.7, cites: [{source: S1, locator: "1902"}, {source: S1, locator: "1949"}], how_known: "1949 minus 1902."}
   first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "No statement was scored at 3 or 4."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A and B are unknown.", certainty: 0.7, cites: [{source: S1, locator: "the article"}], how_known: "The page read."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A is below the bar, and B is unknown.", certainty: 0.7, cites: [{source: S3, locator: "Dieu ne peut pas mourir"}], how_known: "The 1980 interview."}
   worldview_during_major_work: {value: "No sentence of his on God was opened.", certainty: 0.7, cites: [{source: S1, locator: "the article"}], how_known: "The page read."}
 
 lane_b:
@@ -170,6 +180,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: primary
+    kind: other
+    author: "Fernand Braudel, speaker; Brice Lalonde, interviewer"
+    year: 1980
+    citation: "Lalonde, Brice. Interview with Fernand Braudel. Le Sauvage, no. 70, spring 1980. Reprint, Les Sauvages associés, 22 June 2013. https://www.lesauvage.org/2013/06/braudel-plus-ca-change-moins-ca-change/"
+    url: "https://www.lesauvage.org/2013/06/braudel-plus-ca-change-moins-ca-change/"
+    accessed: 2026-12-31
+    reliability_note: "Reprint of a published interview. Used for the sentences that God is coming back and that God cannot die. Not a locus and not a denial."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Fernand Braudel
@@ -178,7 +199,7 @@ sources:
 
 ## Summary
 
-Fernand Braudel was born on 24 August 1902 in Lumeville and died on 28 November 1985 in Haute-Savoie [S1]. La Mediterranee appeared in 1949 [S1]. No sentence of his on God was read. A and B are unknown. He would not plot. The chart image was not redrawn.
+Fernand Braudel was born on 24 August 1902 in Lumeville and died on 28 November 1985 in Haute-Savoie [S1]. La Mediterranee appeared in 1949 [S1]. In 1980 he says God cannot die, speaking of other people's return to the question of an afterlife [S3]. A stays below the bar. B is unknown. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -194,7 +215,7 @@ A Lorraine family, the Lycee Voltaire, and the Sorbonne [S1].
 
 ## Adult working worldview
 
-No sentence of his on God was read. A and B are unknown. He would not plot.
+In 1980 he says God cannot die, speaking of other people's return to the question of an afterlife [S3]. A stays below the bar. B is unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -210,8 +231,9 @@ The work uses a three-tiered view of historical time [S1]. No circle was scored.
 
 ## Open questions
 
-A sentence of his on God.
+A sentence of his that places God or denies God.
 
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article.
+- 2026-12-31: Read the reprint of the 1980 Lalonde interview. God cannot die is not a locus. A moves from unknown to below the bar.
