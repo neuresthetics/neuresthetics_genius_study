@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 6
+  record_version: 7
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch B)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Searched again for a first-person denial of God. None was found. A stays below the bar. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-23, by: "Grok Bot", summary: "Deepen pass D1 (queue #5). P47 source_quality on every source. Primary: The Chemical Basis of Morphogenesis (Phil. Trans. B 1952; new S10) — 'certain well-known physical laws are sufficient' — second independent written_profession for B_cause; support single → corroborated (S1+S10); certainty stays 0.7 (named alt 4). A_locus stays BELOW_THRESHOLD (P19/P38): no first-person God denial found in Mind 1950, Nature of Spirit, Hodges short bio/IWM/SEP, Humanists UK, or searchable Enigma excerpts; named alt A 4 @ 0.5 scholarly_reconstruction on Hodges. Childhood/heritage: Sara Turing memoir (Cambridge 2012 excerpt; new S11) fills baptism (St Saviour's, 7 July 1912) and Church of England heritage; Natural Wonders added to early reading. Morphogenesis contribution/major_work cites raised with S10. D_authority support: single. Chart: still unplotted (A BELOW). No fallacy_catalog (Jason 2026-10-23). Draft, not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (stage 3 batch B). Basics from MacTutor and Britannica (Copeland, first page). Worldview from 'Computing Machinery and Intelligence' (Mind, 1950), read on the offprint scan in the Turing Digital Archive (King's College Cambridge, AMT/B/19; pp. 443, 444 and 453 checked on the page images), and from the 1932 manuscript 'Nature of Spirit' (AMT/C/29, facsimile), with Hodges' SEP entry and Scrapbook page for context. primary_system BELOW_THRESHOLD (ATHE candidate, stub). B 3 (0.7), D 4 (0.7); A, C, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. All scores are drafts for v8's review. Not reviewed."}
@@ -419,4 +420,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Form presen
 
 - 2026-10-02: Read MacTutor, Britannica (Copeland, first page), Hodges' SEP entry and Scrapbook page; read Mind 1950 on the King's College archive scan (OUP page blocked) and the 'Nature of Spirit' facsimile.
 - 2026-10-02 (v8 method rulings): Reopened Hodges' SEP entry; read Hodges' short biography (1995) and IWM talk (2003) on turing.org.uk; reopened Mind 1950 pp. 443–444 on the scan.
+- 2026-12-31: Searched again for a first-person denial of God. Mind 1950 still refuses the immortal-soul argument and does not deny God. Hodges's 'atheistic' is the biographer's word. A stays below the bar.
 - 2026-10-23: Deepen D1 (queue #5). Re-read Mind 1950 scored pages; Morphogenesis 1952 (S10); Sara Turing CUP excerpt (S11); Hodges DNB/IWM/SEP; Humanists UK; searchable Enigma excerpts. P47 labels. B support single → corroborated. A stays BELOW. No fallacy_catalog (Jason 2026-10-23).

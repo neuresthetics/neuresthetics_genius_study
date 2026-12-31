@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 8
+  record_version: 9
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, second batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 15 June 1941 letter to her sister Frida in the Lemmerich edition of the Schiemann correspondence. She says she stands intellectually much closer to the non-Christian in a published debate, and that the Catholic path is not walkable for her, while she loves much of Christian ethics. That is not a placement or a denial of God. A stays below the bar. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (second batch, RUNBOOK §1 order). Basics from Britannica, the Jewish Women's Archive encyclopedia (Rife) and a 2024 Society of Catholic Scientists article (Moritz), which quotes her letters through Schweighofer (2013) and Sime (1997). Baptized Protestant (Lutheran) in 1908; no own statement of Christian doctrine found. primary_system BELOW_THRESHOLD (CHRIST candidate). B 4 and D 3 at 0.5; A, C, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit, batch 2 (two blind runs at e648145). Finding #99/#100: the JWA baptism sentence is paragraph 7 counting the In Brief summary as 1 (the sixth body paragraph after it), not paragraph 3; locators fixed and the counting rule stated in S2. Finding #106: the 1942 quotation joins two fragments around 'she exclaimed', now marked with [...]. Finding #107: Sime's translation reads 'deep awe and joy' (Sime 1996, p. 375), seen as reproduced on todayinsci.com (new S5); S3's 'deep joy and awe' is noted as a variant. Finding #95: D_authority 3 (0.5) → BELOW_THRESHOLD, because the exception rested on S3's paraphrase about Bible verses, not her own words (§6). primary_system (BELOW_THRESHOLD) and mid_basin (BELOW_THRESHOLD) unchanged. Not reviewed."}
@@ -108,7 +109,7 @@ worldview:
     - {code: JUDA, reason: "Rejected: she formally left the Jewish community in 1908; 1945 letter to Frida: 'I am not Jewish by belief…' (S7). Heritage is never a code.", cites: [{source: S2, locator: "paragraph 7 ('In 1908 on a visit to Vienna…')"}, {source: S7, locator: "Hiroshima / Frida letter paragraph"}]}
     - {code: ATHE, reason: "Rejected: Frisch states she would not accept complete atheism (S6); no positive-naturalism statement read.", cites: [{source: S6, locator: "p. 405"}]}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "No statement of her own placing or denying God was read. Frisch (nephew memoir, S6) says that in later years 'her views were very tolerant though she would not accept complete atheism' — a secondary characterization, not a locus value. Church membership and baptism are heritage/affiliation, not A.", note: "Gap: Sime 1996/1997 and Schweighofer 2013 for first-person God wording. Frisch full PDF unread (RS 403 / AIP 404 this pass; JSTOR preview used)."}
+    A_locus: {value: BELOW_THRESHOLD, cites: [{source: S8, locator: "15 June 1941 letter to Frida"}, {source: S6, locator: "p. 405"}], how_known: "No statement of her own placing or denying God was read. Frisch (nephew memoir, S6) says that in later years 'her views were very tolerant though she would not accept complete atheism' — a secondary characterization, not a locus value. The 15 June 1941 letter to Frida says she stands intellectually closer to the non-Christian in Is Christianity True?, and that the Catholic path is not walkable for her. That declines a church path. It does not place or deny God (S8). Church membership and baptism are heritage/affiliation, not A.", note: "The 1941 letter is after the 1918–1939 span. P31 would allow it if it placed God. It does not."}
     B_cause:
       value: 3
       basis: inference_from_work
@@ -293,6 +294,16 @@ sources:
     reliability_note: "Used for dual-source biography (adult Lutheran baptism 1908; death/burial) and the 1945 Frida letter quotation attributed to Sime. Not used alone for any axis score."
     source_quality: "other"
     used_for: [basics, childhood, heritage, worldview]
+  - id: S8
+    type: primary
+    kind: "scholarly edition"
+    author: "Lise Meitner; ed. Jost Lemmerich"
+    citation: "Meitner, Lise, letter to Frida Meitner-Bermann, Stockholm, 15 June 1941, quoted in the commented correspondence of Lise Meitner and Elisabeth Schiemann. Austrian Academy of Sciences edition. https://www.austriaca.at/0xc1aa5572%200x00248a43.pdf"
+    url: "https://www.austriaca.at/0xc1aa5572%200x00248a43.pdf"
+    accessed: 2026-12-31
+    source_quality: "scholarly edition or monograph"
+    reliability_note: "The German of the 1941 letter was read in this edition. She says she stands closer to the non-Christian and that the Catholic path is not walkable for her."
+    used_for: [worldview]
 ---
 
 # Lise Meitner
@@ -333,11 +344,12 @@ Everything in this section is Lane B: labeled belief, not a finding. Form unclea
 
 ## Open questions
 
-- Sime 1996 and Schweighofer 2013 for her own words on God / creed.
+- Sime 1996 and Schweighofer 2013, if a later pass finds a sentence that places or denies God.
 - Frisch 1970 memoir full PDF; Nature 1939 full letter text.
 - Own no-exception or God-locus statement to lift A or B.
 
 ## Research log
 
 - 2026-10-02: Read Britannica, the JWA article (Rife) and the 2024 Society of Catholic Scientists article (Moritz). MacTutor has no full Meitner biography (short page). The Washington Post excerpt of Sime's first chapter did not download. Quotations checked against S3's text.
+- 2026-12-31: Read the 15 June 1941 letter to Frida in the Schiemann correspondence. She stands closer to the non-Christian and says the Catholic path is not walkable for her. A stays below the bar. She would not plot.
 - 2026-10-24 (deepen D1, queue #52): Re-read Moritz (S3) and todayinsci (S5). Added Frisch Biographical Memoirs FRS 16 (1970) via JSTOR preview (S6): freethinker father; baptized / grew up Protestant; would not accept complete atheism. Dual-sourced bio via Wikipedia EN (S7), including 1945 Frida "not Jewish by belief" (Sime). Nature 1939 paywalled; Sime 1996 IA lend unread; Frisch full PDF blocked. P47 source_quality on S1–S7; B support corroborated; A stays BELOW_THRESHOLD. Chart-moving NO. No fallacy_catalog (Jason).

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA3)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read De Doctrina Christiana, Book I, chapter 8, in Sumner's English and in the Latin. Ordinary providence upholds the immutable order of causes, commonly called nature, and a miracle is an effect out of the usual order of nature. B was not scored from that chapter. Authorship is still disputed: Campbell, Corns, Hale, and Tweedie in 2007 argued for Milton, and Falcone in 2018 still doubts the attribution. P42 needs scholarly agreement. Areopagitica and Of True Religion were checked and do not state an order of nature with exceptions. B stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #180, F 3, rank 191). Hunt: corroborate A from in-span treatises / poet-voice; leave B UNKNOWN unless clear P16; De Doctrina Christiana not scored (authorship historically contested — Hunter 1990s; Campbell–Corns–Hale–Tweedie 2007 largely rehabilitated Miltonic provenance but debate not closed — Urban 2020; Clawson–Wilson 2022 Felbinger challenge). New own-voice A corroborators in-span: Areopagitica 1644 'God our deliverer' + 'high providence of God' (S4); PL Book 3 invocation (poet's voice, P42) 'God is light' / light at God's voice investing the rising world (S5; character dialogue after l.55 not scored); Sonnet 19 composed c.1652–55 'serve therewith my Maker' / 'Bear his mild yoke' (S6; published 1673). Dual bio P50 Britannica+Wikipedia. P47 source_quality on S1–S7. A support→corroborated; A stays 1 @0.5 (poetic/indirect); primary CHRIST @0.7 unchanged; B stays UNKNOWN (not a scientist; no clear own-voice P16 nature-order; do not force B from epic cosmology or Fallon monism readings). mid UNKNOWN unchanged; not plotted. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Correction found while coding AA4: region_of_birth and region_of_work are Northern Europe, not Western Europe; the United Kingdom is M49 Northern Europe (P3, data/reference/regions.csv)."}
@@ -109,7 +110,7 @@ worldview:
       rationale: "Spirit brooding on the Abyss and Eternal Providence (S2); high providence of God who pours out desirable things (S4); holy light at the voice of God investing the rising world, since God is light (S5); personal Maker and mild yoke (S6): A 1. Alternative 0: providence read as wholly transcendent rule."
       alternatives:
         - {value: 0, note: "Providence as wholly transcendent rule (S2, S4).", cites: [{source: S2, locator: "Book 1, line 25"}, {source: S4, locator: "high providence"}]}
-    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30). No clear own-voice P16 nature-order statement. Do not force B from epic cosmology, character speech in Paradise Lost (P42), or secondary Fallon monism / animist-materialism readings. De Doctrina creation ex Deo not scored (authorship contested)."}
+    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30). No clear own-voice P16 nature-order statement in the undisputed prose read. De Doctrina I.viii defines a miracle as an effect out of the usual order of nature, and says ordinary providence upholds the immutable order of causes. That chapter was not scored: authorship is still disputed (P42). Areopagitica's 'manner of God and of nature' is about licensing, not events. Of True Religion does not state an order of nature. Character speech in Paradise Lost was not used."}
     C_ledger: {value: UNKNOWN, how_known: "Lead: Lycidas St Peter retributive justice (S1); PL theodicy themes — not scored this pass."}
     D_authority: {value: UNKNOWN, how_known: "Lead: Areopagitica conscience / Scripture primacy (S1, S4); not scored this pass."}
     E_scope: {value: UNKNOWN, how_known: "Not read."}
@@ -352,6 +353,7 @@ Everything in this section is Lane B: labeled belief, not a finding. No B from e
 
 ## Research log
 
+- 2026-12-31: Re-read De Doctrina I.viii. The miracle definition would bear on B, and it was not scored because authorship is still disputed. Areopagitica and Of True Religion did not settle B. B stays unknown.
 - 2026-10-24 (D1): Areopagitica Wikisource (S4); PL Book 3 Dartmouth (S5); Sonnet 19 Dartmouth (S6); Wikipedia dual bio (S7). De Doctrina left unscored. A support→corroborated. Chart-moving NO. No fallacy_catalog; no figures/.
 - 2026-10-19: Correction found while coding AA4: region_of_birth and region_of_work are Northern Europe, not Western Europe; the United Kingdom is M49 Northern Europe (P3, data/reference/regions.csv).
 - 2026-10-19: Read Britannica (Labriola); Paradise Lost Book 1 (Dartmouth).
