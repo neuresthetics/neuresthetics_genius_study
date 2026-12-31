@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch F)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read The Value of Science in the Gutenberg Foundations of Science. He says the eternal marvel is that there are not miracles without cease, and that the world is divine because it is a harmony. That praises regularity. It does not place God, and it does not say miracles never occur. A stays unknown. B stays 3. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch F, order P32: F 5, rank 35). Basics from SEP (Heinzmann and Stump) and MacTutor (O'Connor and Robertson). A scientist under P30 (three-body problem, celestial mechanics). No statement of his own on God or on exceptions in nature was read; the 'free thinker at 18' claim is from an unsigned popular site and is not cited. primary_system and A UNKNOWN; B 3 at 0.5 from working science (P24, P35; alternative 4); C, D UNKNOWN; E BELOW_THRESHOLD (P19); mid_basin UNKNOWN. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #35, F5 rank 35). Needs: A UNKNOWN; B 3 @0.5 faded. Read Chance / Le hasard (S4, FR Wikisource Science et méthode Livre I §IV; primary); Libre examen 1909 (S5, Wayback of henripoincarepapers HTML); Morale et science (S6, UQAC PDF of Dernières pensées ch.VIII). P47 source_quality on every source. Childhood filled from MacTutor (diphtheria; mother teaching; Lycée). A stays UNKNOWN (P19 researched silent on locus): Libre examen 'sans adhérer à aucune église' is first-person plural about freethinkers' impartiality, not a personal locus; Morale's 'si nous aimons ce Dieu' is hypothetical for religious morale; popular free-thinker@18 and fr.wiki 'cessé d'être croyant à 18' are unsigned / need_ref (RUNBOOK §3.1) — unused for A. B stays 3 @0.5 written_profession (Chance: absolute determinists; every phenomenon has a cause; for an infinitely informed mind 'il n'y aurait pas de hasard'), alt 4 (P16/P35/P40: he rehabilitates chance as sensitive dependence under laws; prayer-for-rain vs eclipse is epistemic; no no-exception / no-miracle claim). support corroborated (S4 + S1 working science). Chart: still unplotted. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -312,3 +313,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Mathematica
 
 - 2026-10-15: Read SEP and MacTutor; web search on his religion found only an unsigned popular site and a 2024 article excerpt; neither used for a score.
 - 2026-10-24 (D1): Read Chance (Wikisource FR + IA English OCR), Libre examen (Wayback HTML), Morale et science (UQAC PDF). MacTutor childhood reopened. A UNKNOWN→UNKNOWN; B 3@0.5→3@0.5 (basis written_profession). Chart-moving no.
+- 2026-12-31: Read the harmony and miracle paragraph in The Value of Science. A stays unknown. B stays 3. He would not plot.

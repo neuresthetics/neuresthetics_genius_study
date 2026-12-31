@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Memoirs childhood chapter in the web copy. He still says he does not know where he stands, and that he cannot imagine the universe without a guiding principle not bound by physical laws. The AIP exhibit quotes a diary sentence that God is not the ruler of the world. That diary page was not opened, so the sentence is not used. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from his Nobel biographical note and the Nobel facts page. The Memoirs say he does not know where he stands on religion, and that he cannot imagine the universe without a guiding principle not bound by physical laws. A stays below the bar. B 3 at 0.5 from the thermonuclear work. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -253,3 +254,4 @@ A sentence that places the guiding principle, or that says physical events have 
 ## Research log
 
 - 2026-12-26: Read the Nobel biographical note, the Nobel facts page, and the childhood chapter of the Memoirs in a web copy. A stays below the bar. B is 3 at 0.5. The chart image was not redrawn.
+- 2026-12-31: Re-read the Memoirs paragraph. The AIP diary quotation was not opened in the diary. A stays below the bar. He would not plot.

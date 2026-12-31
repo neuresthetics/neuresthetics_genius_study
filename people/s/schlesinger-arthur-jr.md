@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read America: Experiment or Destiny? in American Heritage. The sentence that mortals cannot work miracles, and struggle in vain against the constitution and course of nature, is John Adams writing to Benjamin Rush. It is a quotation, not Schlesinger's rule for events. B stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica. A 4 at 0.5 under P38: a 2004 interview answers no to belief in God and he calls himself an agnostic. The Repubblica page was read in a blog reprint. B UNKNOWN: the listed work is history. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -258,3 +259,4 @@ The Repubblica page. A sentence on whether events have exceptions.
 ## Research log
 
 - 2026-12-26: Read Britannica, the blog reprint of the 2004 interview, and the History News Network notice.
+- 2026-12-31: Read America: Experiment or Destiny? The miracle sentence is Adams. B stays unknown. He would not plot.

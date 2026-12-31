@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the karamat chapter of Nafahat al-uns on Ganjoor. In his own Persian he lists breaches of custom, including raising the dead, walking on water, and flight, and he says that when God makes a friend the place of complete power, that friend can effect any change in the matter of the world, the act being God's. B moves from unknown to 2 at 0.5. A stays 2 at 0.5. mid_basin is below the bar because both axes are at 0.5. He would plot faded. The Abidi edition was not opened. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Encyclopaedia Iranica and Britannica Kids. A 2 at 0.5 from the Lawa'ih in the 1906 Whinfield translation: the Truth transcends all manifestations, and the same treatise says the One Real Being is immanent in all substances. B UNKNOWN: the treatise does not say whether physical events have exceptions. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -92,11 +93,20 @@ worldview:
     - {code: CLASS_THEISM, reason: "Against: the Lawa'ih criticizes the philosophers."}
   lio_axes:
     A_locus: {value: 2, basis: written_profession, certainty: 0.5, cites: [{source: S5, locator: "transcends all manifestations"}, {source: S5, locator: "immanent in all these substances"}], how_known: "Scored on the locus. Flash XIII says the Truth transcends all manifestations, and is unknowable and invisible. Flash XVII says the One Real Being is for ever immanent in all these substances. Flash XXV says the universe is the outward expression of the Truth, and that the Truth remains when the world is gathered back. Certainty 0.5 because the Persian was not opened, the page is an unofficial web copy of the 1906 translation, and the preface says he is a mouthpiece. Alternative 1 if transcendence is the locus and immanence is only presence in the manifestations. Alternative 3 if 'in the world He is the world' identifies the Truth with the world.", alternatives: [{value: 1, note: "If immanence is only manifestation and the locus is the transcendent Truth, A is 1.", cites: [{source: S5, locator: "transcends all manifestations"}]}, {value: 3, note: "If the identity sentences make the Truth the world, A is 3. Flash XXV also says the Truth remains when the world is gathered back.", cites: [{source: S5, locator: "identical with the universe"}]}], rationale: "Mixed: the Truth transcends all manifestations, and the same treatise places the One Real Being in all substances and calls the universe His outward expression. Not only outside the world, and not only the world."}
-    B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under P30. The Lawa'ih was read for a sentence on whether physical events have exceptions. The renewal-at-every-breath passage is given as the Shaikh's saying, so it is reported speech and does not score alone (P18). No sentence of his own on law and exception was found in the flashes read."}
+    B_cause:
+      value: 2
+      basis: written_profession
+      certainty: 0.5
+      support: single
+      cites: [{source: S7, locator: "انواع خوارق عادات"}, {source: S7, locator: "در هیولای عالم هر نوع تصرفی"}]
+      rationale: "Scored on the account of nature (P6). He is not a scientist under P30. In the opening of Nafahat al-uns he lists kinds of breach of custom: raising the dead, walking on water, flight in the air, presence in two places at once, and food brought with no apparent cause. He then says that when God makes one of His friends the place of complete power, that friend can effect whatever change he wills in the matter of the world, and that the act is God's. That is miracles as a live part of how events go, so B is 2. Alternative 3 if the list is only a traditional taxonomy and the later quotation, in which the elite treat popular wonders as a breach of custom rather than the true karamat, is his last word. Iranica says he disdained miraculous feats as something to aspire to; that is about the Sufi's aim, not a denial that such events occur. Certainty 0.5 because the page is an unofficial web copy, the Abidi edition was not opened, and the alternative is named."
+      how_known: "His Persian, read on Ganjoor. One source. The Arabic quotation that follows is reported speech and is not the scoring sentence (P42)."
+      alternatives:
+        - {value: 3, note: "If the list only names a received category, and the quoted preference for inner karamat limits the exception, B is 3.", cites: [{source: S7, locator: "قال بعض کبراء العارفین"}, {source: S4, locator: "disdain for miraculous visions and feats"}]}
     C_ledger: {value: UNKNOWN, how_known: "The flashes read do not state a ledger of reward or punishment."}
     D_authority: {value: UNKNOWN, how_known: "The treatise prefers Sufi insight to the theologians and the philosophers. It does not rank revelation against observation of nature."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "B is UNKNOWN, so the test cannot be applied (P19).", note: "A is 2. He would not plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 2 at 0.5 and B is 2 at 0.5. A needed axis is scored only at 0.5, so the test stays below the bar (P4, P10). A at 2 would also fall between the branches if both axes reached 0.7.", note: "He would plot faded."}
   statements:
     - text: "The essence of the 'Truth' most glorious and most exalted is nothing but Being. His Being is not subject to defect or diminution. He is untouched by change or variation, and is exempt from plurality and multiplicity; He transcends all manifestations, and is unknowable and invisible."
       cites: [{source: S5, locator: "Flash XIII"}]
@@ -125,8 +135,26 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "The identity sentence is the alternative reading toward A 3. It was not taken as the value."
+    - text: "انواع خوارق عادات بسیار است، چون ایجاد معدوم و اعدام موجود و اظهار امری مستور و ستر امری ظاهر و استجابت دعا و قطع مسافت بعیده در مدت اندک و اطلاع بر امور غایبه از حس و اخبار از آن و حاضر شدن در زمان واحد در امکنهٔ مختلفه و احیای موتی و اماتهٔ احیا و سماع کلام حیوانات و نباتات و جمادات از تسبیح و غیر آن و احضار طعام و شراب در وقت حاجت بی‌سببی ظاهر، و غیر ذلک من فنون الأعمال النّاقضة للعادة، کالمشی علی الماء و السّیاحة فی الهواء"
+      cites: [{source: S7, locator: "opening list of breaches of custom"}]
+      date: "1478"
+      context: "Nafahat al-uns, the chapter on the kinds of karamat and breaches of custom. Completed in 883 AH, inside the working years."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Coder's translation: the kinds of breach of custom are many, including raising the dead, walking on water, and flight in the air. The Abidi edition was not opened."
+    - text: "و بالجمله چون حضرت حق - سبحانه و تعالی - یکی از دوستان خود را مظهر قدرت کاملهٔ خود گرداند، در هیولای عالم هر نوع تصرفی که خواهد تواند کرد، و بالحقیقه آن تأثیر و تصرّف حضرت حق است - سبحانه و تعالی - که در وی ظاهر می‌شود و وی در میان نی."
+      cites: [{source: S7, locator: "هیولای عالم"}]
+      date: "1478"
+      context: "Same chapter, immediately after the list and before the quotation from some of the great knowers."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Coder's translation: when God makes one of His friends the place of His complete power, that friend can effect whatever change he wills in the matter of the world, and in truth the act is God's."
   changes_over_life: []
-  coder_notes: "Coder's call: A 2 at 0.5 from the Lawa'ih, with 1 and 3 as alternatives. B stays unknown. primary_system ISLAM at 0.5, alternative PANENT. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A 2 at 0.5 from the Lawa'ih, with 1 and 3 as alternatives. B 2 at 0.5 from the Nafahat chapter on breaches of custom, with 3 as the alternative. primary_system ISLAM at 0.5, alternative PANENT. He would plot faded. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -139,9 +167,9 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1463-1491", certainty: 0.7, cites: [{source: S2, locator: "1463"}, {source: S2, locator: "1491"}], how_known: "From the first divan to the final recension."}
   age_at_first_lasting_contribution: {value: 49, certainty: 0.7, cites: [{source: S1, locator: "1414"}, {source: S2, locator: "1463"}], how_known: "1463 minus 1414."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 2, which is not 3 or 4. B was not scored at 3 or 4."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A is 2, and B is unknown.", certainty: 0.5, cites: [{source: S5, locator: "Flash XIII"}], how_known: "The Lawa'ih."}
-  worldview_during_major_work: {value: "The Lawa'ih, composed in the working years, states the mixed locus.", certainty: 0.5, cites: [{source: S5, locator: "Flash XIII"}], how_known: "The treatise. The date is held with the 1465-66 caveat."}
+  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 2, which is not 3 or 4. B is 2, which is not 3 or 4."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A is 2, and B is 2. Neither axis is 3 or 4.", certainty: 0.5, cites: [{source: S5, locator: "Flash XIII"}, {source: S7, locator: "خوارق عادات"}], how_known: "The Lawa'ih and the Nafahat."}
+  worldview_during_major_work: {value: "The Lawa'ih states the mixed locus. The Nafahat, completed in 1478, treats breaches of custom as acts God works through His friends.", certainty: 0.5, cites: [{source: S5, locator: "Flash XIII"}, {source: S7, locator: "هیولای عالم"}], how_known: "Both works fall in the working years. The Lawa'ih date is held with the 1465-66 caveat."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
@@ -177,10 +205,11 @@ review:
     - {value: "Iranica records a public assembly in Baghdad over verses that attack religious dissenters.", certainty: 0.7, cites: [{source: S2, locator: "Baghdad"}], how_known: "Iranica."}
   data_quality_flags:
     - "The Lawa'ih was read in an unofficial web copy of the 1906 English, not in Persian."
+    - "The Nafahat chapter was read on Ganjoor. The Abidi critical edition was not opened."
     - "The birth hamlet's modern country was not confirmed on a gazetteer."
     - "The Lawa'ih date differs between 1465-66 and the pilgrimage dedication on the same Iranica page."
   open_questions:
-    - "A sentence of his on whether physical events have exceptions. That could score B."
+    - "The Abidi edition of the Nafahat chapter, checked against the Ganjoor copy."
     - "The Persian of Flash XIII and Flash XVII, checked against the translation."
 
 sources:
@@ -244,6 +273,26 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S7
+    type: primary
+    kind: published work by the subject
+    author: "Abd al-Rahman Jami"
+    citation: "Jami. Nafahat al-uns, the chapter on the kinds of karamat and breaches of custom. Completed 883/1478. Read on Ganjoor: https://ganjoor.net/jami/nafahat/sh9. The list includes raising the dead, walking on water, and flight. He says the friend of God can effect any change in the matter of the world, and that the act is God's."
+    url: "https://ganjoor.net/jami/nafahat/sh9"
+    accessed: 2026-12-31
+    reliability_note: "His Persian, read in an unofficial web copy. The Abidi edition of 1991 was not opened. Capped at 0.5."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, timing]
+  - id: S8
+    type: secondary
+    kind: encyclopedia
+    author: "Süleyman Uludağ, TDV İslâm Ansiklopedisi"
+    citation: "Uludağ, Süleyman. Nefehâtü'l-üns. TDV İslâm Ansiklopedisi. The work was written in 883/1478 at the request of Ali Shir Nava'i. The introduction explains walaya, miracle, karamat, and istidraj. https://islamansiklopedisi.org.tr/nefehatul-uns"
+    url: "https://islamansiklopedisi.org.tr/nefehatul-uns"
+    accessed: 2026-12-31
+    reliability_note: "A signed encyclopedia entry. Used for the date and the place of the chapter. The B score uses the Persian, not this summary."
+    source_quality: "reference entry"
+    used_for: [worldview, timing]
 ---
 
 # Jami
@@ -252,7 +301,7 @@ sources:
 
 ## Summary
 
-Jami was born on 7 November 1414 at Kharjerd and died at Herat on 9 November 1492 [S1][S2][S3]. The divan was first compiled in 1463, and Yusuf and Zuleykha is 1483 [S2]. In the Lawa'ih he says the Truth transcends all manifestations, and that the One Real Being is immanent in all substances [S5]. A is 2 at 0.5. B is unknown. He would not plot. The chart image was not redrawn.
+Jami was born on 7 November 1414 at Kharjerd and died at Herat on 9 November 1492 [S1][S2][S3]. The divan was first compiled in 1463, and Yusuf and Zuleykha is 1483 [S2]. In the Lawa'ih he says the Truth transcends all manifestations, and that the One Real Being is immanent in all substances [S5]. In the Nafahat he lists breaches of custom and says the friend of God can change the matter of the world [S7]. A is 2 at 0.5. B is 2 at 0.5. He would plot faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -268,7 +317,7 @@ The father gave the earliest education in Persian and Arabic [S2].
 
 ## Adult working worldview
 
-The Lawa'ih states both transcendence and immanence [S5]. A is 2 at 0.5. B is unknown. He would not plot.
+The Lawa'ih states both transcendence and immanence [S5]. The Nafahat treats breaches of custom as acts God works through His friends [S7]. A is 2 at 0.5. B is 2 at 0.5. He would plot faded.
 
 ## Heritage (context only)
 
@@ -276,7 +325,7 @@ Persian, of a family from the Dasht district [S2].
 
 ## Timing
 
-The age at the first lasting work is 49. No axis was scored at 3 or 4.
+The age at the first lasting work is 49. No axis was scored at 3 or 4. The Nafahat was completed in 1478, inside the working years [S8].
 
 ## Lane B notes (labeled belief model)
 
@@ -284,10 +333,11 @@ The listed work is poetry and Sufi prose [S2]. The circle was not scored. Belief
 
 ## Open questions
 
-A sentence on whether events have exceptions. The Persian of the scored flashes.
+The Abidi edition of the Nafahat chapter. The Persian of the scored flashes.
 
 ## Research log
 
 - 2026-12-26: Read Encyclopaedia Iranica, Jami, Jami i, and Jami ii.
 - 2026-12-26: Read Britannica Kids on Jami.
 - 2026-12-26: Read the Lawa'ih in the Mashraba copy of the 1906 translation, Flashes XIII, XVII, and XXV.
+- 2026-12-31: Read the karamat chapter of Nafahat al-uns on Ganjoor, and Uludag on the date. B moves from unknown to 2 at 0.5. He would plot faded.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 5
+  record_version: 6
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch B)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read MacTutor and the Deutsche Biographie index line. Jewish religion classes and the 1920 church line are affiliation. No sentence of hers places or denies God. A stays unknown. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (stage 3 batch B). Basics from MacTutor and Britannica (Britannica Editors, first page); Weyl's funeral address (English translation on MacTutor) read for her character. No statement by Noether on religion, God or nature was found in what was read. primary_system BELOW_THRESHOLD; all five axes BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. All codings are drafts for v8's review. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit fix, stage 3 batch B (two blind runs at 3db6511). S3: the translator is now credited (Ian Beaumont, in Peter Roquette's article 'Emmy Noether and Hermann Weyl', per the MacTutor page); the earlier note said the page named none. Not reviewed."}
@@ -366,3 +367,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form presen
 - 2026-10-02: Read MacTutor, Britannica (editors, first page) and Weyl's funeral address (MacTutor translation). Nothing on her religious views found.
 - 2026-10-02 (v8 method rulings): Reopened MacTutor (heading, Biography 1907, 1921, February 1934) and Britannica (Born line, opening, 1915 paragraph) for the name order and the single-source fields.
 - 2026-10-24 (D1 deepen, queue #22): Read Noether 1918 *Invariante Variationsprobleme* (Tavel arXiv, S5); Tollmien Lebensläufe 1907/1919 (S6); Tollmien 2000 Braunschweig lecture (Dissidentin, S7); Dick 1981 OCR (Jewish-religion classes primary-check, S8); NDB Fritsch (israelitisch / seit 1920 evangelisch, S9); JKG Göttingen Tollmien talk announcement (1920 Austritt, S10). A stays UNKNOWN; B UNKNOWN → 3 @ 0.5; chart still unplotted. Not reviewed.
+- 2026-12-31: Re-read MacTutor and the Deutsche Biographie line. No own locus sentence. A stays unknown. She would not plot.

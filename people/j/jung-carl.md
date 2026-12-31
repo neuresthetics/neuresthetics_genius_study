@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 5
+  record_version: 6
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch N; deepen D1 queue #86)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-17
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the preface of Answer to Job in a web PDF. He says miracles are exposed to doubt, and that the presence of the spirit is not occasionally accompanied by marvellous physical happenings is not what he denies. He does not place or deny God. A stays below the bar. B stays 2. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Record created (stage 3 batch N, order P32: F 4, rank 87). Basics from Britannica (Michael S.M. and Frieda Fordham, signed; body only). Worldview from the 1959 BBC 'Face to Face' interview (transcript as printed in C.G. Jung Speaking, pp. 424–439, read on a blog) and his letter to The Listener of 21 January 1960 (blog transcription): secondary transcriptions, primary check pending. primary_system BELOW_THRESHOLD (CHRIST leading candidate); A BELOW_THRESHOLD (alt 3); B UNKNOWN; mid_basin UNKNOWN (P19). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Ruling noted (v8, 2026-10-17): theories of the psyche do not count as science about physical nature for P35, so B stays UNKNOWN; open question closed."}
@@ -396,3 +397,4 @@ Everything in this section is Lane B: labeled belief, not a finding. The circle 
 
 - 2026-10-17: Read Britannica (Fordham) in Wayback copies; the interview transcript (S2) and the Listener letter (S3) on blogs; SEP (Atmanspacher) §§5.2–5.3. IEP and SEP have no Jung entry (404). The Association of Jungian Analysts page on the broadcast did not load from the box.
 - 2026-10-24 (D1): Re-read Face to Face (S2), Listener letter dual transcriptions (S3+S9), MDR IA OCR (S7), Goodrich 1940 via jungiancenter (S10, off-point for A). Synchronicity CW English unofficial PDF (S6) for B. Wikipedia (S8, P50). A kept BELOW; B 2 @0.7 corr alt 3; mid_basin BELOW; not plotted.
+- 2026-12-31: Read the Answer to Job preface. The miracle sentences do not place God. A stays below the bar. He would not plot.

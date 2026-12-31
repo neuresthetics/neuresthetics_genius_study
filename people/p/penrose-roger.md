@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 5
+  record_version: 6
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch W)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 14 November 2022 New Scientist interview. He says he does not believe in any religion he has seen, and that in that sense he is an atheist. He also says something going on might resonate with a religious perspective. That is a qualified lack of religion, not a denial of God. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: family_religion TODO→Quaker (paternal grandparents) @0.5 synced from heritage; baptism/catechism UNKNOWN. Chart-moving NO."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #126 / F4 rank 127). Goals: earlier own-voice on God/atheism; corroborate or lift B; keep honest BELOW/0.5 if not. Opened Tanner Lectures 1995 / LSAHM (S6); Road to Reality 2004 ch.1 (S7); Spectator Fink 2020 interview (S8); Wikipedia EN dual bio (S9, P50). BBC Radio 4 25 Sep 2010 religion quote still aggregator-only (Today archive page has no religion text; audio not transcribed) — unused for scoring. A stays BELOW_THRESHOLD (P20/P38): no explicit denial of God; Spectator 2020 'doesn't mean I'm an atheist' / agnostic; Brief History 1991 purpose remark secondary via Wikipedia. primary ATHE @0.5 alt AGNOS kept (W3); Spectator strengthens AGNOS alt. B 3 stays @0.5: basis inference_from_work→written_profession (S6 timeless mathematical laws / mathematical structure just there in nature; S7 entire physical world governed according to mathematical laws); P16 Hilbert / P35 keep 0.5 without exception/no-exception claim (alt 4); support corroborated. mid_basin BELOW_THRESHOLD. Chart-moving NO. P47 source_quality on S1–S9. No fallacy_catalog. No figures/. Draft, not reviewed."}
@@ -383,3 +384,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Visual geom
 
 - 2026-10-24: Deepen D1. Tanner Lectures 1995 [S6]; Road to Reality ch.1 [S7]; Spectator Fink 2020 [S8]; Wikipedia EN dual bio [S9, P50]. BBC 2010 Today archive lacks religion text. B → written_profession @0.5 corroborated; A/primary honest BELOW/0.5.
 - 2026-10-19: Read the Nobel facts and biographical pages, MacTutor and the New Scientist interview.
+- 2026-12-31: Re-read the 2022 New Scientist interview. The qualified atheist sentence does not deny God. A stays below the bar. He would not plot.
