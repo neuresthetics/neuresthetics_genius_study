@@ -7,8 +7,9 @@ record:
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch M; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-17
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read letter 450, Nuenen, mid-June 1884, in the Wayback copy of the museum edition. He says people nowadays no longer believe in random miracles or in a God who jumps capriciously, and are beginning to believe in nature. That reports what people believe. It does not say that this is his account of how events go. B stays unknown. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Record created (stage 3 batch M, order P32: F 5, rank 78). Basics from Britannica (Britannica Editors, unsigned; body only, Q&A boxes not cited). Worldview from letters 155 (1880), 613, 632 and 691 (1888) in the Van Gogh Museum / Huygens ING edition. primary_system BELOW_THRESHOLD; A 0 (0.5, alt 1); B UNKNOWN (P16); mid_basin UNKNOWN (P19). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Batch M audit fixes (/workspace/genius_study_audit/gs_159d60d_M/run1/, run 1: 16 hold, 3 weaken): letter 632 added to A's cites; the irony in letter 613 marked plainly as the coder's reading. Value unchanged."}
@@ -111,7 +112,7 @@ worldview:
       rationale: "God as the world's author, apart from it: 'we shouldn't judge the Good Lord by this world, because it's one of his studies that turned out badly' and 'the same creative hand' (1888). Named alternative: 1 — knowing God by love (155, before span), 'something greater than myself, which is my life, the power to create' (673), and painting stars from a 'tremendous need… for religion' (691)."
       alternatives:
         - {value: 1, note: "Immanent / creative-power reading of 673+691+155; God known by love or as 'something on high' rather than a separate judge.", cites: [{source: S2, locator: "letters 673, 691, 155"}]}
-    B_cause: {value: UNKNOWN, how_known: "Not a scientist under P30/P33: lasting contributions are paintings, not theories about natural systems. For a non-scientist, B needs an explicit remark on the order of nature (P16). Letter 574 (Paris, late 1887) refuses the belief that 'powers above us intervene personally to help us or to comfort us' and calls providence 'such a strange thing' he does not know what to make of it — about personal consolation, not nature's causal law (same caution as Austen's petitionary-prayer addendum in reverse). Letter 613's 'world… cobbled together in haste' judges the world's quality, not law vs exception. 'Wrestle with nature' / beauties-of-nature lines are pictorial method (Rembrandt/Picasso pattern). Deliberately not scored."}
+    B_cause: {value: UNKNOWN, how_known: "Not a scientist under P30/P33: lasting contributions are paintings, not theories about natural systems. For a non-scientist, B needs an explicit remark on the order of nature (P16). Letter 574 (Paris, late 1887) refuses the belief that 'powers above us intervene personally to help us or to comfort us' and calls providence 'such a strange thing' he does not know what to make of it — about personal consolation, not nature's causal law (same caution as Austen's petitionary-prayer addendum in reverse). Letter 613's 'world… cobbled together in haste' judges the world's quality, not law vs exception. Letter 450 (Nuenen, mid-June 1884) says the laws of colour are splendid because they are not coincidences, and that people nowadays no longer believe in random miracles or in a God who jumps capriciously, but are beginning to believe in nature. That sentence reports what people believe. He does not say that this is his account of how events go (P42). 'Wrestle with nature' / beauties-of-nature lines are pictorial method (Rembrandt/Picasso pattern). Deliberately not scored."}
     C_ledger:
       value: 1
       basis: consistent_private_letters
@@ -178,6 +179,15 @@ worldview:
       verified_against: "scholarly edition"
       verified_on: 2026-10-24
       note: "Checked for B and left off B (P16): about personal help/consolation, not nature's causal order. Adult-life evidence near the span (P31)."
+    - text: "Just as people nowadays no longer believe in random miracles, in a God who jumps capriciously and despotically from one thing to another, but are beginning to gain more respect and admiration for and belief in nature, just so and for the same reasons I believe that people should — I don't say ignore — but thoroughly scrutinize, verify and — — very substantially alter the old-fashioned ideas of innate genius, inspiration &c. in art."
+      cites: [{source: S2, locator: "letter 450, to Theo van Gogh, Nuenen, mid-June 1884"}]
+      date: "1884-06"
+      context: "To Theo, on the laws of colour. The miracles sentence is the comparison he draws before the sentence about genius in art."
+      axes: [B_cause]
+      kind: "private letter"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Wayback copy of 7 December 2020 of the museum edition translation. The subject of the miracles clause is people nowadays, not a first-person denial. Not scored."
     - text: "But without intending it, I'm always inclined to believe that the best way of knowing God is to love a great deal."
       cites: [{source: S2, locator: "letter 155, to Theo van Gogh, Cuesmes, c. 22–24 June 1880"}]
       date: "1880-06"
@@ -240,7 +250,7 @@ review:
   data_quality_flags:
     - "vangoghletters.org live pages require JavaScript; S2 translations re-verified from Wayback Machine 2020 snapshots of the official translation URLs (2026-10-24)."
     - "A stays faded (0.5): letter 613 legend/irony contest + letter 673 'do without the dear Lord' + named alt 1."
-    - "B left UNKNOWN after checking letter 574 providence and nature-as-art letters (P16)."
+    - "B left UNKNOWN after checking letter 574 providence, letter 450 on what people nowadays believe about miracles, and nature-as-art letters (P16)."
   open_questions:
     - "Morgan Library Bernard letter facsimiles / full Strauss-style print volumes for independent transcription of 632 beyond Wayback HTML."
     - "Any explicit own-words remark on nature's causal order (laws, miracles in nature) that would score B under P16."
@@ -261,7 +271,7 @@ sources:
     type: primary
     kind: scholarly edition
     author: "Vincent van Gogh"
-    citation: "Van Gogh, Vincent. Vincent van Gogh – The Letters, ed. Leo Jansen, Hans Luijten and Nienke Bakker. Amsterdam and The Hague: Van Gogh Museum and Huygens ING. https://vangoghletters.org/vg/ (letters 155, 574, 613, 632, 673, 691). Deepen re-verify: Wayback Machine 2020 snapshots of /vg/letters/letNNN/translation.html for 574, 613, 632, 673, 691 (live site JS-gated 2026-10-24)."
+    citation: "Van Gogh, Vincent. Vincent van Gogh – The Letters, ed. Leo Jansen, Hans Luijten and Nienke Bakker. Amsterdam and The Hague: Van Gogh Museum and Huygens ING. https://vangoghletters.org/vg/ (letters 155, 450, 574, 613, 632, 673, 691). Deepen re-verify: Wayback Machine 2020 snapshots of /vg/letters/letNNN/translation.html for 574, 613, 632, 673, 691 (live site JS-gated 2026-10-24). Letter 450 read in the Wayback copy of 7 December 2020: https://web.archive.org/web/20201207042505/http://vangoghletters.org/vg/letters/let450/letter.html"
     url: "https://vangoghletters.org/vg/"
     accessed: 2026-10-24
     source_quality: "primary / own words"
@@ -365,3 +375,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Partly geom
 
 - 2026-10-17: Read Britannica (Editors) in Wayback copies; read letters 155, 613, 632 and 691 on vangoghletters.org.
 - 2026-10-24: Deepen D1. Live vangoghletters.org JS-gated; re-verified 574/613/632/673/691 via Wayback 2020 translation pages [S2]. Webexhibits Complete Letters 490/531/W01 [S5]. AU Press Grant Ch. 1 [S4]. Wikipedia EN dual bio [S6]. Naifeh/Smith lead only [S7].
+- 2026-12-31: Read letter 450 in the Wayback copy of the museum edition. The miracles sentence reports what people nowadays believe. B stays unknown. The chart image was not redrawn.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA10; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 2007 Herald interview and re-read the Commonweal conversation. The Herald says he was raised a Congregationalist and that his current religion is geek orthodox. 'God, wouldn't it be wonderful' is an idiom. The Commonweal answer on transcendence still does not place God. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-20, by: "Grok Bot", summary: "AA10 audit fix: span 1973 (INWG Note 39, Sussex, September 1973; S3, S4), age 30; 1974 as the alternative."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA10, order P32: F 3, rank 222). Source: Britannica scholars edition, signed by Michael Aaron Dennis (read in full). Lasting: the ARPA Internet design and TCP/IP with Robert Kahn; he 'is considered one of the founders, along with Robert Kahn, of the Internet' (S1). Dated by the earliest public statement (P30): 'HOST and PROCESS Level Protocols for Internetwork Communication', INWG Note 39 (NIC 18764), September 1973, presented at the INWG meeting at the University of Sussex (S3, S4); alternative 1974 (IEEE Transactions on Communications, May 1974). Span 1973, age 30. Not a scientist (McCarthy precedent, RQ-AA3-1; P33: protocol design is engineering). Worldview UNKNOWN. Living. Not plotted. Draft, not reviewed."}
@@ -93,7 +94,7 @@ worldview:
     - {code: ATHE, reason: "Rejected: asked whether he believes in God, he answered with a technology joke, not a denial of God (S6).", cites: [{source: S6, locator: "geek orthodox answer"}]}
     - {code: AGNOS, reason: "Rejected: no stated suspension of judgement on God (S6).", cites: [{source: S6, locator: "geek orthodox answer"}]}
   lio_axes:
-    A_locus: {value: UNKNOWN, cites: [{source: S6, locator: "geek orthodox / Do you believe in God?"}, {source: S7, locator: "space for transcendence exchange"}], how_known: "Sought own words on God/divine locus (P19). Direct 'Do you believe in God?' (Moscow 2010) answered 'I'm geek orthodox' (= technology advocacy; S6) — no transcendent, immanent, or denial locus. Commonweal Spadaro exchange on 'space for transcendence' (S7) discusses artifact vs natural/digital processes, not a personal God claim. Do not force plot."}
+    A_locus: {value: UNKNOWN, cites: [{source: S6, locator: "geek orthodox / Do you believe in God?"}, {source: S7, locator: "space for transcendence exchange"}, {source: S9, locator: "geek orthodox"}], how_known: "Sought own words on God/divine locus (P19). Direct 'Do you believe in God?' (Moscow 2010) answered 'I'm geek orthodox' (= technology advocacy; S6) — no transcendent, immanent, or denial locus. Commonweal Spadaro exchange on 'space for transcendence' (S7), re-read on 2026-12-31, discusses artifact vs natural/digital processes, not a personal God claim. The 2007 Herald says his current religion is geek orthodox, and the sentence 'God, wouldn't it be wonderful' is an idiom (P27). Do not force plot."}
     B_cause:
       value: 3
       basis: written_profession
@@ -140,7 +141,7 @@ worldview:
 heritage:
   use: "context only — never an outcome and never a worldview code"
   ethnic_or_communal_heritage: {value: "Maternal: British, Irish, and French Canadian (mother born in Canada); paternal: Alsace–Lorraine to Kentucky", certainty: 0.7, cites: [{source: S8, locator: "Life and career"}], how_known: "Wikipedia."}
-  religious_heritage_by_birth: {value: UNKNOWN, how_known: "Not stated in S1 or S8."}
+  religious_heritage_by_birth: {value: "The 2007 Herald says he was raised as a Congregationalist.", certainty: 0.5, cites: [{source: S9, locator: "raised as a Congregationalist"}], how_known: "The Herald's sentence, not his quoted words. Held at 0.5. Context only."}
   baptism_or_initiation: {value: UNKNOWN, how_known: "Not stated."}
   childhood_catechism: {value: UNKNOWN, how_known: "Not stated."}
 
@@ -276,6 +277,17 @@ sources:
     reliability_note: "P50 dual bio with Britannica; used for parents/ancestry and career dates — not alone for axis values. No religion section."
     source_quality: "reference entry"
     used_for: [identity, basics, childhood, heritage, institutions, collaborators]
+  - id: S9
+    type: secondary
+    kind: other
+    author: "The Herald"
+    year: 2007
+    citation: "The Herald. 'The man who invented the 21st century.' 1 September 2007. Raised as a Congregationalist; current religion, he says, is geek orthodox. 'God, wouldn't it be wonderful if we could rely on that?' https://www.heraldscotland.com/default_content/12761034.man-invented-21st-century/"
+    url: "https://www.heraldscotland.com/default_content/12761034.man-invented-21st-century/"
+    accessed: 2026-12-31
+    reliability_note: "A newspaper interview. The Congregationalist sentence is the reporter's. The God sentence is quoted as his, and it is an idiom."
+    source_quality: "newspaper interview"
+    used_for: [worldview, heritage]
 ---
 
 ## Summary
@@ -319,4 +331,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Geek-orthod
 
 - 2026-10-20: AA10 audit fix: span 1973 (INWG Note 39, Sussex, September 1973; S3, S4), age 30; 1974 as the alternative.
 - 2026-10-20: Read Britannica (Dennis, scholars edition).
+- 2026-12-31: Read the 2007 Herald interview and re-read Commonweal. A stays unknown.
 - 2026-10-24: Deepen D1 — Senate/SciAm 2014 (S5); FCC FIRSTS 2024 (S6); Commonweal Spadaro (S7); Wikipedia (S8). Person-file only commit; drafts/ and reports/ left uncommitted; figures/ untouched.

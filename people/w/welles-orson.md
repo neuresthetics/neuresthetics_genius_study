@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the web reprint of the March 1967 Playboy interview. Asked whether he believes in God, he says the subject is an unresolved interior dialog, that he may not be a believer but is religious, and that if asked whether the crucified rabbi was God the answer is no. He does not say where God is. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article by Michael Barson. A stays below the bar: in the 1967 Playboy interview he says he may not be a believer, and that the crucified rabbi was not God, and he also says he is religious. B UNKNOWN. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -239,3 +240,4 @@ A sentence that settles the God question. A sentence on physical events.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article and a web reprint of the 1967 Playboy interview. A later reported atheist remark was not used.
+- 2026-12-31: Re-read the Playboy interview. The crucified rabbi was not God. A stays below the bar.

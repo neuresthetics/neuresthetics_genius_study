@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z5)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Archivio di Stato di Roma page on the 1603 Baglione trial. The quoted deposition defines a worthy painter as one who paints well and imitates natural things well, and judges other painters. It says nothing about God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #147, F 3, rank 153). Needs: A UNKNOWN; B UNKNOWN; thin sources; hunt trial/Order docs. Read 1603 Baglione libel deposition (Italian via Sgarbi/Filodiritto S5; Friedländer p.276 via Jasiński 2022 S6; EN Prestel S7) — valent'huomo / 'imitar bene le cose naturali' = pictorial mimesis only, no religion. Prestel: almost no own-voice writings beyond that deposition. Order of St John: Bulla Receptionis / Knight of Obedience 14 July 1608, expelled Dec 1608 as foul and rotten member (S4, S8) — nominal affiliation / status-pardon path, not scored CHRIST profession (P16 commissions ≠ belief; standard Order vows not own creed statement). Dual bio Wikipedia EN (S4) + retained Britannica Graham-Dixon (S1; live Cloudflare-blocked this pass). Baptism Santo Stefano in Brolo, Milan (S4). primary_system UNKNOWN (CHRIST lead only); A UNKNOWN; B UNKNOWN (P16); C–E UNKNOWN; mid_basin UNKNOWN. P47 on S1–S8. Chart-moving NO. No fallacy_catalog (Jason). Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z8 audit fix (v8's call on the auditor's advice): S3 page was read; author Keith Christiansen (October 2003). Values unchanged."}
@@ -320,3 +321,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Pictorial f
 - 2026-10-19 (Z5 audit fix): read the body section 'Rome: 1599–1606'; question-box and caption lasting cites removed.
 - 2026-10-19 (Z7): Contarelli dated by 1600 unveiling (S3); span/age/era corrected.
 - 2026-10-24 (Deepen D1): 1603 deposition Italian+EN (S5–S7); Order of St John Bulla/expulsion (S4, S8); Wikipedia dual bio (S4); held UNKNOWN; P47 on S1–S8; no fallacy_catalog; no figures/.
+- 2026-12-31: Read the Archivio di Stato di Roma trial page. The deposition is about painting. A stays UNKNOWN.

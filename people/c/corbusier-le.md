@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Fondation Le Corbusier page on La Tourette. He says his job was to put a roof over the monks' heads, and that it is in the silence of peace that the friars place God. That sentence is about the friars. It does not say where he places God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #187/228, F 3, rank 199): hunted first-person God/nature statements. Own words via Purdy (Open Hand / Jean Petit) + McNamara: 'not a churchgoer' / work 'almost religious'; 'not a pagan' / Ronchamp as contact with the unknown; 'not experienced the miracle of faith' but 'miracle of inexpressible space'. Architecture / ineffable-space / nature-as-setting metaphors do not score pantheism or B (standing rule; Wright P16 path). A UNKNOWN; B UNKNOWN; primary UNKNOWN (CHRIST heritage only; Wikipedia 'avowed atheist' is secondary characterization — own words incomplete for ATHE). Mid UNKNOWN. Dual bio P50 (Britannica + Wikipedia); P47 on all. Not plotted. Fallacy audit none; figures not refreshed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA5 audit fix (v8's call on the auditor's advice): full Choay text read (Britannica scholars edition); lasting work is the books 1923–1948 ('a bible for succeeding generations of architects'); span 1923–1948; Villa Savoye and Ronchamp added as major works."}
@@ -273,3 +274,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Geometry/Mo
 - 2026-10-24: Deepen D1. Britannica re-check; Purdy Open Hand; McNamara Sacred Architecture; Wikipedia EN P50. Wrote drafts/deepen_corbusier-le.md (untracked). Person-file-only commit.
 - 2026-10-19: AA5 audit fix; Choay scholars edition.
 - 2026-10-19: Read Britannica (Choay).
+- 2026-12-31: Read the Fondation Le Corbusier page on La Tourette. The friars place God. A stays UNKNOWN.

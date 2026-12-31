@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Checked secondary pages that call him a Confucian scholar and say the Bencao follows investigation of things. Those pages do not quote a sentence of his on God. The Bencao was not opened. A stays unknown. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. A UNKNOWN: no sentence of his on God was read. B 3 at 0.5 from the materia medica (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -207,4 +208,5 @@ A sentence of his on God. A fuller life source for the birth town.
 
 ## Research log
 
+- 2026-12-31: Checked secondary pages on Confucian influence. No sentence of his on God was opened. The Bencao was not opened. A stays unknown.
 - 2026-12-26: Read the Britannica Kids scholars article. The Bencao gangmu was not opened.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch E)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the diary list that sets religions beside imperialism, fascism, and capitalism. A museum label quotes her saying she does not like to be considered religious. Neither sentence denies God or says where God is. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch E, order P32: F 5, rank 27). Basics from Britannica (Zelazko). No worldview statement of her own was found: the widely quoted 'I am an atheist' (1948) is Diego Rivera's, not hers. All worldview fields UNKNOWN. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #27, F5 rank 27). P47 source_quality on every source. Dual-sourced basics (S1 Britannica prior + S3 Wikipedia EN). Own words: diary (Abrams 1995 / Lowe; English via Marginalian S4 and Denver Art Museum S5) — disagreement with 'religions' among imperialism/fascism/capitalism; 'everything exists, and moves, under only one law = life' (political-existential, not B). 1948 letter to President Alemán (Zamora Cartas; Marginalian S6) protests mural censorship — anti-sectarian, no God-denial. Scholarly 'avowed'/'adamant' atheist labels (Barnet-Sanchez LARR S7 summarizing Cooey/Lowe) without a Kahlo 'I do not believe in God'. Rivera's 1948 'I am an atheist' remains Rivera's (S6). Mother 'fanatically religious' (Kahlo characterization via S3). primary_system BELOW_THRESHOLD (lead ATHE); A_locus BELOW_THRESHOLD (P38; Joyce/Monet precedent); B_cause UNKNOWN (not a scientist; one-law = life ≠ nature's causal order, P16); C/D/E UNKNOWN; mid_basin UNKNOWN (B UNKNOWN, P19). Chart: still unplotted. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -97,7 +98,7 @@ worldview:
     - {code: PANT, reason: "Fuentes introduction to the diary (summarized S3) posits 'natural pantheism' under the politics. Rejected: not her word; diary 'one law = life' is revolutionary-process language, not God-as-Nature (contrast Wright)."}
     - {code: AGNOS, reason: "No suspension-of-judgment language from Kahlo read; scholars use atheist, not agnostic."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, note: "Diary rejects 'religions' as a political/bourgeois item (S4) and the 1948 letter attacks sectarian/clerical censorship (S6) without locating God (in / above / as Nature) or denying God's existence. Scholarly 'atheist' labels (S7) are reconstruction. Named reading: 4 (ATHE locus) if a letter, interview, or diary line with explicit disbelief is opened; Joyce/Monet precedent (church/religions rejection without God-view → BELOW).", how_known: "BELOW_THRESHOLD under P19 (weak/indirect; private diary list + scholarly reconstruction; no P38 denial)."}
+    A_locus: {value: BELOW_THRESHOLD, note: "Diary rejects 'religions' as a political/bourgeois item (S4) and the 1948 letter attacks sectarian/clerical censorship (S6) without locating God (in / above / as Nature) or denying God's existence. Scholarly 'atheist' labels (S7) are reconstruction. Named reading: 4 (ATHE locus) if a letter, interview, or diary line with explicit disbelief is opened; Joyce/Monet precedent (church/religions rejection without God-view → BELOW). A 2026-12-31 museum label (S8) quotes her: she does not like to be considered religious. That rejects a religious label. It does not deny God.", how_known: "BELOW_THRESHOLD under P19 (weak/indirect; private diary list + scholarly reconstruction; no P38 denial).", cites: [{source: S4, locator: "religions list"}, {source: S8, locator: "I do not like to be considered religious"}]}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P16). Researched: Britannica, Wikipedia, diary English via S4/S5 — 'everything exists, and moves, under only one law = life' equates law with life/revolutionary process, not nature's causal order (law vs exception). 'Nothing is absolute. Everything changes…' is flux language, not a B claim. Painting method and dialectical-materialism profession (1952 diary, S4) are not scored as B."}
     C_ledger: {value: UNKNOWN, how_known: "Last diary line hopes never to return (S3); not scored as afterlife/ledger claim. Nothing else on reward or afterlife in sources read."}
     D_authority: {value: UNKNOWN, how_known: "Nothing on revelation vs observation as authority (P19). Anti-clerical politics is not a D score."}
@@ -289,6 +290,16 @@ sources:
     reliability_note: "Peer-reviewed review essay; read in full (PDF). Synthesizes Cooey 1994 and Lowe 1991 atheist labels; mother devout Catholic."
     source_quality: "scholarly edition or monograph"
     used_for: [childhood, worldview, heritage, review]
+  - id: S8
+    type: secondary
+    kind: "institutional page"
+    author: "Fine Arts Museums of San Francisco"
+    citation: "Exhibition label for Frida Kahlo's First Communion photograph. Fine Arts Museums of San Francisco. https://lens.famsf.org/labels/49"
+    url: "https://lens.famsf.org/labels/49"
+    accessed: 2026-12-31
+    reliability_note: "Museum label. Quotes Kahlo as saying she does not like to be considered religious. The underlying interview or letter was not opened. Used only as a religious-label rejection, not as a denial of God."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 # Frida Kahlo
@@ -337,3 +348,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Unclear; no
 
 - 2026-10-15: Read Britannica; web search for her religious statements found only Rivera's quote.
 - 2026-10-24: Deepen D1. Wikipedia EN; Marginalian diary politics + Alemán letter; DAM diary quotes; Barnet-Sanchez LARR PDF. A UNKNOWN→BELOW_THRESHOLD; B stays UNKNOWN; primary BELOW_THRESHOLD (lead ATHE). Chart still unplotted. No fallacy_catalog.
+- 2026-12-31: Re-read the diary religions list. Read the FAMSF label quoting her dislike of being considered religious. A stays below the bar.

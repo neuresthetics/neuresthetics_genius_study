@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Wikisource translation of The Narrow Road of Oku. At Nikkō he wonders what kind of Buddha has appeared to protect poor pilgrims. At Shiogama he is impressed that shrines hold the miraculous manifestations of the gods. Those sentences name Buddha and the gods. They do not say where either is. The haiku were not scored. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Poetry Foundation, the Academy of American Poets, and Britannica Kids. A UNKNOWN: no prose sentence of his on God was opened, and the haiku were not scored. B UNKNOWN: the listed work is poetry. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -229,3 +230,4 @@ A prose sentence on a Buddha or on God.
 ## Research log
 
 - 2026-12-26: Read the Poetry Foundation, the Academy of American Poets, and Britannica Kids.
+- 2026-12-31: Read the Wikisource Narrow Road. Buddha and the gods are named. A stays UNKNOWN.

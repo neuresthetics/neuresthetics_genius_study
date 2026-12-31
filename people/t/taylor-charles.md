@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the miracle pages of A Secular Age in an archive text. He sets Hume's argument beside a reading through the eyes of St François de Sales, and he says it is not obvious what is natural law and what is a breach. He does not adopt either reading as his own rule for events. B stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from The Canadian Encyclopedia and the Gifford Lectures page. The 1996 Marianist lecture speaks of the transcendent beyond life, of God, and of opening ourselves to God. CHRIST at 0.7. A 1 at 0.7. B stays unknown: the lecture does not say whether events have exceptions, and the miracle pages in A Secular Age report Hume and Deism. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -289,4 +290,5 @@ A sentence of his own on whether events have exceptions.
 
 ## Research log
 
+- 2026-12-31: Re-read the miracle pages of A Secular Age. Hume and François de Sales are both presented. He does not choose a rule for events. B stays unknown.
 - 2026-12-26: Read The Canadian Encyclopedia, the Gifford page, the Templeton release, the Dayton lecture PDF, and the miracle pages of A Secular Age in an archive text. A is 1 at 0.7. B stays unknown. The chart image was not redrawn.

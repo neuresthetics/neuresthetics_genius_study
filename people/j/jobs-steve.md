@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 5
+  record_version: 6
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Y; deepen catch-up)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read CNN's report of Isaacson on 60 Minutes. Isaacson says Jobs told him he sometimes believes in God and sometimes does not, about 50-50, and that after cancer he found himself believing a bit more because he wanted an afterlife. That is reported speech of a suspension. It does not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen catch-up 2/13 (F 4, rank 132): firm A/primary if sources allow; do not force plot. Read Isaacson Steve Jobs (2011) primary OCR (S5; IA steve-jobs-walter-isaacson_202601) — RQ-Y1 path. primary BELOW→AGNOS @0.5 recorded_interview, alt BELOW (P8; after-span interviews; Zen/BUDDH lead). A stays BELOW (P20 explicit suspension, no locus). B stays UNKNOWN (not scientist; no nature-order). mid UNKNOWN (B UNKNOWN precedence). Childhood Lutheran + Biafra exit (S5 pp.14–15). Heritage bio/adoptive from S5+S6. Stanford re-verified (S2). Playboy 1985 opened (allaboutstevejobs) — no God/system score. P47 on all. No fallacy_catalog; figures not refreshed. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit note (gs_ca27fcf_KK run 1, KK17): the iPhone's lasting wording restored to the article body's 'into the telecommunications business'; the added product list dropped. No score changes."}
@@ -108,7 +109,7 @@ worldview:
     - {code: ATHE, reason: "Rejected: no denial of God; fifty-fifty and 'sometimes the house exists' are suspension, not denial (AGNOS do_not_use_when / neighbor).", cites: [{source: S5, locator: "Coda; doors"}]}
     - {code: CHRIST, reason: "Rejected: left Lutheran church at 13; critiques faith-based Christianity; no adult Christian profession (S5).", cites: [{source: S5, locator: "Biafra exit; juice goes out of Christianity"}]}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) Explicit suspension with no stated locus (P20): 'fifty-fifty on believing in God'; 'Sometimes I think the house exists, and sometimes I don't' (S5). AGNOS-compatible; does not place or deny God in/above/as Nature. Childhood rejection of 'worshipping such a God' (Biafra, age 13) is P31 and targets a theodicy-God, not an adult locus score. Stanford mentions heaven only as others' hope (S2)."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) Explicit suspension with no stated locus (P20): 'fifty-fifty on believing in God'; 'Sometimes I think the house exists, and sometimes I don't' (S5). AGNOS-compatible; does not place or deny God in/above/as Nature. Childhood rejection of 'worshipping such a God' (Biafra, age 13) is P31 and targets a theodicy-God, not an adult locus score. Stanford mentions heaven only as others' hope (S2). On 2026-12-31 CNN (S7) reported Isaacson's recollection of the same 50-50 sentence. Reported speech does not lift A.", cites: [{source: S5, locator: "fifty-fifty"}, {source: S7, locator: "50-50 maybe"}]}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P33: products/design, not theories of nature). No own-voice statement on law and exception in the physical world read in Isaacson, Stanford, or Playboy 1985 (P16, P19). 'Karma' in the 2005 address is something to trust alongside gut/destiny, not a nature-order claim."}
     C_ledger: {value: UNKNOWN, how_known: "(interview) Hope that 'something survives after you die' against 'perhaps it's like an on-off switch' (S5 Coda) concerns survival/consciousness, not reward or punishment of persons (P19)."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "Lead from his own address (2005, in the span): 'Don't be trapped by dogma, which is living with the results of other people's thinking. Don't let the noise of others' opinions drown out your own inner voice' (S2). Sets inner voice against received dogma, not observation against revelation, so it does not reach a value. Isaacson: religion best when it emphasizes spiritual experience rather than received dogma (S5) — same lead, still under threshold."}
@@ -276,6 +277,16 @@ sources:
     reliability_note: "P50 dual bio for identity/heritage facts; cites Isaacson for Lutheran p.14 and adoption. Not used alone for worldview scores."
     source_quality: "reference entry"
     used_for: [identity, basics, childhood, heritage]
+  - id: S7
+    type: secondary
+    kind: other
+    author: "Brandon Griggs"
+    citation: "Griggs, Brandon. \"Biographer: Mortality motivated Steve Jobs.\" CNN, 23 October 2011. https://www.cnn.com/2011/10/23/tech/innovation/60-minutes-steve-jobs"
+    url: "https://www.cnn.com/2011/10/23/tech/innovation/60-minutes-steve-jobs"
+    accessed: 2026-12-31
+    reliability_note: "News report of Isaacson on 60 Minutes. Quotes Isaacson's recollection of Jobs saying he sometimes believes in God and sometimes does not, about 50-50. Reported speech. The Isaacson book (S5) remains the coding source."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Steve Jobs
@@ -323,3 +334,4 @@ Everything in this section is Lane B: labeled belief, not a finding. AGNOS suspe
 
 - 2026-10-19: Read Britannica (Levy), the 2005 Stanford address and the Washington Post report on the Isaacson biography.
 - 2026-10-24: Deepen catch-up 2/13. Read Isaacson 2011 via IA OCR (S5); re-verified Stanford Wayback (S2); Wikipedia Early life API (S6); Playboy 1985 (allaboutstevejobs) — no God score. RQ-Y1 → AGNOS @0.5. No figures/. Person file only committed.
+- 2026-12-31: Read CNN's report of Isaacson's 60 Minutes remarks. The 50-50 sentence is still a suspension. A stays below the bar.

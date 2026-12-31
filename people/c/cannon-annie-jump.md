@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Opened Annie J. Cannon, Classifying the Stars, in Radio Talks from the Harvard Observatory (1926), page 108, on HathiTrust. She says classifying the stars shows that human comprehension allies a person with the great intelligence over-reaching all. She does not call that intelligence God, and she does not say where it sits. A stays below the bar, with 1 as the named alternative. B stays 3 at 0.5. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from MacTutor and the Encyclopedia.com article. A BELOW_THRESHOLD: a circulating sentence names a great intelligence over-reaching all, and the original page was not opened. B 3 at 0.5 from the spectral classification (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -80,30 +81,40 @@ worldview:
   working_years: {value: "1901-1924", certainty: 0.7, cites: [{source: S2, locator: "1901"}, {source: S1, locator: "1924"}], how_known: "From the 1901 southern catalogue to the Henry Draper Catalogue."}
   nominal_affiliations:
     - {value: "Encyclopedia.com says she was a Methodist as a child and converted to the Congregational Church in New England.", certainty: 0.7, cites: [{source: S2, locator: "Congregational Church"}], how_known: "Encyclopedia.com. A secondary report, not her own sentence."}
-  self_described_science_religion_relation: {value: UNKNOWN, how_known: "The pages used do not give a sentence of hers on how astronomy stands to religion. A circulating sentence about a great intelligence was not opened in an original publication."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "The Congregational conversion is a secondary report. A circulating sentence names a great intelligence over-reaching all. The original page was not opened. CHRIST stays a candidate. The code stays below the bar.", note: "The circulating sentence is recorded as a quotation check, not as a scored confession."}
+  self_described_science_religion_relation: {value: "In the 1926 radio talk she says classifying the stars teaches a person his small sphere in creation, shows the unity of nature, and allies human comprehension with the great intelligence over-reaching all. She does not say how astronomy stands to a church.", certainty: 0.7, cites: [{source: S5, locator: "p. 108"}], how_known: "Her printed radio talk, read as HathiTrust OCR of the 1926 book, so not 1.0."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "The Congregational conversion is a secondary report. The 1926 talk names a great intelligence over-reaching all and does not confess Christ, a church, or a denial of God. CHRIST stays a candidate. The code stays below the bar.", note: "The intelligence sentence is hers. It does not name a tradition."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
-    - {code: CHRIST, reason: "The Congregational conversion and the circulating sentence. Not scored, because the original page of that sentence was not opened."}
-    - {code: DEISM, reason: "The circulating sentence names an intelligence over-reaching all. Not scored from an unverified quotation."}
+    - {code: CHRIST, reason: "The Congregational conversion is a secondary report. The 1926 talk does not confess Christ. Not scored."}
+    - {code: DEISM, reason: "The talk names an intelligence over-reaching all. She does not reject revelation, and she does not call the intelligence a creator known by reason. Not scored."}
+    - {code: CLASS_THEISM, reason: "Against: she does not argue from the world to God. The intelligence is named at the close of a talk about spectra."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Encyclopedia.com says she converted to the Congregational Church and enjoyed worship. That is affiliation, not a locus. A circulating sentence says classifying the stars shows that human comprehension allies a person with the great intelligence over-reaching all. The original publication was not opened. The evidence stays below the bar.", note: "The circulating sentence was the passage checked."}
-    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "spectral classification"}], how_known: "Scored on the account of nature (P6). She is a scientist (P30): the spectral classification is a result about stars. No sentence of hers was read that says the order of nature has no exceptions or names one exception. P35: the classification is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the classification is read as an exceptionless account of stellar spectra, B is 4. The pages opened do not say that.", cites: [{source: S1, locator: "O, B, A, F, G, K, M"}]}], rationale: "Leans LIO, from the work alone: stellar spectra are sorted into a small set of classes. Not a statement, so not B 4."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1926 talk says human comprehension allies a person with the great intelligence over-reaching all. She does not call that intelligence God, and she does not say it is a person outside the world, or that it is the world. Alternative 1 if an intelligence that over-reaches all is a transcendent locus. The sentence does not say that.", note: "The original page was opened. A stays below the bar.", alternatives: [{value: 1, note: "If the great intelligence over-reaching all is a transcendent person, A is 1. She does not call it God, and she does not say outside the world.", cites: [{source: S5, locator: "p. 108"}]}]}
+    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "spectral classification"}], how_known: "Scored on the account of nature (P6). She is a scientist (P30): the spectral classification is a result about stars. The 1926 talk says stars are made of the same elements and send out waves of the same lengths, and it speaks of the unity of nature. It does not say the order of nature has no exceptions or names one exception. P35: the classification is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the classification, or the unity-of-nature sentence, is read as an exceptionless account, B is 4. The 1926 talk does not say that.", cites: [{source: S5, locator: "p. 108"}]}], rationale: "Leans LIO, from the work alone: stellar spectra are sorted into a small set of classes. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The classification is one physical system. She does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
   mid_basin: {value: BELOW_THRESHOLD, how_known: "A stays below the bar, so the test cannot be applied (P19).", note: "She would not plot."}
   statements:
+    - text: "Classifying the stars has helped materially in all studies of the structure of the universe, than which no greater problem is presented to the human mind. While teaching man his relatively small sphere in creation, it also encourages him by its lessons of the unity of nature, and shows him that his power of comprehension allies him with the great intelligence over-reaching all."
+      cites: [{source: S5, locator: "p. 108"}]
+      date: "1926"
+      context: "The close of Classifying the Stars, a radio talk printed in Radio Talks from the Harvard Observatory. She has just said that stars in the Andromeda nebula are made of the same elements and send out waves of the same lengths."
+      axes: [A_locus, B_cause]
+      kind: "written profession (public)"
+      verified_against: "archive scan (OCR only)"
+      verified_on: 2026-12-31
+      note: "Read on the HathiTrust page image text. The circulating quotation drops 'than which' and changes the punctuation. The unity of nature is not a statement that events have no exceptions. A stays below the bar."
     - text: "Classifying the stars has helped materially in all studies of the structure of the universe. No greater problem is presented to the human mind. Teaching man his relatively small sphere in the creation, it also encourages him by its lessons of the unity of Nature and shows him that his power of comprehension allies him with the great intelligence over-reaching all."
       cites: [{source: S3, locator: "great intelligence over-reaching all"}]
-      context: "Quoted on a University of Alabama biographies page. The original publication was not named or opened."
+      context: "The circulating form, quoted on a University of Alabama biographies page. The 1926 page is the wording used."
       axes: [A_locus]
       kind: "reported speech"
       verified_against: "secondary quotation"
       verified_on: 2026-12-26
-      note: "Used only as a check. A stays below the bar until the original page is opened."
+      note: "Kept as the earlier check. The original page was opened on 2026-12-31."
   changes_over_life: []
-  coder_notes: "Coder's call: A stays below the bar. The circulating sentence was not opened in an original publication. Coder's call: B 3 at 0.5 from the spectral work. She would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A stays below the bar. The 1926 sentence names a great intelligence over-reaching all and does not call it God or place it. Alternative 1 is named. Coder's call: B 3 at 0.5 from the spectral work. The unity-of-nature sentence does not say events have no exceptions. She would not plot. The talk is 1926, after the listed 1901-1924 span. No change of view is documented, so it counts (P31). P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -124,9 +135,9 @@ lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "no", rationale: "The lasting work is a classification of stellar spectra.", certainty: 0.7, cites: [{source: S1, locator: "spectral classification"}], how_known: "MacTutor. Lane B only."}
   form_acquired: {value: "unclear", certainty: 0.5, cites: [{source: S1, locator: "the page"}], how_known: "Not stated. Lane B only."}
-  circle_present: {value: "unclear", rationale: "No scored sentence of hers identifies a God with the world, or denies one.", certainty: 0.5, cites: [{source: S3, locator: "the page"}], how_known: "The pages read. Lane B only."}
+  circle_present: {value: "unclear", rationale: "The 1926 talk names a great intelligence over-reaching all. It does not identify that intelligence with the world, and it does not deny one.", certainty: 0.5, cites: [{source: S5, locator: "p. 108"}], how_known: "The printed talk. Lane B only."}
   reading: "Lane B, as belief, not a finding. An astronomer with A below the bar is not a completed mid-basin case. The fear hypothesis is not applied."
-  notes: "The circulating sentence is Lane A, and it is not scored."
+  notes: "The 1926 sentence is Lane A, and it is not scored."
 
 religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
@@ -151,11 +162,11 @@ review:
   roster_status_reason: {value: "Core in the v8 roster at F 2.", certainty: 0.7, cites: [{source: S4, locator: "roster.csv rank 247"}], how_known: "The study roster."}
   controversies: []
   data_quality_flags:
-    - "The circulating sentence about a great intelligence was read on a University of Alabama biographies page. The original publication was not opened."
+    - "The 1926 page was read as HathiTrust OCR. A publisher's scan of the same page was not compared line by line."
     - "MacTutor gives the death as 13 April 1941. Encyclopedia.com agrees."
   open_questions:
-    - "The original publication of the sentence about a great intelligence over-reaching all. That could score A."
-    - "A sentence of hers that places God, opened in a letter or a diary."
+    - "A sentence of hers that calls the intelligence God, or that places God, opened in a letter or a diary."
+    - "The 1941 radio talk The Story of Starlight, printed in The Telescope. A 2026 essay quotes a sentence about God's first creation. That page was not opened."
 
 sources:
   - id: S1
@@ -185,8 +196,19 @@ sources:
     citation: "University of Alabama. 'Biographies by Field Study.' Quotes Annie Jump Cannon on classifying the stars and a great intelligence over-reaching all. https://4kyws.ua.edu/biographies-field-order/"
     url: "https://4kyws.ua.edu/biographies-field-order/"
     accessed: 2026-12-26
-    reliability_note: "A university teaching page. Used only for the circulating quotation. The original publication was not opened."
+    reliability_note: "A university teaching page. Used for the circulating quotation. The 1926 page is S5."
     source_quality: "other"
+    used_for: [worldview]
+  - id: S5
+    type: primary
+    kind: "book chapter"
+    author: "Annie J. Cannon"
+    year: 1926
+    citation: "Cannon, Annie J. 'Classifying the Stars.' In Radio Talks from the Harvard Observatory: The Universe of Stars, edited by Harlow Shapley and Cecilia H. Payne. Cambridge, Mass.: The Observatory, 1926, pp. 101-108. The intelligence sentence is on p. 108. HathiTrust full view, University of Michigan copy, mdp.39015030712767. https://babel.hathitrust.org/cgi/pt?id=mdp.39015030712767;view=1up;seq=144"
+    url: "https://babel.hathitrust.org/cgi/pt?id=mdp.39015030712767;view=1up;seq=144"
+    accessed: 2026-12-31
+    reliability_note: "Her printed radio talk. Read as HathiTrust OCR of the Google-digitized 1926 book. The page image was not compared letter by letter with a second copy."
+    source_quality: "archive scan (OCR only)"
     used_for: [worldview]
   - id: S4
     type: secondary
@@ -206,7 +228,7 @@ sources:
 
 ## Summary
 
-Annie Jump Cannon was born on 11 December 1863 in Dover, Delaware, and died on 13 April 1941 in Cambridge, Massachusetts [S1][S2]. She published a classification of bright southern stars in 1901 [S2]. A circulating sentence names a great intelligence over-reaching all [S3]. A stays below the bar. B is 3 at 0.5 from the spectral work. She would not plot. The chart image was not redrawn.
+Annie Jump Cannon was born on 11 December 1863 in Dover, Delaware, and died on 13 April 1941 in Cambridge, Massachusetts [S1][S2]. She published a classification of bright southern stars in 1901 [S2]. In the 1926 talk she says human comprehension allies a person with the great intelligence over-reaching all [S5]. She does not call that intelligence God. A stays below the bar. B is 3 at 0.5 from the spectral work. She would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -222,7 +244,7 @@ Wilmington Conference Academy and Wellesley [S1]. Encyclopedia.com says she was 
 
 ## Adult working worldview
 
-The Congregational conversion is a secondary report [S2]. The circulating sentence was not opened in an original publication [S3]. A stays below the bar. B is 3 at 0.5 from the classification. She would not plot.
+The Congregational conversion is a secondary report [S2]. The 1926 talk names a great intelligence over-reaching all and does not call it God [S5]. A stays below the bar. B is 3 at 0.5 from the classification. She would not plot.
 
 ## Heritage (context only)
 
@@ -238,8 +260,9 @@ The work is a classification of stellar spectra [S1]. No circle was scored. Beli
 
 ## Open questions
 
-The original publication of the circulating sentence. A letter or diary that places God.
+A sentence that calls the intelligence God, or that places God. The 1941 talk printed in The Telescope.
 
 ## Research log
 
+- 2026-12-31: Opened Cannon, Classifying the Stars, in the 1926 Harvard radio talks, page 108, on HathiTrust. The intelligence sentence is hers. A stays below the bar. The 1941 Telescope printing was not opened.
 - 2026-12-26: Read MacTutor, the Encyclopedia.com article, and the University of Alabama biographies page. The original publication of the circulating sentence was not opened.

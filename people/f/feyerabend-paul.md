@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Eric Martin's quotation of The Tyranny of Science, page 26. Asked whether he believes in God, the printed answer is that he does not know, that he is not an atheist or a conceited agnostic, and that he has a feeling some kind of supreme bastard is around. The book was not opened. Martin notes that Oberheim says the printed words were revised after the spoken answer. The answer does not place God and does not deny God. A stays below the bar (P38). Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Stanford Encyclopedia and Encyclopedia.com. In Horgan's 1992 interview he says he is not sure whether he is religious, and that God is emanations. A stays below the bar. B stays unknown. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -85,7 +86,7 @@ worldview:
     - {code: AGNOS, reason: "Not sure is close. He does not say he suspends judgment in those words. Not coded."}
     - {code: CHRIST, reason: "Against: the reported answer does not confess Christ."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) The reported answer is that he is not sure whether he is religious. The emanations sentence does not say where God is, or that there is no God. A stays below the bar.", note: "Horgan's write-up, not a transcript."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) The reported answer is that he is not sure whether he is religious. The emanations sentence does not say where God is, or that there is no God. A secondary quotation of The Tyranny of Science says he does not know whether he believes in God, and that he is not an atheist (S5). That is suspension without a stated disbelief (P38). The book was not opened. A stays below the bar.", note: "Horgan's write-up, and a secondary quotation of the later printed answer."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the lasting work is philosophy of science, not a theory of a physical system. The pages read do not say whether events have exceptions."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on divine reward or punishment was scored."}
     D_authority: {value: UNKNOWN, how_known: "The meeting ranks science against other traditions as authorities over people's lives. It does not rank revelation against observation on a question of fact."}
@@ -110,6 +111,14 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-12-26
       note: "(interview) The sentence does not place God outside the world or identify God with the world."
+    - text: "I don't know. But I am certainly not an atheist or conceited agnostic; it takes a whole life to find out about these matters. I have a feeling that some kind of supreme bastard is around there somewhere. I'm working on it."
+      cites: [{source: S5, locator: "Tyranny of Science, 2011, 26"}]
+      context: "Printed answer to 'Do you believe in God?' in The Tyranny of Science, as quoted by Eric Martin. The book was not opened. Martin says Oberheim reports these were revised written thoughts, not the spoken answer."
+      axes: [A_locus]
+      kind: "other"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "Secondary quotation. Not used as his words until the book is opened (P26). The quoted answer does not place God."
   changes_over_life: []
   coder_notes: "Coder's call: A stays below the bar. Not sure is not a locus. B stays unknown. He would not plot. Killing Time was not opened. The Tyranny of Science answer, known here only from a quotation page, was not used."
 
@@ -160,7 +169,7 @@ review:
     - "Killing Time was not opened."
   open_questions:
     - "A sentence of his, in a transcript or a book, that places God or denies God."
-    - "The Tyranny of Science page 26, if the book can be opened."
+    - "The Tyranny of Science page 26, opened in the book rather than in a secondary quotation."
 
 sources:
   - id: S1
@@ -204,6 +213,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: secondary
+    kind: "journal article"
+    author: "Eric C. Martin"
+    year: 2016
+    citation: "Martin, Eric C. 'Late Feyerabend on Materialism, Mysticism, and Religion.' Studies in History and Philosophy of Science 57 (2016). PDF copy quoting The Tyranny of Science (2011), p. 26. https://www.newdualism.org/papers/E.Martin/Martin__Feyerabend-materialism-mysticism.pdf"
+    url: "https://www.newdualism.org/papers/E.Martin/Martin__Feyerabend-materialism-mysticism.pdf"
+    accessed: 2026-12-31
+    reliability_note: "Scholarly article quoting the printed answer. The Tyranny of Science was not opened. Martin cites Oberheim that the printed words were revised after the spoken answer. Used as a secondary quotation only."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Paul Feyerabend
@@ -228,7 +248,7 @@ Vienna, and the doctorate in 1951 [S2].
 
 ## Adult working worldview
 
-The reported answer is that he is not sure [S3]. A stays below the bar. B stays unknown. He would not plot.
+The reported answer is that he is not sure [S3]. A secondary quotation of a later printed answer says he does not know whether he believes in God [S5]. A stays below the bar. B stays unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -249,3 +269,4 @@ A transcript or a book sentence that places God or denies God.
 ## Research log
 
 - 2026-12-26: Read the Stanford Encyclopedia, Encyclopedia.com, and Horgan's account of the 1992 meeting. The not-sure answer did not settle A. Killing Time was not opened. The chart image was not redrawn.
+- 2026-12-31: Read Martin's quotation of The Tyranny of Science, page 26. The book was not opened. The quoted answer does not place God. A stays below the bar.

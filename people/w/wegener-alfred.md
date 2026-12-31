@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read selected Danmark expedition diary entries in Kehrt's transcription. He writes Ach du lieber Gott, and he answers Koch with the Danish phrase the translators gloss as only God knows. Those are idioms. They do not place or deny God. A moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica Kids and the Encyclopedia.com DSB entry. A UNKNOWN: no sentence of his on God was read. B 3 at 0.5 from the continental-drift theory (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -77,22 +78,38 @@ worldview:
   working_years: {value: "1912-1930", certainty: 0.7, cites: [{source: S1, locator: "1912"}, {source: S1, locator: "1930"}], how_known: "From the 1912 lectures to his death in 1930. The 1911 textbook is listed, and the span used starts at the drift lectures the article dates. The start might be 1911 if the textbook is taken as the first lasting work. The 1912 year is the one used."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The life pages do not say how science stands to religion. A letter quoted by Krause and Thiede, in which he calls the expedition's work a Heiligtum and his Expeditionsreligion, was seen in a search extract and was not used: it is about the work, and the letter was not opened."}
-  primary_system: {value: UNKNOWN, how_known: "Checked Britannica Kids, the Encyclopedia.com entry, and the NDB extract. None gives a sentence of his on God. The NDB line lists him as evangelisch. That is a biographical label, not his sentence."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "The diary entries read use God in two idioms. They do not confess a church and do not deny God. The NDB label evangelisch is not his sentence."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: CHRIST, reason: "The NDB label and the father's office. Neither is his adult sentence. Not scored."}
     - {code: ATHE, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked Britannica Kids, the Encyclopedia.com entry, and the NDB extract. None says where God is, or that there is no God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "In the Danmark diary he writes Ach du lieber Gott, and he answers Koch with det maa Herren vede, which the translators gloss as only God knows. Those are idioms. They do not say where God is, or that there is no God.", note: "The diary idioms are the evidence, and they are not a locus."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "continental drift"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the drift theory is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the drift theory is read as an exceptionless account of the crust, B is 4. The article does not say that, and the book was not opened.", cites: [{source: S1, locator: "1915"}]}], rationale: "Leans LIO, from the work alone: the continents move by a geophysical process. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
-  statements: []
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
+  statements:
+    - text: "Ach du lieber Gott!"
+      cites: [{source: S4, locator: "NL001-004_083"}]
+      context: "Diary of the Danmark expedition, comparing Drygalski's men with his Danish companions. Kehrt's transcription."
+      axes: [A_locus]
+      kind: "notebook or diary"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "An idiom of dismay. It does not place God."
+    - text: "det maa Herren vede"
+      cites: [{source: S4, locator: "NL001-007_024"}]
+      context: "Diary entry. Koch asked how Wegener's life would turn out. The translators gloss the Danish as Das weiss nur Gott."
+      axes: [A_locus]
+      kind: "notebook or diary"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "An idiom. It does not place God."
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay unknown. The NDB evangelical label is not his sentence. Coder's call: B 3 at 0.5 from the work. He would not plot. The 1915 book and the letters were not opened. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A moves from unknown to below the bar. The diary idioms do not place or deny God. B is 3 at 0.5 from the work. He would not plot. The 1915 book and the Expeditionsreligion letter were not opened."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -146,7 +163,7 @@ review:
     - "The letters were not opened. The Expeditionsreligion sentence was not used."
     - "A NASA page seen in search gave the doctorate as 1904. The two sources used give 1905."
   open_questions:
-    - "A sentence of his on God, in a letter or a published text. That could score A."
+    - "A sentence of his that places God, or that denies God. The diary idioms do not."
     - "Open Die Entstehung der Kontinente und Ozeane for a sentence on whether events have exceptions."
 
 sources:
@@ -170,6 +187,16 @@ sources:
     reliability_note: "A signed dictionary entry hosted by Encyclopedia.com. Used with Britannica for the life dates, and for the 1911 book. The father is called an Evangelical preacher on this page."
     source_quality: "reference entry"
     used_for: [identity, basics, contribution, childhood, heritage]
+  - id: S4
+    type: primary
+    kind: "diary or notebook"
+    author: "Alfred Wegener"
+    citation: "Wegener, Alfred. Tagebücher, Danmark expedition, entries NL001-004_083 and NL001-007_024. Transcribed by Christian Kehrt, translated by Claudia Whiteus, Kerry Jago, and Brenda Black. Environment and Society Portal, 2013. PDF. https://rachelcarsoncenter.ub.lmu.de/rccve/article/download/127/105/161"
+    url: "https://rachelcarsoncenter.ub.lmu.de/rccve/article/download/127/105/161"
+    accessed: 2026-12-31
+    reliability_note: "His diary, in a scholarly transcription and translation. Used for the two God idioms. Not used to score A."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
   - id: S3
     type: secondary
     kind: database
@@ -188,7 +215,7 @@ sources:
 
 ## Summary
 
-Alfred Wegener was born on 1 November 1880 in Berlin and died in Greenland in November 1930 [S1] [S2]. He presented continental drift in 1912 and published the book in 1915 [S1]. No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the theory. He would not plot. The chart image was not redrawn.
+Alfred Wegener was born on 1 November 1880 in Berlin and died in Greenland in November 1930 [S1] [S2]. He presented continental drift in 1912 and published the book in 1915 [S1]. The Danmark diary uses God in two idioms [S4]. A stays below the bar. B is 3 at 0.5 from the theory. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -204,7 +231,7 @@ Berlin, then a doctorate in astronomy in 1905 [S1] [S2]. The father's office is 
 
 ## Adult working worldview
 
-No sentence of his on God was read. A is unknown. The drift theory supports B 3 at 0.5. He would not plot.
+The diary idioms do not place or deny God [S4]. A stays below the bar. The drift theory supports B 3 at 0.5. He would not plot.
 
 ## Heritage (context only)
 
@@ -224,4 +251,5 @@ A sentence of his on God. The 1915 book.
 
 ## Research log
 
+- 2026-12-31: Read selected Danmark diary entries in Kehrt's transcription. The God phrases are idioms. A moves to below the bar. The Expeditionsreligion letter was not opened.
 - 2026-12-26: Read Britannica Kids and the Encyclopedia.com DSB entry. Saw an NDB extract that lists him as evangelisch. Did not open the 1915 book or the letters. A search extract of a letter about Expeditionsreligion was not used.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z10; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 20 December 1930 Spectator interview. He says wireless helps to explain prayer by making the miraculous possible, and that prayer may one day be proved a scientific reality, perhaps as subtle vibrations. The next sentences set that speculation aside. He does not say whether events have exceptions. B moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #166, F 3, rank 176). Goals: corroborate CHRIST/A if Italian or earlier own words; open B only with real cause-order talk; do not force plot. Hunt: Italian of 12 Feb 1931 Vatican Radio address seen as secondary quotation (DISF.org: 'Con l'aiuto di Dio, che tante misteriose forze della natura mette a disposizione dell'umanità…'); matches archived EN Vatican Radio text (S2); L'Osservatore Romano 13 Feb 1931 page images unread. Heritage/near-span: baptized Catholic Bologna 27 Apr 1874; raised Protestant (mother Annie Jameson); admitted Chiesa valdese di Livorno 10 Apr 1892; listed member 30 Jun 1897 (Riforma / Archivio storico Tavola valdese via Casorio–Brunero secondary — membership ≠ ideology, CHRIST.md). Mid-1920s return to Catholic practice: Rota nullity of 1905 Anglican marriage to Beatrice O'Brien (Acta Apostolicae Sedis 1927 p. 217 summary via CIN); Catholic remarriage to Maria Cristina Bezzi-Scali 1927; wife memoir My Beloved Marconi reports Christmas Eve 1926 letter 'Angel of my conversion' and Confirmation — secondary, after span. Circulating 'I declare it proudly: I am a believer… as a Catholic, but also as a scientist' (Aleteia/CERC) and 9 Mar 1927 'Supreme Will' letter (LibQuotes via My Beloved Marconi p. 29) left as leads — no independent primary check this pass. B stays UNKNOWN (standing rule: do not invent B from 'mysterious forces'; not a scientist P33; technical papers on electromagnetic propagation are device physics, not P16 cause-order / law-or-exception worldview). CHRIST stays @0.5 written_profession (1931 address; Italian corroborates sense; after-span / ceremonial / BELOW alt still live). A stays 1 @0.5 alts 0 and BELOW; support single (one address). mid BELOW. Chart-moving NO. P47 source_quality; P48; P50 Wikipedia. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z10 audit fixes (v8's calls on the auditor's advice). Patent No. 7777 was lasting on the coder's call alone (P13): moved to major_works; span 1896–1900 -> 1896 (age 22). S2 note: the archived Vatican Radio page was read. Values unchanged."}
@@ -112,11 +113,11 @@ worldview:
       alternatives:
         - {value: 0, note: "Fully transcendent, personal; the sentence is thin for locus detail.", cites: [{source: S2, locator: "Marconi's address"}]}
         - {value: BELOW_THRESHOLD, note: "Ceremonial formula at a papal inauguration.", cites: [{source: S2, locator: "Marconi's address"}]}
-    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P33: lasting contribution is an invention/device). Standing deepen rule: do not invent B from 'mysterious forces of nature' — that phrase credits God's permission to use natural forces, not a law-or-exception account of nature (P16). Technical papers on atmospheric/electromagnetic disturbances (Fondazione Marconi PDFs, unread in full this pass) are engineering phenomenology, not worldview B. 'Supreme Will' letter lead (S9) is purpose-talk, not cause-order."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "(interview) Not a scientist (P33: lasting contribution is an invention/device). Standing deepen rule: do not invent B from 'mysterious forces of nature' — that phrase credits God's permission to use natural forces, not a law-or-exception account of nature (P16). The 1930 Spectator interview says wireless helps to explain prayer by making the miraculous possible, and that prayer may one day be proved a scientific reality, perhaps as subtle vibrations (S11). He then sets the speculation aside. The sentence does not say whether events have exceptions. Technical papers remain engineering. The 'Supreme Will' letter lead (S9) is purpose-talk."}
     C_ledger: {value: UNKNOWN, how_known: "Not read."}
     D_authority: {value: UNKNOWN, how_known: "Presents the Pope and builds papal radio after span — practice lead only; not scored."}
     E_scope: {value: UNKNOWN, how_known: "Not a scientist; no own statement on universal scope of laws read."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A_locus ≤ 1 only at 0.5 and B_cause UNKNOWN; under the P4/P10 0.7 bar. Do not force plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A_locus ≤ 1 only at 0.5 and B_cause BELOW_THRESHOLD; under the P4/P10 0.7 bar. Do not force plot."}
   statements:
     - text: "With the help of Almighty God, who allows the many mysterious forces of nature to be used by man, I have been able to prepare this instrument which will accord to the Faithful of all the world the consolation of hearing the voice of the Holy Father."
       cites: [{source: S2, locator: "Marconi's address"}]
@@ -138,7 +139,7 @@ worldview:
       note: "Secondary quotation of the Italian; not checked against L'Osservatore Romano or a Vatican audio/transcript primary. Sense matches S2 English. Lead/corroboration only under P26."
   changes_over_life:
     - {value: "Return to Catholic practice after Anglican/Waldensian youth: wife memoir reports Christmas Eve 1926 'Angel of my conversion' letter and Confirmation; Sacra Rota nullity of 1905 marriage to Beatrice O'Brien (invalid consent); Catholic marriage to Maria Cristina Bezzi-Scali 1927; Vatican Radio for Pius XI 1931. Same CHRIST umbrella (Protestant to Catholic branch/practice) — span scores not split (P31). After-span evidence stays at 0.5.", year: 1927, certainty: 0.5, cites: [{source: S7, locator: "Rota / AAS 1927"}, {source: S9, locator: "My Beloved Marconi (lead)"}, {source: S2, locator: "1931"}], how_known: "Rota summary + wife memoir lead + Vatican Radio."}
-  coder_notes: "Deepen D1 (#166): CHRIST/A corroborated in sense by Italian secondary quotation; L'Osservatore primary still unread. B left UNKNOWN (no real cause-order talk). Circulating 1937/'believer as scientist' and Supreme Will quotes not primary-checked — blockers. Chart-moving NO (no B). Do not touch figures/. No fallacy_catalog."
+  coder_notes: "The 1930 interview was read on 2026-12-31. B is below the bar. He would not plot."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -297,11 +298,22 @@ sources:
     reliability_note: "Secondary dispute note only; not used for axis scores."
     source_quality: "other"
     used_for: [review]
+  - id: S11
+    type: primary
+    kind: other
+    author: "Guglielmo Marconi, interviewed by F. Yeats-Brown"
+    year: 1930
+    citation: "Yeats-Brown, F. 'Marconi—The Man.' The Spectator, 20 December 1930, p. 10. He says wireless helps to explain prayer by making the miraculous possible, and that prayer may one day be proved a scientific reality. https://archive.spectator.co.uk/article/20th-december-1930/10/marconithe-man"
+    url: "https://archive.spectator.co.uk/article/20th-december-1930/10/marconithe-man"
+    accessed: 2026-12-31
+    reliability_note: "The Spectator archive page of the interview. His spoken words as the interviewer printed them. The tape was not heard."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 ## Summary
 
-Guglielmo Marconi (1874–1937), inventor of wireless telegraphy [S1; S6]. Deepen D1: CHRIST @0.5 (alt BELOW); A 1 @0.5 (alts 0, BELOW); B UNKNOWN; mid BELOW. Not plotted. Chart-moving NO.
+Guglielmo Marconi (1874–1937), inventor of wireless telegraphy [S1; S6]. CHRIST @0.5 (alt BELOW); A 1 @0.5 (alts 0, BELOW); B BELOW_THRESHOLD; mid BELOW. Not plotted. The 1930 interview does not settle whether events have exceptions [S11].
 
 ## Life and work
 
@@ -317,7 +329,7 @@ Mixed Catholic baptism / Protestant upbringing; private and technical schooling 
 
 ## Adult working worldview
 
-Scored own words: 1931 Vatican Radio address — Almighty God / Dio allowing use of nature's mysterious forces for the papal radio [S2; S4 Italian secondary]. CHRIST @0.5; A 1 @0.5; B UNKNOWN (no law/exception talk). Mid-1920s Catholic return in changes_over_life within CHRIST.
+Scored own words: 1931 Vatican Radio address — Almighty God / Dio allowing use of nature's mysterious forces for the papal radio [S2; S4 Italian secondary]. The 1930 interview says the miraculous may be made possible, then sets the speculation aside [S11]. CHRIST @0.5; A 1 @0.5; B BELOW_THRESHOLD. Mid-1920s Catholic return in changes_over_life within CHRIST.
 
 ## Heritage (context only)
 
@@ -340,4 +352,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No data. Do
 ## Research log
 
 - 2026-10-19: Read NobelPrize.org biography; Vatican Radio history page (EN archive).
+- 2026-12-31: Read the 1930 Spectator interview. The miraculous-possible sentence is hedged and then set aside. B moves from unknown to below the bar. He would not plot.
 - 2026-10-24 (D1): DISF Italian quotation; Waldensian Livorno secondary (Casorio/Brunero); Rota/AAS nullity summary; Aleteia and My Beloved Marconi leads left unscored; Fondazione Marconi technical PDFs noted, not used for B; Wikipedia EN dual-bio; no figures/.

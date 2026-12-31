@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch I)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Gutenberg letters and searched the rime. The 1 January 1533 letter to Cavalieri says one should marvel that God works miracles as much as that Rome produces divine men. That is a comparison in a letter of praise, not an account of whether events have exceptions. 'Lasciar fare alla natura' is advice about a sore leg. B moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: family_religion TODO synced from religious_heritage_by_birth (context only). Chart-moving NO. No figures/; no fallacy_catalog."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch I, order P32: F 5, rank 59). Basics from Britannica (Gilbert), signed body through the early works only (the fetch returned only that part). Worldview from Sonnet LXV (dated 19 September 1554, sent to Vasari), Symonds's translation, Gutenberg #10314 (web copy). Not a scientist. primary_system CHRIST 0.5; A 0 at 0.5 (alt 1); B UNKNOWN (P16); C, D, E UNKNOWN; mid_basin BELOW_THRESHOLD. Not plotted. Draft, not reviewed."}
@@ -107,7 +108,7 @@ worldview:
       cites: [{source: S4, locator: "p. 230 (G 285)"}, {source: S5, locator: "G 285, G 288, G 290"}, {source: S6, locator: "pp. 130–133 (cross, blood, grace)"}, {source: S2, locator: "Sonnets LXV, LXXIII"}]
       how_known: "Multiple late spiritual sonnets in Italian primary (S4, S5) plus letters on Christian practice (S6). Independent poem corpus and letter evidence → corroborated (P48). Named alternative keeps certainty at 0.7."
       rationale: "Personal redeeming God: soul 'volta a quell'amor divino / c'aperse, a prender noi, 'n croce le braccia' (G 285); addresses 'Signor mie caro'; asks that Christ's blood alone wash his sins (G 290). Not identity with nature or impersonal order. Named alternative: 1, if the Neoplatonic 'forma universale' of earlier love poetry is read as the adult locus."
-    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30/P33). No statement of his own on nature's causal order was found (P16). Poems that mention 'natura' (e.g. G 69 Ben provvide natura) treat nature as provider of beauty in love, not physical law. Anatomy practice and Genesis frescoes are work, not a B statement (P24 inference not applied: he is not a scientist)."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Not a scientist (P30/P33). The 1 January 1533 letter to Tommaso de' Cavalieri says one should marvel that God works miracles as much as that Rome produces divine men (S8). That is a comparison in a letter of praise. It does not say whether events have exceptions. The 1517 letter to his father says to leave the sore leg to nature (S8). Poems that mention 'natura' treat nature as provider of beauty, not physical law. B stays below the bar."}
     C_ledger:
       value: 1
       basis: consistent_private_letters
@@ -125,7 +126,7 @@ worldview:
       how_known: "Faith is a gift God must give; contemplation of God displaced by worldly 'favole'. Two poems plus scholarly reading. Certainty 0.5: no explicit ranking of reason vs revelation for knowledge of nature; named alternative 2 (art/intelletto as a second domain in the concetto sonnets)."
       rationale: "Revelation/grace outranks: he cannot rise halfway to heaven without God's help (G 288); faith is the chain of every celestial gift (G 289); blood opens heaven. Named alternative: 2, if the earlier 'man that obeys the intellect' art theory (G 151) is read as a second authority domain."
     E_scope: {value: UNKNOWN, how_known: "No statement on the scope of God's governance of the world's order (P7). Last Judgment is a painted subject, not a verbal account of nature."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "B_cause is UNKNOWN (P16); A is 0 @0.7 corroborated. Unplotted."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "B_cause is BELOW_THRESHOLD (P16); A is 0 @0.7 corroborated. Unplotted."}
   statements:
     - text: "Né pinger né scolpir fie più che quieti / l'anima, volta a quell'amor divino / c'aperse, a prender noi, 'n croce le braccia."
       cites: [{source: S4, locator: "p. 230"}, {source: S5, locator: "G 285"}, {source: S2, locator: "Sonnet LXV (Symonds EN)"}]
@@ -288,6 +289,17 @@ sources:
     source_quality: "reference entry"
     used_for: [basics, contribution, timing, worldview, heritage, lane_b]
 
+  - id: S8
+    type: primary
+    kind: letter
+    author: "Michelangelo Buonarroti"
+    citation: "Buonarroti, Michelangelo. Le lettere di Michelangelo Buonarroti. Project Gutenberg. Letter of 1 January 1533 to Tommaso de' Cavalieri: 'quanto è da maravigliarsi che Dio facci miracoli, tant'è che Roma produca uomini divini.' Letter of 1517 to his father: 'lasciar fare alla natura.' https://www.gutenberg.org/ebooks/46599"
+    url: "https://www.gutenberg.org/cache/epub/46599/pg46599-images.html"
+    accessed: 2026-12-31
+    reliability_note: "A web copy of the letters. The printed Carteggio was not compared."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
+
 ---
 # Michelangelo
 
@@ -295,7 +307,7 @@ sources:
 
 ## Summary
 
-Michelangelo (1475–1564), Italian sculptor, painter, architect and poet [S1; S7]. Primary system CHRIST at 0.7; A 0 @0.7 corroborated; B UNKNOWN (P16); C 1 and D 1 at 0.5 corroborated; mid_basin BELOW_THRESHOLD. Unplotted.
+Michelangelo (1475–1564), Italian sculptor, painter, architect and poet [S1; S7]. Primary system CHRIST at 0.7; A 0 @0.7 corroborated; B BELOW_THRESHOLD (P16); C 1 and D 1 at 0.5 corroborated; mid_basin BELOW_THRESHOLD. Unplotted.
 
 ## Life and work
 
@@ -311,7 +323,7 @@ Apprenticed to Ghirlandaio at 13; briefly at the Medici household / Platonic Aca
 
 ## Adult working worldview
 
-Late spiritual sonnets (Italian primary): the soul turns to the divine love that opened its arms on the cross (G 285, 1554) [S4; S5]; worldly fables stole time given to contemplate God (G 288) [S4; S5]; Christ's blood alone washes his sins (G 290) [S5; S6]. Letters urge the sacraments for dying kin [S6]. No statement found on nature's causal order for B [P16].
+Late spiritual sonnets (Italian primary): the soul turns to the divine love that opened its arms on the cross (G 285, 1554) [S4; S5]; worldly fables stole time given to contemplate God (G 288) [S4; S5]; Christ's blood alone washes his sins (G 290) [S5; S6]. Letters urge the sacraments for dying kin [S6]. The Cavalieri letter of 1533 says God works miracles, as a comparison in praise [S8]. B stays below the bar.
 
 ## Heritage (context only)
 
@@ -323,15 +335,16 @@ First lasting contribution 1498/99 (Pietà), age about 23–24 [S1; S7]. Major-w
 
 ## Lane B notes (labeled belief model)
 
-Everything in this section is Lane B: labeled belief, not a finding. No circle; B UNKNOWN [S4; S5].
+Everything in this section is Lane B: labeled belief, not a finding. No circle; B BELOW_THRESHOLD [S4; S5; S8].
 
 ## Open questions
 
-- Any B-capable statement on nature in the full Carteggio or Condivi/Vasari?
+- A sentence that says whether events have exceptions. The Cavalieri miracle comparison was checked and left below the bar.
 - Baptism / alleged Secular Franciscan enrollment.
 - Whether to code PLATO as secondary_system for the Cavalieri/Colonna phase.
 
 ## Research log
 
 - 2026-10-15: Read Britannica (Gilbert, opening and early works) and Symonds's Sonnet LXV with note (Gutenberg #10314).
+- 2026-12-31: Read the Gutenberg letters. The Cavalieri comparison on miracles is praise, not an account of exceptions. B moves from unknown to below the bar. He would not plot.
 - 2026-10-24 (deepen D1, queue #59): Guasti 1863 IA OCR (S4) pp. 230–232; Wikisource/Girardi G 285, 288, 289, 290 (S5); Eisenbichler 1987 PDF (S6); Symonds LXV–LXXIII re-check (S2); Wikipedia EN (S7). Britannica re-fetch 403. Searched 'natura' poems (G 69, G 19) — beauty/love, not B. No fallacy_catalog (Jason).

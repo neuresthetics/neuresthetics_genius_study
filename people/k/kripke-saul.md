@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Saugstad's 2001 interview and the Guardian obituary. He says he does not believe in a naturalist world view and does not believe in materialism. The obituary says he was evasive on whether, or in what way, he believed in God. He does not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Guardian obituary. The religion sentence is Andreas Saugstad's 2001 interview. primary_system BELOW_THRESHOLD. A and B below the bar: he rejects naturalism and materialism and does not state a locus or a law of events. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -239,3 +240,4 @@ Naming and Necessity, if it states a God or a law. The place of death.
 ## Research log
 
 - 2026-12-12: Read the Guardian obituary of 21 September 2022, including the correction, and Saugstad's interview as posted on 25 February 2001. Did not open Naming and Necessity.
+- 2026-12-31: Re-read the interview and the obituary. Evasive on God. A stays below the bar.

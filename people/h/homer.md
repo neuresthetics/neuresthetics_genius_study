@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch F)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Checked Iliad 8 in Murray's translation. Zeus speaks to the gods from Olympus. That is a speech inside the poem. Under P42 it is not the poet's own statement of where God is. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch F, order P32: F 5, rank 37). Basics from Britannica (G. S. Kirk). Whether Homer existed is uncertain; nothing is known of him beyond the name attached to the poems (S1). The gods of the Iliad and Odyssey are narrative: characters' and the narrative's words are not the author's view. All worldview fields UNKNOWN; mid_basin UNKNOWN. Undated works (P39). Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #37, F5 rank 37). Needs: A UNKNOWN; B UNKNOWN; 1 source. Re-opened Britannica Kirk via Wayback (S1). New: Herodotus 2.53 Godley Loeb via Perseus (S3); Nagy CHS chapter on oral tradition and authorship (S4); Moran Journal of Classics Teaching summary of composition/transmission (S5); A. T. Murray Loeb Iliad 1.1 via Perseus for Muse-invocation context (S6). P47 source_quality on every source. Homeric Question / P42 reaffirmed: oral epic handed down under the name; Kirk's 'probable' shaping and unitarian vs analyst debate are not scholarly agreement attributing a specific text as the historical Homer's own words for scoring; characters' and narrative events still not the author's view (P42 addendum). Herodotus credits Homer and Hesiod with teaching the Greeks the gods' genealogy, names, offices and forms — influence of the poems, not a profession of belief. A stays UNKNOWN; B stays UNKNOWN. Chart: still unplotted. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -274,3 +275,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form and ci
 
 - 2026-10-15: Read Britannica (Kirk).
 - 2026-10-24 (D1): Britannica Kirk (Wayback); Herodotus 2.53 Godley; Nagy CHS authorship chapter; Moran JCT composition summary; Murray Loeb *Iliad* 1.1 (Perseus). Homeric Question / P42 reaffirmed. A UNKNOWN→UNKNOWN; B UNKNOWN→UNKNOWN. Chart-moving no.
+- 2026-12-31: Checked Iliad 8. Zeus's speech is narrative. A stays unknown.

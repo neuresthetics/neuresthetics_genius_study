@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Deutsche Biographie entry. It lists Konfession evangelisch. That is a confession label, not a sentence of his on God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. A UNKNOWN: no sentence of his on God was read. B UNKNOWN: the engine is a device (P33). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -81,7 +82,7 @@ worldview:
     - {code: ATHE, reason: "Not stated."}
     - {code: DEISM, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not say where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not say where God is, or that there is no God. Deutsche Biographie lists Konfession evangelisch. A confession label is not a locus.", cites: [{source: S3, locator: "evangelisch"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is an inventor under P33. The engine is a device. No statement on whether events have exceptions was read."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -162,6 +163,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: tertiary
+    kind: encyclopedia
+    author: "Deutsche Biographie"
+    citation: "Deutsche Biographie. 'Otto, Nikolaus.' Konfession: evangelisch. https://www.deutsche-biographie.de/gnd118590855.html"
+    url: "https://www.deutsche-biographie.de/gnd118590855.html"
+    accessed: 2026-12-31
+    reliability_note: "A national biography index. The confession label is not a sentence of his. Not used to score an axis."
+    source_quality: "reference entry"
+    used_for: [worldview]
 ---
 
 # Nikolaus Otto
@@ -207,3 +218,4 @@ A sentence of his on God. A sentence on physical events.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article. No sentence on God was on the page.
+- 2026-12-31: Read Deutsche Biographie. Konfession evangelisch. A stays UNKNOWN.

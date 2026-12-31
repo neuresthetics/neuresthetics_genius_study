@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch C; deepen D1 queue #17)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-08
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Searched again for a sentence of hers on God. The pages found discuss her father's school and Pauli's remark about a left-handed God. Neither is her locus. A stays unknown. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-08, by: "Grok Bot", summary: "Record created (stage 3 batch C; the last uncoded person in the physical-science 1600–1950 pool with F ≥ 3, taken first under P32). Basics from Britannica (editors), the Linda Hall Library and Yu Shi's 2025 paper; dates of the three listed experiments from the APS journal records. No statement by Wu on religion, God or nature was found. primary_system UNKNOWN; B_cause 4 at 0.5 from working science (P24); A, C, D UNKNOWN; E BELOW_THRESHOLD (P19); mid_basin UNKNOWN. Draft, not reviewed."}
     - {date: 2026-10-08, by: "Grok Bot", summary: "Lens audit of batch C (dd91009), ruling R1, logged as P35 (v8's pick): B_cause 4 → 3 at 0.5, alternative 4, because B rests on working science only. No other value changes; mid_basin unchanged."}
@@ -346,3 +347,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form and ci
 
 - 2026-10-08: Read Britannica (editors), the Linda Hall Library page (Ashworth 2022), Shi's MPLA paper (arXiv HTML), and the APS record pages of the 1950, 1957 and 1963 papers (dates only). Web search for her religious views found nothing citable. The NAS memoir PDF was blocked to the fetch. Worldview left UNKNOWN except B (working science) and E (BELOW_THRESHOLD).
 - 2026-10-24: Deepen D1 (queue #17). NAS memoir via Wayback (S8); Wang NDSB via encyclopedia.com + cpp.edu PDF (S9); WaPo Jada Yuan via Wayback (S10). A-negative across all three plus prior set. Chiang English not obtained; Chinese IA borrow-only. APS full texts 403. No fallacy_catalog (Jason 2026-10-23).
+- 2026-12-31: Searched again for a sentence of hers on God. A stays unknown. She would not plot.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA3)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Scientific Forms of the Religious Hypothesis. He says he sees no evidence for creation or intervention, and that prayer and sacrifice do not work as technologies. The essay is after the working years, and the standing rule does not open B from that post-span remark. B stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #179, F 3, rank 190). Hunt: in-span A corroboration; B only if P16 nature-order. No 1955–1960 religion/nature own words found. Post-span own-voice atheist line corroborated across independent pages (all still P20-capped at 0.5): Usenet saying 1992 (S5); Bush-vote essay Dec 2004 'I am an atheist' (S6); commentary Wed Mar 7 2007 'By the way I'm an atheist' + werewolf criterion (S6; Wikipedia's '2003' date is wrong — Henig NYT piece is Mar 2007); personal.html Dawkins 'come out' text present by Jan 2007 Wayback, absent Apr 2003–2006 captures (S3); Scientific Forms of the Religious Hypothesis 6 Apr 2008 'atheist rather than an agnostic' (S7). Memorial Church atheist speech remains undated secondary (S8 Wikipedia). Dual bio P50 Nilsson+Wikipedia. P47 source_quality on S1–S8. A support single→corroborated; A stays 4 @0.5 (P20); primary ATHE @0.5 alt AGNOS unchanged; B stays UNKNOWN (not scientist as listed P30/P33; RQ-AA3-1 open; no in-span P16; post-span 'I'm a Darwinian' / no-evidence-for-intervention is not scored as B). mid BELOW_THRESHOLD unchanged; not plotted. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA3, order P32: F 3, rank 190). Sources: Nils Nilsson's National Academy of Sciences Biographical Memoir (2012, read in full) and Stanford Computer Science's memorial notice. Lasting work: the term and field 'artificial intelligence', named in the Dartmouth proposal 'submitted to the Rockefeller Foundation in August 1955' (formal submission, P30 #1), and LISP, 'the language of choice for AI research', whose 1960 paper 'established the theoretical foundations'; span 1955–1960, age 28. Own words: his Stanford home page, 'I mention that I am indeed an atheist ... the evidence on the god question is in about the same state as the evidence on the werewolf question' (also quoted by Nilsson). Undated; the reference to Dawkins's 'come out' campaign places it decades after the span, so P20 caps it at 0.5. primary_system ATHE 0.5 (written_profession), alt AGNOS (he disclaims proof); A 4 at 0.5, alt BELOW_THRESHOLD; not a scientist as listed (P30, P33: a term, a programming language and logic-based AI are not testable claims about nature), B UNKNOWN, and scientist status is ruling question RQ-AA3-1 (not result-changing unless B is scored); C, D, E UNKNOWN; mid_basin BELOW_THRESHOLD (P10). Not plotted. Draft, not reviewed."}
@@ -355,3 +356,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Logic/AI fo
 
 - 2026-10-24 (D1): Wikipedia EN (S8); Wayback personal.html (atheist para ~2007); sayings 1992 (S5); commentary 2004/2007 (S6); religion essay 2008 (S7). No in-span A/B. A support→corroborated; scores otherwise unchanged. Chart-moving NO. No fallacy_catalog; no figures/.
 - 2026-10-19: Read Nilsson's memoir; Stanford notice; his home page.
+- 2026-12-31: Re-read the 2008 religion essay. B stays unknown under the standing rule. He would not plot.

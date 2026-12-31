@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z4)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the JTA interview of 5 November 1933. He says he was always a Jew inside, that ten years earlier he decided he could not do without Judaism, and that he was readmitted in Paris a few months earlier. That is affiliation and return, and it names no place for God. The interview is after the coded work. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #143): opened DeVoto full PDF (S4) for in-span Kandinsky letters (Stein Letters pp. 88–93 via DeVoto quotation); Style and Idea 'Composition with Twelve Tones' ch.1 web transcription (S7, 1941 UCLA lecture); ASC reconversion draft 12 Aug 1933 (S8, German). Added statements: Kandinsky 20 Apr 1923 ('I am a Jew' — ethnic identity under antisemitism, not JUDA locus profession); Kandinsky 4 May 1923 ('task that their God has imposed on them' — third-person about Jewry, not first-person profession); Composition with Twelve Tones Divine Model / 'Lord said Let there be Light' (post-span artistic metaphor, after 1933 JUDA return); Aug 1933 reconversion note (Religionswechsel only for religious and national cause — clear own-voice but after coded span). Goldschmied 1890 'unbeliever' remains pre-span. P42: Moses und Aron / Jakobsleiter libretti still do not code the person. primary stays BELOW_THRESHOLD (leads JUDA from 1933 after span; CHRIST nominal); A stays BELOW_THRESHOLD; B UNKNOWN (P30 not scientist); mid UNKNOWN; not plotted. P47 source_quality on all sources. Style and Idea full Stein volume IA borrow-restricted this pass. No figures/; no fallacy_catalog."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z8 audit fix (RQ-Z8-1, v8's call on the auditor's advice): premise corrected. The Dance around the Golden Calf from Moses und Aron premiered in Darmstadt on 2 July 1951 (Scherchen; Schott, Universal Edition), but an excerpt premiere dates only the excerpt, so the work's year and the span end stay UNKNOWN. coder_note added: dated 1951, the span would include the 1933 return to Judaism. Values unchanged."}
@@ -331,3 +332,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 
 - 2026-10-19: Read Britannica (Newlin), JTA 1933, DeVoto excerpt, Dehmel letter.
 - 2026-10-24: Deepen D1 — full DeVoto PDF; Kandinsky 1923 via DeVoto/Stein; Composition with Twelve Tones ch.1 (ASC/Belmont web); ASC reconversion draft 12 Aug 1933; Style and Idea IA borrow-restricted. Codes unchanged.
+- 2026-12-31: Read the JTA interview of 5 November 1933. Always a Jew inside. No locus. A stays below the bar.

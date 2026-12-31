@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 10
+  record_version: 11
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, second batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Checked the circulating lines that she would never again believe in the benevolence of God, and that she would like to believe but cannot. Both are biographers' reports, not a letter opened here. Her published sentence remains that she did not practice any religion. A stays below the bar. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (second batch, RUNBOOK §1 order). Basics from Britannica (first page), the Nobel biography and the AIP exhibit (Pasachoff). Worldview from her own Pierre Curie with Autobiographical Notes (1923, Kellogg translation, Project Gutenberg) and two 1887 letters quoted in Eve Curie's Madame Curie (1937, Sheean translation, archive.org OCR). Raised Catholic; faith lost after her mother's death; civil wedding. primary_system AGNOS at 0.5 (stub system; ATHE named). B 4 (0.7), D 4 (0.5); A, C, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit, batch 2 (two blind runs at e648145). Finding #108: primary_system AGNOS (0.5) → BELOW_THRESHOLD, candidates AGNOS and ATHE; the AGNOS choice rested on the absence of a denial of God, and AIP p. 57 ('liberal freethinkers like Marie and her friends') fits either code. Finding #112: D_authority 4 (0.5) → BELOW_THRESHOLD (scored from absence; same as Fermi). Finding #126: the p. 77 'nothingness' line is about obscurity, not death; C_ledger tag and the reliance in primary_system and C removed. Finding #120: 1898 locator AIP p. 36, not p. 22. Eve Curie page numbers confirmed against the scans; the 'one page either way' caveat is removed and the archive.org image-index offset is noted. mid_basin unchanged (BELOW_THRESHOLD). Not reviewed."}
@@ -379,4 +380,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Form unclea
 ## Research log
 
 - 2026-10-02: Read Britannica (first page), the Nobel biography, the AIP exhibit PDF (Pasachoff), Pierre Curie with Autobiographical Notes (Gutenberg #69617) and Eve Curie's Madame Curie (archive.org OCR). MacTutor has no Curie biography (short page). Quotations checked against the downloaded texts.
+- 2026-12-31: Checked the circulating benevolence and 'I cannot' lines. They remain biographer reports. No letter of hers denying God was opened. A stays below the bar.
 - 2026-10-24 (deepen D1, queue #56): Re-read S3/S7 (practice sentence; decay probability/mystery) and S4 (1887 letter; mourning-journal excerpts pp. 251–255 — no God/faith/pray). Added Wikipedia EN (S8) for death place and secondary "agnostic" (Reid). Reid 1974 IA borrow-restricted; Goldsmith 2005 unread (Live Science biographer paraphrase only); Gallica MS metadata only. P47 source_quality on S1–S8; B support corroborated; A stays BELOW_THRESHOLD. Chart-moving NO. No fallacy_catalog (Jason).

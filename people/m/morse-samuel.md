@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch X)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the letters for miracles or the laws of nature. Providence in his life is not an account of nature, and the laws-of-nature toast is another speaker. B stays below the bar. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #127). P47 source_quality on S1–S6. P48: A_locus support corroborated (S2 in-span letters + S5 WallBuilders 1836 album poem with God/Christ; Rigi diary 1831 nature-God language added as statement). P50: Wikipedia EN dual bio (S6) agrees birth 1791-04-27 Charlestown / death 1872-04-02 New York with Britannica. B stays BELOW_THRESHOLD under Ruling X1: Rankin 1835 reported speech (God created the great forces of nature) is teleology/providence, not a P16 lawful-order or exception claim; no own-voice laws-of-nature statement found in Letters and Journals or Foreign Conspiracy. primary CHRIST @0.7 and A 0 @0.7 held; mid BELOW; not plotted. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch X (gs_a1ff932_X run 1): (MO2) the telegraph dated by its first public statement, the patent caveat sent on 3 October 1837 (S2 vol. II chs. XXIII–XXIV; P30 #1): first lasting year 1832 -> 1837, span 1832–1838 -> 1837–1838, age 41 -> 46; era unchanged; the 1835 pamphlet now falls just before the span. (MO5) CLTHEI rejected under its use_when (2) (no in-span text expects God to act against or beyond nature's course); CLASS_THEISM listed as rejected. Ruling X1 (v8's call on the auditor's advice): B stays BELOW_THRESHOLD, named reading 1; only an answer claimed against or beyond nature's course bears on B (recorded under P16). CHRIST, A 0, E 1 unchanged."}
@@ -373,4 +374,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 ## Research log
 
 - 2026-10-19: Read Britannica (Mabee), the Letters and Journals (Gutenberg) and Foreign Conspiracy (archive.org).
+- 2026-12-31: Re-read the Letters and Journals for a statement on miracles or the laws of nature. 'What hath God wrought' and the answered-prayer letter treat providence in his life. The 'laws of nature' toast is another speaker's words. B stays below the bar.
 - 2026-10-24: Deepen D1 — re-read Letters and Journals vols. I–II (Gutenberg) for P16; Rigi diary 1831; WallBuilders 1836 letter (S5); Wikipedia EN (P50); Rankin reported speech logged as negative B check. No figures/. No fallacy_catalog.

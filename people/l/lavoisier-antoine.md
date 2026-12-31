@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 7
+  record_version: 8
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, third batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages and library scans"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Grimaux page 53 on Wikisource. The 1788 letter praises Edward King for defending revelation and the authenticity of Scripture. It does not say where God is. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (third batch, RUNBOOK §1 order). Basics from Britannica (Donovan, first page), the Science History Institute biography and Grimaux's 1888 biography (Internet Archive scan of the University of Toronto copy). Worldview from his Traité élémentaire de chimie (1789, vol. 1, pp. 140–141, checked on the scan), one letter to Edward King (1788, quoted by Grimaux, p. 53) and his 1791 manuscript on Talleyrand's education plan (printed by Guillaume, 1908, pp. 363–364). primary_system BELOW_THRESHOLD (CHRIST considered). B 4 (0.7); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Schema 1.1 → 1.2 (decision P8 adds basis recorded_interview and statement kind 'recorded interview'); no content change."}
@@ -353,3 +354,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form partly
 
 - 2026-10-02: Read Britannica (Donovan, first page), the Science History Institute biography, Grimaux (1888; p. 53 checked on the image), the Traité (1789, vol. 1, pp. 140–141 checked on the images) and Guillaume (1908, p. 364 checked on the image). MacTutor has no Lavoisier page (404). Gallica blocked the fetch with a security check, so the Guillaume 1894 Procès-verbaux printing was not read.
 - 2026-10-24 (D1): Re-checked Traité conservation (IA + Gutenberg #52487); Kerr 1790 English (Gutenberg #30775) added as S7; Britannica Donovan through 'Conservation of mass'; SHI silent on religion; Grimaux p. 53 re-checked; Catholic Encyclopedia 1913 (Wikisource) = Grimaux reprint (finding aid); Wikipedia EN (S8, P50). Correspondance vol. V and Scheler & Smeaton 1958 still inaccessible. P47 on S1–S8; B support corroborated; A / primary_system stay BELOW_THRESHOLD. Chart-moving NO.
+- 2026-12-31: Re-read the King letter as printed by Grimaux. A stays below the bar. He would not plot.

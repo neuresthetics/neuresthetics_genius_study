@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Founders Online texts of the letters to Elizabeth Hamilton of 4 July and 10 July 1804. He hopes for a happy immortality from redeeming grace and divine mercy, tells her to fly to the bosom of her God, calls the scruples of a Christian the reason he will not fire, and says the will of a merciful God must be good. The letters affirm a merciful God and a hope of immortality. They do not say where God is. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica Kids. A stays below the bar: the 1802 letter proposes support of the Christian religion as a political object, and the deathbed communion is Bishop Moore's report. B UNKNOWN. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -85,7 +86,7 @@ worldview:
     - {code: DEISM, reason: "Not stated in the pages used."}
     - {code: ATHE, reason: "Against: the 1802 plan proposes support of the Christian religion."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1802 letter names the Christian religion as an object of a society. It does not say where God is. The deathbed sentences are Bishop Moore's report of what Hamilton said, and reported speech cannot score an axis on its own.", note: "The plan and the bishop's report are the evidence."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1802 letter names the Christian religion as an object of a society. It does not say where God is. The July 1804 letters to his wife hope for immortality from divine mercy and speak of a merciful God (S5, S6). They do not say where God is (P20). The deathbed sentences are Bishop Moore's report of what Hamilton said, and reported speech cannot score an axis on its own.", note: "The plan, the 1804 letters, and the bishop's report are the evidence."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The letter and the life page do not say whether physical events have exceptions."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "Bishop Moore reports that Hamilton expressed confidence in the mercy of God through the Redeemer. That is reported speech, and it is about mercy, not a stated ledger.", note: "The bishop's report."}
     D_authority: {value: UNKNOWN, how_known: "The letter does not rank revelation against observation."}
@@ -101,6 +102,24 @@ worldview:
       verified_against: "scholarly edition"
       verified_on: 2026-12-26
       note: "Read on Founders Online, from The Papers of Alexander Hamilton, volume 25. One private letter. Not used to score an axis."
+    - text: "This letter, my very dear Eliza, will not be delivered to you, unless I shall first have terminated my earthly career; to begin, as I humbly hope from redeeming grace and divine mercy, a happy immortality."
+      cites: [{source: S5, locator: "happy immortality"}]
+      date: "1804-07-04"
+      context: "Letter to Elizabeth Hamilton, to be delivered only if he died. After the 1774-1795 span. No change of view is documented, so the letter counts for the span (P31)."
+      axes: [A_locus, C_ledger]
+      kind: "private letter"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Founders Online, Papers volume 26. Hope of immortality is not a place for God."
+    - text: "The Scruples of a Christian have determined me to expose my own life to any extent rather than subject myself to the guilt of taking the life of another. [...] God's Will be done. The will of a merciful God must be good."
+      cites: [{source: S6, locator: "Scruples of a Christian"}]
+      date: "1804-07-10"
+      context: "Second letter to Elizabeth Hamilton before the meeting with Burr. After the span. No change of view is documented."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Founders Online. Some words are supplied from the JCH transcript, marked in the edition. A merciful God is not a stated place for God."
   changes_over_life: []
   coder_notes: "Coder's call: A and the code stay below the bar. The 1802 plan names the Christian religion, and the deathbed words are the bishop's report. B is unknown. He would not plot. The Federalist was not opened. P50 was lifted on 2026-12-06."
 
@@ -202,6 +221,28 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: letter
+    author: "Alexander Hamilton"
+    year: 1804
+    citation: "Hamilton, Alexander. Letter to Elizabeth Hamilton, 4 July 1804. Founders Online, National Archives. The Papers of Alexander Hamilton, vol. 26, ed. Harold C. Syrett. New York: Columbia University Press, 1979, p. 293. https://founders.archives.gov/documents/Hamilton/01-26-02-0001-0248"
+    url: "https://founders.archives.gov/documents/Hamilton/01-26-02-0001-0248"
+    accessed: 2026-12-31
+    reliability_note: "His letter, read in the National Archives edition. Hope of immortality and divine mercy. Not a place for God."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
+  - id: S6
+    type: primary
+    kind: letter
+    author: "Alexander Hamilton"
+    year: 1804
+    citation: "Hamilton, Alexander. Letter to Elizabeth Hamilton, 10 July 1804. Founders Online, National Archives. The Papers of Alexander Hamilton, vol. 26, ed. Harold C. Syrett. New York: Columbia University Press, 1979, pp. 307-308. https://founders.archives.gov/documents/Hamilton/01-26-02-0001-0262"
+    url: "https://founders.archives.gov/documents/Hamilton/01-26-02-0001-0262"
+    accessed: 2026-12-31
+    reliability_note: "His letter, read in the National Archives edition. Bracketed words are from the JCH transcript. Scruples of a Christian, and a merciful God. Not a place for God."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Alexander Hamilton
@@ -226,7 +267,7 @@ The mother died in 1768. King's College from 1773 [S1].
 
 ## Adult working worldview
 
-The 1802 letter names the Christian religion as a political object [S2]. The deathbed words are the bishop's [S3]. A stays below the bar. B is unknown. He would not plot.
+The 1802 letter names the Christian religion as a political object [S2]. The July 1804 letters to his wife speak of divine mercy, a happy immortality, and a merciful God [S5] [S6]. They do not place God. The deathbed words are the bishop's [S3]. A stays below the bar. B is unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -247,3 +288,4 @@ A sentence of his that confesses a faith. The Federalist.
 ## Research log
 
 - 2026-12-26: Read Britannica Kids, the Founders Online text of the letter to Bayard, and Bishop Moore's letter of 12 July 1804. The Federalist was not opened.
+- 2026-12-31: Read the Founders Online letters to Elizabeth Hamilton of 4 and 10 July 1804. A merciful God, and no locus. A stays below the bar.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-08)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-08
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B moves from unknown to 3 at 0.7. The 28 May 1863 letter to De Cerjat says a rainbow must have followed from sun and vapour, and that Joshua could not have inverted the relations of the earth and the sun. The Life of Our Lord, written for his children and not published by him, says Christ's miracles could not be done without God's leave and assistance, and it tells those miracles as events. That is lawfulness with a limited past exception. D moves from 1 to 2: the same letter says new knowledge of God's works is a revelation by which men are to guide themselves, beside the New Testament. A stays 0 at 0.7. mid_basin is true at 0.7. He would plot dark and hollow. Draft, not reviewed."}
     - {date: 2026-12-08, by: "Grok Bot", summary: "Record created. Life from Britannica and the Dickens Project chronology. Three letters in the 1880 Letters, volume 2 (Gutenberg eBook 25853): to Frank Stone, 13 December 1858; to Henry Dickens, 15 October 1868; to Edward Dickens, 1868. primary_system CHRIST at 0.7. A 0 at 0.7. B UNKNOWN. D 1 at 0.7. C BELOW_THRESHOLD. E UNKNOWN. mid_basin UNKNOWN. Would not plot. The novels were not scored. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Checked Household Words, 17 January 1852, New Discoveries in Ghosts. Later notes attribute the piece to Henry Morley. B stays unknown. Would not plot."}
 
@@ -79,7 +80,7 @@ worldview:
   unit: "adult working worldview"
   working_years: {value: "1836-1870", certainty: 0.7, cites: [{source: S3, locator: "1836; 1870"}], how_known: "From Sketches by Boz to the year of Edwin Drood and of his death. The letters of 1858 and 1868 are inside the span."}
   nominal_affiliations: []
-  self_described_science_religion_relation: {value: UNKNOWN, how_known: "The letters set the New Testament against men's interpretations and against the Church's quarrels. They do not mention a science."}
+  self_described_science_religion_relation: {value: "In the 28 May 1863 letter he says nothing is discovered without God's intention and assistance, and that every new knowledge of God's works conceded to man is a revelation by which men are to guide themselves. He also says a rainbow follows from sun and vapour, and that Joshua could not have inverted the relations of the earth and the sun.", certainty: 0.7, cites: [{source: S1, locator: "28 May 1863"}], how_known: "The private letter to De Cerjat, printed in 1880. Private, so not 1.0. The Gutenberg copy was not compared with the printing."}
   primary_system: {value: CHRIST, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "15 October 1868"}, {source: S1, locator: "13 December 1858"}], how_known: "Three private letters, later printed. He names our Saviour, the Christian religion as it came from Christ, and the New Testament as the guide. He is sick of the Church's quarrels and still calls it our Christian religion. Not the Church as an office. Not DEISM: he does not reject the New Testament.", alternatives: [{value: BELOW_THRESHOLD, note: "If the letters to his sons are only advice and not his own creed, the code is not scored. He says these things have stood by him all through his life.", cites: [{source: S1, locator: "stood by me"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system. The dislike of church quarrels is not a second code."}
   candidate_codes_considered:
@@ -89,11 +90,11 @@ worldview:
     - {code: CLTHEI, reason: "Against as the code: a personal Saviour is in the letters. He does not say God breaks the course of nature. The confession he names is the Christian religion from Christ."}
   lio_axes:
     A_locus: {value: 0, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "our Saviour"}, {source: S1, locator: "from Christ Himself"}], how_known: "The 1868 letters to Henry and to Edward, and the 1858 letter to Stone. Private letters, so not 1.0.", alternatives: [{value: 1, note: "Nothing in the letters places God inside the world. If prayer is read as God at work in events, the letters do not say that.", cites: [{source: S1, locator: "private prayers"}]}], rationale: "Transcendent pole: he bows before the character of our Saviour, and he impresses the Christian religion as it came from Christ. The world is not said to be that Christ."}
-    B_cause: {value: UNKNOWN, how_known: "The letters of 13 December 1858, 25 October 1864, 15 October 1868, and the 1868 letter to Edward were read for this point. They speak of the New Testament, the Saviour, the Church's quarrels, and prayer. They do not say how nature runs, and they do not mention a miracle in events. The Household Words piece of 17 January 1852, New Discoveries in Ghosts, says spectres are not supernatural. Two later scholarly notes attribute that piece to Henry Morley, so it is not scored as Dickens's sentence (P42). He is not a scientist (P30). Not guessed."}
+    B_cause: {value: 3, basis: consistent_private_letters, certainty: 0.7, support: corroborated, cites: [{source: S1, locator: "28 May 1863"}, {source: S5, locator: "God's leave and assistance"}], how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The 28 May 1863 letter says that ever since there was a sun and vapour there must have been a rainbow under certain conditions, and that Joshua could not possibly have inverted the relations of the earth and the sun. The Life of Our Lord, written for his children and not published by him, says a miracle means something which could not be done without God's leave and assistance, and it tells the Gospel miracles as events that happened. That is a course of nature with those miracles as a limited past exception. Certainty 0.7 is the private ceiling, and the texts were read in unofficial copies. Alternative 2 if God's leave is a live exception that is not limited to those past events. Alternative 4 if the Joshua sentence is a ban on every exception and the children's book is only a retelling of the Gospel (P42). Alternative BELOW_THRESHOLD if the rainbow and Joshua sentences only report the writers of Essays and Reviews.", alternatives: [{value: 2, note: "If miracles by God's leave remain a live part of how events go, and are not stated as rare past events, B is 2. The children's book does not say the miracles were the last of their kind.", cites: [{source: S5, locator: "God's leave and assistance"}]}, {value: 4, note: "If Joshua's inability to invert the earth and the sun means no event has an exception, B is 4. The letter does not say that, and the children's book affirms the miracles.", cites: [{source: S1, locator: "Joshua"}]}, {value: BELOW_THRESHOLD, note: "If the rainbow and Joshua sentences only explain the position of Essays and Reviews, and do not state his own account, B stays below the bar. He calls that position very wise and necessary, and the rainbow sentence is given as an indisputable fact.", cites: [{source: S1, locator: "wise and necessary"}]}], rationale: "Leans LIO, on nature: a rainbow follows from sun and vapour, and the relations of the earth and the sun were not inverted. Limited exception: Christ's miracles, which the children's book says could not be done without God's leave and assistance. Not B 4: he affirms those miracles. Not B 2: the exception he affirms is the Gospel miracles, told as past events, and the letter treats the Joshua story as unable to change the earth's relation to the sun."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "The 25 October 1864 letter mocks the churches' many forms of consignment to eternal damnation. That is an attack on their articles, not his own ledger. Not guessed."}
-    D_authority: {value: 1, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S1, locator: "one unfailing guide"}, {source: S1, locator: "13 December 1858"}], how_known: "The letters. Alternative 2 if men's private judgment is a second domain beside the book.", alternatives: [{value: 2, note: "He wants the Church to allow discussion and private judgment, and he sets aside the interpretations of men. If that judgment is a domain the book does not rule, D is 2.", cites: [{source: S1, locator: "private judgment"}]}], rationale: "The New Testament is the one unfailing guide, and the sufficient guide in itself. He sets aside the interpretations and inventions of men, and he refuses to force the Old Testament into alliance with it. The book leads. He does not say observation outranks it."}
-    E_scope: {value: UNKNOWN, how_known: "The letters do not say whether the same natural rules hold for every kind of thing. Salvation and the churches' damnation articles are not scored on E (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "B is UNKNOWN. The sources read say nothing on how nature runs, so the test is UNKNOWN (P19). A is 0 and is not enough by itself."}
+    D_authority: {value: 2, basis: consistent_private_letters, certainty: 0.7, support: single, cites: [{source: S1, locator: "28 May 1863"}, {source: S1, locator: "one unfailing guide"}], how_known: "Two domains. The 1868 letter still calls the New Testament the one unfailing guide in life. The 1863 letter says every new knowledge of God's works conceded to man is a revelation by which men are to guide themselves, and that consideration of books of doubtful origin must be influenced by geology. Neither is given the right to cancel the other. Certainty 0.7 is the private ceiling. Support is single because both letters are in the same 1880 volume (P48). Alternative 1 if the 1868 guide still rules questions of fact about nature. Alternative 3 if the Church must yield to science on facts and religion keeps only doctrine.", alternatives: [{value: 1, note: "If the New Testament as the one unfailing guide still decides facts about nature, D is 1. The 1863 letter tells the Church to yield so as to keep thoughtful minds, and it treats geology as a check on those books.", cites: [{source: S1, locator: "one unfailing guide"}]}, {value: 3, note: "If yielding to geology leaves religion no domain of its own, D is 3. The 1868 letter still makes the New Testament the guide in life.", cites: [{source: S1, locator: "28 May 1863"}]}], rationale: "Mixed: the New Testament is the guide in life, and new knowledge of God's works is also a revelation by which men are to guide themselves. The book does not cancel the rainbow, and the rainbow does not cancel the book."}
+    E_scope: {value: UNKNOWN, how_known: "The rainbow sentence is one natural condition. The letters and the children's book do not say whether the same rules hold for every kind of thing. Salvation and the churches' damnation articles are not scored on E (P7)."}
+  mid_basin: {value: true, certainty: 0.7, cites: [{source: S1, locator: "our Saviour"}, {source: S1, locator: "28 May 1863"}, {source: S5, locator: "God's leave and assistance"}], how_known: "P4: A is 0, at most 1, and B is 3, both at 0.7. The true branch uses both axes (P6, P10). B's alternative 4 is on the same side of the test; the alternative 2 is not, and is named on B."}
   statements:
     - text: "But I most strongly and affectionately impress upon you the priceless value of the New Testament, and the study of that book as the one unfailing guide in life. Deeply respecting it, and bowing down before the character of our Saviour, as separated from the vain constructions and inventions of men, you cannot go very wrong"
       cites: [{source: S1, locator: "Adelphi Hotel, Liverpool, 15 October 1868"}]
@@ -122,8 +123,26 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-08
       note: "Same volume. He adds that to class Jesus Christ with Mahomet is audacity and folly."
+    - text: "For example: inasmuch as ever since there was a sun and there was vapour, there must have been a rainbow under certain conditions, so surely it would be better now to recognise that indisputable fact. Similarly, Joshua might command the sun to stand still, under the impression that it moved round the earth; but he could not possibly have inverted the relations of the earth and the sun, whatever his impressions were."
+      cites: [{source: S1, locator: "Gad's Hill, 28 May 1863"}, {source: S6, locator: "21 May 1863"}]
+      date: "1863-05-28"
+      context: "Letter to M. de Cerjat, on the Colenso and Jowett controversy. He says he does not go with Cerjat, and he calls the position of the writers of Essays and Reviews very wise and necessary. Janet Larson cites the same letter as 21 May 1863 in the Pilgrim edition, which was not opened."
+      axes: [B_cause, D_authority]
+      kind: "private letter"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Gutenberg eBook 25853, the 1880 Letters, volume 2, pages 201-202 in that printing. TODO: map the Gutenberg locator to a printed edition. Larson cites Pilgrim Letters 3:352 and dates the letter 21 May 1863 [S6]."
+    - text: "I should like you to know that it means something which is very wonderful and which could not be done without God's leave and assistance."
+      cites: [{source: S5, locator: "Chapter the First"}]
+      date: "1849"
+      context: "The Life of Our Lord, written for his children and not published by him. The sentence defines the miracles he is about to tell."
+      axes: [B_cause]
+      kind: "unpublished manuscript"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Library of Congress PDF of the 1934 newspaper printing. The manuscript was not seen. The editor's note says the manuscript was intended only for his children."
   changes_over_life: []
-  coder_notes: "Coder's call: CHRIST, from the letters, not from the Church he says he is sick of. Coder's call: three private letters are enough for 0.7 and not for 1.0. B is unknown because the letters do not speak of nature. The novels were not scored. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: CHRIST, from the letters, not from the Church he says he is sick of. Coder's call: private letters and the unpublished children's book are enough for 0.7 and not for 1.0. B is 3: the 1863 letter states natural conditions, and the children's book affirms the Gospel miracles as a limited past exception. The novels were not scored. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -136,16 +155,16 @@ timing:
   lane: "A — descriptive facts; Lane B's H1 timing test reads them"
   major_work_period: {value: "1836-1870", certainty: 0.7, cites: [{source: S3, locator: "1836; 1870"}], how_known: "See working_years. Death is 9 June 1870."}
   age_at_first_lasting_contribution: {value: 24, certainty: 0.7, cites: [{source: S2, locator: "1812"}, {source: S3, locator: "1836"}], how_known: "1836 minus 1812, no month adjustment (P30)."}
-  first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "A is 0. No axis is scored at 3 or 4 as an LIO-type view of the world's order. B is unknown."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "The letters state a Christian guide. They do not state an exceptionless order of nature.", certainty: 0.7, cites: [{source: S1, locator: "the letters"}], how_known: "The letters read. The novels were not opened for this point."}
-  worldview_during_major_work: {value: "In 1858 and 1868, inside the span, he tells correspondents that the New Testament is the guide and that he bows before the Saviour.", certainty: 0.7, cites: [{source: S1, locator: "1858; 1868"}], how_known: "The letters."}
+  first_evidence_of_lio_type_views: {value: "The 28 May 1863 letter: a rainbow under certain conditions, and Joshua could not invert the relations of the earth and the sun.", certainty: 0.7, cites: [{source: S1, locator: "28 May 1863"}], how_known: "The letter. The children's book of 1846-1849 affirms miracles and is not itself an LIO-type view."}
+  lio_views_relative_to_major_work: {value: "during major work", rationale: "The 1863 letter falls inside the 1836-1870 span. B is 3, which is an LIO-type score on how nature runs, with the Gospel miracles as the limited exception.", certainty: 0.7, cites: [{source: S1, locator: "28 May 1863"}], how_known: "The letter. The novels were not opened for this point."}
+  worldview_during_major_work: {value: "In 1858 and 1868 he tells correspondents that the New Testament is the guide and that he bows before the Saviour. In 1863 he tells De Cerjat that a rainbow follows from sun and vapour, and that Joshua could not have inverted the relations of the earth and the sun.", certainty: 0.7, cites: [{source: S1, locator: "1858; 1863; 1868"}], how_known: "The letters."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "no", rationale: "The letters are advice and argument, not a definition-to-consequence system.", certainty: 0.5, cites: [{source: S1, locator: "the letters"}], how_known: "Coder's reading."}
   form_acquired: {value: UNKNOWN, how_known: "No geometric form was found."}
   circle_present: {value: "no", rationale: "He bows before a Saviour. He does not identify God with the world.", certainty: 0.7, cites: [{source: S1, locator: "our Saviour"}], how_known: "The letters. Lane B only."}
-  reading: "Lane B, as belief, not a finding. A Christian guide, and no statement on nature, is not the circle and is not a scored mid-basin. The fear hypothesis is not applied. He says he is sick of the Church and still states the religion. That is the Lane A record."
+  reading: "Lane B, as belief, not a finding. A Christian guide, a rainbow under certain conditions, and Gospel miracles by God's leave, is not the circle. The mid-basin result is the Lane A test, not a Lane B finding. The fear hypothesis is not applied. He says he is sick of the Church and still states the religion. That is the Lane A record."
   notes: "The novels were not used."
 
 religion_conformity:
@@ -170,20 +189,22 @@ review:
   controversies: []
   data_quality_flags:
     - "The letters were private and were printed in 1880, after his death. The ceiling is 0.7."
-    - "B is unknown. The novels were not opened, and fiction would not score the axes (P42)."
+    - "The novels were not opened, and fiction would not score the axes (P42)."
     - "The 25 October 1864 letter is angry at the Church. It still calls the religion ours."
+    - "The 1863 letter was read in the 1880 volume. Larson dates it 21 May 1863 in the Pilgrim edition, which was not opened [S6]."
+    - "The Life of Our Lord was read in a Library of Congress PDF of the 1934 newspaper printing. The manuscript was not seen."
   open_questions:
-    - "A sentence of his on law or miracle in nature would score B."
-    - "The easy account of the New Testament he wrote for his children was not opened. The 1880 volume says the manuscript was not published."
+    - "The Pilgrim text of the 1863 letter, if the date or the wording differs from the 1880 volume."
+    - "A printed edition of The Life of Our Lord, checked against the newspaper PDF."
 
 sources:
   - id: S1
     type: primary
     kind: letter
     author: "Charles Dickens"
-    citation: "Dickens, Charles. The Letters of Charles Dickens, vol. 2, 1857-1870. Ed. Mamie Dickens and Georgina Hogarth. London: Chapman and Hall, 1880. Project Gutenberg eBook 25853. https://www.gutenberg.org/files/25853/25853-h/25853-h.htm Letters of 13 December 1858 to Frank Stone, 25 October 1864 to M. de Cerjat, 15 October 1868 to Henry Fielding Dickens, and 1868 to Edward Dickens."
+    citation: "Dickens, Charles. The Letters of Charles Dickens, vol. 2, 1857-1870. Ed. Mamie Dickens and Georgina Hogarth. London: Chapman and Hall, 1880. Project Gutenberg eBook 25853. https://www.gutenberg.org/files/25853/25853-h/25853-h.htm Letters of 13 December 1858 to Frank Stone, 28 May 1863 to M. de Cerjat, 25 October 1864 to M. de Cerjat, 15 October 1868 to Henry Fielding Dickens, and 1868 to Edward Dickens."
     url: "https://www.gutenberg.org/files/25853/25853-h/25853-h.htm"
-    accessed: 2026-12-08
+    accessed: 2026-12-31
     reliability_note: "His letters, printed by his sister-in-law and his daughter after his death. Read as an unofficial web copy of the 1880 volume. Not checked against the printing."
     source_quality: "unofficial web copy"
     used_for: [worldview, religion_conformity, timing, lane_b]
@@ -217,6 +238,28 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: other
+    author: "Charles Dickens"
+    year: 1934
+    citation: "Dickens, Charles. The Life of Our Lord. Written for his children, 1846-1849. Published 1934. Library of Congress PDF of the newspaper printing: https://tile.loc.gov/storage-services/service/rbc/rbc0001/2025/2025batch96158919/2025batch96158919.pdf Chapter the First: a miracle is something which could not be done without God's leave and assistance. Jesus turned the water into wine."
+    url: "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2025/2025batch96158919/2025batch96158919.pdf"
+    accessed: 2026-12-31
+    reliability_note: "His manuscript, written for his children and not published by him. Read in a Library of Congress PDF of the 1934 newspaper printing. The manuscript was not seen. The editor's note says the manuscript was intended only for the children."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, timing, lane_b]
+  - id: S6
+    type: secondary
+    kind: "scholarly book"
+    author: "Janet L. Larson"
+    year: 1985
+    citation: "Larson, Janet L. Dickens and the Broken Scripture. University of Georgia Press, 1985. Victorian Web chapter: https://victorianweb.org/authors/dickens/larson/1.html Note 28 cites Dickens to W. F. de Cerjat, 21 May 1863, Pilgrim Letters 3:352. The chapter says he credulously reports the miracles in The Life of Our Lord."
+    url: "https://victorianweb.org/authors/dickens/larson/1.html"
+    accessed: 2026-12-31
+    reliability_note: "A scholarly monograph, read in the author's permitted Victorian Web chapter. Used for the Pilgrim date and for the reading that the children's book reports the miracles. The Pilgrim volume was not opened."
+    source_quality: "scholarly reconstruction"
+    used_for: [worldview]
 ---
 
 # Charles Dickens
@@ -225,7 +268,7 @@ sources:
 
 ## Summary
 
-Charles John Huffam Dickens was born in Portsmouth on 7 February 1812 and died at Gad's Hill on 9 June 1870 [S2, S3]. In letters of 1858 and 1868 he says the New Testament is the guide and that he bows before our Saviour [S1]. primary_system CHRIST at 0.7. A 0 at 0.7. B is unknown. He would not plot. The chart image was not redrawn.
+Charles John Huffam Dickens was born in Portsmouth on 7 February 1812 and died at Gad's Hill on 9 June 1870 [S2, S3]. In letters of 1858 and 1868 he says the New Testament is the guide and that he bows before our Saviour [S1]. In 1863 he says a rainbow follows from sun and vapour, and that Joshua could not have inverted the relations of the earth and the sun [S1]. The Life of Our Lord says Christ's miracles could not be done without God's leave and assistance [S5]. primary_system CHRIST at 0.7. A 0 at 0.7. B 3 at 0.7. mid_basin true at 0.7. He would plot dark and hollow. The chart image was not redrawn.
 
 ## Life and work
 
@@ -241,7 +284,7 @@ His father was John Dickens, a navy pay clerk, and his mother was Elizabeth, bor
 
 ## Adult working worldview
 
-On 13 December 1858 he tells Frank Stone that the New Testament is a sufficient guide in itself, and that classing Jesus Christ with Mahomet is folly [S1]. On 15 October 1868 he tells his son Henry that the New Testament is the one unfailing guide, that he bows before our Saviour, and that Christian prayer has stood by him all his life [S1]. The 1868 letter to Edward says the same of the Christian religion as it came from Christ [S1]. On 25 October 1864 he says he is sick of the Church's quarrels and still calls the religion ours [S1]. No letter that was read says how nature runs, so B is unknown [S1].
+On 13 December 1858 he tells Frank Stone that the New Testament is a sufficient guide in itself, and that classing Jesus Christ with Mahomet is folly [S1]. On 15 October 1868 he tells his son Henry that the New Testament is the one unfailing guide, that he bows before our Saviour, and that Christian prayer has stood by him all his life [S1]. The 1868 letter to Edward says the same of the Christian religion as it came from Christ [S1]. On 25 October 1864 he says he is sick of the Church's quarrels and still calls the religion ours [S1]. On 28 May 1863 he tells De Cerjat that a rainbow must have followed from sun and vapour, and that Joshua could not have inverted the relations of the earth and the sun [S1]. The Life of Our Lord tells the Gospel miracles as events that could not be done without God's leave and assistance [S5]. B is 3 at 0.7. D is 2 at 0.7.
 
 ## Heritage (context only)
 
@@ -249,18 +292,19 @@ No birth religion is named in the pages read.
 
 ## Timing
 
-The span used is 1836 to 1870. He was 24 in 1836 [S2, S3]. The letters fall inside the span.
+The span used is 1836 to 1870. He was 24 in 1836 [S2, S3]. The letters and the children's book fall inside the span.
 
 ## Lane B notes (labeled belief model)
 
-A Saviour and a book, and no sentence on nature [S1]. Not the circle. Belief, not a finding.
+A Saviour, a book, a rainbow under certain conditions, and Gospel miracles by God's leave [S1, S5]. Not the circle. Belief, not a finding.
 
 ## Open questions
 
-A sentence on law or miracle. The unpublished account of the New Testament he wrote for his children.
+The Pilgrim date of the 1863 letter. A printed Life of Our Lord checked against the newspaper PDF.
 
 ## Research log
 
 - 2026-12-08: Read the 1858 letter to Stone, the 1864 letter to Cerjat, and the 1868 letters to Henry and Edward in Gutenberg eBook 25853. Read the Britannica scholars article and the Dickens Project chronology. Did not open the novels or the will.
 - 2026-12-26: Read Household Words, 17 January 1852, New Discoveries in Ghosts. Later notes attribute the piece to Henry Morley. Not scored as Dickens. B stays unknown.
+- 2026-12-31: Read the 28 May 1863 letter to De Cerjat in the same Gutenberg volume, and The Life of Our Lord in the Library of Congress PDF of the 1934 printing. B moves to 3 at 0.7. D moves to 2. mid_basin is true. He would plot dark and hollow. The chart image was not redrawn. Larson cites the letter as 21 May 1863 in the Pilgrim edition, which was not opened.
 ---

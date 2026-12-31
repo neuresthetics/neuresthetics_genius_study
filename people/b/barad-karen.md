@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Kleinman interview 'Intra-actions.' The text discusses intra-action, phenomena, and ethics. It does not say where God is, or that there is no God. A stays unknown. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the UC Santa Cruz page, Duke, and the Library of Congress. A UNKNOWN: no sentence of hers on God was read. B 3 at 0.5 from the 1984 physics papers, under P35. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -84,7 +85,7 @@ worldview:
     - {code: ATHE, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "The pages used do not give a sentence of hers that says where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "The pages used do not give a sentence of hers that says where God is, or that there is no God. The Kleinman interview, read on 2026-12-31, is about intra-action and does not mention God.", cites: [{source: S5, locator: "intra-action"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "1984"}], how_known: "Scored on the account of nature (P6). She is a scientist (P30): the 1984 papers are listed lasting results about physical systems. No sentence of hers was read that says the order of nature has no exceptions. P35: B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the lattice papers are read as an exceptionless account of those fermions, B is 4. The page does not say that.", cites: [{source: S1, locator: "Fermions"}]}], rationale: "Leans LIO, from the work alone: the listed papers compute properties of fermions. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -184,6 +185,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: other
+    author: "Karen Barad, interviewed by Adam Kleinman"
+    citation: "Kleinman, Adam. 'Intra-actions: Interview of Karen Barad.' PDF at https://breathingwith.multiplace.org/_media/intra-actions_interview_of_karen_barad.pdf"
+    url: "https://breathingwith.multiplace.org/_media/intra-actions_interview_of_karen_barad.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A published interview. Searched for God, religion, and atheism. None of those words appears in the text read."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Karen Barad
@@ -228,4 +239,5 @@ A sentence that places or denies God. The birth place.
 
 ## Research log
 
+- 2026-12-31: Read the Kleinman interview. No sentence on God. A stays unknown.
 - 2026-12-26: Read the UC Santa Cruz page, Duke, and the Library of Congress authority.

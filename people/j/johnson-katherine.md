@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA5; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 2018 AARP interview. She says math is just there and is in everything, and that she has been active in her church. She does not say whether events have exceptions. A profile that says understanding the laws of the universe is a way of appreciating God's creation is not her sentence. B stays unknown. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #185, F3 rank 197). Opened own-voice autobiographies: Reaching for the Moon ch.1 via Simon & Schuster publisher excerpt (S5) — 'There was only one God... We let God be the judge of that'; georgia preach sermon quotation of RFTM (S6, secondary) — 'God gives us no guarantees that our road will be easy'; My Remarkable Journey via Bookey quote page (S7, secondary) — 'my foundation—my faith, my family, and my friends'; Oprah Daily / LitHub MRJ excerpts (S8–S9); AARP 2018 interview (S10); Blount funeral eulogy PDF (S3 full text). A_locus UNKNOWN → 0 @0.5 written_profession (support single on S5; S6 secondary corroborates providence language). primary_system stays BELOW_THRESHOLD CHRIST lead (Y2 not met: no 'I am a Christian/Presbyterian' or Christ/creed profession in published own words; Blount Jesus/resurrection report is pastor paraphrase of conversation — reported speech). B stays UNKNOWN (RQ-AA5-1 not a scientist; no nature-law statement). mid stays UNKNOWN. Childhood Methodist (St. James) and parents Joshua/Joylette Coleman filled from S5. major_work_period stays UNKNOWN (P13/Lamarr). Still not plotted. P47 on S1–S10. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA5 audit fix (v8's call on the auditor's advice): first-lasting year, span, working years, age and era set to UNKNOWN (P13, Lamarr precedent), with 1960 and 1962 as candidates; church roles not in S2 (choir, church officer, ruling elder) dropped. RQ-AA5-1 and RQ-AA5-2 recorded as coded."}
@@ -365,3 +366,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No nature c
 - 2026-10-24: Deepen D1. Opened RFTM Ch.1 (S&S), georgia preach RFTM quote, Bookey MRJ quotes, Oprah/LitHub MRJ excerpts, AARP 2018, Blount eulogy PDF. A UNKNOWN→0 @0.5; primary stays BELOW CHRIST lead; B/mid UNKNOWN. IA MRJ OCR 401/borrow. No fallacy_catalog; figures not touched. Person-file-only commit.
 - 2026-10-19: AA5 audit fix (v8's call on the auditor's advice): first-lasting year, span, working years, age and era set to UNKNOWN (P13, Lamarr precedent), with 1960 and 1962 as candidates; church roles not in S2 (choir, church officer, ruling elder) dropped. RQ-AA5-1 and RQ-AA5-2 recorded as coded.
 - 2026-10-19: Read NASA (Shetterly); PC(USA) 2017; Blount excerpt.
+- 2026-12-31: Read the 2018 AARP interview. No own sentence on law and exception. B stays unknown. She would not plot.

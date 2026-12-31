@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read The Quest of the Historical Jesus in the Gutenberg Montgomery text. His own closing on miracle says the problem is not solved, the narratives keep a question mark, and the exclusion of miracle is a principle of historical criticism. That is a rule for the historian, not a statement that events have exceptions or have none. The earlier miracle sentence remains Paulus. B stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note and the Nobel facts page. Civilization and Ethics says he lives his life in God, a divine personality he does not know as such in the world, and experiences as a Will within himself. A 2 at 0.5. B stays unknown: the miracle sentences in The Quest of the Historical Jesus are his report of Paulus. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -91,7 +92,7 @@ worldview:
     - {code: CLASS_THEISM, reason: "Against: he does not argue to God from the world by reason in the sentence read."}
   lio_axes:
     A_locus: {value: 2, basis: written_profession, certainty: 0.5, support: single, cites: [{source: S3, locator: "I live my life in God"}], how_known: "Civilization and Ethics, read in a Gutenberg copy of the English translation. He says he lives his life in God, a divine personality he does not know as such in the world, and experiences as a mysterious Will within himself. That is neither a God placed outside the world nor a God identified with the world. Certainty 0.5 because one translation, and because the sentence can be read as immanent. Alternative 3 if the Will within is the immanent pole. Alternative 1 if the divine personality is a transcendent person.", alternatives: [{value: 3, note: "If the Will within, and the infinite Will manifested in the universe, is the immanent pole, A is 3. He also says he does not know the personality as such in the world.", cites: [{source: S3, locator: "manifested in the universe"}]}, {value: 1, note: "If the divine personality is a person distinct from the world, A is 1. He says he does not know that personality as such in the world.", cites: [{source: S3, locator: "divine personality"}]}], rationale: "Mixed. A divine personality, not known as such in the world, and a Will experienced within himself. Not A 0. Not A 4."}
-    B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the listed lasting work is a theological history, a hospital, and a book of ethics, not a theory of natural systems. The Quest sentence that Biblical miracles are events whose secondary causes the witnesses did not know is his report of Paulus, not his own account (P42). Civilization and Ethics uses 'miracle' for the power of reverence for life, not for a break in nature. B stays unknown."}
+    B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the listed lasting work is a theological history, a hospital, and a book of ethics, not a theory of natural systems. The Quest sentence that Biblical miracles are events whose secondary causes the witnesses did not know is his report of Paulus, not his own account (P42). The same book, in his own closing, says the problem of miracle is not solved, the narratives keep a question mark, and the exclusion of miracle from the historian's view is a principle of criticism (S6). That governs historical method. It does not say whether physical events have exceptions. Civilization and Ethics uses 'miracle' for the power of reverence for life, not for a break in nature. B stays unknown."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was scored."}
     D_authority: {value: UNKNOWN, how_known: "The pages read do not rank revelation against observation."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7)."}
@@ -115,8 +116,17 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "Not scored. The sentence is Paulus as reported by Schweitzer (P42)."
+    - text: "That does not mean that the problem of miracle is solved. From the historical point of view it is really impossible to solve it, since we are not able to reconstruct the process by which a series of miracle stories arose, or a series of historical occurrences were transformed into miracle stories, and these narratives must simply be left with a question mark standing against them. What has been gained is only that the exclusion of miracle from our view of history has been universally recognised as a principle of criticism, so that miracle no longer concerns the historian either positively or negatively."
+      cites: [{source: S6, locator: "problem of miracle is solved"}]
+      date: "1906"
+      context: "The Quest of the Historical Jesus, his own closing on the Strauss controversy. Montgomery translation, Gutenberg."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Not scored for B. The sentence is about historical criticism, and it leaves the narratives with a question mark. Gutenberg TODO: map the locator to a printed edition."
   changes_over_life: []
-  coder_notes: "Coder's call: A is 2 at 0.5 from the Civilization sentence. B stays unknown because the miracle sentence in the Quest is Paulus. He would not plot. Gutenberg locator TODO."
+  coder_notes: "Coder's call: A is 2 at 0.5 from the Civilization sentence. B stays unknown: the Paulus sentence is a report, and his own Quest closing is a rule for historians. He would not plot. Gutenberg locator TODO."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -220,6 +230,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S6
+    type: primary
+    kind: "published work by the subject"
+    author: "Albert Schweitzer, translated by W. Montgomery"
+    year: 1910
+    citation: "Schweitzer, Albert. The Quest of the Historical Jesus. English edition 1910, translated by W. Montgomery. Project Gutenberg eBook 45422. His closing on the Strauss controversy: the problem of miracle is not solved, and the exclusion of miracle is a principle of criticism. https://www.gutenberg.org/files/45422/45422-h/45422-h.html"
+    url: "https://www.gutenberg.org/files/45422/45422-h/45422-h.html"
+    accessed: 2026-12-31
+    reliability_note: "Gutenberg copy of the Montgomery translation. The printed page was not compared. TODO: map the locator to a printed edition."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Albert Schweitzer
@@ -244,7 +265,7 @@ A family of ministers and organists [S1]. Strasbourg for theology and medicine [
 
 ## Adult working worldview
 
-He lives his life in God, experienced as a Will within himself [S3]. A is 2 at 0.5. The miracle sentence in the Quest is his report of Paulus [S4]. B stays unknown. He would not plot.
+He lives his life in God, experienced as a Will within himself [S3]. A is 2 at 0.5. The miracle sentence in the Quest is his report of Paulus [S4]. His own closing says the problem of miracle is not solved and that historians exclude miracle as a principle of criticism [S6]. B stays unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -264,4 +285,5 @@ A sentence of his own on whether events have exceptions. A printed page for the 
 
 ## Research log
 
+- 2026-12-31: Read the Quest in the Gutenberg Montgomery text. The Paulus sentence is still a report. His own closing leaves miracle as a question mark for historians. B stays unknown. The chart image was not redrawn.
 - 2026-12-26: Read the Nobel note, the facts page, the Civilization and Ethics sentence in Gutenberg, and the Quest page on Paulus. A is 2 at 0.5. B stays unknown. The chart image was not redrawn.

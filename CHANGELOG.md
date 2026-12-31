@@ -1,6 +1,13 @@
 # Changelog
 
 
+## 2026-12-31 — Remaining core records and chart refresh (Grok Bot)
+
+- The four remaining core records were added: Epictetus, Giordano Bruno, Pierre Bourdieu, and Vilfredo Pareto. Epictetus would plot faded: A 3 at 0.5 and B 3 at 0.5, from SEP and Britannica under P49, because the Discourses are Arrian's record (P42). Bruno would plot faded: A 2 at 0.5, God in things and a hidden light beyond the world, and B 3 at 0.5 from SEP's reconstruction of inviolable laws. Bourdieu and Pareto would not plot.
+- Existing files that newly plot dark: Dante Alighieri (B 3 at 0.7; mid_basin true), Charles Dickens (B 3 at 0.7; mid_basin true), and Søren Kierkegaard (B 3 at 0.7; mid_basin true; B rests on one source). Newly plot faded: Terence Tao (A 1 at 0.5), Edward Jenner (A 1 at 0.7), Thomas More (B 2 at 0.7), Michael Polanyi (A 2 at 0.5), and Jami (B 2 at 0.5).
+- Near-miss and other not-scorable files were re-read against own-words locus and cause statements. Most stayed off the chart. Geertz and Braudel moved A from unknown to below the bar.
+- The score charts were regenerated on 2026-12-31. 149 plotted (71 dark, 78 faded) and 305 not scorable. Core coded 441 / 441. Person files 454. Validator 454/454 person files, plus the template. Systems 77/77. The face strip and the brain-mountain image were left as they were. Augustine's mid_basin under P4 was not decided. Frost's mid_basin was not decided either. Bruno's and Polanyi's mid_basin tests have no branch because A is 2, and that was not decided. More's mid_basin test has no branch because B is 2, and that was not decided.
+
 ## 2026-12-26 — Core drafts and chart refresh (Grok Bot)
 
 - 166 core records were added on this branch. Five of the new records would plot, all faded: Alain Badiou, Arthur Schawlow, Murray Gell-Mann, Pierre Duhem, and Ptolemy. Ptolemy: the Almagest preface says the first cause can be thought of as an invisible and motionless deity, completely separated from perceptible reality, and B is 3 at 0.5 from the astronomy. The other 161 new records would not plot.

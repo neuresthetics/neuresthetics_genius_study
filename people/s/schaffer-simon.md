@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2008 Macfarlane transcript and the Cabinet interview. He describes family observance without theological belief, and in Cabinet he says he is an atheist. Neither page says whether physical events, in his own account, have exceptions. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from his 2008 interview with Alan Macfarlane. A 4 at 0.7: he says he is an atheist. B stays below the bar. Would not plot. mid_basin is false because A is 4. Draft, not reviewed."}
 
 identity:
@@ -253,3 +254,4 @@ A sentence on whether physical events have exceptions, which would move B. The y
 ## Research log
 
 - 2026-12-12: Read the 2008 Macfarlane interview transcript, the Cabinet interview, the 2022 prize biography, and the Cambridge department page. *Leviathan and the Air-Pump* was not opened.
+- 2026-12-31: Re-read the Macfarlane transcript and the Cabinet interview. B stays below the bar. He would not plot.

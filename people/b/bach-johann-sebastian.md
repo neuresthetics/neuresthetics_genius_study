@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch G; deepen D1 queue #44)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Checked the 25 June 1708 letter to the Mühlhausen council, as quoted in English. He says he has always aimed at well-ordered church music to the honour of God. That names God and does not place God. The circulating glory-of-God thoroughbass sentence is traced to Niedt and is still unused (P42). A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch G, order P32: F 5, rank 44). Basics from Britannica (Emery). Worldview evidence: one marginal note in his Calov Bible (2 Chronicles 5:13), read only as quoted on the Bach studies site (bach-studies.wursten.be); his lifelong Lutheran church posts (S1). primary_system CHRIST at 0.5 (inferred from work and conduct, P24); A BELOW_THRESHOLD; B, C, D, E UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #44). Need was A BELOW_THRESHOLD; B UNKNOWN. P47 source_quality on S1–S7. Calov 2 Chr 5:13 note verified against Wikimedia Commons facsimile of Concordia Seminary page (S4); wording matches (Bey einer andächtigen Musiq… Gnaden Gegenwart). Baptism 1685-03-23 OS Georgenkirche Eisenach from Bach-Dokumente II Nr. 1 via jsbach.de (S5). Wikipedia (S6) dual-sources birth/death and reports Small Catechism teaching + Calov. Concordia Seminary Bach Bible page (S7) authenticates ownership/ink. A stays BELOW_THRESHOLD (names personal God of grace; does not place God in/above/as Nature — Debussy parallel). B stays UNKNOWN after research (not a scientist, P16; no own-words law/exception statement; cantata nature-Ordnung lines are Franck libretti, P42). mid_basin UNKNOWN. CHRIST @ 0.5 unchanged. Chart-moving NO — still unplotted. Thoroughbass precepts left unused (P42 disputed authorship). No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -102,7 +103,7 @@ worldview:
     - {code: CHRIST, reason: "Chosen at 0.5: Lutheran posts, Calov Gnadengegenwart note, Spirit-ordered music gloss."}
     - {code: CLTHEI, reason: "Not chosen: the annotations speak of God's gracious presence and ordering of worship music, not intervention in worldly events."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, note: "Calov note (S4/S2) names Gott and Gnadengegenwart in devotion music — a personal God of grace — but does not place God relative to the world (in / above / as Nature). Other Calov music glosses (God-pleasing church music; music ordered by God's Spirit) likewise assume a personal God without a locus claim. Debussy parallel: naming God without locating → BELOW_THRESHOLD. Named reading: 0 (transcendent person) if a scholar's reconstruction of Lutheran locus is accepted as backing (P18 private + scholar → 0.5).", how_known: "BELOW_THRESHOLD under P19 (implication / indirect). Facsimile verification does not change the axis gap."}
+    A_locus: {value: BELOW_THRESHOLD, note: "Calov note (S4/S2) names Gott and Gnadengegenwart in devotion music — a personal God of grace — but does not place God relative to the world (in / above / as Nature). Other Calov music glosses (God-pleasing church music; music ordered by God's Spirit) likewise assume a personal God without a locus claim. Debussy parallel: naming God without locating → BELOW_THRESHOLD. Named reading: 0 (transcendent person) if a scholar's reconstruction of Lutheran locus is accepted as backing (P18 private + scholar → 0.5). On 2026-12-31 the 1708 Mühlhausen letter, as quoted in English (S8), says he aimed at church music to the honour of God. That also names God and does not place God.", how_known: "BELOW_THRESHOLD under P19 (implication / indirect). Facsimile verification does not change the axis gap."}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P16, P30). Researched 2026-10-24: Britannica, Wikipedia, Calov music annotations, Bach studies pages — no Bach own-words statement on nature's causal order (law vs exception). Cantata lines on Natur/Ordnung (e.g. BWV 17) are librettist Salomo Franck's text, not Bach's voice (P42). Thoroughbass 'glory of God' precepts unused (P42 disputed authorship / Niedt)."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing read that scores C."}
     D_authority: {value: UNKNOWN, how_known: "Nothing read that scores D; Small Catechism teaching is office duty, not a revelation-vs-observation claim."}
@@ -133,6 +134,15 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-10-24
       note: "Secondary quotation only (S2). Personal God / Spirit ordering worship; not a nature-order (B) claim."
+    - text: "I have always kept one end in view, namely, with all good will to conduct well-ordered church music to the honour of God."
+      cites: [{source: S8, locator: "quoted English of the 25 June 1708 letter"}]
+      date: "1708-06-25"
+      context: "Letter to the Mühlhausen town council asking to be released from St Blasius. English as quoted from Spitta's translation. The New Bach Reader page was not opened."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "Names the honour of God. Does not say where God is."
   changes_over_life: []
   coder_notes: "Deepen D1 2026-10-24: A stays BELOW_THRESHOLD despite facsimile-verified Calov note — names personal God, does not locate (Debussy parallel). B UNKNOWN after failed nature-statement search. CHRIST at 0.5 from posts + notes. Thoroughbass precepts (Niedt/P42) and SDG manuscript headings left unused for axes (formula / disputed authorship). Still unplotted; not chart-moving."
 
@@ -262,6 +272,16 @@ sources:
     source_quality: "other"
     reliability_note: "Holding library: ~25 marginal annotations; handwriting and 1980s ink analysis establish Bach ownership. Supports authenticity of S4."
     used_for: [worldview]
+  - id: S8
+    type: secondary
+    kind: other
+    author: "quotations.pro"
+    citation: "\"I have always kept one end in view…\" quotations.pro, quoting Bach's letter to the Mühlhausen council, 25 June 1708, in the Spitta translation. https://quotations.pro/people/johann-sebastian-bach/quote/i-have-always-kept-one-end. Cross-check: Bach Cantatas mailing-list note citing NBR No. 32 and BD I, no. 1, https://www.bach-cantatas.com/Topics/Well-Regulated-Church-Music.htm."
+    url: "https://quotations.pro/people/johann-sebastian-bach/quote/i-have-always-kept-one-end"
+    accessed: 2026-12-31
+    reliability_note: "Secondary quotation of the English. The New Bach Reader page and the German letter were not opened. Used only to record that the 1708 letter names God without placing God."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Johann Sebastian Bach
@@ -311,3 +331,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Fugue/canon
 
 - 2026-10-15: Read Britannica (Emery); the Bach studies annotation page; search excerpts on the Calov note (not cited).
 - 2026-10-24 (deepen D1, queue #44): Verified 2 Chr 5:13 note on Wikimedia Commons Concordia facsimile (S4); Concordia ownership page (S7); Bach-Dokumente baptism via jsbach.de (S5); Wikipedia dual-source (S6); re-read Bach studies four music annotations (S2). Searched for nature/law/miracle own words — none found usable under P16/P42. P47 on S1–S7. A/B/mid_basin status unchanged; not chart-moving. No fallacy_catalog.
+- 2026-12-31: Checked the 1708 Mühlhausen letter in English quotation (S8). Church music to the honour of God names God and does not place God. The thoroughbass glory sentence remains Niedt's and unused. A stays below the bar.

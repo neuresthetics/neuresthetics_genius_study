@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 15 June 1931 letter and read the 7 December 1931 letter to Iulca. The later letter says it seems the church itself implicitly understands that God is nothing other than a metaphor for people organized for mutual aid. That is a reading of the church's practice, hedged with 'pare', and it does not say where God is or that there is no God. Two private letters. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids article and the Stanford Encyclopedia. A stays below the bar: the 15 June 1931 letter to his mother says the only real paradise is a mother's heart, and it does not deny God. B UNKNOWN: no sentence on physical events was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -81,14 +82,14 @@ worldview:
   nominal_affiliations:
     - {value: "Joined the Socialist Party in 1914. Led the walkout that founded the Italian Communist Party in 1921.", certainty: 0.7, cites: [{source: S1, locator: "1914"}, {source: S1, locator: "1921"}], how_known: "The Britannica article. Party membership is not a worldview code."}
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The letter to his mother is about paradise, hell, and the soul. It does not say how science stands to religion."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "The letter says questions of the soul, immortality, paradise, and hell are a way of seeing that actions pass from one generation to the next. It does not say there is no God. The notebooks were not opened for a sentence of his on God. ATHE is the candidate. It is not scored from this letter alone.", note: "One private letter, published after his death."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "The June letter says questions of the soul, immortality, paradise, and hell are a way of seeing that actions pass from one generation to the next. The December letter says it seems the church implicitly understands God as a metaphor for mutual aid. Neither letter says there is no God. The notebooks were not opened for a sentence of his on God. ATHE is the candidate. It is not scored from these letters.", note: "Two private letters, published after his death."}
   secondary_system: {value: UNKNOWN, how_known: "No second system scored."}
   candidate_codes_considered:
-    - {code: ATHE, reason: "The letter relocates paradise to a mother's heart and treats immortality as the passing on of actions. It does not deny God. Not scored."}
+    - {code: ATHE, reason: "The June letter relocates paradise to a mother's heart. The December letter says it seems the church treats God as a metaphor. Neither letter is a first-person denial of God. Not scored."}
     - {code: CHRIST, reason: "Against as the working code: he tells his mother he does not want to offend her religious opinions, and he does not share them in the letter."}
     - {code: ATHE, reason: "A Marxist political identity is not itself a worldview code in this study. The letter is the text used, and it does not deny God."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The letter says the only real paradise is a mother's heart. It does not say where God is, or that there is no God. One private letter, published after his death.", note: "The paradise sentence is the evidence, and it is about the afterlife, not a locus."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The June letter says the only real paradise is a mother's heart. The December letter says it seems the church implicitly understands God as a metaphor for mutual aid. Neither letter says where God is, or that there is no God. Two private letters, published after his death.", note: "The metaphor sentence is about the church's practice, and it is hedged."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The letter and the life pages do not say whether physical events have exceptions. The notebooks were not opened for such a sentence."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "The letter says every action is passed on according to its value of good or evil, from father to son. That is a this-world passing on, not a stated judgment after death. One private letter. Not scored.", note: "The letter is the evidence, and it is one document."}
     D_authority: {value: UNKNOWN, how_known: "The letter does not rank revelation against observation."}
@@ -103,9 +104,18 @@ worldview:
       kind: "private letter"
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
-      note: "Read in a web transcription of Lettere dal carcere. The scholarly edition was not opened. One private letter. Not used to score an axis."
+      note: "Read in a web transcription of Lettere dal carcere. The scholarly edition was not opened. Not used to score an axis."
+    - text: "Pare dunque che la chiesa stessa implicitamente intenda che dio non è altro che una metafora per indicare l'insieme degli uomini organizzati per il mutuo aiuto."
+      cites: [{source: S5, locator: "metafora"}]
+      date: "1931-12-07"
+      context: "Letter to Iulca, from Turi, 7 December 1931. He has used the church as an example of solidarity: the church does not trust belief in God alone, and it builds human institutions to help the afflicted."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Read in a web transcription. The scholarly edition was not opened. The sentence is what the church seems to understand, not a first-person denial. Not used to score A."
   changes_over_life: []
-  coder_notes: "Coder's call: A, the code, and C stay below the bar. The paradise sentence is not a denial of God, and one private letter is not enough. B is UNKNOWN. He would not plot. The notebooks were not opened. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A, the code, and C stay below the bar. The paradise sentence is not a denial of God. The metaphor sentence is a hedged reading of the church. B is UNKNOWN. He would not plot. The notebooks were not opened. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -154,12 +164,12 @@ review:
     - {value: "The birth day. Stanford gives 22 January 1891. Britannica Kids gives 23 January 1891.", certainty: 0.5, cites: [{source: S2, locator: "22 January"}, {source: S1, locator: "Jan. 23"}], how_known: "Named on the birth date."}
   data_quality_flags:
     - "Birth day disputed. Certainty 0.5."
-    - "The 1931 letter was read in a web transcription. The scholarly edition was not opened."
+    - "The 1931 letters were read in a web transcription. The scholarly edition was not opened."
     - "The Prison Notebooks were not opened."
     - "The party work is Marxist. That identity is not a system code in systems/. The worldview code stays below the bar."
   open_questions:
     - "Open the Prison Notebooks for a sentence on God or on how events run."
-    - "Open the scholarly edition of the 15 June 1931 letter."
+    - "Open the scholarly edition of the 15 June 1931 letter and the 7 December 1931 letter."
 
 sources:
   - id: S1
@@ -203,6 +213,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: letter
+    author: "Antonio Gramsci"
+    year: 1931
+    citation: "Gramsci, Antonio. Letter to Iulca, Turi, 7 December 1931. Web transcription of Lettere dal carcere. http://www.abruzzoinmostra.it/letteratura/gramsci_03/lettere-dal-carcere-di-antonio-gramsci-pagt0492.htm and pagt0493.htm"
+    url: "http://www.abruzzoinmostra.it/letteratura/gramsci_03/lettere-dal-carcere-di-antonio-gramsci-pagt0493.htm"
+    accessed: 2026-12-31
+    reliability_note: "A web transcription of the prison letters. The scholarly edition was not opened. Used as a check. Not used to score an axis."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Antonio Gramsci
@@ -211,7 +232,7 @@ sources:
 
 ## Summary
 
-Antonio Gramsci was born at Ales, Sardinia, in January 1891. The Stanford Encyclopedia gives 22 January. Britannica Kids gives 23 January [S2] [S1]. He died in Rome on 27 April 1937 [S1] [S2]. In a letter of 15 June 1931 he tells his mother that the only real paradise is a mother's heart [S3]. That sentence does not deny God. A stays below the bar. B is unknown. He would not plot. The chart image was not redrawn.
+Antonio Gramsci was born at Ales, Sardinia, in January 1891. The Stanford Encyclopedia gives 22 January. Britannica Kids gives 23 January [S2] [S1]. He died in Rome on 27 April 1937 [S1] [S2]. In a letter of 15 June 1931 he tells his mother that the only real paradise is a mother's heart [S3]. In a letter of 7 December 1931 he says it seems the church understands God as a metaphor for mutual aid [S5]. Neither sentence denies God. A stays below the bar. B is unknown. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -227,7 +248,7 @@ Ales, then Turin from 1911 [S1] [S2]. The childhood church was not stated.
 
 ## Adult working worldview
 
-The letter relocates paradise and immortality to the passing on of actions [S3]. It does not say there is no God. A stays below the bar. No sentence on physical events was read. B is unknown. He would not plot.
+The June letter relocates paradise and immortality to the passing on of actions [S3]. The December letter reads the church as treating God as a metaphor [S5]. Neither says there is no God. A stays below the bar. No sentence on physical events was read. B is unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -248,3 +269,4 @@ The Prison Notebooks. The scholarly edition of the letter.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids article, the Stanford Encyclopedia entry, and a web transcription of the letter of 15 June 1931. The notebooks and the scholarly letter edition were not opened.
+- 2026-12-31: Re-read the June letter and read the 7 December 1931 letter. The metaphor sentence is hedged and is about the church. A stays below the bar.

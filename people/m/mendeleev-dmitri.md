@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 8
+  record_version: 9
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, third batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages and library scans"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Mirovozzrenie chapter on Wikisource. He says the recognition of one God is the right expression of the search for unity, and that realizing that unity as an imagined eternal old man is wrong. He does not place a personal God in events, and he does not deny God. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (third batch, RUNBOOK §1 order). Basics from Britannica (Bensaude-Vincent, first page) and the Science History Institute. Worldview from two of his own books in Presidential Library scans on the Internet Archive: Materialy dlya suzhdeniya o spiritizme (1876; his April 1876 lectures, pp. 376–377) and Zavetnye mysli (1903–1905; p. 136 note and the Afterword, p. 426), each passage checked on the page images. primary_system BELOW_THRESHOLD (DEISM and CHRIST considered). B 4 (0.7); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Schema 1.1 → 1.2 (decision P8 adds basis recorded_interview and statement kind 'recorded interview'); no content change."}
@@ -368,3 +369,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form partly
 
 - 2026-10-02: Britannica (first page), SHI, Materialy (pp. 376–377), Zavetnye mysli (pp. 136, 426).
 - 2026-10-24: Deepen D1. Wikipedia dual bio; Wikisource/Sochineniya «Мировоззрение» (withheld MS); Gordin via Wikipedia cite; IA Zavetnye OCR confirms chapter absent from 1905 print; Britannica live blocked (Wayback used); SHI silent on religion. Wrote drafts/deepen_mendeleev-dmitri.md (untracked). No figures refresh. No fallacy_catalog.
+- 2026-12-31: Re-read the Wikisource Mirovozzrenie chapter. A stays below the bar. He would not plot.

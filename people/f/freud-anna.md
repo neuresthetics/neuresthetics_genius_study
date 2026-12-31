@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read her 1963 preface to the Freud-Pfister letters. She calls the Freud household totally non-religious, and she says Pfister in clerical dress was like a visitor from another planet. That is a description of the household. It does not place God and does not deny God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica and the Jewish Women's Archive. A BELOW_THRESHOLD: a reported interview explains her father's view of religion and does not state her own locus. B UNKNOWN: the listed work is psychoanalysis. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -84,7 +85,7 @@ worldview:
     - {code: JUDA, reason: "The Jewish family. Not stated as an adult confession on the pages used."}
     - {code: ATHE, reason: "The reported remark about Einstein and the explanation of her father's view. Not scored from reported speech."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The Nicholi report says she asked what the difference was between atheism and agnosticism, explained that her father thought religion was childishness, and said Einstein was childlike. She does not say, in a sentence opened here, where God is, or that there is no God. The evidence stays below the bar.", note: "The Hampstead conversation, as Nicholi reports it, was the passage checked."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The Nicholi report says she asked what the difference was between atheism and agnosticism, explained that her father thought religion was childishness, and said Einstein was childlike. Her 1963 preface calls the Freud household totally non-religious (S5). That is a description of the household. She does not say where God is, or that there is no God. The evidence stays below the bar.", note: "The Hampstead conversation, as Nicholi reports it, and the 1963 preface were the passages checked."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). The listed lasting contributions are works of psychoanalysis. No sentence of hers on whether events have exceptions was read."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -99,6 +100,15 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-12-26
       note: "Reported speech. Not scored as her own locus."
+    - text: "In the totally non-religious Freud household Pfister, in his clerical garb and with the manners and behaviour of a pastor, was like a visitor from another planet."
+      cites: [{source: S5, locator: "totally non-religious Freud household"}]
+      date: "1963"
+      context: "Preface to Psychoanalysis and Faith. She is describing the household of her childhood and the pastor who visited it."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "A non-religious household is not a denial of God and not a place for God."
   changes_over_life: []
   coder_notes: "Coder's call: A stays below the bar. The Nicholi report is reported speech, and it is mostly about her father. Coder's call: B stays unknown. She would not plot. P50 was lifted on 2026-12-06."
 
@@ -196,6 +206,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Anna Freud"
+    year: 1963
+    citation: "Freud, Anna. Preface to Psychoanalysis and Faith: The Letters of Sigmund Freud and Oskar Pfister. PEP Web, IPL 59:11 (1963). https://pep-web.org/content/IPL.059.0011A"
+    url: "https://pep-web.org/content/IPL.059.0011A"
+    accessed: 2026-12-31
+    reliability_note: "Her preface, read on PEP Web. Used for the sentence that the Freud household was totally non-religious. Not a locus and not a denial of God."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, childhood]
 ---
 
 # Anna Freud
@@ -220,7 +241,7 @@ The Cottage Lyceum [S2]. The Archive says she was born to a Jewish family [S2].
 
 ## Adult working worldview
 
-A reported conversation calls Einstein childlike [S3]. A stays below the bar. B is unknown. She would not plot.
+A reported conversation calls Einstein childlike [S3]. Her 1963 preface calls the Freud household totally non-religious [S5]. A stays below the bar. B is unknown. She would not plot.
 
 ## Heritage (context only)
 
@@ -241,3 +262,4 @@ A sentence of hers that places or denies God. The year of Normality and Patholog
 ## Research log
 
 - 2026-12-26: Read Britannica, the Jewish Women's Archive, and Nicholi's chapter.
+- 2026-12-31: Read the 1963 preface. A non-religious household is not a locus. A stays below the bar.

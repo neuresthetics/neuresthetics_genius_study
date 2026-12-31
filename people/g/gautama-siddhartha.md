@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch X)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Gombrich, What the Buddha Thought (2009), on gods and petas. He says the Buddha spoke of those beings and did not demur when others spoke of them, that the Buddha recast existence questions as questions of experience, and that whether the Buddha privately believed in gods cannot be known. That is one scholar's reconstruction, and it declines a locus. SEP still declines a separate historical-Gautama reconstruction. P49 is not stretched. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #128). Refresh SEP Siderits (rev. 2023) and Britannica Lopez (1 Oct 2026); both reaffirm nothing in his own hand and discourses written centuries later. P47 source_quality on S1–S4. P50: Wikipedia EN The Buddha (S4) agrees traditional birth Lumbini / death Kushinagar (Kasia) with Britannica; life years still UNKNOWN (P39). P49 considered and not stretched: SEP §1 explicitly declines to reconstruct the historical Gautama apart from later tradition (unlike Confucius D1 SEP+IEP Tian path), so A/B/C/D stay BELOW_THRESHOLD with named readings only; primary stays BELOW with BUDDH lead (Ruling X2 / P42). E UNKNOWN; mid BELOW; not plotted. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch X (gs_a1ff932_X run 1): (GA6) the SEP lines 'governed by the causal laws of karma', 'good actions cause pleasant fruit' and gods undergoing rebirth relocated to §1 and labelled as the Upaniṣadic and śramaṇa milieu, not his teaching; the B and C karma readings rest on the §4 line ('What the Buddha teaches is instead the far stricter view that each action has its own specific consequence ...'). Ruling X2 (v8's call on the auditor's advice): primary_system stays BELOW_THRESHOLD with BUDDH as the lead (recorded under P42). No scored value changes."}
@@ -233,3 +234,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Karma-as-ca
 
 - 2026-10-19: Read Britannica 'Buddha' and SEP 'Buddha'.
 - 2026-10-24: Deepen D1 — re-read SEP Siderits (rev. 2023) and Britannica Lopez (1 Oct 2026); Wikipedia EN The Buddha (P50); documented named A/B/C/D leads; P49 considered and not stretched; kept honest BELOW under X2/P42. No figures/. No fallacy_catalog.
+- 2026-12-31: Read Gombrich on gods and petas. He says private belief cannot be known. P49 is not stretched. A stays below the bar.

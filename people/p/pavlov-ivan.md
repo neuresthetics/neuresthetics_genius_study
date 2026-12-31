@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA2; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the museum text of the 21 December 1934 letter to Molotov. He calls himself a free thinker and a rationalist of pure water. That is not a denial of God. The sentence 'I am a conscious atheist-rationalist' is quoted by Samoilov and by the 1999 anthology from a 1934 letter to Kaminsky. The letter itself was not opened, so A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #173/228, F 3, rank 184). Goals: own words or better biography for AGNOS/A; do not force plot without A. Read Todes 2014/2015 via author's OUP blog (S5), Roger Smith Somatosphere review of Todes (S6), EUSP seminar summary of Todes on last manuscripts (S7); Windholz 1986 Kreps quotation as cited (S8); Babkin 1949 IA OCR (S9). Todes archival reconstruction: atheism firmly formed in the 1860s (not closet believer). Windholz via Kreps (student, 1920s reported speech): 'I became an unbeliever, an atheist in my school years' / belief-in-God claims 'sheer fantasy'. Babkin corroborates Gantt's envy-of-wife's-faith line (Seraphima letter quoting Pavlov) and 'Belief in Science' (organism as machine; science to answer life's questions / replace religion — milieu, not a locus). Viral 'letter to the students' still unscored (doubtful provenance; no authentic text found). primary AGNOS → ATHE @0.5 scholarly_reconstruction (Todes+Windholz), named alt AGNOS (Gantt). A stays BELOW_THRESHOLD: reported speech cannot score an axis on its own (§1 / P18); no published ontological 'there is no God' (Penrose/ATHE lack-of-belief precedent). B stays 3 @0.5 alt 4 (P35); support corroborated S1+S9. mid BELOW. Not plotted. P47 on S1–S9. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA2 audit fixes: the Gantt paraphrase is undated, so its date is removed rather than set to his death year (P12; the schema's date field takes no UNKNOWN). Added S3, his Selected Works (Moscow 1955), whose editors date the Madrid paper to April 1903. No score change."}
@@ -94,7 +95,7 @@ worldview:
     - {code: AGNOS, reason: "Named alternative: Gantt 'scientific agnosticism' (S1)."}
     - {code: CHRIST, reason: "Rejected: priest's son left seminary 1870 (S1); 1924 'I also am the son of a priest' is solidarity, not profession; wife devout, he not."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "No published ontological denial of a creating/directing God was read. Kreps via Windholz denies his own religiosity / belief in God as 'sheer fantasy' and self-labels 'atheist' (S8), but that is reported speech and cannot score an axis on its own (CODING_GUIDE §1 / statement kind). Todes reconstructs atheism without a quoted locus sentence in the sources read (S5/S6). Gantt's AGNOS reading also leaves no locus (S1). systems/ATHE.md: lack-of-belief sense may leave A BELOW. Named reading (not scored): A 4 at 0.5 if a published own-words denial is later found. Do not force plot."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The museum text of the 21 December 1934 letter to Molotov says he is a free thinker and a rationalist of pure water. That does not deny God. Samoilov and the 1999 anthology quote a 1934 letter to Kaminsky: 'I am a conscious atheist-rationalist.' The letter itself was not opened, so that sentence is not scored (P26). Kreps via Windholz is reported speech. Todes reconstructs atheism. A stays below the bar."}
     B_cause:
       value: 3
       basis: inference_from_work
@@ -335,6 +336,7 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 
 ## Research log
 
+- 2026-12-31: Read the museum text of the 1934 letter to Molotov. Free thinker and rationalist is not a denial of God. The Kaminsky atheist-rationalist sentence was seen only in later quotation. A stays below the bar.
 - 2026-10-24: Deepen D1. Todes (OUP blog + Smith review + EUSP), Windholz/Kreps, Babkin OCR. primary AGNOS→ATHE @0.5; A stays BELOW (reported speech rule); B support corroborated. Viral student-letter unscored. No figures/.
 - 2026-10-19: AA2 audit fixes: the Gantt paraphrase is undated, so its date is removed rather than set to his death year (P12; the schema's date field takes no UNKNOWN). Added S3, his Selected Works (Moscow 1955), whose editors date the Madrid paper to April 1903. No score change.
 - 2026-10-19: Read Britannica (Gantt); Campos-Bueno excerpt.

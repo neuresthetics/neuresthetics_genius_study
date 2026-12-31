@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Checked secondary pages that call him a devout Muslim and quote Ibn Rushd on anatomy increasing belief in God. Those are not his sentences. The Tasrif was not opened. A stays unknown. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Encyclopedia.com Dictionary of Scientific Biography entry and the Britannica surgery timeline. A UNKNOWN: no sentence of his on God was opened. B 3 at 0.5 from the surgical encyclopedia (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -218,4 +219,5 @@ A sentence of his on God. A cleaner life source for the birth year.
 
 ## Research log
 
+- 2026-12-31: Checked secondary pages on his religion. No sentence of his on God was opened. The Tasrif was not opened. A stays unknown.
 - 2026-12-26: Read the Encyclopedia.com Dictionary of Scientific Biography entry and the Britannica surgery timeline. The Tasrif was not opened.

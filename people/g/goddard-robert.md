@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Wikipedia personal-life paragraph and Richard Rhodes's American Heritage essay. Wikipedia says he was raised Episcopalian and was not outwardly religious. That is the article's sentence, not his. The Rhodes essay quotes diary lines about work and Newton's laws, and the title's God phrase is the magazine's. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids students article. A UNKNOWN: no sentence of his on God was read. B UNKNOWN: the rocket is a device (P33), and no statement on whether events have exceptions was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -86,7 +87,7 @@ worldview:
     - {code: ATHE, reason: "Not stated."}
     - {code: DEISM, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article and searched the Clark autobiography extract for God. No sentence of his on God was read."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article and searched the Clark autobiography extract for God. No sentence of his on God was read. Wikipedia says he was raised Episcopalian and was not outwardly religious. That is not his sentence.", cites: [{source: S3, locator: "not outwardly religious"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). Coder's call: he is an inventor under P33. The rocket is a device, and the listed flights are not scored as a theory of a physical system. No statement of his on whether events have exceptions was read. Alternative: if the 1919 paper is a result about rocket flight in the atmosphere, B would be 3 at 0.5 under P35. The paper was not opened, and the device rule was followed."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -171,6 +172,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: tertiary
+    kind: encyclopedia
+    author: "Wikipedia contributors"
+    citation: "Wikipedia. 'A Method of Reaching Extreme Altitudes,' personal life paragraph on Goddard, citing Lehman and Oliver. https://en.wikipedia.org/wiki/A_Method_of_Reaching_Extreme_Altitudes"
+    url: "https://en.wikipedia.org/wiki/A_Method_of_Reaching_Extreme_Altitudes"
+    accessed: 2026-12-31
+    reliability_note: "A reference paragraph. The religious-view sentences are the article's. Not used to score an axis."
+    source_quality: "reference entry"
+    used_for: [worldview]
 ---
 
 # Robert Goddard
@@ -216,3 +227,4 @@ A sentence of his on God. The 1919 paper.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids students article. Searched the Clark autobiography extract for God and did not find the word. The 1919 paper was not opened.
+- 2026-12-31: Read the Wikipedia personal-life paragraph and Rhodes's essay. No sentence of his on God. A stays UNKNOWN.

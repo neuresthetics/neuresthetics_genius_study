@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 8
+  record_version: 9
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, fourth batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Christianson page 183 quotation as given on Wikipedia and quote pages. A depressed friend asked about belief in a Creator, and the reply is that the whole thing is bigger than he is, so he trusts himself to it. Christianson's book was not opened. The reply is reported speech, and it neither places nor denies God. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (fourth batch, RUNBOOK §1 order). Basics from Britannica (Robert W. Smith). Worldview from his own lectures in The Nature of Science and Other Lectures (Huntington Library, 1954), read in a user-uploaded Internet Archive scan (page images), so capped at 0.7 under CODING_GUIDE §7. Childhood religion from Christianson's biography (publisher's preview). Baptist upbringing; as an adult he set science (public knowledge from observation and experiment) beside a private world of values whose premises 'are in the nature of religious convictions'. primary_system BELOW_THRESHOLD (AGNOS candidate, stub). B 4 (0.7), D 2 (0.7); A, C, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit, batch 4 (two blind runs at b21655b). #12/#1 (run 1 note): the Christianson 'p. 183' locator for his adult religion could not be verified (outside the publisher's preview, pp. 13–29) and is withdrawn from the primary_system note and the open question. Decisions P12/P13 recheck: first_lasting_contribution_year 1923 is already the start year of the earliest listed item; the undated '1920s' classification does not set it (noted). No value changed. Not reviewed."}
@@ -346,3 +347,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form absent
 
 - 2026-10-02: Read Britannica (Smith); The Nature of Science and Other Lectures in a user-uploaded Internet Archive scan (pp. 3–44, page images checked for pp. 10, 38, 39); Christianson's publisher preview (pp. 1–36). The NAS memoir (Mayall) was seen only as a partial web copy and not used.
 - 2026-10-24 (deepen D1, queue #156): Wikipedia EN dual bio (P50) with full Christianson p.183 quotation; TodayInSci Grace Huntington MS path; Wikiquote/Nautilus Emerson context; FFRF tertiary label ignored for coding; Mayall PDF 403; IA full Christianson borrow blocked. Kept A/primary BELOW (P19/P20). P47 on S1–S6; P48 B corroborated / D single. No fallacy_catalog. No figures/.
+- 2026-12-31: Re-read the Creator reply as quoted. Christianson was not opened. A stays below the bar. He would not plot.

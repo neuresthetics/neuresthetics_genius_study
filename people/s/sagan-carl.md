@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch O)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-17
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Broca's Brain page 311 passage as quoted in the 1996 Skeptic tribute and on ERBzine. He says an atheist is someone certain that God does not exist, and that he knows of no such compelling evidence. The book page was not opened. The quotation matches the suspension already scored. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Record created (stage 3 batch O, order P32: F 4, rank 88). Basics from Britannica (Helge Kragh, signed; body only). Worldview from the 1981 U.S. Catholic interview ('God and Carl Sagan', 1 May 1981), read on the U.S. Catholic site. Scientist (P30: planetary atmospheres, nuclear winter). primary_system AGNOS (0.5, alt SECHUM); A BELOW_THRESHOLD (agnostic, no locus view, P20); B 3 (0.5, alt 4; P35); D 4 (0.5); mid_basin BELOW_THRESHOLD. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Batch O audit: A BELOW_THRESHOLD now also cites P38 (explicit suspension with no stated disbelief). Value unchanged."}
@@ -374,3 +375,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Agnostic; a
 
 - 2026-10-17: Read Britannica (Kragh, Wayback 20261004211412) and the 1981 U.S. Catholic interview directly.
 - 2026-10-24 (D1): Re-read U.S. Catholic full; Cosmos Ep.3 via Wikiquote; U.S. News 1991 via Wikiquote; DHW IA djvu OCR (Science and Hope; Newton's Sleep); Wikipedia EN Early life + Naturalism (P50). Varieties IA borrow-locked. No fallacy_catalog. Figures not touched.
+- 2026-12-31: Read the Broca's Brain suspension passage as quoted. The book page was not opened. A stays below the bar. He would not plot.

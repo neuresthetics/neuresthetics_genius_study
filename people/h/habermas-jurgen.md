@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Immanent Frame transcript of the 22 October 2009 conversation with Charles Taylor, and re-read the 2019 blog excerpt. In 2009 he says he was raised Lutheran and is now an agnostic. primary_system moves from below the bar to AGNOS at 0.7 (interview). A stays below the bar: an agnostic label without a stated disbelief does not place or deny God (P38). B stays UNKNOWN. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Suhrkamp, the Guardian obituary, and AP. A stays below the bar: in the 2019 interview he says he is not religious, and that sentence does not deny God. B UNKNOWN: no sentence on physical events was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -80,15 +81,15 @@ worldview:
   working_years: {value: "1962-2019", certainty: 0.7, cites: [{source: S2, locator: "1962"}, {source: S1, locator: "2019"}], how_known: "From the public-sphere book to Auch eine Geschichte der Philosophie. He died in 2026. The 2024 conversations were not used to extend the span."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: "In the 2004 text he says a secular citizen should not deny religious worldviews a claim to truth, and that naturalistic worldviews do not have a prima facie advantage. He does not say how science stands to a church of his own.", certainty: 0.7, cites: [{source: S5, locator: "naturalistic world views"}], how_known: "The German History Intersections translation of his 2004 text."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "In 2019 he says he is not religious. That is a stance about religion. It does not say there is no God, and it does not suspend judgment in so many words. AGNOS is the candidate if not religious is read as leaving the question open. It is not scored from this sentence alone.", note: "Not religious is not a denial."}
+  primary_system: {value: AGNOS, basis: recorded_interview, certainty: 0.7, cites: [{source: S7, locator: "now I am an agnostic"}, {source: S4, locator: "Ich bin nicht religiös"}], how_known: "(interview) In the 22 October 2009 conversation he says he was raised as a Lutheran Protestant and is now an agnostic. In 2019 he says he is not religious. That is explicit suspension. Certainty 0.7 because the transcript is unofficial and ATHE is the live alternative if not religious is later read as a denial. Alternative BELOW_THRESHOLD if the 2009 sentence is only a remark about religious socialization.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'now I am an agnostic' is only a contrast with childhood Lutheran training, and not a working code, the system stays below the bar.", cites: [{source: S7, locator: "religious socialization"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
-    - {code: AGNOS, reason: "Not religious, and still engaged with theology. He does not say he suspends judgment on God. Not scored."}
-    - {code: ATHE, reason: "Not stated. Not religious is not a denial of God."}
+    - {code: AGNOS, reason: "In 2009 he says he is now an agnostic. In 2019 he says he is not religious. Scored at 0.7."}
+    - {code: ATHE, reason: "Not stated. Agnostic and not religious are not a denial of God."}
     - {code: CHRIST, reason: "Against as the working code: he says he is not religious. A church membership reported by a commentator was not his sentence in the pages used for the code."}
     - {code: SECHUM, reason: "Against: the public identity in the pages read is the philosopher, not a humanist movement."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "He says he is not religious. He does not say where God is, or that there is no God. The 2004 text speaks of religious worldviews as other citizens' claims.", note: "The religion sentence is about practice and stance."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) He says he is now an agnostic, and in 2019 that he is not religious. He does not say where God is, or that there is no God. P38: explicit suspension without stated disbelief stays below the bar. The 2004 text speaks of religious worldviews as other citizens' claims.", note: "The agnostic label is not a locus."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The interview, the 2004 text, and the life pages do not say whether physical events have exceptions."}
     C_ledger: {value: UNKNOWN, how_known: "No ledger of reward or punishment was read."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S5, locator: "faith and knowledge"}], how_known: "The 2004 text says faith and knowledge are to be related, and that secular knowledge should grant religious convictions an epistemological status that is not purely irrational. Alternative 3 if religion keeps only a translated voice and no domain of its own.", alternatives: [{value: 3, note: "If religious contributions must be translated into a publicly accessible language before they count, and religion keeps no domain of its own, D is 3.", cites: [{source: S5, locator: "translate"}]}], rationale: "D 2: faith and knowledge are distinguished, and neither is given a blanket veto. Religious convictions are not dismissed as irrational, and secular knowledge is not retired."}
@@ -103,7 +104,16 @@ worldview:
       kind: "recorded interview"
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
-      note: "The newspaper page was not opened. The excerpt is on a blog. Not used to score A."
+      note: "The newspaper page was not opened. The excerpt is on a blog. Re-read 2026-12-31. Not used to score A."
+    - text: "I am raised as a Lutheran Protestant and now I am an agnostic, so I have memories of my religious socialization."
+      cites: [{source: S7, locator: "now I am an agnostic"}]
+      date: "2009-10-22"
+      context: "Conversation with Charles Taylor at NYU, moderated by Craig Calhoun. He is explaining what secular discussion abstracts from."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "(interview) Read on The Immanent Frame transcript. The audio was not compared. Used for AGNOS. Not used to score A."
     - text: "naturalistic world views, which owe their genesis to a speculative assimilation of scientific information and are relevant to the ethical self-understanding of the citizens, do not in the least enjoy a prima facie advantage over competing world views or religious understandings."
       cites: [{source: S5, locator: "naturalistic world views"}]
       date: "2004-01-19"
@@ -113,8 +123,9 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-12-26
       note: "A translation on a documentary site. The German text was not compared. Used for D at 0.7, not 1.0."
-  changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay below the bar. Not religious is not a denial of God. B is UNKNOWN. D 2 at 0.7 from the 2004 text. He would not plot. P50 was lifted on 2026-12-06."
+  changes_over_life:
+    - {value: "He says he was raised as a Lutheran Protestant and is now an agnostic.", certainty: 0.7, cites: [{source: S7, locator: "now I am an agnostic"}], how_known: "(interview) The 2009 sentence. Childhood training is not the working code."}
+  coder_notes: "Coder's call: AGNOS at 0.7 from the 2009 sentence. A stays below the bar (P38). Not religious is not a denial of God. B is UNKNOWN. D 2 at 0.7 from the 2004 text. He would not plot. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -143,8 +154,8 @@ religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
   stated_affiliation:
     label: secular
-    detail: "2019 interview: he says he is not religious. The detail records those words."
-    cites: [{source: S4, locator: "Ich bin nicht religiös"}]
+    detail: "2009 conversation: he says he is now an agnostic. 2019 interview: he says he is not religious. The detail records those words."
+    cites: [{source: S7, locator: "now I am an agnostic"}, {source: S4, locator: "Ich bin nicht religiös"}]
   conformity_pressure:
     level: unknown
     evidence: "The pages read do not document a sanction for religious dissent in his working years."
@@ -164,6 +175,7 @@ review:
     - {value: "The start of university study. Suhrkamp gives 1949-1954. The Guardian says he enrolled at Bonn in 1946.", certainty: 0.5, cites: [{source: S1, locator: "1949"}, {source: S2, locator: "1946"}], how_known: "Named on schooling."}
   data_quality_flags:
     - "The 2019 interview was read in a blog excerpt. The newspaper page was not opened."
+    - "The 2009 conversation was read on The Immanent Frame transcript. The audio was not compared."
     - "The 2004 text was read in an English translation. The German was not compared."
     - "The major books were not opened."
     - "AP confirmed the death and the publisher. The AP page fetched did not repeat the birth day."
@@ -234,6 +246,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S7
+    type: primary
+    kind: other
+    author: "Jürgen Habermas"
+    year: 2009
+    citation: "Habermas, Jürgen, and Charles Taylor. Conversation moderated by Craig Calhoun, New York University, 22 October 2009. Transcript on The Immanent Frame, 20 November 2009. https://tif.ssrc.org/2009/11/20/rethinking-secularism-jurgen-habermas-and-charles-taylor-in-conversation/"
+    url: "https://tif.ssrc.org/2009/11/20/rethinking-secularism-jurgen-habermas-and-charles-taylor-in-conversation/"
+    accessed: 2026-12-31
+    reliability_note: "A published transcript of a public conversation. The audio was not compared. Used for the agnostic sentence. Scores that rest on it stay at 0.7."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, religion_conformity]
 ---
 
 # Jurgen Habermas
@@ -242,7 +265,7 @@ sources:
 
 ## Summary
 
-Jürgen Habermas was born in Düsseldorf on 18 June 1929 and died in Starnberg on 14 March 2026 [S2] [S1]. The public-sphere book is 1962 [S2]. In a 2019 interview he says he is not religious [S4]. That sentence does not deny God. A stays below the bar. B is unknown. He would not plot. The chart image was not redrawn.
+Jürgen Habermas was born in Düsseldorf on 18 June 1929 and died in Starnberg on 14 March 2026 [S2] [S1]. The public-sphere book is 1962 [S2]. In a 2009 conversation he says he is now an agnostic [S7]. In a 2019 interview he says he is not religious [S4]. Those sentences do not deny God. primary_system is AGNOS at 0.7 (interview). A stays below the bar. B is unknown. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -258,7 +281,7 @@ The war service is the Guardian's account [S2]. The childhood church was not sta
 
 ## Adult working worldview
 
-Not religious, in his 2019 words [S4]. Not a locus. No sentence on physical events was read. He would not plot.
+An agnostic, in his 2009 words [S7], and not religious, in his 2019 words [S4]. Not a locus. No sentence on physical events was read. He would not plot.
 
 ## Heritage (context only)
 
@@ -279,3 +302,4 @@ A sentence that denies or places God. The newspaper page of the interview.
 ## Research log
 
 - 2026-12-26: Read the Suhrkamp notice, the Guardian obituary, the AP report, the blog excerpt of the 2019 interview, and the English text of the 2004 address. The books were not opened. The newspaper page was not opened.
+- 2026-12-31: Read The Immanent Frame transcript of the 2009 conversation. He says he is now an agnostic. AGNOS at 0.7. A stays below the bar.

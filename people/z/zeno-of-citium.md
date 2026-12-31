@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Diogenes Laertius 7.134 in Greek and in the Hicks translation. Diogenes says the Stoics hold two principles, matter and the reason in it, which is God, and that Zeno laid this down in On Existence. The opening is the school's doctrine. The book does not survive. A and B stay below the bar (P42). Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Encyclopedia.com article by David Furley and the Britannica Kids scholars article on Stoicism by Jason Lewis Saunders. A and B stay BELOW_THRESHOLD: no writing of his survives, and Furley says the contributions of Zeno, Cleanthes, and Chrysippus are hard to disentangle (P42). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -86,7 +87,7 @@ worldview:
     - {code: PANT, reason: "Against scoring: the identification of God with the cosmos is reported of the Stoics, not opened in his words."}
     - {code: CYNIC, reason: "His first book is described as Cynic in inspiration. Not the working code."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Saunders attributes to Zeno the doctrine that the fundamental substance is a divine fire, with reason inherent in matter. Furley says the active elements are referred to as God by the Stoics, and that the individual contributions are hard to disentangle. No sentence of Zeno's was opened. The evidence is present and stays below the bar (P42).", note: "If a fragment were attributed to him by scholarly agreement and opened, A could be scored."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Saunders attributes to Zeno the doctrine that the fundamental substance is a divine fire, with reason inherent in matter. Furley says the active elements are referred to as God by the Stoics, and that the individual contributions are hard to disentangle. Diogenes 7.134 says the Stoics identify the active principle with God, and that Zeno laid the doctrine down in On Existence. The book does not survive. The evidence stays below the bar (P42).", note: "The report is Diogenes's, not a surviving sentence of Zeno's.", cites: [{source: S4, locator: "τὸν θεόν"}]}
     B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). Saunders attributes to Zeno a belief in fated causality that necessarily binds all things. That is a reconstruction of the founder, and Furley does not disentangle it from later Stoics. No sentence of his was opened. The evidence stays below the bar (P42).", note: "The fate doctrine is the passage checked."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence of his on reward or punishment was opened."}
     D_authority: {value: UNKNOWN, how_known: "No sentence of his ranking revelation against observation was opened."}
@@ -182,6 +183,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: secondary
+    kind: other
+    author: "Diogenes Laertius"
+    citation: "Diogenes Laertius. Lives of Eminent Philosophers 7.134. Greek and English on https://laertius.humanisticadigitalia.eu/section/7.1.134"
+    url: "https://laertius.humanisticadigitalia.eu/section/7.1.134"
+    accessed: 2026-12-31
+    reliability_note: "A later report of Stoic doctrine, naming Zeno's lost treatise. Not his surviving words. Not used to score an axis (P42)."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Zeno of Citium
@@ -227,3 +238,4 @@ A fragment attributed to him by scholarly agreement. A tighter date for the scho
 ## Research log
 
 - 2026-12-26: Read Furley's Encyclopedia.com article and Saunders's Britannica article on Stoicism. No fragment was opened.
+- 2026-12-31: Read Diogenes 7.134. School doctrine, book lost. A and B stay below the bar.

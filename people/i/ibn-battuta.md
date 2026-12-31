@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA2; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Gibb's translation of the Rihla. The opening praise of God's power over earth, sky, and stars is Ibn Juzayy's introduction. A shaikh tells him the route of his first pilgrimage, and another reveals a dream and the lands he will visit. Those are claims of foreknowledge. They do not state whether physical events have exceptions. B moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (skip catch-up 11/13; F3 rank 183). Needs: firm A/primary if attribution allows; P42 Rihlah/Ibn Juzayy; not scientist for B; do not force plot. Dual bio Wikipedia EN (S8, P50). P47 source_quality on S1–S8. Primary check: Fordham Medieval Sourcebook Gibb extracts (S6) — pilgrimage intention to Holy House and Tomb of the Prophet; 'If God decrees my death, it shall be on the road with my face set toward Mecca'; Medina salutation to Muhammad. Dunn UCLA keynote (S7): Juzayy prune/polish of language while reporting travels faithfully; Maliki family education; prison Qurʾān recitation / 'sufficient for us is God' (secondary). ORIAS (S4) re-read: Juzayy kept to his telling + borrowed place-descriptions (Jubayr) for Mecca/Medina/Damascus — creed lines are journey autobiography, not borrowed topography. primary_system ISLAM @0.5 written_profession (P42 Juzayy wording / Craft analogy cap); A 0 @0.5 single; B UNKNOWN (not scientist P30; no P16 nature-order); mid_basin UNKNOWN. Chart-moving NO (need A&B ≥0.7). Draft deepen report in drafts/ (untracked). No fallacy_catalog. No figures refresh."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA2 audit fixes (FAIL; v8's call on the auditor's advice, RQ-Z9-N1, P12): span 1353 -> 1355 at 0.5, alternative 1354; age 49 -> 51 (alt 50). Dated by the colophon, 'Its dictation was finished on 3rd Dhu'l-hijja 756 [December 9, 1355]' (Gibb's translation, new S3); Britannica's 'dictated in 1353' is impossible (he left Mali on 27 February 1353). The unsupported 1356 alternative and its source (Project MUSE excerpt) dropped. Not plotted."}
@@ -107,11 +108,11 @@ worldview:
       rationale: "A separate personal God who decrees and protects: 0. Alternative 1: formulaic pilgrimage piety without a strong locus claim once Juzayy's polish is discounted."
       alternatives:
         - {value: 1, note: "Formulaic / limited interventionist reading of the same decree and protector lines.", cites: [{source: S6, locator: "p. 43 God decrees my death"}]}
-    B_cause: {value: UNKNOWN, how_known: "Deepen D1: not a scientist (P30 — travel writing / geography observation, no theory of physical systems). No P16 nature-order account in own words. Prison petitionary prayer and divine-decree lines are A evidence; own petitionary prayer is not a statement about nature (P16 addendum — Austen). Nile/geography descriptions are itinerary, not lawfulness doctrine. Do not invent B."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Read Gibb's translation. Ibn Juzayy's introduction praises God for spreading the earth and setting the sun as a lamp; that is the editor's voice (P42). The traveller reports a shaikh who named the road of his first pilgrimage, and another who knew a dream and the lands ahead. Those are claims of foreknowledge. They do not say whether physical events have exceptions. B stays below the bar.", note: "The pilgrimage prediction and the dream were the passages checked."}
     C_ledger: {value: UNKNOWN, how_known: "Not scored this pass (P19)."}
     D_authority: {value: UNKNOWN, how_known: "Not scored this pass (P19)."}
     E_scope: {value: UNKNOWN, how_known: "Not scored this pass (P19)."}
-  mid_basin: {value: UNKNOWN, how_known: "B_cause is UNKNOWN, so the P4 test cannot be applied (P19). A 0 @0.5 would meet A ≤ 1 if certainty were ≥0.7, but B is missing and A is below the mid-basin certainty floor."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "B is below the bar, and A is at 0.5. The test stays below the bar.", note: "He would not plot."}
   statements:
     - text: "I left Tangier, my birthplace, on Thursday, 2nd Rajab 725 [June 14, 1325], being at that time twenty-two years of age [22 lunar years; 21 and 4 months by solar reckoning], with the intention of making the Pilgrimage to the Holy House [at Mecca] and the Tomb of the Prophet [at Medina]."
       cites: [{source: S6, locator: "p. 43 opening"}]
@@ -156,13 +157,13 @@ timing:
   age_at_first_lasting_contribution: {value: 51, certainty: 0.5, cites: [{source: S1, locator: "para. 1"}, {source: S3, locator: "colophon"}], how_known: "1355 − 1304 = 51 (P30 year difference); 50 on the 1354 alternative."}
   first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "None (interventionist theism is not LIO-type)."}
   lio_views_relative_to_major_work: {value: "no LIO-type views found", certainty: 0.5, cites: [{source: S6, locator: "p. 43 God decrees my death"}], how_known: "Personal intervening God; no lawful-order LIO statement."}
-  worldview_during_major_work: {value: "ISLAM (mediated Rihlah); A 0 @0.5; B UNKNOWN", certainty: 0.5, cites: [{source: S6, locator: "p. 43"}, {source: S7, locator: "Juzayy / Maliki"}], how_known: "As primary_system and axes."}
+  worldview_during_major_work: {value: "ISLAM (mediated Rihlah); A 0 @0.5; B below the bar", certainty: 0.5, cites: [{source: S6, locator: "p. 43"}, {source: S7, locator: "Juzayy / Maliki"}], how_known: "As primary_system and axes."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "no", rationale: "Narrative travel account (S2); no geometric form in the lasting contribution.", certainty: 0.5, cites: [{source: S2, locator: "text"}], how_known: "Coder's reading."}
   form_acquired: {value: UNKNOWN, how_known: "Not applicable."}
-  circle_present: {value: "no", rationale: "Personal intervening God (decree/protector); no exceptionless lawful-order statement (B UNKNOWN).", certainty: 0.5, cites: [{source: S6, locator: "p. 43"}], how_known: "Coder's reading."}
+  circle_present: {value: "no", rationale: "Personal intervening God (decree/protector); no exceptionless lawful-order statement (B below the bar).", certainty: 0.5, cites: [{source: S6, locator: "p. 43"}], how_known: "Coder's reading."}
   reading: "Interventionist Muslim traveler-jurist on mediated evidence at 0.5; not a mid-basin case (B missing). H1 stress test does not apply — not plotted."
   notes: "Lane B only; not a finding."
 
@@ -280,7 +281,7 @@ sources:
 
 ## Summary
 
-Ibn Battuta (1304–c.1368), Maghrebi Muslim traveller and Mālikī jurist [S1, S8]. Deepen D1: primary_system ISLAM @0.5 (mediated Rihlah; P42); A 0 @0.5; B UNKNOWN; not plotted.
+Ibn Battuta (1304–c.1368), Maghrebi Muslim traveller and Mālikī jurist [S1, S8]. primary_system ISLAM @0.5 (mediated Rihlah; P42); A 0 @0.5; B below the bar; not plotted.
 
 ## Life and work
 
@@ -296,7 +297,7 @@ Lawata Berber family of qadis; Sunni Mālikī education in Tangier [S7, S8].
 
 ## Adult working worldview
 
-Attributed Rihlah autobiography (Gibb/Fordham): pilgrimage to the Holy House and Tomb of the Prophet; God who decrees death toward Mecca; Prophet veneration at Medina [S6]. Juzayy polish caps certainty at 0.5 [S2, S7, P42]. Not a scientist; B UNKNOWN.
+Attributed Rihlah autobiography (Gibb/Fordham): pilgrimage to the Holy House and Tomb of the Prophet; God who decrees death toward Mecca; Prophet veneration at Medina [S6]. Juzayy polish caps certainty at 0.5 [S2, S7, P42]. Not a scientist. The pilgrimage prediction and the dream do not settle whether events have exceptions. B is below the bar.
 
 ## Heritage (context only)
 
@@ -320,3 +321,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Interventio
 - 2026-10-24: Deepen D1 (skip 11/13). Fordham Gibb (S6); Dunn UCLA (S7); Wikipedia Early life (S8); ORIAS re-read (S4). primary ISLAM @0.5; A 0 @0.5; B UNKNOWN; Chart NO. No fallacy_catalog; no figures/.
 - 2026-10-19: AA2 audit fixes (FAIL; v8's call on the auditor's advice, RQ-Z9-N1, P12): span 1353 -> 1355 at 0.5, alternative 1354; age 49 -> 51 (alt 50). Dated by the colophon, 'Its dictation was finished on 3rd Dhu'l-hijja 756 [December 9, 1355]' (Gibb's translation, new S3); Britannica's 'dictated in 1353' is impossible (he left Mali on 27 February 1353). The unsupported 1356 alternative and its source (Project MUSE excerpt) dropped. Not plotted.
 - 2026-10-19: Read Britannica (students, scholars); the colophon in Gibb's translation (course page); ORIAS excerpt.
+- 2026-12-31: Read Gibb on the pilgrimage prediction and the dream. B moves from unknown to below the bar. He would not plot.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the National Gallery translation of her 1620 letters to Francesco Maria Maringhi. On 11 April she says God has taken her son away. On 26 June she says she awaits Maringhi as one awaits God's grace. Those sentences name God. They do not say where God is. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the National Gallery and the Getty. A UNKNOWN: no sentence of hers on God was read. B UNKNOWN: the listed work is painting. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -221,3 +222,4 @@ A sentence that places or denies God. The death year.
 ## Research log
 
 - 2026-12-26: Read the National Gallery artist page and the Getty essay.
+- 2026-12-31: Read the Maringhi letters. God is named. No locus. A stays UNKNOWN.

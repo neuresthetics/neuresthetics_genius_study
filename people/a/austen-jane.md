@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch S; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-18
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Searched the letters for miracles or the order of nature. The hits are an idiom, a doctor's reported words, and personal providence. B stays below the bar. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-18, by: "Grok Bot", summary: "Record created (stage 3 batch S, order P32: F 4, rank 106). Basics from Britannica (Brian C. Southam, signed; body only, read live). Worldview from her letters to Fanny Knight in the Brabourne edition (1884), read in the Republic of Pemberley's web transcription (unofficial web copy, 0.7 cap). Not a scientist. primary_system CHRIST (0.7, consistent private letters); A BELOW_THRESHOLD; B UNKNOWN (P16, P19); C BELOW_THRESHOLD; D, E UNKNOWN; mid_basin UNKNOWN. Not plotted. The three prayers attributed to her are context only (attribution not settled, P42). Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch S (blind audit of c5d448a, run 1: AU4 FAIL, AU5 WEAKEN; ruling S3, v8's call on the auditor's advice). The three prayers now count as her words under P42 (S3, Stovel: 'It seems clear that Jane Austen composed the prayers'), at 0.5: undated manuscripts copied by others, attributed by one scholar. A BELOW_THRESHOLD -> 0 at 0.5, alternative 1. 'Thou art every where present' now quoted from a source read (S5, a web transcription of the prayers). Henry Austen's 1818 remark added as context for CHRIST. B stays UNKNOWN (P16), so mid_basin stays UNKNOWN and she stays unplotted."}
@@ -399,4 +400,5 @@ Everything in this section is Lane B: labeled belief, not a finding. CHRIST from
 
 - 2026-10-18: Read Britannica (live) and the Brabourne letters to Fanny Knight (Pemberley transcription). Prayers known from search extracts only.
 - 2026-10-19: Read Stovel (S3) in full and the jausten.it transcription of the three prayers (S5); prayers scored under P42 (ruling S3).
+- 2026-12-31: Searched the letters for a statement on miracles or the order of nature. 'Slept to a miracle' is an idiom. The doctor's 'nothing but a Miracle could save him' is reported speech. 'The Providence of God has restored me' is personal providence, not an account of nature. B stays below the bar.
 - 2026-10-24: Deepen D1 — IA Brabourne OCR vols 1–2; Wikipedia dual bio; Cambridge Appendix D abstract; letters hunted for omnipresence (none) and P16 B (none). Wrote drafts/deepen_austen-jane.md (untracked).

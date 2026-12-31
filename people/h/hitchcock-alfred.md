@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the MoMA reprint of the Bogdanovich interview. He says the religious influence of the Jesuit schooling was fear, that he thinks he has grown out of religious fear, and that the religious side impressed him less than the discipline. Those sentences are about schooling and fear. They do not say where God is. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids article by Michael Barson. A UNKNOWN: the 1955 interview page says he was a practising Roman Catholic, and that sentence is the interviewer's, not his. B UNKNOWN. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -232,3 +233,4 @@ A sentence of his on God. The Truffaut interviews.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids article by Michael Barson and the BFI reprint of the 1955 Sight and Sound interview. The Truffaut interviews were not opened.
+- 2026-12-31: Read the MoMA Bogdanovich interview. Religious fear and Jesuit discipline. A stays UNKNOWN.

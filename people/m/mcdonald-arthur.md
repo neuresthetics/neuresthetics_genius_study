@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 6 December 2015 Nobel interview transcript. He speaks of the most fundamental laws of physics and of how the universe works. He does not mention God, and he does not say those laws have no exceptions. A stays unknown. B stays 3 at 0.5. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel autobiographical note. A UNKNOWN: no sentence of his on God was read. B 3 at 0.5 from the SNO neutrino results (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -79,22 +80,22 @@ worldview:
   working_years: {value: "2001-2002", certainty: 0.7, cites: [{source: S1, locator: "2001 and 2002"}], how_known: "The dated SNO results."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The Nobel note does not say how science stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note. It does not give a sentence of his on God or a religion."}
+  primary_system: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note and the 2015 Nobel interview transcript. Neither gives a sentence of his on God or a religion."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: CHRIST, reason: "Not stated on the page used."}
     - {code: ATHE, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note. It does not say where God is, or that there is no God."}
-    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "2001 and 2002"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the SNO results are B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the flavor-change result is read as an exceptionless account of those neutrinos, B is 4. The Nobel note does not say that.", cites: [{source: S1, locator: "flavor"}]}], rationale: "Leans LIO, from the work alone: the solar neutrinos change flavor, and that requires a non-zero mass. Not a statement, so not B 4."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note and the 6 December 2015 Nobel interview transcript. Neither says where God is, or that there is no God."}
+    B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "2001 and 2002"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). The 2015 interview says calculations show how the universe works, and that the SNO result required a change to the most fundamental laws of physics. He does not say the order of nature has no exceptions or names one exception. P35: the SNO results are B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the flavor-change result, or the talk of fundamental laws, is read as an exceptionless account, B is 4. The interview does not say that.", cites: [{source: S3, locator: "fundamental laws of physics"}]}], rationale: "Leans LIO, from the work alone: the solar neutrinos change flavor, and that requires a non-zero mass. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The neutrino result is one physical system. He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
   mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
   statements: []
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay unknown. Coder's call: B 3 at 0.5 from the SNO results. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A and the code stay unknown. The 2015 interview does not mention God. Coder's call: B 3 at 0.5 from the SNO results. The interview's talk of fundamental laws is not a no-exception sentence. He would not plot. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -159,6 +160,17 @@ sources:
     reliability_note: "His Nobel autobiographical note. Used for the life and the work. Not used for a worldview score on A."
     source_quality: "primary / own words"
     used_for: [identity, basics, contribution, childhood, worldview, timing, institutions, collaborators, heritage]
+  - id: S3
+    type: primary
+    kind: other
+    author: "Arthur B. McDonald"
+    year: 2015
+    citation: "Transcript from an interview with Arthur B. McDonald. NobelPrize.org. Interview of 6 December 2015. 'the most fundamental laws of physics.' https://www.nobelprize.org/prizes/physics/2015/mcdonald/159426-arthur-mcdonald-interview-transcript/"
+    url: "https://www.nobelprize.org/prizes/physics/2015/mcdonald/159426-arthur-mcdonald-interview-transcript/"
+    accessed: 2026-12-31
+    reliability_note: "The Nobel transcript of his interview. The recording was not heard. Used to check for a sentence on God and on exceptions."
+    source_quality: "primary / own words"
+    used_for: [worldview]
   - id: S2
     type: secondary
     kind: database
@@ -177,7 +189,7 @@ sources:
 
 ## Summary
 
-Arthur B. McDonald was born in Sydney, Nova Scotia, in 1943 [S1]. With the SNO team he showed that solar electron neutrinos change flavor [S1]. No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the SNO results. He would not plot. The chart image was not redrawn.
+Arthur B. McDonald was born in Sydney, Nova Scotia, in 1943 [S1]. With the SNO team he showed that solar electron neutrinos change flavor [S1]. The 2015 Nobel interview does not mention God [S3]. A is unknown. B is 3 at 0.5 from the SNO results. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -193,7 +205,7 @@ Sydney and Dalhousie [S1]. The household religion was not stated.
 
 ## Adult working worldview
 
-No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the SNO results. He would not plot.
+The 2015 interview does not mention God [S3]. A is unknown. B is 3 at 0.5 from the SNO results. He would not plot.
 
 ## Heritage (context only)
 
@@ -213,4 +225,5 @@ A sentence of his on God.
 
 ## Research log
 
+- 2026-12-31: Read the 6 December 2015 Nobel interview transcript. No sentence on God. The talk of fundamental laws does not say there are no exceptions.
 - 2026-12-26: Read the Nobel autobiographical note. The SNO papers were not opened.

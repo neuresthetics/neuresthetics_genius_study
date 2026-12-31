@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Cineaste interview reprint. He says essential scenes of Ran rest on wondering how God and Buddha, if they actually exist, perceive human life, and that he did not mean to see through the eyes of a heavenly being. The conditional is about the film's viewpoint. It places God nowhere and denies God nowhere. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #135, F3 rank 139). Opened Sragow primary: Salon 21 Sep 2000 reprint of Michael Sragow's 1986 Ran interview (S5) — gods/God 'powerlessness' quote in the interviewer's own signed recount. Opened Cineaste text: Hirano, Cineaste XIV.4 (1986) pp. 23–25, 'Making Films for All the People' — 'God and Buddha, if they actually exist' verified in DBU study-guide reprint of the Q&A (S3) and eNotes source citation (S6). Read Something Like an Autobiography (1982 Eng., S7): childhood Buddhist funeral laughter ('absurdly funny'; brother 'Idiotic!'); father-ordered daily Hachiman shrine visits. V3 secondary-quotation bar lifted; content still does not score — primary/A/B restored BELOW_THRESHOLD (AGNOS/BUDDH leads; film-viewpoint conditional ≠ explicit AGNOS suspension; no BUDDH profession; B is human-conduct film viewpoint not nature, P16). C/D/E UNKNOWN; mid BELOW. Still not plotted. P47 on S1–S8; P50 Wikipedia EN (S8) dual bio; parents Isamu/Shima named. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z1 audit fixes (blind audit /workspace/genius_study_audit/gs_8813a47_Z1/run1/): Z1-41 (FAIL): primary_system, A_locus and B_cause BELOW_THRESHOLD -> UNKNOWN, with AGNOS and BUDDH kept as leads (V3: second-hand quotations alone do not move a value off UNKNOWN); mid_basin -> UNKNOWN. Still not plotted."}
@@ -312,3 +313,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 - 2026-10-19: Read Britannica (Sato), the Sight & Sound anthology and a study guide quoting Cineaste.
 - 2026-10-24: Deepen D1. Opened Salon Sragow 2000 [S5]; verified Cineaste XIV.4 via DBU + eNotes [S3; S6]; read autobiography PDF [S7]; Wikipedia EN P50 [S8]. V3 lifted; primary/A/B/mid stay or restore BELOW. Chart-moving NO.
+- 2026-12-31: Re-read the Cineaste interview reprint. God and Buddha, if they exist, is a film-viewpoint conditional. A stays below the bar.

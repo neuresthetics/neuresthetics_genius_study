@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the HyperGeertz text of the Frazer lecture, Shifting Aims, Moving Targets. He says he has no particular religious background or, so far, commitment. That is a statement about commitment. It does not place God and does not deny God. A moves from unknown to below the bar. Scores otherwise unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica Kids, the Institute for Advanced Study page, and Encyclopedia.com. A UNKNOWN: the 2000 interview discusses other people's religion and does not state his own belief. B UNKNOWN: no sentence on physical events was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -89,12 +90,12 @@ worldview:
     - {code: ATHE, reason: "Not stated."}
     - {code: CHRIST, reason: "Not stated. Asad's charge that the definition is Christian is the interviewer's report of a critic, not Geertz's confession."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the life pages and the 2000 interview. He discusses other people's gods and spirits. He does not say where a God is, or that there is none."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The Frazer lecture says he has no particular religious background or, so far, commitment (S6). That is a statement about commitment. It does not say where God is, or that there is no God. The 2000 interview discusses other people's religion. A stays below the bar.", note: "The Frazer lecture was the passage checked."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The interview says interpretive explanation does not issue in laws like Boyle's. That is a remark about anthropology, not about whether physical events have exceptions. The sentence is in the Institute quotation from Local Knowledge, and the book was not opened."}
     C_ledger: {value: UNKNOWN, how_known: "No ledger was read."}
     D_authority: {value: UNKNOWN, how_known: "The interview ranks empirical work against a prior phenomenology. It does not rank revelation against observation."}
     E_scope: {value: UNKNOWN, how_known: "Scored on the world's order (P7). Nothing read on whether one order covers every kind of being."}
-  mid_basin: {value: UNKNOWN, how_known: "A and B are UNKNOWN (P19).", note: "He would not plot."}
+  mid_basin: {value: UNKNOWN, how_known: "B is UNKNOWN, so the test cannot be applied (P19). A is below the bar.", note: "He would not plot."}
   statements:
     - text: "I do not think that belief in the supernatural is necessarily a part of religionóearly Buddhism would not be a religion in that sense."
       cites: [{source: S4, locator: "supernatural"}]
@@ -105,8 +106,16 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "Read on the HyperGeertz page. The interview is about the people he studies. Not used to score A. The ó marks are the page's."
+    - text: "I have myself no particular religious background or—so far anyway, and as I say, it's getting late—commitment."
+      cites: [{source: S6, locator: "no particular religious background"}]
+      context: "Frazer Lecture, Shifting Aims, Moving Targets. He is explaining why he studied religion."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "No religious commitment is not a denial of God and not a place for God."
   changes_over_life: []
-  coder_notes: "Coder's call: A, B, and the code stay UNKNOWN. The interview is about other people's religion. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A stays below the bar. No religious commitment is not a locus. Coder's call: B stays unknown. He would not plot. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -213,6 +222,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S6
+    type: primary
+    kind: "published work by the subject"
+    author: "Clifford Geertz"
+    citation: "Geertz, Clifford. 'Shifting Aims, Moving Targets.' Frazer Lecture. HyperGeertz text. http://hypergeertz.at/GeertzTexts/Shifting_Aims.htm"
+    url: "http://hypergeertz.at/GeertzTexts/Shifting_Aims.htm"
+    accessed: 2026-12-31
+    reliability_note: "His lecture, read on a web page. Used for the sentence that he has no particular religious background or commitment. Not a locus and not a denial of God."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Clifford Geertz
@@ -221,7 +240,7 @@ sources:
 
 ## Summary
 
-Clifford James Geertz was born in San Francisco on 23 August 1926 and died in Philadelphia on 30 October 2006 [S1] [S2]. The Religion of Java is 1960 [S1]. In a 2000 interview he discusses other people's religion and does not state his own belief [S4]. A and B are unknown. He would not plot. The chart image was not redrawn.
+Clifford James Geertz was born in San Francisco on 23 August 1926 and died in Philadelphia on 30 October 2006 [S1] [S2]. The Religion of Java is 1960 [S1]. In a 2000 interview he discusses other people's religion [S4]. The Frazer lecture says he has no particular religious commitment [S6]. A stays below the bar. B is unknown. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -237,7 +256,7 @@ The Navy service and the degrees are the life pages [S1] [S2]. The childhood chu
 
 ## Adult working worldview
 
-The interview is about how to study religion [S4]. It does not place God or deny God. He would not plot.
+The interview is about how to study religion [S4]. The Frazer lecture says he has no particular religious commitment [S6]. Neither text places God or denies God. He would not plot.
 
 ## Heritage (context only)
 
@@ -258,3 +277,4 @@ The autobiographical address in Available Light.
 ## Research log
 
 - 2026-12-26: Read Britannica Kids, the Institute life page, Encyclopedia.com, and the 2000 Micheelsen interview. The books were not opened.
+- 2026-12-31: Read the Frazer lecture. No religious commitment is stated. A moves from unknown to below the bar.

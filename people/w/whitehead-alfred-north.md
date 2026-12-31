@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z3; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages and archive.org OCR of primary books"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Harvard Square Library text of God and the World. Religion is the vision of something beyond, behind, and within the passing flux. That sentence is already in the file, and it belongs to the theist phase. Under P31 the coded phase stays the agnostic one. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #141): primary-checked Science and the Modern World (1925 Macmillan IA OCR), Religion in the Making (1926 Macmillan IA OCR), and Process and Reality (1929 Macmillan IA OCR). Verified SEP secondary quotes against primaries; added own-voice RITM solitariness / shelter-theology, SMW Principle of Concretion / religion-vision, and PR poet-of-the-world / antitheses / fellow-sufferer (all theist-phase, 1925–1929). Agnostic-phase own-voice hunt: none found (papers destroyed per Lowe/Wikipedia; MacTutor 'He himself stated' untraced beyond MacTutor clones; Russell/Lowe remain second-hand). P31 / RQ-Z3-1 stands: lasting roster still UA 1898, Principia 1910, PR 1929 — SMW and RITM stay major_works, not promoted to lasting. primary BELOW_THRESHOLD (AGNOS lead); A BELOW_THRESHOLD; B UNKNOWN (P30 #11); mid UNKNOWN; not plotted. Theist-phase delta unchanged in coder_notes (PANENT 0.5 / A 2 / B 3). P47 source_quality; P50 Wikipedia EN dual bio. No figures/; no fallacy_catalog."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z3 audit fixes (blind audit /workspace/genius_study_audit/gs_0b45e66_Z3/run1/), v8's call on the auditor's advice: Z3-23 (FAIL, RQ-Z3-1): under P31 the agnostic phase covers 2 of 3 listed lasting works, so primary_system PANENT 0.5 -> BELOW_THRESHOLD (lead AGNOS), A 2 -> BELOW_THRESHOLD, B 3 -> UNKNOWN, D and E -> UNKNOWN, mid_basin -> UNKNOWN; process theism (PANENT 0.5, A 2, B 3) moved to changes_over_life with the delta in coder_notes. Z3-21: the agnostic phase's end is marked as the coder's inference. Z3-22: not a scientist under P30 #11. No longer plotted."}
@@ -348,4 +349,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Partly a ci
 ## Research log
 
 - 2026-10-19: Read SEP (Desmet and Irvine) and MacTutor.
+- 2026-12-31: Re-read the God and the World text. The beyond, behind, and within sentence is the theist phase. P31 codes unchanged.
 - 2026-10-24: Deepen D1 — opened SMW, RITM, PR Macmillan IA OCR; Wikipedia EN P50; hunted agnostic own-voice (none); left P31 codes unchanged.

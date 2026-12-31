@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch F)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the MIT Classics text of On the Sacred Disease. The opening still says the disease is no more divine than others and has a natural cause. The treatise is still not attributed to Hippocrates himself (P42). A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch F, order P32: F 5, rank 36). Basics from Britannica (Wesley D. Smith). No text can be shown to be by Hippocrates himself: the Hippocratic Corpus 'cannot be by one person' and most of it 'not written by him' (S1). On the Sacred Disease (natural cause of epilepsy) is quoted for context but not attributed to him. His own disease theory is known only from Meno's report (reported speech). primary_system and A UNKNOWN; B BELOW_THRESHOLD; C, D, E UNKNOWN; mid_basin UNKNOWN. Undated works (P39). Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #36, F5 rank 36). Needs: A UNKNOWN; B BELOW_THRESHOLD. Re-opened Britannica Smith (S1); verified Sacred Disease against W. H. S. Jones Loeb vol. 2 OCR (S2; Adams MIT web copy retained as parallel). New: IEP Boylan (S4); Jouanna 'Hippocrates and the Sacred' Brill ch. (S5) + Exeter historiographical PDF quoting Jouanna Hippocrates JHUP 1999 (S6). P47 source_quality on every source. P42 reaffirmed: Jouanna allows that some Corpus works might reasonably be his 'without having absolute criteria'; scholars agree Sacred Disease and Airs, Waters, Places share one anonymous author, not that that author is the historical Hippocrates — so Sacred Disease stays context only and scores nothing. Meno/Anonymus Londinensis disease theory remains reported speech (§7). A stays UNKNOWN; B stays BELOW_THRESHOLD. Childhood/heritage lightly filled (Asclepiad family). Chart: still unplotted. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -281,3 +282,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form and ci
 
 - 2026-10-15: Read Britannica (W. D. Smith) and the Adams translation of On the Sacred Disease (MIT web copy).
 - 2026-10-24 (D1): Jones Loeb OCR for Sacred Disease; IEP Boylan; Jouanna Brill chapter extract; Exeter PDF on Jouanna/Corpus. P42 reaffirmed. A UNKNOWN→UNKNOWN; B BELOW→BELOW. Chart-moving no.
+- 2026-12-31: Re-read the MIT Sacred Disease text. Still not attributed to him. A stays unknown.

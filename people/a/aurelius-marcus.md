@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-08
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Farquharson's Book 7, chapter 12. The sentence is 'Upright, or held upright.' The longer wording about God extraordinarily lending a hand is the commentator's, not his. Book 6, chapter 44 asks whether the gods care for the individual and leaves the question open. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-08, by: "Grok Bot", summary: "B falls to BELOW_THRESHOLD. Casaubon's I.17 is Farquharson's II.3. The Greek is 'necessity is present besides' and fortune is 'not without nature,' not Casaubon's 'whatsoever is, is necessary.' P40 does not apply. He would not plot. A, E, and the code are unchanged."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Own words from Casaubon's Meditations on Gutenberg (eBook 2680), not checked against the 1634 printing. Life dates from SEP (Kamtekar, rev. 2025). primary_system STOIC at 0.5. A 3 at 0.5 (alt 2). B 4 at 0.5 (alt BELOW_THRESHOLD, P40). E 4 at 0.5 (alt 3). C BELOW_THRESHOLD. D UNKNOWN. mid_basin BELOW_THRESHOLD. Would plot faded. Draft, not reviewed."}
 
@@ -292,5 +293,6 @@ A composition year would set the span. If I.17 is not the P40 necessity claim, B
 ## Research log
 
 - 2026-12-07: Read SEP (Kamtekar, rev. 31 Mar 2025) and Gutenberg eBook 2680 (Casaubon). Quoted II.1, I.17, IV.3, VI.8, and V.10 from that file. Did not open the 1634 printing or the Fronto letters.
+- 2026-12-31: Read Farquharson VII.12 and the commentary on VI.44. The short sentence does not state an exception in nature. B stays below the bar.
 - 2026-12-08: Compared Casaubon I.17 with Farquharson II.3 and the Greek of 2.3. Casaubon strengthened "necessity is present besides." B dropped below the bar. The 1634 printing was still not opened.
 ---

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Eli Whitney Museum text of Olmsted's memoir. The deathbed words, 'I am a sinner. But God is merciful,' sit inside President Day's funeral eulogy, which Olmsted prints. That is reported speech (P42). A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article by Jeannette Mirsky. A UNKNOWN: the article does not give a sentence of his on God. A deathbed sentence in a later memoir was not used, because it was not opened as his own text in this run. B UNKNOWN: the gin is a device (P33). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -78,14 +79,14 @@ worldview:
   working_years: {value: "1794-1801", certainty: 0.7, cites: [{source: S1, locator: "1794"}, {source: S1, locator: "1801"}], how_known: "From the gin patent to the musket demonstration. He died in 1825. Later manufacture was not dated as a new lasting contribution on the page."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The article does not say how science stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not give a sentence of his on God. A deathbed sentence in Olmsted's 1832 memoir was seen in a search extract and was not used: it is a later report, and the memoir was not opened as the scoring text."}
+  primary_system: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not give a sentence of his on God. The deathbed sentence in Olmsted's memoir was opened 2026-12-31. It is printed inside President Day's funeral eulogy. Reported speech is not scored (P42)."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: CHRIST, reason: "A later memoir reports a deathbed sentence. Not scored from that report."}
     - {code: ATHE, reason: "Not stated."}
     - {code: DEISM, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not say where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not say where God is, or that there is no God. Olmsted prints Day's eulogy, which reports Whitney saying God is merciful and that acceptance is through the great Mediator. Reported speech is not scored (P42).", cites: [{source: S3, locator: "great Mediator"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is an inventor under P33. The gin and the muskets are devices. No statement on whether events have exceptions was read."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -167,6 +168,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: secondary
+    kind: "scholarly book"
+    author: "Denison Olmsted"
+    citation: "Olmsted, Denison. Memoir of Eli Whitney, Esq. New Haven, 1846; first published 1832. Museum text: https://www.eliwhitney.org/memoir"
+    url: "https://www.eliwhitney.org/memoir"
+    accessed: 2026-12-31
+    reliability_note: "A museum transcription of the memoir. The deathbed words are inside Day's funeral eulogy. Reported speech. Not used to score an axis."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Eli Whitney
@@ -212,3 +223,4 @@ The Olmsted memoir. A sentence on physical events.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article by Jeannette Mirsky. A deathbed sentence in a search extract of Olmsted's memoir was not used.
+- 2026-12-31: Opened the museum text of Olmsted. The deathbed words are inside Day's eulogy. A stays UNKNOWN.

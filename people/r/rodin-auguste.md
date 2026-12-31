@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Gutenberg English of L'Art. The unknown-force answer is the same. It still does not say where the force is. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from Bazin's Britannica article body. The religion sentence is the 1911 conversation with Paul Gsell. A below the bar: an unknown force, not a stated place for God. B 3 at 0.7, alternative 4: he says the force maintains the universal laws, and he does not rule exceptions out. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -232,4 +233,5 @@ A letter that locates the force, or that rules exceptions out. The full name on 
 
 ## Research log
 
+- 2026-12-31: Re-read the Gutenberg English of the religion answer. A stays below the bar.
 - 2026-12-12: Read Bazin's Britannica article body, skipping the Top Questions, the French text of L'Art (1911), and the Gutenberg English of the same book.

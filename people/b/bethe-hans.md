@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Tried to open Denis Brian, The Voice of Genius, on the Internet Archive. The item is print-disabled and no page text was shown. Later pages still cite page 117 for 'I am an atheist.' That sentence was not read in the book. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note and the Nobel facts page. The 1967 AIP interview says confirmation meant he just didn't believe. That sentence is about the confirmation years, so A stays below the bar. B 3 at 0.5 from the nuclear and stellar work. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -158,7 +159,7 @@ review:
   data_quality_flags:
     - "The AIP transcript prints 'Just didn't believe' with a capital J."
     - "The Nobel note does not date the stellar-energy work to 1938. The facts page does."
-    - "The 2001 Brian interview was not opened."
+    - "The 2001 Brian interview was not opened. The Internet Archive copy is print-disabled and showed no page text on 2026-12-31."
   open_questions:
     - "Open Denis Brian, The Voice of Genius, page 117, and read the religion answer in the book."
     - "A present-tense adult sentence that says there is no God, or that events have no exceptions."
@@ -249,4 +250,5 @@ The 2001 book page. A present-tense adult sentence on God or on exceptions.
 
 ## Research log
 
+- 2026-12-31: Tried the Internet Archive copy of The Voice of Genius. No page text was shown. A stays below the bar.
 - 2026-12-26: Read the Nobel note, the facts page, and the AIP Session II transcript in a Wayback copy. A stays below the bar. B is 3 at 0.5. The chart image was not redrawn.

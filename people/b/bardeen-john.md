@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read True Genius chapter 10 and the notes. The notes say the religion sentences come from a 6 July 1988 letter to Sergei Kapitsa. That letter was not opened. The quoted sentences say he is not a religious person, and that most scientists leave ultimate questions open. They do not deny God. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids article and the Nobel facts page. A stays below the bar: the biography quotes him as saying he is not a religious person, and that sentence does not deny God. B 3 at 0.5 from the transistor and the BCS theory (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -87,7 +88,7 @@ worldview:
     - {code: ATHE, reason: "Not stated. Not being a religious person is not a denial."}
     - {code: CHRIST, reason: "Against as the working code: the biography says he was resolutely secular. That is the biographer's word."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The quoted sentence says he is not a religious person and does not think about religion very much. It does not say where God is, or that there is no God. The interview was not opened.", note: "The religion sentence is the evidence, and it is about practice."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The biography quotes him: he is not a religious person, science cannot answer the ultimate questions, and most scientists leave them open and perhaps unanswerable. The notes say the source is a 6 July 1988 letter to Sergei Kapitsa (S5). That letter was not opened. The sentences do not say where God is, or that there is no God. Leaving questions open, as a report about most scientists, is not his own suspension.", note: "The Kapitsa letter is the source named in the notes, and it was not opened.", cites: [{source: S3, locator: "not a religious person"}, {source: S5, locator: "July 6, 1988"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "BCS theory"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the transistor work and the BCS theory are B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the BCS theory is read as an exceptionless account of superconductivity, B is 4. The article does not say that, and the paper was not opened.", cites: [{source: S1, locator: "1957"}]}], rationale: "Leans LIO, from the work alone: superconductivity and the transistor are accounts of how materials behave. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "The quoted sentences speak of a code of moral values. A ledger of reward or punishment of persons is not stated."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "The quoted sentences say science cannot answer ultimate questions and religion can give answers on faith. That divides two domains. The interview was not opened, so the division is not scored.", note: "Secondary quotation."}
@@ -96,7 +97,7 @@ worldview:
   statements:
     - text: "I am not a religious person, and so do not think about it very much."
       cites: [{source: S3, locator: "not a religious person"}]
-      context: "Quoted by Hoddeson and Daitch in True Genius. They say an interviewer asked him about religion and he was taken by surprise. The interview was not opened."
+      context: "Quoted by Hoddeson and Daitch in True Genius. The chapter says an interviewer asked him about religion. The notes cite John Bardeen to Sergei Kapitsa, 6 July 1988. The letter was not opened."
       axes: [A_locus]
       kind: "reported speech"
       verified_against: "secondary quotation"
@@ -159,7 +160,7 @@ review:
     - "The transistor papers and the BCS paper were not opened."
     - "Collaborator roster ids were taken from person_ids.csv. Their person files were not opened."
   open_questions:
-    - "Open the interview the biography quotes. A sentence that denies God could score A."
+    - "Open the 6 July 1988 letter to Sergei Kapitsa. A sentence that denies God could score A."
     - "Open person files for Brattain and Shockley if those records are later coded."
 
 sources:
@@ -194,6 +195,17 @@ sources:
     reliability_note: "A scholarly biography. The religion sentences are the biographers quoting an interview that was not opened. Primary check pending. Not used to score A."
     source_quality: "scholarly edition or monograph"
     used_for: [worldview, religion_conformity]
+  - id: S5
+    type: secondary
+    kind: "scholarly book"
+    author: "Lillian Hoddeson and Vicki Daitch"
+    year: 2002
+    citation: "Hoddeson, Lillian, and Vicki Daitch. True Genius. Notes. 'I am not a religious person': John Bardeen to Sergei Kapitsa, July 6, 1988. UIUC-P. https://www.nationalacademies.org/read/10372/chapter/21"
+    url: "https://www.nationalacademies.org/read/10372/chapter/21"
+    accessed: 2026-12-31
+    reliability_note: "The notes of the biography. They name the letter. The letter itself was not opened."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
   - id: S4
     type: secondary
     kind: database
@@ -248,4 +260,5 @@ The interview behind the biography's quotation.
 
 ## Research log
 
+- 2026-12-31: Re-read True Genius chapter 10 and the notes. The notes name a 6 July 1988 letter to Sergei Kapitsa. The letter was not opened. A stays below the bar.
 - 2026-12-26: Read the Britannica Kids article, the Nobel facts page, and the National Academies page of True Genius, chapter 10. The interview was not opened. The papers were not opened.

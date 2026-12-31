@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA4)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the unofficial reprint of the 11 July 1956 Mundo Argentino answers. He says he does not believe in a personal or trinitarian God who judges acts, and that he does believe in God if God means a moral or mental purpose in the universe. He also says he does not know whether God is at the beginning of the cosmic process, and that God is perhaps something toward which the universe tends. The denial of a personal God is hedged by the purpose sentence and by 'perhaps,' and the survey is after the 1944 span. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #183, F 3, rank 194). Hunt: firm AGNOS from interviews/essays near span; leave B UNKNOWN; fiction/character speech not first-person (P42); do not force plot. Near-span check: Latitud Feb 1945 'Contesta' (S8 reprint path) is literary ambition only (Redentor/Judas as destiny figures — not scored). New: Don Bell Montreal CBC interview 1968 (S5 AGNI/National Post text) — self-described agnostic 'as Spencer was', 'all things are possible', 'nothing should be affirmed, nothing denied'. Re-checked Shenker NYT 1971 (S2). Mundo Argentino 11 July 1956 '¿Cree usted en Dios?' (S6; Textos Recobrados reprint via unofficial web) — denies personal/trinitarian judge-God; affirms moral/mental purpose in the universe (DEISM/process lead, not used to recode primary). primary_system AGNOS 0.5→0.7 recorded_interview, support corroborated (S5+S2); named alts DEISM (1956) and ATHE (1978 Hildebrandt lead via S7). A stays BELOW_THRESHOLD (P20 suspension; 1956 personal-God denial = P38 A 4 @0.5 lead only — do not force plot). B UNKNOWN (not a scientist; 1956 'orden en el universo' not scored as P16). mid BELOW; not plotted. Dual bio P50; P47 source_quality S1–S8; heritage mother Catholic / English Protestant grandmother. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA5 audit fix (v8's call on the auditor's advice): the 1941 alternative is now cited to the Borges Center chronology (S4), not the auditor's note."}
@@ -324,4 +325,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No B from f
 ## Research log
 
 - 2026-10-24 (D1): Bell 1968 (S5); Shenker re-check (S2); Mundo Argentino 1956 (S6); Wikipedia dual bio (S7); Borges Center interviews list (S8); Latitud 1945 literary only. AGNOS 0.5→0.7; A BELOW; B UNKNOWN. Chart-moving NO. No fallacy_catalog; no figures/.
+- 2026-12-31: Re-read the 1956 Mundo Argentino reprint. Personal God denied, moral purpose affirmed, locus hedged. A stays below the bar.
 - 2026-10-19: AA4/AA5 audit fixes; create from Britannica + NYT 1971.

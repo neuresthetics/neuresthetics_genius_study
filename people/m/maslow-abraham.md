@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Lowry's 1973 portrait, which calls him a confirmed atheist, and a journal article that quotes a journal sentence 'I have been, and am an atheist.' The journals volume is print-disabled and was not opened. Atheism alone does not settle A. The 1964 lectures still leave the word God optional. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the Britannica editors' article. God and nature from Religions, Values, and Peak-Experiences (1964), read as a web PDF of the Penguin text. primary_system BELOW_THRESHOLD. A BELOW_THRESHOLD. B 3 at 0.5 (P41, alt 4). C, D, E BELOW_THRESHOLD. mid_basin BELOW_THRESHOLD. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -88,7 +89,7 @@ worldview:
     - {code: SECHUM, reason: "He speaks of a humanistic faith and of humanistic psychology. He does not say he belongs to the secular humanist movement."}
     - {code: PANT, reason: "Against: he does not identify God with nature. He says calling the integration God is a personal choice, not his claim that it is God."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Checked the 1964 lectures. He says it is not necessary to appeal outside nature to explain peak experiences, and that whether to call the universe's integration God is arbitrary. He does not say what he himself holds about a God. That is not a locus. Not guessed."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Checked the 1964 lectures. He says it is not necessary to appeal outside nature to explain peak experiences, and that whether to call the universe's integration God is arbitrary. He does not say what he himself holds about a God. That is not a locus. Not guessed. On 2026-12-31 Lowry's portrait was read: it calls him a confirmed atheist and reports journal phrases about a Big Daddy in the sky. The journals themselves were not opened. Atheism alone does not settle A, and a scholar's report of an unread journal does not score the locus.", cites: [{source: S2, locator: "chapter VIII"}, {source: S4, locator: "confirmed atheist"}, {source: S5, locator: "I have been, and am an atheist"}]}
     B_cause: {value: 3, basis: written_profession, certainty: 0.5, cites: [{source: S2, locator: "outside of nature"}], how_known: "Scored on his account of nature (P6). The lectures are his statement. He rejects an appeal to principles outside nature for these experiences and does not say nature has no exceptions. P41: B 3 at 0.5, alternative 4. The same score follows from P35 if the hierarchy is counted as science. The pages read do not settle that. Either rule stops at 3, not 4.", alternatives: [{value: 4, note: "P41: rejecting a supernatural explanation of these experiences does not state that nature has no exceptions.", cites: [{source: S2, locator: "supernatural reference"}]}], rationale: "Leans LIO: peak experiences, he says, are happenings in the natural world, and no principle outside nature is needed to explain them. He does not say the natural order is exceptionless. Not B 2: a supernatural break is not part of how he says these events go."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "He says supernatural sanctions are not required for the values he describes. He does not state his own account of reward, punishment, or impersonal consequence."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "He wants confirmable knowledge to be able to handle values, and he uses religious words without a supernatural reference. He does not state which domain outranks the other. Not scored from that wish."}
@@ -199,6 +200,27 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: secondary
+    kind: "scholarly book"
+    author: "Richard J. Lowry"
+    year: 1973
+    citation: "Lowry, Richard J. A. H. Maslow: An Intellectual Portrait. Brooks/Cole, 1973. Read as an OCR text at https://www.positivedisintegration.com/Lowry1973OCR2.pdf. 'Maslow became a confirmed atheist early in his life and remained one throughout.' The same page reports journal phrases about theistic religion."
+    url: "https://www.positivedisintegration.com/Lowry1973OCR2.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A scholar's portrait. Used to record that the atheist reconstruction was checked. The journals it cites were not opened. Not used to score A."
+    source_quality: "scholarly reconstruction"
+    used_for: [worldview]
+  - id: S5
+    type: secondary
+    kind: "journal article"
+    author: "Bastin J. Parangimalil"
+    citation: "Parangimalil, Bastin J. 'Maslow holistic psychology and humanistic religion.' Journal of Dharma. Quotes a journals sentence beginning 'Because I have been, and am an atheist.' https://dvkjournals.in/index.php/jd/article/view/1395"
+    url: "https://dvkjournals.in/index.php/jd/article/view/1395"
+    accessed: 2026-12-31
+    reliability_note: "A secondary quotation of the journals. The journals page was not opened, so the sentence is not entered as his statement and is not used to score A."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 # Abraham Maslow
@@ -243,5 +265,6 @@ A sentence of his own on whether he believes in God. A sentence that nature has 
 
 ## Research log
 
+- 2026-12-31: Read Lowry's 1973 portrait and the Journal of Dharma article. The journals volume on Internet Archive is print-disabled and returned no text. A stays below the bar.
 - 2026-12-12: Read the Britannica scholars' page and the web PDF of Religions, Values, and Peak-Experiences, the introduction and chapter VIII. Did not open Motivation and Personality, Toward a Psychology of Being, or the 1964 Ohio State printing.
 ---

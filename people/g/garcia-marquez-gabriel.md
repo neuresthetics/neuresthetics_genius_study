@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, deepen D1 queue #30)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read La Jornada's report of a 2005 Cambio interview. The paper says he answered 'no puedo decir que no' when asked whether he believes in God. That is a newspaper paraphrase of a refusal to deny, not a placed God and not a denial. Alfa y Omega still reports 'No creo en Dios, pero le temo' as speech at a 1973 meeting. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch F, order P32: F 5, rank 30). Basics from Britannica (González Echevarría) and the Nobel Prize biographical note. The only statement on God found is 'No creo en Dios, pero le temo', known only as reported speech (biographer Gerald Martin, who calls it possibly a joke; Alfa y Omega). Characters' words in the novels are not his view. primary_system and A BELOW_THRESHOLD; B, C, D, E UNKNOWN; mid_basin UNKNOWN. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #30, next-50 batch). Needs were A BELOW_THRESHOLD and B UNKNOWN. Opened El olor de la guayaba (1982 Mendoza interview book; Spanish excerpts via El Tiempo / Revista BOCAS): affirms 'El que no tenga Dios, que tenga supersticiones' as 'muy serio'; superstitions as natural faculties repudiated by Western rationalism; yellow flowers for protection; 'prejuicios de mi formación católica' as inherited double standard, not adult CHRIST. Opened El País 27 Jan 1981 essay (Scandal of the Century / LitHub): literary credo affirming biblical/literary wonders still happen against 'obscurantist rationalism' of bad teachers — aesthetic method, not scored as P16 B. Paris Review 1981 and UNESCO Courier: Caribbean reality / realist self-description; not God-locus. Wikipedia EN dual-sources bio (full name; death place; Zipaquirá). P47 on every source. 'No creo en Dios, pero le temo' still reported speech only (Martin joke; Alfa y Omega; Guardian misattributes Cholera character line). primary_system stays BELOW_THRESHOLD (lead ATHE; P38 unmet). A stays BELOW_THRESHOLD. B stays UNKNOWN (not a scientist; superstition practice and wonder-creed ≠ nature's causal order, P16; P41 does not apply — he affirms wonders/superstitions rather than rejecting miracles). C/D/E UNKNOWN; mid_basin UNKNOWN. Chart-moving NO. Characters unused. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -106,7 +107,7 @@ worldview:
     - {code: CHRIST, reason: "Rejected for adult years: Catholic baptism/formation and devout mother are heritage (S7 'formación católica'); Martin says not religious; biblical material in novels is craft, not profession."}
     - {code: PANT, reason: "Rejected: Caribbean 'supernatural side of things' (S9) is cultural/literary realism, not God-as-Nature."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Opened Guayaba (S7), El País 1981 essay (S10), Paris Review (S8), UNESCO (S9), Martin/Alfa y Omega (S3/S4): still no own-words locus placing God (or denying God's existence). Named reading: 4 (ATHE) if 'No creo en Dios, pero le temo' is verified as his own published/interviewed words (not Cholera character; not joke-only anecdote).", note: "Guayaba 'quien no tenga Dios' is conditional proverb, not 'I have no God'. Literary wonder-creed (S10) and superstition practice do not locate God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Opened Guayaba (S7), El País 1981 essay (S10), Paris Review (S8), UNESCO (S9), Martin/Alfa y Omega (S3/S4): still no own-words locus placing God (or denying God's existence). Named reading: 4 (ATHE) if 'No creo en Dios, pero le temo' is verified as his own published/interviewed words (not Cholera character; not joke-only anecdote). On 2026-12-31 La Jornada (S11) reported that in a Cambio interview he answered 'no puedo decir que no' when asked if he believes in God. That refusal to deny is not a locus, and the Cambio pages were not opened.", note: "Guayaba 'quien no tenga Dios' is conditional proverb, not 'I have no God'. Literary wonder-creed (S10) and superstition practice do not locate God.", cites: [{source: S11, locator: "no puedo decir que no"}]}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P16). Researched: Guayaba superstition chapter (yellow flowers protect; 13 is good luck; superstitions as natural faculties vs Western rationalism); El País 1981 ('I believe other similar wonders are still happening'); UNESCO Caribbean 'reality that ignores the laws of reason' / 'I see myself as a realist'. These are folk practice and literary epistemology, not a statement that nature's causal order is miracle-exempt or exceptionless. P41 (reject miracles → B 3 @ 0.5) does not apply: he affirms wonders/superstitions rather than rejecting miracles. Named reading: B 1 or 0 if the wonder-essay is treated as metaphysical rather than aesthetic."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing read in his own words on personal reward/punishment or afterlife ledger. Fiction unused."}
     D_authority: {value: UNKNOWN, how_known: "Anti-Cartesian / anti-'obscurantist rationalism' language (S7, S10) repudiates a style of reason, not a scored revelation-vs-observation claim. No statement that revelation outranks observation or the reverse."}
@@ -336,6 +337,16 @@ sources:
     reliability_note: "Published newspaper essay in his own name; English via posthumous scholarly collection (Vintage)."
     source_quality: "scholarly edition or monograph"
     used_for: [worldview]
+  - id: S11
+    type: secondary
+    kind: other
+    author: "DPA, as printed by La Jornada"
+    citation: "DPA. \"García Márquez afirma que el cielo está en la Tierra.\" La Jornada, 21 March 2005. https://web.jornada.com.mx/2005/03/21/index.php?article=a11n2cul&section=cultura"
+    url: "https://web.jornada.com.mx/2005/03/21/index.php?article=a11n2cul&section=cultura"
+    accessed: 2026-12-31
+    reliability_note: "News report of a Cambio interview. The only quoted words are 'no puedo decir que no'. The rest is the reporter's paraphrase. The Cambio pages were not opened. Not used to score A."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Gabriel García Márquez
@@ -383,3 +394,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Unclear / n
 
 - 2026-10-15: Britannica, Nobel; Martin/Alfa y Omega reported speech only.
 - 2026-10-24: Deepen D1 — Wikipedia EN; Guayaba via BOCAS/El Tiempo; Paris Review; UNESCO Courier; El País 1981 / Scandal of the Century (LitHub). No fallacy_catalog.
+- 2026-12-31: Read La Jornada on the 2005 Cambio interview, and re-read Alfa y Omega. A stays below the bar.

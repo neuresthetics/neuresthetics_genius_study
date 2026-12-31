@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch F)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Searched again for a statement of hers on God. The hits were the parents' church, a Navy oath phrase about true faith and allegiance, and a remark about an open mind. None of those places or denies God. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch F, order P32: F 5, rank 33). Basics from Britannica and Yale News. No statement of hers on religion or on the order of nature was found. Not a scientist under P30/P33 (her lasting contributions are a manual and compilers, not theories about natural systems). All worldview fields UNKNOWN; mid_basin UNKNOWN. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #33, next-50 batch). Needs: A UNKNOWN; B UNKNOWN. Opened Smithsonian Computer Oral History July 1968 (Merzbach; S4) and July 1972 (Luebbert/Tropp; checked for religion terms — none); Computer History Museum 1980 oral history (Pantages; S7); Mitchell 1994 UNT dissertation (S6); Wikipedia EN (S5) citing Williams 2004 for West End Collegiate family church; re-read Britannica and Yale News. P47 source_quality on every source. A stays UNKNOWN (P19): no first-person God/religion statement in S1–S7; family Collegiate Reformed church and Presbyterian girls' schools are heritage/childhood, not A. B stays UNKNOWN (P16/P33): not a scientist (lasting contributions are manual/compilers/FLOW-MATIC — devices and software, not theories about natural systems); no explicit remark on the order of nature. Childhood filled (parents; Graham/Schoonmaker/Hartridge; West End Collegiate marriage 1930). Chart: still unplotted. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -283,3 +284,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Mathematics
 
 - 2026-10-15: Read Britannica and Yale News; web search for her religious views found nothing.
 - 2026-10-24: Deepen D1 — Smithsonian July 1968 + July 1972 PDFs; CHM 1980 oral history; Mitchell 1994 UNT PDF; Wikipedia EN (Williams cite for West End Collegiate); P47 on all sources. No fallacy_catalog. A/B remain UNKNOWN.
+- 2026-12-31: Searched again for a God statement. The hits were family church, a Navy oath, and an open-mind remark. A stays unknown.

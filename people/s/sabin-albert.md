@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the opening of Judaism and Medicine, the 1980 lecture printed in Perspectives in Biology and Medicine (1983), as given on the DOI page. He says he is a Jew by heritage. He describes the sculpture's letter shin as representing God, and he recounts Einstein on the religion of fear and the cosmic religious sense. Those sentences do not place or deny God in his own voice. A moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. A UNKNOWN: no sentence of his on God was read. B 3 at 0.5 from the polio work (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -75,28 +76,36 @@ worldview:
   unit: "adult working worldview"
   working_years: {value: "1957-1961", certainty: 0.5, cites: [{source: S1, locator: "1957"}, {source: S1, locator: "1961"}], how_known: "From the attenuated strains to the commercial use. The start year is held at 0.5."}
   nominal_affiliations: []
-  self_described_science_religion_relation: {value: UNKNOWN, how_known: "The article does not say how medicine stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Britannica Kids scholars article. It does not give a sentence of his on God or a religion."}
+  self_described_science_religion_relation: {value: "He recounts Einstein's cosmic religious sense, which he says is deeper and nobler than more primitive concepts, and he says Judaism to him is more than the religion of different Jews. The printed opening does not say how medicine stands to religion in a scored relation.", certainty: 0.5, cites: [{source: S3, locator: "cosmic religious sense"}], how_known: "The DOI abstract of the 1983 printing. The journal pages after the opening were not opened. Held at 0.5."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "The 1980 lecture says he is a Jew by heritage. Heritage is not an adult confession. The God sentences in the opening are about the sculpture and about Einstein. JUDA is the candidate and is not coded from this opening alone."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
-    - {code: JUDA, reason: "Not stated on the page used."}
+    - {code: JUDA, reason: "He says he is a Jew by heritage. That is heritage, not a scored adult confession. Not coded."}
     - {code: ATHE, reason: "Not stated."}
     - {code: CHRIST, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids scholars article. It does not say where God is, or that there is no God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1980 lecture, as printed in 1983, says he is a Jew by heritage, and it says the sculpture's letter shin represents God. He then recounts Einstein on an anthropomorphic God and on a cosmic religious sense that recognizes neither dogmas nor God made in man's image. Heritage is not a locus. The sculpture line describes the artwork. Einstein's sentences are Einstein's. The opening does not say where Sabin places God, or that there is no God.", note: "The lecture opening is the evidence, and it is not a locus."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "digestive tract"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30): the article says he demonstrated that poliomyelitis is primarily an infection of the digestive tract, and that he isolated attenuated strains. No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the polio work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the infection finding is read as an exceptionless account of that disease, B is 4. The article does not say that.", cites: [{source: S1, locator: "digestive tract"}]}], rationale: "Leans LIO, from the work alone: the virus infects by a stated route, and weakened strains raise antibodies. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The polio work is one infection. He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
-  statements: []
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
+  statements:
+    - text: "I am a Jew by heritage, linked to the 40-century-old history of the Jewish people, and I have been a physician for half a century."
+      cites: [{source: S3, locator: "I am a Jew by heritage"}]
+      context: "Opening of Judaism and Medicine, the 21 September 1980 lecture, printed in Perspectives in Biology and Medicine 26 (1983). Read in the DOI abstract."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Heritage. It does not place or deny God."
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay unknown. Coder's call: B 3 at 0.5 from the polio work. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A moves from unknown to below the bar. The heritage sentence and the Einstein exposition are not his locus. B is 3 at 0.5 from the polio work. He would not plot."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
   ethnic_or_communal_heritage: {value: "The article calls him a Polish American physician.", certainty: 0.7, cites: [{source: S1, locator: "Polish American"}], how_known: "The article. Context only."}
-  religious_heritage_by_birth: {value: UNKNOWN, how_known: "Not stated on the page used."}
+  religious_heritage_by_birth: {value: "He says he is a Jew by heritage.", certainty: 0.7, cites: [{source: S3, locator: "Jew by heritage"}], how_known: "The 1980 lecture. Context only."}
   baptism_or_initiation: {value: UNKNOWN, how_known: "Not stated."}
   childhood_catechism: {value: UNKNOWN, how_known: "Not stated."}
 
@@ -105,22 +114,22 @@ timing:
   major_work_period: {value: "1957-1961", certainty: 0.5, cites: [{source: S1, locator: "1957"}, {source: S1, locator: "1961"}], how_known: "See working_years."}
   age_at_first_lasting_contribution: {value: 51, certainty: 0.5, cites: [{source: S1, locator: "1906"}, {source: S1, locator: "1957"}], how_known: "1957 minus 1906, if the year is 1957. Held at 0.5."}
   first_evidence_of_lio_type_views: {value: UNKNOWN, how_known: "No statement was scored at 3 or 4. The B score is inferred from the work."}
-  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A is unknown. The B score is inferred from the work.", certainty: 0.7, cites: [{source: S1, locator: "the article"}], how_known: "The page read."}
-  worldview_during_major_work: {value: "No sentence of his on God was read for the span.", certainty: 0.7, cites: [{source: S1, locator: "the article"}], how_known: "The page read."}
+  lio_views_relative_to_major_work: {value: "no LIO-type views found", rationale: "A is below the bar. The B score is inferred from the work.", certainty: 0.7, cites: [{source: S1, locator: "the article"}], how_known: "The page read."}
+  worldview_during_major_work: {value: "The 1980 lecture is after the span. The opening does not place or deny God.", certainty: 0.7, cites: [{source: S3, locator: "Jew by heritage"}], how_known: "The lecture opening."}
 
 lane_b:
   label: "Lane B — labeled belief model, not a finding"
   geometric_form_present: {value: "partly", rationale: "The lasting work traces an infection route and a vaccine response.", certainty: 0.7, cites: [{source: S1, locator: "digestive tract"}], how_known: "The article. Lane B only."}
   form_acquired: {value: "through the profession", certainty: 0.7, cites: [{source: S1, locator: "1931"}], how_known: "The medical degree is adulthood. Lane B only."}
   circle_present: {value: "unclear", rationale: "No sentence of his was read that identifies a God with the world, or that denies one.", certainty: 0.5, cites: [{source: S1, locator: "the article"}], how_known: "The page read. Lane B only."}
-  reading: "Lane B, as belief, not a finding. A vaccine with A unknown is not a completed mid-basin case. The fear hypothesis is not applied."
+  reading: "Lane B, as belief, not a finding. A vaccine with A below the bar is not a completed mid-basin case. The fear hypothesis is not applied."
   notes: "The vaccine is Lane A."
 
 religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
   stated_affiliation:
     label: unknown
-    detail: "The Britannica Kids scholars article does not state an adult religious affiliation."
+    detail: "The 1980 lecture says he is a Jew by heritage. That is heritage, not a stated adult religious affiliation."
   conformity_pressure:
     level: unknown
     evidence: "The article does not document a sanction for religious dissent."
@@ -140,9 +149,9 @@ review:
   data_quality_flags:
     - "Life facts rest on one Britannica scholars article."
     - "The 1957 year is a bound and is held at 0.5."
-    - "A 1980 lecture on Judaism and medicine was seen in search and was not opened."
+    - "The 1980 lecture was read only in the DOI abstract. The later journal pages were not opened."
   open_questions:
-    - "A sentence of his on God. The 1980 lecture, opened, could score A."
+    - "The later pages of Judaism and Medicine, if they contain a sentence of his that places or denies God."
     - "A dated source for the year of the attenuated strains."
 
 sources:
@@ -166,6 +175,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: primary
+    kind: "journal article"
+    author: "Albert B. Sabin"
+    citation: "Sabin, Albert B. 'Judaism and Medicine.' Perspectives in Biology and Medicine 26, no. 2 (1983). Milton Silvermann Memorial Lecture, 21 September 1980. DOI abstract: 'I am a Jew by heritage.' https://doi.org/10.1353/pbm.1983.0024"
+    url: "https://doi.org/10.1353/pbm.1983.0024"
+    accessed: 2026-12-31
+    reliability_note: "His own lecture, read in the publisher's DOI abstract. The later pages were not opened. Used for the heritage sentence and for what the opening does not settle."
+    source_quality: "unofficial web copy"
+    used_for: [worldview, heritage]
 ---
 
 # Albert Sabin
@@ -174,7 +193,7 @@ sources:
 
 ## Summary
 
-Albert Bruce Sabin was born on 26 August 1906 in Bialystok and died on 3 March 1993 in Washington [S1]. He developed the oral polio vaccine [S1]. No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the polio work. He would not plot. The chart image was not redrawn.
+Albert Bruce Sabin was born on 26 August 1906 in Bialystok and died on 3 March 1993 in Washington [S1]. He developed the oral polio vaccine [S1]. The 1980 lecture says he is a Jew by heritage and recounts Einstein on God [S3]. A stays below the bar. B is 3 at 0.5 from the polio work. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -190,11 +209,11 @@ Immigration in 1921 and the New York University M.D. [S1]. The household religio
 
 ## Adult working worldview
 
-No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the polio work. He would not plot.
+The lecture opening does not place or deny God in his own voice [S3]. A stays below the bar. B is 3 at 0.5 from the polio work. He would not plot.
 
 ## Heritage (context only)
 
-The article calls him a Polish American physician [S1]. Context only.
+The article calls him a Polish American physician [S1]. He says he is a Jew by heritage [S3]. Context only.
 
 ## Timing
 
@@ -206,8 +225,9 @@ The work traces an infection route [S1]. No circle was scored. Belief, not a fin
 
 ## Open questions
 
-A sentence of his on God. The 1980 lecture, opened.
+The later pages of the 1980 lecture. A sentence of his that places or denies God.
 
 ## Research log
 
+- 2026-12-31: Read the opening of Judaism and Medicine in the DOI abstract. Heritage and Einstein's sentences do not settle A. A moves to below the bar.
 - 2026-12-26: Read the Britannica Kids scholars article. A 1980 lecture on Judaism and medicine was not opened.

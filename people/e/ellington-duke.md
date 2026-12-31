@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z7; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Checked the Music Is My Mistress miracle sentence as quoted in later pages. Miracles happen when God's children throw away fear in pursuit of honesty. That is about communication, not about whether physical events have exceptions. The book itself was not opened. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (skip catch-up 8/13; F3 rank 161). Needs: firm A/primary if primary sources allow; prefer memoir/interviews over secondary; Sacred Concerts are work not profession; not scientist for B; do not force plot. Music Is My Mistress still borrow-only on IA (unread). Opened Guideposts Feb 1971 essay by Ellington (S3); 1965 First Sacred Concert program note via Tucker Duke Ellington Reader (S4); Les Tomkins interview 1 Dec 1973 / Crescendo Jan 1974 (S5); Wikipedia EN dual bio (S6, P50). primary_system UNKNOWN → CHRIST @0.5 (written_profession): Guideposts own prayer/Bible/dependence-on-God profession; program note 'God has total understanding' / 'Every man prays…'; interview affirms Lord's Prayer settings and rejects 'God is dead'. No adult denomination stated (parents Methodist/Baptist) — still CHRIST under v8 Christian-belief note, not a church-membership test. A_locus UNKNOWN → 0 @0.5 alt 1 (transcendent personal God who hears prayer; after span). B_cause stays UNKNOWN → BELOW_THRESHOLD (not scientist; petitionary prayer / communication 'miracles' are not P16 nature-order — Austen RQ-AU1; Sacred Concerts work not B). mid_basin UNKNOWN → BELOW_THRESHOLD. Chart-moving NO. Childhood religion from Guideposts. P47 source_quality on S1–S6. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch Z7, order P32: F 3, rank 161). Basics from Britannica (body). His words on God (Music Is My Mistress, 1973, pp. 262, 267–269: 'Every man prays in his own language, and there is no language that God does not understand'; 'Now I can say openly what I have been saying to myself on my knees') were seen only as quoted on secondary pages; the archive.org scans are borrow-only and were not read. Second-hand quotations alone (V3), so primary_system UNKNOWN (lead CHRIST); A, B, C, D, E UNKNOWN; mid_basin UNKNOWN. Not a scientist. Span 1926–1943. Not plotted. Draft, not reviewed."}
@@ -325,4 +326,5 @@ Everything in this section is Lane B: labeled belief, not a finding. CHRIST and 
 ## Research log
 
 - 2026-10-19: Read Britannica; memoir quotes only second-hand.
+- 2026-12-31: Checked the quoted miracle sentence from Music Is My Mistress. It is about honesty and communication. B stays below the bar.
 - 2026-10-24: Deepen D1. Guideposts 1971; Tucker program note; Tomkins interview; Wikipedia. IA Mistress still blocked. Wrote drafts/deepen_ellington-duke.md (untracked). No figures. No fallacy_catalog.

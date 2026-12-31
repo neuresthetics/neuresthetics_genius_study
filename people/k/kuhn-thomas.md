@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Harvard Science Review interview of winter 1990, reprinted by the Max Planck Institute. He talks about truth, experiment, and whether theories get closer to the truth. The interview has no sentence on God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica Kids and the Encyclopedia.com entry. A UNKNOWN: the pages read do not have a sentence of his on God. B UNKNOWN: the lasting work is history and philosophy of science, not a theory of a physical system, and no sentence on events was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -89,7 +90,7 @@ worldview:
     - {code: AGNOS, reason: "A popular biography says he was an agnostic by choice. That page was not used as his words. Not scored."}
     - {code: JUDA, reason: "Against: the parents' nonpractice is heritage. No adult confession was read."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the life pages named above. None has him place God or deny God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the life pages named above. None has him place God or deny God. The 1990 Harvard Science Review interview, read 2026-12-31, discusses truth and experiment and has no sentence on God.", cites: [{source: S5, locator: "truth"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the lasting contributions listed are history and philosophy of science. The Structure of Scientific Revolutions was not opened for a sentence on whether events have exceptions."}
     C_ledger: {value: UNKNOWN, how_known: "No ledger was read."}
     D_authority: {value: UNKNOWN, how_known: "No ranking of revelation against observation was read."}
@@ -194,6 +195,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: other
+    author: "Thomas S. Kuhn"
+    year: 1990
+    citation: "Kuhn, Thomas S. Interview with Skúli Sigurdsson. 'The Nature of Scientific Knowledge.' Harvard Science Review, winter 1990. Reprint: https://mprl-series.mpg.de/media/proceedings/8/3/Proc8chap1.pdf"
+    url: "https://mprl-series.mpg.de/media/proceedings/8/3/Proc8chap1.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A reprint of his interview. Searched for a sentence on God. None found. Not used to score an axis."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Thomas Kuhn
@@ -239,3 +251,4 @@ A sentence of his on God. The mother's given name.
 ## Research log
 
 - 2026-12-26: Read Britannica Kids, the Stanford Encyclopedia lead, and Encyclopedia.com. Structure was not opened. A magazine line that he was an atheist was not used.
+- 2026-12-31: Read the 1990 Harvard Science Review interview. No sentence on God. A stays UNKNOWN.

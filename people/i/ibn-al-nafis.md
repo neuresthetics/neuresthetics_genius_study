@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Meyerhof and Schacht translation of the Theologus Autodidactus. The sentences that God is neither inside nor outside the world are the hero Kamil's reasoning inside the novel. Fiction does not score A (P42). A stays unknown. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Encyclopedia.com entry. A UNKNOWN: the entry calls his religion Islam, and no confession of his was opened. B 3 at 0.5 from the pulmonary circulation (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -85,7 +86,7 @@ worldview:
     - {code: CLASS_THEISM, reason: "Not stated in his words on the page used."}
     - {code: ATHE, reason: "Against: the entry reports a religion."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Encyclopedia.com entry. It does not quote a sentence of his that says where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Encyclopedia.com entry. It does not quote a sentence of his that says where God is, or that there is no God. The Meyerhof and Schacht translation, read on 2026-12-31, gives Kamil's conclusion that Allah is neither inside nor outside the world. That is a character in a novel, not scored (P42).", cites: [{source: S3, locator: "neither inside nor outside the world"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "no passage between these two cavities"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30). The quoted account says the blood must pass by way of the lung, because there is no passage through the septum. That is a result about the body. No sentence was read that says the order of nature has no exceptions or names one exception. P35: the circulation is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the account is read as an exceptionless account of that circulation, B is 4. The entry does not say that.", cites: [{source: S1, locator: "must, therefore"}]}], rationale: "Leans LIO, from the work alone: the blood moves by a stated path through the lung. Not a statement that events have no exceptions, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "The entry quotes him: in determining the use of each organ he will rely on verified examinations, whether or not the opinion agrees with predecessors. That ranks examination against earlier books. It does not rank revelation against observation. The Arabic was not opened.", note: "The examination sentence was the passage checked."}
@@ -175,6 +176,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [identity, review]
+  - id: S3
+    type: primary
+    kind: "published work by the subject"
+    author: "Ibn al-Nafis; translated by Max Meyerhof and Joseph Schacht"
+    year: 1968
+    citation: "Ibn al-Nafis. The Theologus Autodidactus. Edited and translated by Max Meyerhof and Joseph Schacht. Oxford: Clarendon Press, 1968. Read as a web PDF. The hero Kamil concludes that Allah is neither inside nor outside the world. https://islamtheologyscience.wordpress.com/wp-content/uploads/2012/09/theologus-autodidactus-of-ibn-al-nafis.pdf"
+    url: "https://islamtheologyscience.wordpress.com/wp-content/uploads/2012/09/theologus-autodidactus-of-ibn-al-nafis.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A scholarly translation of his novel. The God sentences are the hero's. Not used to score A (P42)."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Ibn al-Nafis
@@ -219,4 +231,5 @@ A confession of his on God. The Arabic commentary.
 
 ## Research log
 
+- 2026-12-31: Read the Meyerhof and Schacht translation of the theological novel. The locus sentences are the hero's. A stays unknown.
 - 2026-12-26: Read the Encyclopedia.com entry. The Arabic commentary was not opened.

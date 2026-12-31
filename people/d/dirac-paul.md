@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 6
+  record_version: 7
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, third batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the May 1963 Scientific American essay on the publisher's guest-blog reprint. The God-as-mathematician sentence is still hedged. Read the Europhysics News report of the 29 June 1971 Lindau lecture: he added the question whether there is a God, and the report says that if the chance of life starting were excessively small, divine intervention would be necessary. That is a reporter's summary, and the FSU notes of the lecture were behind a bot wall. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (third batch, RUNBOOK §1 order). Basics from Britannica (Kojevnikov, first page), MacTutor and the Nobel biography. No writing by Dirac on religion could be checked: the 1963 Scientific American article is access-restricted on the Internet Archive, the FSU Library scan of his 1976 Lindau lecture notes sits behind a bot challenge, and the 1927 Solvay remarks survive only in Heisenberg's later reconstruction (another person's report). primary_system BELOW_THRESHOLD (ATHE candidate, stub). B 4 at 0.5 from his working science (P6); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Schema 1.1 → 1.2 (decision P8 adds basis recorded_interview and statement kind 'recorded interview'); no content change."}
@@ -113,7 +114,8 @@ worldview:
   lio_axes:
     A_locus:
       value: BELOW_THRESHOLD
-      how_known: "SciAm 1963 (S5) uses hedged 'One could perhaps describe… God is a mathematician' metaphor for nature's mathematical construction — not a firm placing of God as transcendent maker (A 1) and not a denial (A 4). Solvay 1927 remains Heisenberg reconstruction (P49). 1971 conditional (S6 via Kragh) is secondary and suspends rather than places. Stays BELOW_THRESHOLD (P19)."
+      how_known: "Re-read on 2026-12-31. SciAm 1963 (S5) uses hedged 'One could perhaps describe… God is a mathematician' metaphor for nature's mathematical construction — not a firm placing of God as transcendent maker (A 1) and not a denial (A 4). Solvay 1927 remains Heisenberg reconstruction (P49). The Europhysics News report of the 1971 Lindau lecture (S8) says he asked whether there is a God and tied a possible need for divine intervention to an excessively small chance of life starting. That is a reporter's summary. The FSU notes were not opened. Stays BELOW_THRESHOLD (P19)."
+      cites: [{source: S5, locator: "God is a mathematician"}, {source: S8, locator: "Is there a God"}]
       note: "Gap: FSU DigiNole fsu:198 'God and the Big Bang' (1978) and fsu:200 Lindau handwritten notes (catalogue: theological issues) still behind bot wall; Kragh 1990 / Farmelo 2009 / 1933 notes not opened."
     B_cause:
       value: 3
@@ -257,8 +259,8 @@ sources:
     year: 1963
     citation: "Dirac, P. A. M. \"The Evolution of the Physicist's Picture of Nature.\" Scientific American 208, no. 5 (May 1963). Full text read via Scientific American guest-blog republish: https://www.scientificamerican.com/blog/guest-blog/the-evolution-of-the-physicists-picture-of-nature/ (also https://www.scientificamerican.com/article/the-evolution-of-the-physicists-pic/)."
     url: "https://www.scientificamerican.com/blog/guest-blog/the-evolution-of-the-physicists-picture-of-nature/"
-    accessed: 2026-10-24
-    reliability_note: "Publisher republish of Dirac's own May 1963 essay. IA lending-only scan of the print issue not needed once the republish was opened. Key B sentence: fundamental physical laws / nature is so constructed; God-as-mathematician is hedged metaphor."
+    accessed: 2026-12-31
+    reliability_note: "Publisher republish of Dirac's own May 1963 essay. Re-read on 2026-12-31. Key B sentence: fundamental physical laws / nature is so constructed; God-as-mathematician is hedged metaphor."
     source_quality: "primary / own words"
     used_for: [worldview, timing, lane_b]
   - id: S6
@@ -281,6 +283,16 @@ sources:
     accessed: 2026-10-24
     reliability_note: "Mediatheque English transcript of the delivered lecture. Own voice on mathematical beauty as the basic idea for physical laws. No God/theology in the spoken lecture; FSU handwritten notes (fsu:200) remain unopened."
     source_quality: "primary / own words"
+    used_for: [worldview]
+  - id: S8
+    type: secondary
+    kind: "journal article"
+    author: "Europhysics News"
+    citation: "Europhysics News. 'Nobel Prize Physicists meet at Lindau.' 1971, no. 6, p. 4. Report of Dirac's 29 June 1971 lecture: he added the question 'Is there a God?' https://www.europhysicsnews.org/articles/epn/pdf/1971/06/epn19710206p4.pdf"
+    url: "https://www.europhysicsnews.org/articles/epn/pdf/1971/06/epn19710206p4.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A contemporary report of the lecture. Not his notes. Used for what the report says, and for the fact that the FSU notes were not opened."
+    source_quality: "other"
     used_for: [worldview]
 ---
 
@@ -328,4 +340,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Form partly
 ## Research log
 
 - 2026-10-02: Read Britannica (Kojevnikov, first page), MacTutor and the Nobel biography. The Scientific American scan is lending-only; the FSU repository returned a bot challenge to curl and WebFetch; the Lindau Mediatheque holds audio only.
+- 2026-12-31: Re-read the SciAm guest-blog reprint. Read the Europhysics News report of the 1971 Lindau lecture. The FSU notes remained behind a bot wall. A stays below the bar.
 - 2026-10-24: Deepen D1. SciAm 1963 full text via SciAm guest-blog republish [S5]; Lindau 1976 English transcript [S7] (no God in delivered lecture); Wikipedia EN dual bio [S6, P50]. FSU DigiNole still bot-walled. Farm Hall not a Dirac source. Honest BELOW on A/primary; B → written_profession @0.5.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read a 2009 lecture slide by B. V. Sreekantan that quotes a 1934 letter. The letter, as quoted, says what comes after death one does not know, and that he does not care. The letter itself was not opened. The sentence does not deny God. A moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Encyclopedia.com entry by Dietmar Rothermund. A UNKNOWN: the Parsi family is heritage, and no sentence of his on God was read. B 3 at 0.5 from the cascade theory (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -79,22 +80,31 @@ worldview:
   working_years: {value: "1937-1966", certainty: 0.7, cites: [{source: S1, locator: "1937"}, {source: S1, locator: "1966"}], how_known: "From the cascade theory to his death."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The entry does not say how science stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Encyclopedia.com entry. It names a Parsi family of birth and does not give a sentence of his on God."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "A 2009 lecture quotes a 1934 letter in which he says he does not care what comes after death. The letter was not opened. The sentence does not deny God and does not confess a Parsi creed. Not coded."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: ZORO, reason: "The Parsi family. The entry does not give an adult confession. Not scored."}
     - {code: ATHE, reason: "Not stated."}
     - {code: HINDU, reason: "Against: the entry names a Parsi family, not a Hindu confession."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Encyclopedia.com entry. It does not say where God is, or that there is no God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Sreekantan's 2009 lecture quotes a 1934 letter: what comes after death one does not know, nor does he care. The letter was not opened. The sentence does not say where God is, or that there is no God.", note: "The quoted letter is the evidence, and it is not a locus."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "cascade theory"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the cascade theory is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the cascade theory is read as an exceptionless account of those showers, B is 4. The entry does not say that.", cites: [{source: S1, locator: "1937"}]}], rationale: "Leans LIO, from the work alone: the cascade theory accounts for electron showers from cosmic rays. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
-  statements: []
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
+  statements:
+    - text: "What comes after death, one does not know; nor do I care"
+      cites: [{source: S3, locator: "What he wanted out of Life"}]
+      date: "1934"
+      context: "B. V. Sreekantan, lecture at the Raja Ramanna Centre, 20 February 2009. He says Bhabha wrote this to a friend in 1934. The letter was not opened. The slide text repeats a clause."
+      axes: [A_locus]
+      kind: "reported speech"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "A secondary quotation. It cannot score A on its own. It does not deny God."
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay unknown. The Parsi birth is heritage. Coder's call: B 3 at 0.5 from the work. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A moves from unknown to below the bar. The 1934 letter, as quoted, does not deny God. The letter was not opened. B is 3 at 0.5 from the work. He would not plot."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -148,7 +158,7 @@ review:
     - "The crash place is printed as Mont Blanc, Switzerland, and is held at 0.5."
     - "The cascade paper was not opened."
   open_questions:
-    - "A sentence of his on God. That could score A."
+    - "Open the 1934 letter. A sentence that denies God, or that places God, could score A."
     - "Open the 1937 paper for a sentence on whether events have exceptions."
 
 sources:
@@ -162,6 +172,17 @@ sources:
     reliability_note: "A signed reference entry. One source for the life facts, so those stay at 0.7. Used for the life and the work. Not used for a worldview score."
     source_quality: "reference entry"
     used_for: [identity, basics, contribution, childhood, heritage, timing, institutions, collaborators]
+  - id: S3
+    type: secondary
+    kind: other
+    author: "B. V. Sreekantan"
+    year: 2009
+    citation: "Sreekantan, B. V. 'Dr. Homi Bhabha and the Nuclear, Elementary Particle Era.' Lecture, Raja Ramanna Centre for Advanced Technology, 20 February 2009. Quotes a 1934 letter: 'What comes after death, one does not know; nor do I care.' https://www.rrcat.gov.in/happenings/fday09CGuest.pdf"
+    url: "https://www.rrcat.gov.in/happenings/fday09CGuest.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A lecture slide. The 1934 letter was not opened. Not used to score A."
+    source_quality: "other"
+    used_for: [worldview]
   - id: S2
     type: secondary
     kind: database
@@ -180,7 +201,7 @@ sources:
 
 ## Summary
 
-Homi Jehangir Bhabha was born in 1909 in Bombay and died in 1966 in an air crash at Mont Blanc [S1]. The cascade theory is 1937 [S1]. No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the work. He would not plot. The chart image was not redrawn.
+Homi Jehangir Bhabha was born in 1909 in Bombay and died in 1966 in an air crash at Mont Blanc [S1]. The cascade theory is 1937 [S1]. A 2009 lecture quotes a 1934 letter in which he says he does not care what comes after death [S3]. The letter was not opened. A stays below the bar. B is 3 at 0.5 from the work. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -196,7 +217,7 @@ A Parsi family in Bombay [S1]. That does not set the adult code.
 
 ## Adult working worldview
 
-No sentence of his on God was read. A is unknown. The cascade theory supports B 3 at 0.5. He would not plot.
+The quoted 1934 letter does not deny God [S3]. A stays below the bar. The cascade theory supports B 3 at 0.5. He would not plot.
 
 ## Heritage (context only)
 
@@ -216,4 +237,5 @@ A sentence of his on God. The 1937 paper.
 
 ## Research log
 
+- 2026-12-31: Read Sreekantan's 2009 lecture slide quoting a 1934 letter. The letter was not opened. A moves to below the bar.
 - 2026-12-26: Read the Encyclopedia.com entry by Dietmar Rothermund. The cascade paper was not opened.

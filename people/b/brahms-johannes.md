@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA3)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Herzogenberg correspondence in Bryant's 1909 English. On 14 July 1880 Brahms writes that Bible texts are not heathenish enough for him and that he bought the Koran and found nothing there either. That is a hunt for words to set, not a place for God. A later letter asks whether he will ever shake off the theologian. A circulating sentence that theology is man-made and religion is God-made is printed as a conversation with Joachim and was not used. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #177, F 3, rank 188). Needs: A UNKNOWN; B UNKNOWN; letters/own words on God/religion if any. Read: Reinthaler letter 9 Oct 1867 English (S5 Richmond faculty reprint; Wikipedia S4 cites Musgrave 1985 p. 80) — gladly omit 'German' for 'human'/'Menschen' and John 3:16, keep biblical lines as musician; Kalbeck Taufzeugnis St. Michaelis baptism 26 May 1833 (S6); Wikipedia EN dual bio (S4: Lutheran baptism/confirmation; Swafford agnostic/humanist; Dvořák 'believes in nothing'); Suk Mar 1896 Schopenhauer recollection via Beller-McKenna secondary trail (S4/S7) — reported speech after span. Do not code pantheism/religion from Requiem musical subject alone (standing rule). P47 source_quality on S1–S7. P50 dual bio S1+S4. primary_system UNKNOWN→BELOW_THRESHOLD (AGNOS/SECHUM candidates; no own-voice 'I am agnostic' / denial); A UNKNOWN→BELOW_THRESHOLD (Reinthaler is text-selection, not locus; Suk reported speech; P20 AGNOS-candidate no locus); B stays UNKNOWN (not a scientist; no nature-order); mid UNKNOWN→BELOW_THRESHOLD; not plotted. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA3 audit fix (v8's call on the auditor's advice): Bremen 1868 gave all six movements then existing, so RQ-Z8-1 does not apply and the movement-5 reasoning is removed; span 1868 now 0.7; the 1869 Leipzig alternative is cited to Swafford's BSO programme note (S3, read in full). Swafford's 'skeptic and agnostic' added as a worldview lead only."}
@@ -100,7 +101,7 @@ worldview:
   lio_axes:
     A_locus:
       value: BELOW_THRESHOLD
-      how_known: "Reinthaler letter (S5) explains Requiem text choices (omit 'German' / John 3:16; keep biblical lines as musician) — not a place/deny of a personal God. Suk Schopenhauer remark (S4/S7) is reported speech after span and does not locate God. Swafford agnostic label is scholarly reconstruction without own locus statement. P20: an agnostic with no stated locus view gets A BELOW_THRESHOLD; candidate status does not open a numeric score."
+      how_known: "Reinthaler letter (S5) explains Requiem text choices (omit 'German' / John 3:16; keep biblical lines as musician) — not a place/deny of a personal God. The 14 July 1880 letter to Elisabet von Herzogenberg says Bible texts are not heathenish enough for the words he wants (S8). That is text choice. Suk Schopenhauer remark (S4/S7) is reported speech after span and does not locate God. Swafford agnostic label is scholarly reconstruction without own locus statement. P20: an agnostic with no stated locus view gets A BELOW_THRESHOLD; candidate status does not open a numeric score."
       note: "Do not score A from Requiem subject matter or biblical libretto alone (standing deepen rule / P30 musical texts). Named reading if forced: denial lean from deliberate Christocentric omission, still under 0.5 and withheld."
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30); no own-words account of nature's law vs exception found. Musical architecture and Schopenhauer reading are not P16 nature-order claims."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing first-hand on judgement, afterlife, or reward and punishment as his view (P19). Requiem consolation texts are selected scripture, not a ledger profession."}
@@ -124,6 +125,15 @@ worldview:
       kind: "reported speech"
       verified_against: "secondary quotation"
       verified_on: 2026-10-24
+    - text: "They are not heathenish enough for me in the Bible. I have bought the Koran but can find nothing there either."
+      cites: [{source: S8, locator: "letter 73, 14 July 1880"}]
+      date: "1880-07-14"
+      context: "Letter from Ischl to Elisabet von Herzogenberg, asking her to find words for motets or chorus. After the 1868 span. Bryant's English."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "The sentence is about finding words to set. It does not place God or deny God."
   changes_over_life:
     - {value: "Lutheran baptism and confirmation in Hamburg to an adult stance scholars describe as skeptic/agnostic/humanist; Reinthaler 1867 shows deliberate non-Christocentric Requiem text choice during the span; Suk 1896 Schopenhauer remark is after-span reported speech — no dated own-voice conversion statement", year: "1833–1896", certainty: 0.5, cites: [{source: S6, locator: "Taufzeugnis"}, {source: S5, locator: "9 Oct 1867"}, {source: S3, locator: "skeptic and agnostic"}, {source: S7, locator: "Suk"}], how_known: "Coder's comparison across heritage, letter, and secondary recollection."}
   coder_notes: "Deepen D1: Reinthaler is the only first-hand religion-adjacent own words found; it governs libretto universality, not A. Avins Life and Letters and Musgrave A Brahms Reader physical volumes unread — English letter checked on Richmond faculty reprint (S5) and Wikipedia/Musgrave citation path (S4). Suk wording via Beller-McKenna secondary (S7); Loader 1998 not opened. Spurious Joachim 'no atheist composer' quote avoided. Four Serious Songs (1896) biblical texts not scored as CHRIST (same musical-subject rule). Chart stays unplotted."
@@ -259,6 +269,16 @@ sources:
     reliability_note: "Secondary quotation of secondary; Suk memoir not opened. Used only as reported-speech lead, not to score axes."
     source_quality: "scholarly reconstruction"
     used_for: [worldview]
+  - id: S8
+    type: primary
+    kind: "letter"
+    author: "Johannes Brahms"
+    citation: "Brahms, Johannes. Letter to Elisabet von Herzogenberg, Ischl, 14 July 1880, in Max Kalbeck, ed., Johannes Brahms: The Herzogenberg Correspondence, trans. Hannah Bryant (London: John Murray, 1909), letter 73. Internet Archive text. https://archive.org/stream/johannesbrahmshe00brah/johannesbrahmshe00brah_djvu.txt"
+    url: "https://archive.org/stream/johannesbrahmshe00brah/johannesbrahmshe00brah_djvu.txt"
+    accessed: 2026-12-31
+    reliability_note: "English translation of a private letter, read in the Internet Archive text of the 1909 edition. The German letter was not opened. Used for the Bible and Koran sentence about words for chorus. A later letter in the same text asks whether he will shake off the theologian."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 ## Summary
@@ -279,7 +299,7 @@ Lutheran parish household; baptized 26 May 1833 St. Michaelis by Pastor von Ahse
 
 ## Adult working worldview
 
-No own-voice system label or God locus found. Reinthaler letter (near span): gladly replace "German" with "human"/"Menschen" and omit John 3:16, keeping biblical lines as a musician [S5] — text selection, not A. Swafford: "skeptic and agnostic" / "secular humanist" [S3] — scholarly lead. Suk (Mar 1896): too much Schopenhauer, things appear differently [S7] — reported speech after span. Coding: primary **BELOW_THRESHOLD** (AGNOS/SECHUM candidates; CHRIST rejected as adult code); **A BELOW_THRESHOLD** (P20); **B UNKNOWN** (not a scientist); C/D/E UNKNOWN; mid BELOW. Do not code religion from Requiem subject alone.
+No own-voice system label or God locus found. Reinthaler letter (near span): gladly replace "German" with "human"/"Menschen" and omit John 3:16, keeping biblical lines as a musician [S5] — text selection, not A. The 1880 letter to Herzogenberg says Bible texts are not heathenish enough for him [S8] — also text selection. Swafford: "skeptic and agnostic" / "secular humanist" [S3] — scholarly lead. Suk (Mar 1896): too much Schopenhauer, things appear differently [S7] — reported speech after span. Coding: primary **BELOW_THRESHOLD** (AGNOS/SECHUM candidates; CHRIST rejected as adult code); **A BELOW_THRESHOLD** (P20); **B UNKNOWN** (not a scientist); C/D/E UNKNOWN; mid BELOW. Do not code religion from Requiem subject alone.
 
 ## Heritage (context only)
 
@@ -303,5 +323,6 @@ Everything in this section is Lane B: labeled belief, not a finding. Form absent
 ## Research log
 
 - 2026-10-24 (deepen D1, queue #177): Reinthaler English (S5); Kalbeck Taufzeugnis (S6); Wikipedia dual bio (S4); Suk via Beller-McKenna (S7); re-read Britannica and Swafford BSO note. P47 on S1–S7. primary/A/mid → BELOW_THRESHOLD; B UNKNOWN; chart-moving NO. No fallacy_catalog. No figures/.
+- 2026-12-31: Read the Herzogenberg correspondence. The 1880 Bible sentence is about words for music. A stays below the bar.
 - 2026-10-19: AA3 audit fix (v8's call on the auditor's advice): Bremen 1868 gave all six movements then existing, so RQ-Z8-1 does not apply and the movement-5 reasoning is removed; span 1868 now 0.7; the 1869 Leipzig alternative is cited to Swafford's BSO programme note (S3, read in full). Swafford's 'skeptic and agnostic' added as a worldview lead only.
 - 2026-10-19: Read Britannica (Simpson, Geiringer); BSO programme note (Swafford).

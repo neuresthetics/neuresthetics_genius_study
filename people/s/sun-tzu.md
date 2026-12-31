@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Y)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Bowdoin Yinqueshan note on chapter 1. The Han slips keep the received definition of Heaven as yin and yang, cold and heat, and the order of the seasons, and add that going with it or against it is military victory. That definition treats Heaven as weather and seasons. The slips are a Han witness to the treatise, not a statement by a historical Sun Wu. P42 still keeps the text as context only. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #131, F4 rank 133). Hunt for own-voice attribution: Lorge 2022 conclusion reaffirmed (many hands; fictional Master Sun); Boorman 2024 (Cambridge) adopts accretionist model — text developed over an extended period with no single author (S6 abstract); Wikipedia EN Sun Tzu (S5) + Art of War authorship section cite Mair (Shiji biography 'essentially fictional'), Song-era doubts, Yinqueshan slips as Han witness not Spring-and-Autumn authorship proof. No SEP/IEP entry reconstructing a personal LIO for historical Sun Wu. P42 stands: Art of War remains context only. P49 considered and not stretched (no dual scholarly reconstruction of personal A/B). P47 source_quality on S1–S6. P50 dual bio: Britannica (S1) + Wikipedia EN (S5) — traditional 544–496 BCE / Qi / Gusu left UNKNOWN (P39; contested). primary/A UNKNOWN; B/D BELOW leads held; mid UNKNOWN; not plotted. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch Y (gs_7b46f24_Y run 1): (ST7) era_bucket '-500 to 499' (0.5) -> UNKNOWN under a strict P39 (life dates UNKNOWN; the Wu service, 512–506 B.C. in the Shiji passage Giles quotes, falls before -500; the Warring States date belongs to the text). No scored value changes."}
@@ -266,3 +267,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not read [S
 
 - 2026-10-19: Read Britannica, the Lorge chapter abstract and Giles's translation (chs. I, XI, XIII).
 - 2026-10-24: Deepen D1 — reaffirmed Lorge 2022 abstract (fictional Master Sun; many hands); added Boorman 2024 Cambridge chapter abstract (accretionist, no single author); Wikipedia EN Sun Tzu for P50 dual bio and Mair/Yinqueshan authorship leads; no SEP Sunzi entry; kept primary/A UNKNOWN and B/D BELOW leads; P47/P49/P50. No figures/. No fallacy_catalog.
+- 2026-12-31: Read the Bowdoin Yinqueshan note on Heaven as yin and yang, cold and heat, and the seasons. The treatise stays context only. A stays UNKNOWN.

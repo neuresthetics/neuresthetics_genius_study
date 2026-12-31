@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch J)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read a 2022 National Catholic Reporter article that quotes him, via Neil Cox, saying he hates the Catholic Church and that Jacqueline says he is more Catholic than the pope. Hatred of the church is not a denial of God and does not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch J, order P32: F 5, rank 64). Basics from Britannica (McCully), signed body through 1903 (the fetch returned only that part). No worldview statement read. primary_system UNKNOWN; A, B, C, D, E UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Audit fixes (fallacy_catalog audit of 81b9098, run 1). mid_basin BELOW_THRESHOLD -> UNKNOWN (P19)."}
@@ -97,7 +98,7 @@ worldview:
     - {code: CHRIST, reason: "Rejected as adult working code: baptized Catholic (heritage only); Richardson notes residual Catholic imagery/obsession, not belief."}
     - {code: AGNOS, reason: "Lead only if 'not a believer' is read as suspension; no explicit agnostic profession read."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Bearing evidence under 0.5 (P19): (1) Jacqueline reported speech that he 'always claims he is not a believer' (S6) — reported speech, not his hand; (2) secondary scholarly 'atheist' labels (S3 citing Cox Tate p.124) without first-person disbelief; (3) Gilot P43 memoir God-as-artist (S4) treats God as a metaphor for stylistic variety, not a locus claim. Named alternative if stronger own words of disbelief appear: A 4. Do not overclaim ATHEISM/A4 from thin sources."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Bearing evidence under 0.5 (P19): (1) Jacqueline reported speech that he 'always claims he is not a believer' (S6) — reported speech, not his hand; (2) secondary scholarly 'atheist' labels (S3 citing Cox Tate p.124) without first-person disbelief; (3) Gilot P43 memoir God-as-artist (S4) treats God as a metaphor for stylistic variety, not a locus claim. Named alternative if stronger own words of disbelief appear: A 4. Do not overclaim ATHEISM/A4 from thin sources. On 2026-12-31 a National Catholic Reporter article (S7) quotes him, via Cox, saying he hates the Catholic Church. That rejects the church. It does not deny God or place God.", cites: [{source: S7, locator: "I hate the Catholic Church"}]}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30/P33). No statement of his own on nature's causal order (P16). Zervos 1935 'man is the instrument of nature' / 'You cannot go against nature' (S5) is about painting process and form, not physical law or miracles — same pattern as Michelangelo 'natura' poems."}
     C_ledger: {value: UNKNOWN, how_known: "Not read."}
     D_authority: {value: UNKNOWN, how_known: "Not read."}
@@ -263,6 +264,16 @@ sources:
     reliability_note: "Leading Picasso biographer. Jacqueline 'not a believer' is reported speech. Family piety/Sacred Heart context used for heritage only."
     source_quality: "scholarly edition or monograph"
     used_for: [worldview, childhood, heritage, review]
+  - id: S7
+    type: secondary
+    kind: other
+    author: "Menachem Wecker"
+    citation: "Wecker, Menachem. \"Exhibit of early Picasso works explores knotty connection to Catholic upbringing.\" National Catholic Reporter, 4 June 2022. https://www.ncronline.org/news/culture/exhibit-early-picasso-works-explores-knotty-connection-catholic-upbringing"
+    url: "https://www.ncronline.org/news/culture/exhibit-early-picasso-works-explores-knotty-connection-catholic-upbringing"
+    accessed: 2026-12-31
+    reliability_note: "Newspaper article. Quotes Picasso, via Neil Cox, An Interview with Pablo Picasso (2014): he hates the Catholic Church, and Jacqueline says he is more Catholic than the pope. The Cox book was not opened. Hatred of the church is not a locus."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Pablo Picasso
@@ -316,3 +327,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Cubism supp
 
 - 2026-10-15: Read Britannica (McCully) body through 1903.
 - 2026-10-24 (D1): Wayback Britannica full McCully (Demoiselles, Cubism, Guernica); Wikipedia EN dual bio; QI + Gilot p.50 God-as-artist (P43); Wikiquote/Zervos nature quotes (not B); Richardson NYRB Jacqueline “not a believer”; Cox Tate “atheist” via Wikipedia only. IA Gilot/Chipp borrow blocked. A/B left BELOW_THRESHOLD / UNKNOWN — thin sources, no overclaim. No fallacy_catalog.
+- 2026-12-31: Read the NCR article quoting the church-hatred sentence via Cox. A stays below the bar.

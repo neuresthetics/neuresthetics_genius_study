@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA8; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read letters 1750 and 2454 on Tchaikovsky Research. In May 1881 he tells Rachinsky that he began to believe in God and to love him. In March 1884 he tells von Meck that he thanks God for giving him faith, and asks what he would be if he did not believe in God and surrender to His will. Those sentences say he believes. They do not say where God is. The 1877 pantheist sentences remain in the file. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4 labels filled from the unmerged drafts. Shape fix only: statement language moved to note; changes_over_life uses value; first_evidence is UNKNOWN because no axis is scored at 3 or 4 (P27). LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #199/228, F 3, rank 212). Goals: letters own words if any; keep silence if none; do not force plot. Music/liturgy subject alone does not score A or religion. Read: Tchaikovsky Research Letter 633 (30 Oct/11 Nov 1877 von Meck — reason rejects Orthodox/Christian dogmas; pantheistic future life; still turns to Christ in prayer); Letter 659 (23 Nov/5 Dec 1877 von Meck — poetic church bonds / Liturgy & Vigil as artistic delight; lost dogmas; pantheistic eternity of nature; convinced no eternal life vs instinct for mother); Letter 5046 (26 Sept/8 Oct 1893 to K.R. — rejects God the Judge/Avenger; still 'creator and source of all blessings'; dreams of Gospel 'Come unto me'). Wikipedia EN bio (P50 dual bio; Cyrillic native name) + Religious views page (secondary; scholars disagree Sizko vs Zakharova — not used to force a code). P47 source_quality on S1–S7. primary_system UNKNOWN → BELOW_THRESHOLD (leads CHRIST, PANT; no listed code fits; Liturgy Op.41 / Vigil Op.52 are works not profession). A UNKNOWN → BELOW_THRESHOLD (mixed A 0–1 Christ-prayer/creator vs A 4 pantheistic nature; neither ≥0.5). B stays UNKNOWN (not a scientist, P30; pantheistic eternity remark is afterlife/locus, not P16 nature-law). C/D BELOW_THRESHOLD leads only; E UNKNOWN; mid BELOW. first_evidence 1877. Chart-moving NO (still unplotted). No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-20, by: "Grok Bot", summary: "AA8 audit fixes: premiere days labelled Old Style (4 March 1877 and 28 October 1893 New Style); 1880 revision of Romeo and Juliet noted."}
@@ -304,3 +305,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Geometric f
 - 2026-10-24: Deepen D1 — Letters 633, 659, 5046 (Tchaikovsky Research); Wikipedia EN bio + Religious views; P47 on S1–S7; P50 dual bio. primary/A UNKNOWN → BELOW_THRESHOLD; B stays UNKNOWN. Chart-moving NO. No fallacy_catalog. No figures/.
 - 2026-10-20: AA8 audit fixes: premiere days labelled Old Style (4 March 1877 and 28 October 1893 New Style); 1880 revision of Romeo and Juliet noted.
 - 2026-10-19: Read Britannica (Poznansky, scholars edition).
+- 2026-12-31: Read letters 1750 and 2454. He says he believes in God. No locus. A stays below the bar.

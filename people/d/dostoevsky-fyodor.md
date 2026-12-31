@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, deepen D1 queue #29)"
-  model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
+  model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "A moves from below the bar to 0 at 0.5. The notebook of 1880–1881 says the real created world is finite, the immaterial world is infinite, and if there is infinity there is God and another world, on other laws than the real created world. That places God with the other world, apart from the created world. One notebook, so 0.5, with Kiyko backing the reading. B stays unknown: the other laws are the laws of that other world, and he still refuses a personal declaration on miracles. mid_basin stays unknown. He would not plot. The novels were not scored. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch E, order P32: F 5, rank 29). Basics from Britannica (Morson) and the chronology in Mayne's 1914 translation of his letters. Worldview: the March 1854 letter to N. D. Fonvisin (Mayne, Letter XXII, pp. 70–71, archive.org scan). Characters (Zosima, Ivan, Shatov) not used. CHRIST 0.5; A BELOW_THRESHOLD; B UNKNOWN; D BELOW_THRESHOLD; mid_basin UNKNOWN. Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Audit fixes (fallacy_catalog audit of 2332880, run 1): primary_system basis scholarly_reconstruction -> consistent_private_letters (his own letter; single letter, so 0.5 kept); locators standardised to Letter 22, begins p. 69, quote pp. 70-71."}
@@ -108,8 +109,18 @@ worldview:
     - {code: AGNOS, reason: "'child of unfaith and scepticism' — rejected as code: the same letter and later Diary state a Christ-centred creed; doubt is confessed inside CHRIST, not suspension of judgment."}
     - {code: ATHE, reason: "Rejected: he attacks Belinsky's atheism (Old People) and treats disbelief in immortality as Russia's dread (Arbitrary Assertions)."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Opened Fonvisin, Osmidov, Diary (Old People, Arbitrary Assertions, Pushkin speech, Gradovsky reply): abundant personal-God and Christ-as-agent language, still no statement that places where God is (transcendent person outside the world vs immanent / identical with the world). Named reading: 0 if a clear transcendent-locus line (e.g. Scanlan's reported late notebook 'other world… laws different from the real (created) world') is verified in a scholarly edition and treated as own words; notebook not opened this pass.", note: "'God gives me sometimes moments of perfect peace' (S2); 'personal immortality and God are one and the same' (S2 Osmidov); Christ 'born in a manger' / 'God saw otherwise' (S5 Pushkin) imply a personal God who acts — implication only under P19, as at create. Osmidov's 'I' with a law that 'transcends the earthly' is about the soul/self, not God's locus."}
-    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P16). Researched: Fonvisin, Osmidov, Diary — Osmidov affirms science's 'very precise laws' for organisms existing to live, but that is a biological/moral axiom, not nature's causal order as miracle vs exceptionless law. In 1873 he explicitly refuses to declare personally on miracles ('Never did I declare myself personally as regards my faith in miracles', S5). P41 (non-scientist who rejects miracles → B 3 @ 0.5 alt 4) does not apply: refusal to declare is not rejection. Character speeches (Ivan's Euclidean mind; Underground Man against 'laws of nature' as piano-key determinism; the logical suicide's 'laws of nature') unused by task rule."}
+    A_locus:
+      value: 0
+      basis: consistent_private_letters
+      certainty: 0.5
+      support: single
+      cites: [{source: S7, locator: "notebook 1880–1881, PSS vol. 27, p. 43"}]
+      how_known: "One notebook entry, so 0.5 if a scholar backs the reading. Kiyko quotes the same entry from PSS 27:43 and reads it as his argument that infinity yields God and another world. The created world is finite. God and the other world are named beside it, not as the created world. Alternative 2 if God is the infinite immaterial world itself. Alternative BELOW_THRESHOLD if the unfinished note is only a trial of Ivan's geometry. The novels were not used."
+      alternatives:
+        - {value: 2, note: "If God is the infinite immaterial world, and not a being named beside the created world, A is 2. The note names God and another world together.", cites: [{source: S7, locator: "есть бог и мир другой"}]}
+        - {value: BELOW_THRESHOLD, note: "If the note is an unfinished trial and not his locus, A stays below the bar. The second sentence states that there is God and another world.", cites: [{source: S8, locator: "PSS 27:43"}]}
+      rationale: "Transcendent pole: the real created world is finite, and God belongs with the other world, on other laws. Not A 2 as the value: the note does not say God is the created world."
+    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P16). Researched: Fonvisin, Osmidov, Diary — Osmidov affirms science's 'very precise laws' for organisms existing to live, but that is a biological/moral axiom, not nature's causal order as miracle vs exceptionless law. In 1873 he explicitly refuses to declare personally on miracles ('Never did I declare myself personally as regards my faith in miracles', S5). The 1880 notebook says the other world has other laws than the created world. That is a second realm, not a statement that events in the created world have exceptions, or that they have none. P41 does not apply: refusal to declare is not rejection. Character speeches unused."}
     C_ledger:
       value: 1
       basis: written_profession
@@ -127,7 +138,7 @@ worldview:
       how_known: "Private Fonvisin letter plus published Gradovsky reply → corroborated. 0.5: Fonvisin is a hypothetical ('if anyone could prove'); Gradovsky reply sets spiritual enlightenment against Western sources without a full observation-vs-revelation epistemology. Named alternative 0."
       rationale: "DRAFT. Leans revelation/faith over proof for ultimate questions: he would 'stay with Christ and not with truth' if they conflicted (Fonvisin); spiritual enlightenment is Christ embraced in the people's heart, while Western science is welcomed only for trades and useful knowledge (Gradovsky reply). Not D 0: he does not ban reason or science, and he confesses lifelong scepticism."
     E_scope: {value: UNKNOWN, how_known: "Scored on the world's order (P7). Immortality, virtue, and salvation language scored on C. Nothing read that same rules govern stars/insects/humans or that denies/affirms hidden in-group exceptions in this-world events."}
-  mid_basin: {value: UNKNOWN, how_known: "B_cause is UNKNOWN, which takes precedence (P19); A_locus is BELOW_THRESHOLD."}
+  mid_basin: {value: UNKNOWN, how_known: "B_cause is UNKNOWN, which takes precedence (P19). A is 0 at 0.5, under the 0.7 bar."}
   statements:
     - text: "I want to say to you, about myself, that I am a child of this age, a child of unfaith and scepticism, and probably (indeed I know it) shall remain so to the end of my life."
       cites: [{source: S2, locator: "Letter 22 to N. D. Fonvisin, beginning of March 1854 (begins p. 69), quote pp. 70–71"}]
@@ -187,6 +198,15 @@ worldview:
       verified_against: "archive scan (OCR only)"
       verified_on: 2026-10-24
       note: "Blocks P41-style B scoring from miracle rejection or affirmation. He refuses to declare; not a nature-order statement."
+    - text: "Реальный (созданный) мир конечен, невещественный же мир бесконечен. Если б сошлись параллельные линии, кончился бы закон мира сего. Но в бесконечности они сходятся, и бесконечность есть несомненно. Ибо если б не было бесконечности, не было бы и конечности, немыслима бы она была. А если есть бесконечность, то есть бог и мир другой, на иных законах, чем реальный (созданный) мир."
+      cites: [{source: S7, locator: "notebook 1880–1881"}, {source: S8, locator: "PSS 27:43"}]
+      date: "1880-08-17"
+      context: "Notebook entry of 17 August 1880, inside the working years. Private notebook, not published by him. The created world is finite. God and another world are on other laws."
+      axes: [A_locus]
+      kind: "notebook or diary"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Read in the Wikisource transcription of PSS volume 27. Kiyko quotes the same Russian from PSS 27:43. The English in the file is a working translation: the real created world is finite, the immaterial world is infinite, and if there is infinity there is God and another world, on other laws than the real created world."
     - text: "I assert that our people have long been enlightened, having embraced in their hearts Christ and His teachings. … If this be so, I wish to state to you that there is no reason for us to borrow such an enlightenment from Western European sources because Russian sources are fully available — and not absent."
       cites: [{source: S5, locator: "reply to Gradovsky after Pushkin speech"}, {source: S6, locator: "Kimball Gradovsky polemic section"}]
       date: "1880"
@@ -252,10 +272,10 @@ review:
     - "Brasol Diary accessed as archive.org OCR (djvu.txt); page numbers approximate from OCR headers."
     - "Pushkin speech also read via Kimball pedagogical web copy (S6); substance checked against Brasol OCR."
     - "Novel characters deliberately unused."
+    - "A rests on one notebook. The Wikisource page marker reads 361; Kiyko cites PSS 27:43."
   open_questions:
-    - "Scanlan Dostoevsky the Thinker late-notebook infinity→God / 'other world' argument — open scholarly edition for possible A ≤ 1 at reconstruction ceiling."
     - "Lantz English of full Diary or PSS critical edition page-check for Brasol OCR quotes."
-    - "A clear own-voice locus ('where God is') or nature-order / miracle stance would reopen A or B."
+    - "A nature-order or miracle stance in his own voice would reopen B."
 
 sources:
   - id: S1
@@ -321,6 +341,26 @@ sources:
     reliability_note: "Pedagogical web edition of the speech also printed in Diary (S5); used as reading aid. Substance cross-checked against Brasol OCR."
     source_quality: "unofficial web copy"
     used_for: [worldview]
+  - id: S7
+    type: primary
+    kind: "scholarly edition"
+    author: "Fyodor Dostoevsky"
+    citation: "Dostoevsky, Fyodor. Notebook 1880–1881, in Polnoe sobranie sochinenii, vol. 27. Leningrad: Nauka, 1984. Wikisource transcription. https://ru.wikisource.org/wiki/Дневник_писателя_за_1877_год._Сентябрь-декабрь._1880._Август_(Достоевский)/Версия_2"
+    url: "https://ru.wikisource.org/wiki/Дневник_писателя_за_1877_год._Сентябрь-декабрь._1880._Август_(Достоевский)/Версия_2"
+    accessed: 2026-12-31
+    source_quality: "scholarly edition or monograph"
+    reliability_note: "Wikisource transcription of the Academy edition, volume 27. The infinity note was read on that page. The printed page was not compared."
+    used_for: [worldview]
+  - id: S8
+    type: secondary
+    kind: "journal article"
+    author: "E. I. Kiyko"
+    citation: "Kiyko, E. I. 'Vospriiatie Dostoevskim neevklidovoi geometrii.' Quoted from the Belgorod State University repository copy. The article quotes PSS 27:43."
+    url: "http://dspace.bsu.edu.ru/bitstream/123456789/23066/1/Kiyko_Vospriyatie.pdf"
+    accessed: 2026-12-31
+    source_quality: "scholarly edition or monograph"
+    reliability_note: "Scholarly article that quotes the notebook from PSS 27:43 and reads it as his argument from infinity to God and another world. Used as the scholar's backing for the single notebook, not as a second primary."
+    used_for: [worldview]
 ---
 
 # Fyodor Dostoevsky
@@ -329,7 +369,7 @@ sources:
 
 ## Summary
 
-Fyodor Dostoevsky (1821–1881), Russian novelist and journalist: Poor Folk (1846) through The Brothers Karamazov and the Pushkin speech (1880) [S1, S2, S4]. In 1854 he called himself 'a child of unfaith and scepticism' who would 'stay with Christ and not with truth' [S2]; in the Diary he published Christ-as-God-man reminiscence, immortality as the one sublime idea, and the Pushkin speech's Gospel of Christ [S5]. Deepen draft: CHRIST 0.7; A BELOW_THRESHOLD; B UNKNOWN; C 1 @ 0.5; D 1 @ 0.5; mid_basin UNKNOWN. Chart-moving: no (unplotted).
+Fyodor Dostoevsky (1821–1881), Russian novelist and journalist: Poor Folk (1846) through The Brothers Karamazov and the Pushkin speech (1880) [S1, S2, S4]. In 1854 he called himself 'a child of unfaith and scepticism' who would 'stay with Christ and not with truth' [S2]; in the Diary he published Christ-as-God-man reminiscence, immortality as the one sublime idea, and the Pushkin speech's Gospel of Christ [S5]. CHRIST 0.7. A 0 at 0.5 from the 1880 notebook [S7; S8]. B UNKNOWN. C 1 at 0.5. D 1 at 0.5. mid_basin UNKNOWN. He would not plot.
 
 ## Life and work
 
@@ -345,7 +385,7 @@ Doctor's son in Orthodox piety; home and boarding schools; Nikolayev Military En
 
 ## Adult working worldview
 
-Christ-centred creed in private letters and published Diary nonfiction [S2, S5]. A: no locus statement (BELOW). B: no own-voice nature-order statement; refuses miracle declaration (UNKNOWN). C: immortality/God as moral necessity (1 @ 0.5). D: Christ preferred to 'truth'; spiritual enlightenment from Christ/Orthodoxy (1 @ 0.5). Characters unused.
+Christ-centred creed in private letters and published Diary nonfiction [S2, S5]. A 0 at 0.5: the 1880 notebook places God with another world, apart from the created world [S7; S8]. B: no own-voice nature-order statement; he refuses a miracle declaration (UNKNOWN). C: immortality/God as moral necessity (1 @ 0.5). D: Christ preferred to 'truth'; spiritual enlightenment from Christ/Orthodoxy (1 @ 0.5). Characters unused.
 
 ## Heritage (context only)
 
@@ -361,10 +401,11 @@ Everything in this section is Lane B: labeled belief, not a finding. No circle [
 
 ## Open questions
 
-- Scanlan notebook infinity→God for possible A.
 - Critical-edition page-check of Brasol OCR.
+- A nature-order statement in his own voice.
 
 ## Research log
 
 - 2026-10-15: Read Britannica and Mayne 1914 (archive.org OCR).
+- 2026-12-31: Opened the 1880 notebook in the Wikisource transcription of PSS volume 27, and Kiyko's quotation of PSS 27:43. A moves from below the bar to 0 at 0.5. B stays unknown. He would not plot.
 - 2026-10-24: Deepen D1 — Wikipedia EN; Brasol Diary OCR (Old People, Arbitrary Assertions, miracles disclaimer, Pushkin speech, Gradovsky reply); Osmidov letter in Mayne; Kimball Pushkin web copy. No fallacy_catalog.

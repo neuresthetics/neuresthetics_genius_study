@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "The Self and Its Brain preface, signed by Popper and Eccles, says Popper may be described as an agnostic. AGNOS at 0.5. A stays below the bar: the sentence does not place God and does not deny God (P20). B stays 3 at 0.5. He would not plot. The 1969 interview is still not used: the English Skeptic text was not opened. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica and the Dictionary of New Zealand Biography. Unended Quest says Spinoza gave him a dislike of theorizing about God, and that he shares a metaphysical faith in regularities. A stays below the bar. B 3 at 0.5 from that faith in regularities, with no no-exception sentence. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -82,14 +83,14 @@ worldview:
   nominal_affiliations:
     - {value: "Of Jewish origin, though not a practising Jew.", certainty: 0.7, cites: [{source: S2, locator: "not a practising Jew"}], how_known: "The Dictionary. Membership is not the code."}
   self_described_science_religion_relation: {value: "In Unended Quest he says scientists had to demarcate their work from theology and metaphysics. He does not state a science-and-religion settlement beyond that.", certainty: 0.5, cites: [{source: S3, locator: "theology and metaphysics"}], how_known: "Unended Quest, read in a web PDF."}
-  primary_system: {value: BELOW_THRESHOLD, how_known: "Unended Quest says he dislikes theorizing about God, and that theology is due to lack of faith. That is a refusal to theorize, not a denial that God exists, and not a confession. A 1969 interview is known only through a Persian retranslation on a web page. It was not used. AGNOS and ATHE were considered and not coded.", note: "The autobiography sentence is the passage used."}
+  primary_system: {value: AGNOS, basis: written_profession, certainty: 0.5, cites: [{source: S5, locator: "may be described as an agnostic"}], how_known: "The 1977 preface, signed by both authors, says Popper may be described as an agnostic. Certainty 0.5 because the wording is 'may be described', and the text was read in a publisher preview, not the printed book.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'may be described' is the co-author's label and not his own, the code stays below the bar. The preface is signed by Popper and Eccles.", cites: [{source: S5, locator: "Karl R. Popper"}]}]}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: AGNOS, reason: "The dislike of theorizing about God. Against: he does not say he suspends judgment on whether God exists, in the pages used."}
     - {code: ATHE, reason: "Against: he does not deny God in Unended Quest."}
     - {code: JUDA, reason: "Jewish origin. The Dictionary says he was not a practising Jew."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The autobiography refuses to theorize about God. It does not place a God and does not deny one. P20: an unsettled locus stays below the bar. The 1969 interview was not used, because the page read is a Persian retranslation.", note: "The Spinoza sentence was the passage checked."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The autobiography refuses to theorize about God. The 1977 preface says he may be described as an agnostic. Neither sentence places a God or denies one. P20: an unsettled locus stays below the bar. The 1969 interview was not used, because the English Skeptic text was not opened.", note: "The agnostic sentence does not score A."}
     B_cause: {value: 3, basis: written_profession, certainty: 0.5, support: single, cites: [{source: S3, locator: "regularities in our world"}], how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the lasting works are philosophy. In Unended Quest he says a realist argument expresses the metaphysical faith in the existence of regularities in our world, a faith which he shares. He does not say the regularities have no exceptions, so not 4. Certainty 0.5 because the sentence is a faith he shares, inside a discussion of realism, and the web PDF was not compared with a printed page. Alternative 4 if a shared faith in regularities is exceptionless. Alternative BELOW_THRESHOLD if the sentence only reports a faith he once confessed.", alternatives: [{value: 4, note: "If the faith in regularities rules out exceptions, B is 4. He does not say that.", cites: [{source: S3, locator: "faith which I share"}]}, {value: BELOW_THRESHOLD, note: "If the sentence only reports an earlier confession of faith, B stays below the bar. He says he shares the faith.", cites: [{source: S3, locator: "a faith which I share"}]}], rationale: "Leans LIO, on nature: he shares a faith in regularities in the world. Not B 4, because he does not rule exceptions out."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was scored."}
     D_authority: {value: UNKNOWN, how_known: "He ranks testability as the mark of empirical science. He does not rank revelation against observation in the pages used."}
@@ -200,6 +201,17 @@ sources:
     reliability_note: "An unofficial web PDF of the autobiography. The printed page was not compared."
     source_quality: "unofficial web copy"
     used_for: [childhood, worldview, timing]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Karl Popper and John Eccles"
+    year: 1977
+    citation: "Popper, Karl R., and John C. Eccles. The Self and Its Brain. Preface, publisher preview. 'the other (Popper) may be described as an agnostic.' Signed Karl R. Popper and John C. Eccles. https://api.pageplace.de/preview/DT0400.9781135973544_A23812712/preview-9781135973544_A23812712.pdf"
+    url: "https://api.pageplace.de/preview/DT0400.9781135973544_A23812712/preview-9781135973544_A23812712.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A publisher preview of the preface. The printed book was not compared. The sentence is in the joint preface."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
   - id: S4
     type: secondary
     kind: database
@@ -254,4 +266,5 @@ The English text of the 1969 interview. A no-exception sentence.
 
 ## Research log
 
+- 2026-12-31: Read the Self and Its Brain preface in a publisher preview. AGNOS at 0.5. A stays below the bar. He would not plot. The chart image was not redrawn.
 - 2026-12-26: Read Britannica, the Dictionary of New Zealand Biography, and Unended Quest in a web PDF. A stays below the bar. B is 3 at 0.5. The chart image was not redrawn.

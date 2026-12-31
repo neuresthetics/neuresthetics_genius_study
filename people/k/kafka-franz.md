@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch P; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-18
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Wikisource transcription of the Zürau aphorisms. No. 50 still treats belief in a personal God as one expression of a hidden trust in something indestructible. No. 68 asks what is more cheerful than belief in a household god. Neither sentence places God or denies God, and neither equates the indestructible with God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-18, by: "Grok Bot", summary: "Record created (stage 3 batch P, order P32: F 4, rank 96). Basics from Britannica (Britannica Editors, unsigned; body only). Worldview from the Zürau aphorisms (notebooks of 1917–18), published by Max Brod and H. J. Schoeps as 'Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg' in Beim Bau der Chinesischen Mauer (Berlin: Kiepenheuer, 1931), read in the proofread Wikisource transcription. Not a scientist (P30). primary_system BELOW_THRESHOLD; A BELOW_THRESHOLD (alt 3); B BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-18, by: "Grok Bot", summary: "Batch P audit fixes (gs_08be43b_P run 1: 39 hold, 6 weaken). Page cites corrected from each Wikisource page's own source: no. 50 on p. 234 (KA4), no. 54 on p. 235 (KA5), and the aphorism printed as '70. 71' on pp. 238–239 (KA6, also in the A_locus cites). Ruling P3 (v8's pick on the auditor's advice): A and B stay BELOW_THRESHOLD. Values unchanged; not plotted."}
@@ -334,3 +335,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Figurative 
 
 - 2026-10-18: Read Britannica (live) and the Wikisource transcription of the 1931 aphorisms directly.
 - 2026-10-24: Deepen D1. Wikipedia EN dual bio; Wikisource Brief an den Vater; Wikisource aphorisms re-read (incl. 69, 74); Kafka Project / Blue Octavo quote; Wikiquote Brod hope lead; IA Brod Diaries OCR 401. Wrote drafts/deepen_kafka-franz.md (untracked). No figures refresh. No fallacy_catalog.
+- 2026-12-31: Re-read the Wikisource Zürau aphorisms, including nos. 50 and 68. A personal God remains one expression of the indestructible. A stays below the bar.

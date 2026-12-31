@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch V)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Tingen, Miles Beyond, chapter 1. He quotes the autobiography on being spiritual and on spirits, and records Jo Gelbard saying Miles was not one for God. Those lines are secondary quotations. Hollowverse quotes a different Islam sentence from the autobiography and gives no page. Internet Archive copies remain access-restricted, and Rosen's Spiritual Muses page still returns HTTP 500. A web transcription of the autobiography was opened; the copy available here ends at page 408, before the religion passage. Ruling V3 stands. Values stay UNKNOWN. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #118 / F4 rank 119). Goals: open Miles (1989) p.411 or in-span interviews on God/spirits; keep UNKNOWN if still secondary-only (ruling V3). Tried Internet Archive borrow copies (milesautobiograp0000davi et al.): access-restricted, download 401; Rosen The Spiritual Muses still HTTP 500. Read in-span: Alex Haley Playboy interview Sept 1962 (S5) — race, music, public persona; no God/religion/spirits. Don DeMicheal Rolling Stone interview 13 Dec 1969 (S6) — music direction, race, rock; no God/religion/spirits. Wikipedia EN (S4, P50): birth/death align Britannica; brief Catholic elementary; gospel as early taste; funeral St. Peter's Lutheran 1991 (after span, practice). Secondary leads unchanged (Tingen S3; Rosen search-snippet p.411; Hollowverse cites autobiography Islam/per se — still unread book). P47 on S1–S6. primary/A–E/mid stay UNKNOWN under V3. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Batch W audit note (gs_2584730_W run 1): S3 (Tingen, a music journalist's book) kind 'scholarly book' -> other. No value changes."}
@@ -273,3 +274,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 - 2026-10-19: Read Britannica; The Spiritual Muses article (Rosen) failed to open (HTTP 500 and curl).
 - 2026-10-19 (batch V audit fixes): read Tingen, Miles Beyond ch. 1 (tingen.org) for the p. 411 wording [S3].
 - 2026-10-24: Deepen D1. IA Miles autobiography download 401; Rosen still 500. Read Playboy 1962 [S5], Rolling Stone 1969 [S6], Wikipedia EN [S4]. Values stay UNKNOWN under V3. Chart-moving NO.
+- 2026-12-31: Re-read Tingen chapter 1 and Hollowverse. Printed autobiography still unread. V3 stands. Values stay UNKNOWN.

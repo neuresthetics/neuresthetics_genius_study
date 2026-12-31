@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 1987 interview in the 2022 printing. She says other people's religion does not affect God himself, and that she can do the questions and trust him to make the result come out. She does not say whether physical events have exceptions. B stays below the bar. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from the editors' note on the 1987 Lancaster interview. A 1 at 0.7: a personal God who looks after himself and can make the work come out. B stays below the bar. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Purity and Danger, chapter 4, was opened in a web PDF. The miracle passage describes what believers in the miracle-believing ages of Christianity held. It is not her account of whether events have exceptions. B stays below the bar. She still would not plot."}
 
@@ -226,4 +227,5 @@ A sentence of her own on whether physical events have exceptions, which would mo
 ## Research log
 
 - 2026-12-12: Read the 2022 printing of the 7 November 1987 Lancaster interview, including the editors' life note. A 2006 YouTube caption was not used. Purity and Danger was not opened.
+- 2026-12-31: Re-read the 1987 interview. Trusting God with the result is not a statement about exceptions in physical events. B stays below the bar.
 - 2026-12-26: Opened chapter 4 of Purity and Danger in a web PDF. The miracle passage is about believers in miracle-believing ages. B stays below the bar.

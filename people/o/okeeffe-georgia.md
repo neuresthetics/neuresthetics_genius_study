@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Q; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-18
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read a blog post that quotes her saying she could not be a Catholic, that she might be a Buddhist, and that she is a religious person but not in a religion. The post does not name the archive page. Those sentences are about affiliation. They do not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-18, by: "Grok Bot", summary: "Record created (stage 3 batch Q, order P32: F 4, rank 99). Basics from Britannica (Barbara Buhler Lynes, signed; body read live through 'New Mexico'). Worldview: only a late remark reported second-hand ('I don't think much of God', at 96, quoted in a 2005 Merton Seasonal review of Coombs 2003) and a fan blog quoting an unnamed source (lead only, not cited). primary_system BELOW_THRESHOLD; A BELOW_THRESHOLD; B UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-18, by: "Grok Bot", summary: "Batch Q audit fixes (gs_0b3023d_Q run 1). Abstractions item year 1916 (291, May 1916; P30 #1), matching the field (O7, P13); 1915 composition noted. Notes: basis 'scholarly_reconstruction' removed from the BELOW_THRESHOLD primary_system and A (the remark is reported speech); the 'only partly returned' caveat dropped and the 'New Mexico' section page cited; Betz's year and issue noted as from the URL and index pages; the 1960 aerial abstractions noted as a possible span end; S1 shows no revision date. Values unchanged."}
@@ -352,3 +353,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Ovals and s
 
 - 2026-10-18: Read Britannica (live), Betz's review (PDF), and a fan blog (lead only).
 - 2026-10-24: Deepen D1. Wikipedia EN dual bio; Access O'Keeffe In Her Words; Wikiquote; Merrill ASSIST NEWS; fan blog re-checked; Coombs 2003 not on IA; Adato transcript API 500. Wrote drafts/deepen_okeeffe-georgia.md (untracked). A BELOW / B UNKNOWN kept. No figures refresh. No fallacy_catalog.
+- 2026-12-31: Read the Daly blog quotes on Catholic and Buddhist affiliation. Archive page not named. A stays below the bar.

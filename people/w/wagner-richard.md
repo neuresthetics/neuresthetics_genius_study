@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 6
+  record_version: 7
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch W)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Religion and Art in the Ellis English. He still rejects tracing the divine on the cross back to the Jewish Creator of heaven and earth, and he still calls the founder divine and the crucified figure the quintessence of pitying Love. The two readings remain live. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: religious_heritage_by_birth / family_religion / baptism TODO→Lutheran (Leipzig) @0.7 from Wikipedia S6 (baptised at St. Thomas Church). Catechism UNKNOWN. Chart-moving NO. No figures/; no fallacy_catalog."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #125 / F4 rank 126). Goals: more prose essays/letters on nature-order and God; raise B or A if honest; else document. Read: Correspondence of Wagner and Liszt vol. 2 (Hueffer; Gutenberg #4234) letter London 7 June 1855 (Schopenhauerian will-of-life / organ of perception / brain; Buddhism/Nirwana; rejects Catholic Creator who converts suffering into fiction); Letters to August Röckel (Sellar 1897) Letter VI London spring/summer 1855 (Kant/Schopenhauer: subjective character of time, space, causality as forms of perception; Will as Ding an sich; negation of Will) and Letter VII Zurich 23 Aug 1856 (renunciation / world's nothingness — A/renunciation lead, not B); On State and Religion (Ellis Prose Works vol. 4; Wahn/King — no clearer A/B locus); Wikipedia EN (P50 dual bio). P47 source_quality on S1–S6. Ruling W2: primary_system stays BELOW_THRESHOLD (CHRIST/BUDDH/IDEAL leads; Liszt letter strengthens BUDDH/IDEAL, does not fit a listed code). A stays BELOW_THRESHOLD (mixed Creator-reject vs divine Christ unchanged; Liszt/Röckel do not settle 2–3 vs 1). B 3 @0.5 single → 3 @0.7 corroborated, alt 4 (S2 Religion and Art + S4 Liszt 7 June 1855; S5 Röckel VI agrees; Schopenhauer/Kant named-alt-4 → 0.7 pattern; P48). mid_basin stays BELOW_THRESHOLD (A blocks). first_evidence_of_lio_type_views 1880 → 1855. Chart-moving NO (still unplotted: A BELOW). No fallacy_catalog. No figures/. Draft, not reviewed."}
@@ -102,7 +103,7 @@ worldview:
     - {code: IDEAL, reason: "Lead: the laws of Nature 'founded on our own power of perception, and bound inextricably with the functions of our brain' (p. 215), the idealism coded IDEAL in Schopenhauer's record; one conditional sentence is not enough for the code (ruling W2)."}
     - {code: ATHE, reason: "Rejected: he speaks of 'the truth ineffably divine' and calls Christ divine; he blames 'the ever louder \"Atheism\" of our day' on the Church's tracing of Christ back to the Jewish \"Creator of heaven and earth\" (p. 217); it is not his view."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Mixed: he rejects the transcendent 'Creator of heaven and earth' and praises the Greeks, who never thought of 'God' as a Person, yet calls the crucified Christ 'the quintessence of all pitying Love' and 'divine', and the beyond 'superhuman' and 'far above Nature' (S2, pp. 215–217). The 7 June 1855 letter to Liszt rejects a Catholic Deity who converts 'the enormous sufferings of existence into something fictitious' and prefers Buddhist Nirwana as 'the land of being no longer' (S4), which leans 2–3 / 4, but does not cancel the 1880 divine-Christ language. Named readings: 2–3 (Schopenhauerian divine without a creator-person) and 1 (Christ as a personal divine). Not enough for a value. On State and Religion (Ellis vol. 4) adds Wahn/King psychology, not a clearer A locus."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Re-read 2026-12-31 in the Ellis English (S2). Mixed: he rejects tracing the divine on the cross back to the Jewish 'Creator of heaven and earth', a wrathful God of Punishment, and he praises the Greeks, who never thought of 'God' as a Person, yet he calls the founder divine and the crucified figure 'the quintessence of all pitying Love', and the beyond 'far above Nature' (S2, pp. 215–217). The 7 June 1855 letter to Liszt rejects a Catholic Deity who converts 'the enormous sufferings of existence into something fictitious' (S4), which leans 2–3 / 4, but does not cancel the 1880 divine-Christ language. Named readings: 2–3 and 1. Not enough for a value."}
     B_cause:
       value: 3
       basis: written_profession
@@ -331,4 +332,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Unity of th
 ## Research log
 
 - 2026-10-19: Read Britannica (to Tristan) and Ellis's Religion and Art.
+- 2026-12-31: Re-read Religion and Art in the Ellis English. The Creator rejection and the divine-Christ language are both still there. A stays below the bar. He would not plot.
 - 2026-10-24: Deepen D1 — Liszt 7 June 1855 (Hueffer / Gutenberg #4234); Röckel Letters VI–VII (Sellar 1897 OCR); On State and Religion skim (Ellis Prose Works vol. 4); Wikipedia P50 dual bio. B 3 @0.5 → @0.7 corroborated; A/primary/mid stay BELOW. Chart-moving NO.

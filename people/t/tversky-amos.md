@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Michael Lewis in Vanity Fair, adapting The Undoing Project. Lewis says both Tversky and Kahneman were Jews in Israel who did not believe in God. That is Lewis's report, not a sentence of Tversky's. A moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Encyclopedia.com entry. A UNKNOWN: no sentence of his on God was read. A later writer's statement that he did not believe in God is reported speech and was not scored. B 3 at 0.5 from the judgment experiments (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -87,12 +88,12 @@ worldview:
     - {code: JUDA, reason: "The family and the country are not an adult confession. Not scored."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Encyclopedia.com entry. It does not say where God is, or that there is no God. Reported speech cannot score A on its own."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Michael Lewis says both men were Jews in Israel who did not believe in God. That is his report. No sentence of Tversky's was read that says where God is, or that there is no God.", note: "The biographer's word is the evidence, and it is not his sentence.", cites: [{source: S3, locator: "did not believe in God"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "heuristics"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30; P35 addendum). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the judgment experiments are B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the heuristics papers are read as an exceptionless account of judgment, B is 4. The entry does not say that, and the papers were not opened.", cites: [{source: S1, locator: "1974"}]}], rationale: "Leans LIO, from the work alone: the experiments treat judgment as following regular heuristics that sometimes err. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
   statements: []
   changes_over_life: []
   coder_notes: "Coder's call: A and the code stay unknown. A magazine report is not his sentence. Coder's call: B 3 at 0.5 from the work. He would not plot. P50 was lifted on 2026-12-06."
@@ -171,6 +172,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: secondary
+    kind: other
+    author: "Michael Lewis"
+    citation: "Lewis, Michael. 'How Two Trailblazing Psychologists Turned the World of Decision Science Upside Down.' Vanity Fair, 14 November 2016. Adapted from The Undoing Project. 'Both were Jews, in Israel, who did not believe in God.' https://www.vanityfair.com/news/2016/11/decision-science-daniel-kahneman-amos-tversky"
+    url: "https://www.vanityfair.com/news/2016/11/decision-science-daniel-kahneman-amos-tversky"
+    accessed: 2026-12-31
+    reliability_note: "A magazine adaptation of a biography. The disbelief line is Lewis's report. Not used to score A."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 # Amos Tversky
@@ -215,4 +226,5 @@ A sentence of his on God. The papers.
 
 ## Research log
 
+- 2026-12-31: Read Lewis in Vanity Fair. The disbelief line is his report. A moves to below the bar.
 - 2026-12-26: Read the Encyclopedia.com entry. A later magazine report that he did not believe in God was not scored.

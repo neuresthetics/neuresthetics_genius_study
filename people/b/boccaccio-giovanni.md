@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-12
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read book 1 of the Genealogy in a web text. The sentence that all things live and perish by fixed laws is inside a quotation from Claudian. His own line remains that the Fates were created with the nature of things. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from Bosco's Britannica article body. A 0 at 0.7 from the Genealogy proem: one God, never seen, creator of things visible and not, believed since boyhood. B below the bar: the order-of-causes sentences are marked as Cicero's and Boethius's. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -234,4 +235,5 @@ A sentence of his own on whether events never break an order. The year of the Ge
 
 ## Research log
 
+- 2026-12-31: Re-read book 1 in a web text. The fixed-laws sentence is Claudian's. B stays below the bar.
 - 2026-12-12: Read Bosco's Britannica article body, skipping the Top Questions, and book 1 of the Genealogy on Wikisource. Did not score the Cicero and Boethius quotations as his.

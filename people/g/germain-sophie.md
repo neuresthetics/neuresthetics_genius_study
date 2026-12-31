@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Wikisource Considérations. The Creator sentences say how the idea of an eternal Creator was formed, and they report the sentence that God's will is free. She does not confess a God and does not deny one. A stays below the bar. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from MacTutor and the signed Britannica article. In the Considérations she says necessity governs the world, and that what seemed contingent is recognized as necessary. B 4 at 0.7, alternative below the bar. The God sentences describe how the idea of God was formed. A stays below the bar. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -90,7 +91,7 @@ worldview:
     - {code: DEISM, reason: "Not stated."}
     - {code: CHRIST, reason: "Not stated in the pages read."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The essay says the idea of God was formed on the model of our intelligence, and it reports the sentence 'Dieu est nécessaire.' Those sentences describe how the idea arose. They do not place a God and do not deny one. A stays below the bar.", note: "The Creator sentences were the passages checked."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Re-read 2026-12-31. The essay says the Creator of the universe has not begun and will not end, as the limit the intelligence reached when it had no further model. It says the idea of God was formed on the model of our intelligence, and it reports 'Dieu est nécessaire; sa volonté est libre.' Those sentences describe how the idea arose, and they criticize free divine will for breaking the chain of necessity. They do not place a God and do not deny one. A stays below the bar.", note: "The Creator sentences were the passages checked."}
     B_cause: {value: 4, basis: written_profession, certainty: 0.7, support: single, cites: [{source: S3, locator: "la nécessité gouverne le monde"}], how_known: "Scored on the account of nature (P6). She is a scientist (P30): the elasticity work is a theory of physical surfaces. P40: a stated strict necessity that treats contingency as ignorance is B 4, at most 0.7, with BELOW_THRESHOLD as the named alternative. She says necessity governs the world, and that the distinction between contingent and necessary facts is the distinction between facts whose nature we do not know and facts whose nature we know. Certainty 0.7 because the text is a web transcription of the posthumous essay, and because the alternative is named.", alternatives: [{value: BELOW_THRESHOLD, note: "If 'la nécessité gouverne le monde' is only a hope about the progress of science, and not her account of events, B stays below the bar. She says the more one reflects, the more one recognizes that necessity governs the world.", cites: [{source: S3, locator: "Plus on réfléchit"}]}], rationale: "At the LIO pole: necessity governs the world, and what passed for contingent is recognized as necessary as the sciences advance. She treats a break in that order as something we have not yet understood."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was scored."}
     D_authority: {value: UNKNOWN, how_known: "The essay ranks the progress of the sciences. It does not rank revelation against observation in the sentences read."}
@@ -254,4 +255,5 @@ A sentence that confesses or denies God.
 
 ## Research log
 
+- 2026-12-31: Re-read the Wikisource Considérations. The Creator sentences still describe how the idea was formed. A stays below the bar. She would not plot.
 - 2026-12-26: Read MacTutor, the signed Britannica article, and the Wikisource Considérations. The necessity sentence scores B 4 at 0.7. The God sentences do not settle A. The chart image was not redrawn.

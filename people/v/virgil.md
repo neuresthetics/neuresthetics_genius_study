@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Catalepton 5 on Appendix Vergiliana. The speaker dismisses the rhetoricians and the Muses, seeks the learned sayings of Siro, and says he will free his life from all care. The poem names no god and places none. Authorship of the Appendix remains contested, and Britannica already treats many of those pieces as unlikely to be genuine. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #134, F4 rank 137). Checked Eclogues dedicatory/personal asides (S6: Ecl. 1 Tityrus 'deus' = patron/iuvenis, character speech P42; Ecl. 6.1–12 Varus dedicatory craft aside; Silenus cosmogony 6.31ff character, Lucretian echoes still P42). Ancient Vita Suetonius-Donatus (S4 Wilson-Okamura): §35 planned retirement 'ut reliqua vita tantum philosophiae vacaret' — philosophical interest, not school profession; Siro/Epicurus + Academy/Plato preference sits in interpolated grey block (sigma), carefully labeled not scored as own voice; Horsfall-style bio-allegory caveat noted. Non-poetic association: Philodemus On Vices books address Vergil with Varius, Plotius, Quintilius (SEP Philodemus S7) — circle address ≠ first-person EPICUR profession (membership/association ≠ code). Georgics didactic already read; Aeneid unused (P42). primary/A/B/mid stay BELOW_THRESHOLD. Still not plotted. P47 on S1–S7; P50 Wikipedia EN (S5) dual bio; parents Magia Polla / Magius-employee tradition named from Vita/Wikipedia. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z1 audit fixes (blind audit /workspace/genius_study_audit/gs_8813a47_Z1/run1/): statement kind relabelled from 'written profession (public)' to 'other' (poem's narrator; not scored). RQ-Z1-1 ruled (v8's call on the auditor's advice): the Georgics Jupiter lines are poetic myth, so A stays BELOW_THRESHOLD. No score changed."}
@@ -326,3 +327,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 - 2026-10-19: Read Britannica (Williams) and Georgics I, II and IV in The Latin Library's text.
 - 2026-10-24 (D1): Donatus Vita (S4); Wikipedia EN dual bio (S5); Eclogues 1 and 6 (S6); SEP Philodemus circle address (S7). Keep BELOW. Chart-moving NO. No fallacy_catalog; no figures/.
+- 2026-12-31: Read Catalepton 5. The poem seeks Siro and freedom from care, and places no god. A stays below the bar.

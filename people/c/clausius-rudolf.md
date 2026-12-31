@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 6
+  record_version: 7
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, fourth batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read his 13 December 1864 letter to Tyndall. He thanks Tyndall for standing godfather, and he says the christening took place on 23 October. That is a family rite. It does not say where God is. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #203/228, F 3, rank 216). Goals: firm B; seek any A; do not force plot. Read: Clausius 1865 ninth memoir English (Magie/Farber via Lemoyne Giunta; S4) — own-words 'The energy of the universe is constant' / 'The entropy of the universe strives toward a maximum'; Deutsche Biographie NDB Laue + ADB Reinganum (S5) — (evangelisch), Pfarrergeschlecht genealogy; Encyclopedia.com DSB (S6) — father Lutheran pastor; Bonn Rektoratsrede 1884 Über den Zusammenhang zwischen den großen Agentien der Natur (S7, OCR of scan) — physics of light/heat/electricity/ether only, no God/religion. B stays 3 @ 0.5 inference_from_work; support labelled corroborated (S1+S4; P48); alt 4 named (P35 — 1865 cosmic summary is working-science law statement, not a P16 law-and-exception / miracles claim). A stays UNKNOWN (P19): no first-person God/religion; evangelisch / Lutheran pastor line is heritage. primary_system UNKNOWN. mid UNKNOWN. Chart-moving NO. Heritage + childhood confession filled. P47 source_quality on S1–S7. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (fourth batch, RUNBOOK §1 order). Basics from Britannica and MacTutor. No writing of his on religion was found; his father was a pastor and school principal (MacTutor). primary_system BELOW_THRESHOLD (no candidate supported). B 4 at 0.5 from his working science (P6); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. No interview used. Not reviewed."}
@@ -102,7 +103,7 @@ worldview:
   candidate_codes_considered:
     - {code: CHRIST, reason: "Considered, not coded: no statement of his on religion was read; being brought up by a Lutheran pastor father / NDB evangelisch is upbringing and heritage, never a code (CODING_GUIDE §1; P19).", cites: [{source: S2, locator: "Biography, paragraph 1"}, {source: S5, locator: "evangelisch; Pfarrergeschlecht"}, {source: S6, locator: "Lutheran pastor"}]}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Nothing of his on God or the divine in S1–S7 (P19). Evangelisch / Lutheran parents are heritage, not A. Bonn rectorial address (S7) discusses Naturagentien only."}
+    A_locus: {value: UNKNOWN, how_known: "Nothing of his on God or the divine in S1–S7 (P19). Evangelisch / Lutheran parents are heritage, not A. Bonn rectorial address (S7) discusses Naturagentien only. The 1864 letter to Tyndall records a christening and a godfather. That is a family rite, not a locus (S8).", cites: [{source: S8, locator: "Taufe"}]}
     B_cause:
       value: 3
       basis: inference_from_work
@@ -264,6 +265,17 @@ sources:
     source_quality: "primary / own words"
     reliability_note: "Image PDF OCR'd (tesseract eng; 14 pages). Physics of light, heat, magnetism, electricity, ether — unity of Naturagentien. No God, religion, Schöpfung, or Kirche language found. Used as A-negative primary read, not to lift B."
     used_for: [worldview, institutions, lane_b]
+  - id: S8
+    type: primary
+    kind: letter
+    author: "Rudolf Clausius"
+    year: 1864
+    citation: "Clausius, Rudolf, to John Tyndall, Zürich, 13 December 1864. Epsilon: Tyndall Correspondence, Tyndall2192. 'Die Taufe hat, wie es festgesetzt war, am 23sten October stattgefunden.' https://epsilon.ac.uk/view/tyndall/letters/Tyndall2192"
+    url: "https://epsilon.ac.uk/view/tyndall/letters/Tyndall2192"
+    accessed: 2026-12-31
+    reliability_note: "His letter, with an English translation on the same page. Used for the christening. Not a locus."
+    source_quality: "primary / own words"
+    used_for: [worldview]
 ---
 
 # Rudolf Clausius
@@ -310,6 +322,7 @@ Everything in this section is Lane B: labeled belief, not a finding. Form partly
 
 ## Research log
 
+- 2026-12-31: Read the 1864 letter to Tyndall about the christening. A stays unknown.
 - 2026-10-24: Deepen D1. Primary 1865 (S4); Deutsche Biographie NDB/ADB (S5); Encyclopedia.com DSB (S6); Bonn Rektoratsrede OCR (S7). B support corroborated; A/primary/mid UNKNOWN; evangelisch heritage filled. Person-file-only local commit. No fallacy_catalog. No figures/.
 - 2026-10-08: P35 lens audit: B 4 → 3 @ 0.5, alt 4.
 - 2026-10-02: Britannica and MacTutor; stage-3 / span alignment.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA3)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Wikiquote's attributed page. The sentence beginning 'God suffers in the great multitudes' is attributed from Emily C. Pearson's 1871 book. Pearson's narrative puts speeches in his mouth. That is not his surviving voice (P42). A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #178, F 3, rank 189). Hunt: any documentary religion/nature statements. Read: Wikipedia EN dual bio (S4); Lehmann-Haupt Britannica fuller (S3); Deutsche Biographie NDB Ruppel + authority data katholisch / Franziskanerkirche burial (S5); Mainz city Gutenberg timeline baptism tradition St. Christoph / death 1468-02-03 / Franciscan burial (S6). Surviving record is legal/business (Helmasperger 1455 notarial instrument; Strasbourg suits) — no first-person diaries/letters on God or nature. Helmasperger opens with formulaic 'In Gottes Namen Amen' (notary Ulrich Helmasperger), not Gutenberg's theology (P42). Printing Bible / Cypriot indulgences / Psalter groundwork / later Aquinas Summa attributions = craft/client work, not personal profession (standing rule; P47–P50). Kapr Cusanus liturgical-motivation link is explicit hypothesis, not evidence. Catholicon 1460 colophon God-language not securely Gutenberg's own voice (authorship contested). P47 source_quality on S1–S6. P50 dual bio S1+S4. Heritage filled (late-medieval Latin Catholic Mainz; baptism tradition only). primary_system stays UNKNOWN (CHRIST lead only); A–E UNKNOWN; mid UNKNOWN; not plotted. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA3 audit fix (v8's call on the auditor's advice): alternative birth about 1400, age about 55. Signed Britannica article (Lehmann-Haupt) added as S3; only part of it was read and it did not confirm the Bible date in the body, so the span stays 0.5."}
@@ -93,7 +94,7 @@ worldview:
   candidate_codes_considered:
     - {code: CHRIST, reason: "Lead only: Bible/indulgence printing; archbishop pension; Franciscan burial; Deutsche Biographie 'katholisch'. Not opened as adult profession (standing rule; craft ≠ theology; no first-person)."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "No first-person statement on God/locus survives (P19). Legal/business documents and printed sacred texts do not supply locus (standing rule)."}
+    A_locus: {value: UNKNOWN, how_known: "No first-person statement on God/locus survives (P19). Legal/business documents and printed sacred texts do not supply locus (standing rule). The sentence 'God suffers in the great multitudes' is attributed from Pearson 1871, not from a surviving document of his (P42).", cites: [{source: S7, locator: "Attributed"}]}
     B_cause: {value: UNKNOWN, how_known: "An invention, not a theory of nature (P33); not a scientist (P30). No P16 nature-order statement read."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing first-hand read (P19)."}
     D_authority: {value: UNKNOWN, how_known: "Nothing first-hand read (P19)."}
@@ -218,6 +219,16 @@ sources:
     reliability_note: "Municipal chronological digest: baptism tradition St. Christoph; Helmasperger 1455; archbishop pension 1465; death 1468-02-03 Hof zum Algesheimer; Franciscan church burial; 1499 Gelthuß obituary trail."
     source_quality: "other"
     used_for: [basics, childhood, worldview, heritage, review]
+  - id: S7
+    type: tertiary
+    kind: other
+    author: "Wikiquote contributors"
+    citation: "Wikiquote. 'Johannes Gutenberg.' Attributed section. The sentence 'God suffers in the great multitudes' is cited to Emily C. Pearson, Gutenberg, and the Art of Printing (1871). https://en.wikiquote.org/wiki/Johannes_Gutenberg"
+    url: "https://en.wikiquote.org/wiki/Johannes_Gutenberg"
+    accessed: 2026-12-31
+    reliability_note: "A quotation list. The God sentence is marked attributed and sourced to an 1871 narrative. Not used to score an axis."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 ## Summary
@@ -261,5 +272,6 @@ Everything in this section is Lane B: labeled belief, not a finding. Craft inven
 ## Research log
 
 - 2026-10-24 (D1): Wikipedia EN (S4); Lehmann-Haupt Britannica re-read (S3); Deutsche Biographie NDB/authority (S5); Mainz timeline (S6). Silence confirmed. Heritage filled. Scores unchanged (UNKNOWN). Chart-moving NO. No fallacy_catalog; no figures/.
+- 2026-12-31: Read Wikiquote. The God sentence is attributed from Pearson 1871. A stays UNKNOWN.
 - 2026-10-19: AA3 audit fix (v8's call on the auditor's advice): alternative birth about 1400, age about 55. Signed Britannica article (Lehmann-Haupt) added as S3; only part of it was read and it did not confirm the Bible date in the body, so the span stays 0.5.
 - 2026-10-19: Read Britannica (students); signed Britannica (Lehmann-Haupt), partly.

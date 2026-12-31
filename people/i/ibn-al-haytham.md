@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA1; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Sabra's translation of the Optics. Book I says the eyes are two because of the mercy of the Artificer, and that the eye shows the wisdom of the Artificer. The same sentences also credit the foresight of nature. The Artificer is not placed. A moves from unknown to below the bar. He would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #172/228, F 3, rank 182). Goals: open A/primary if Optics or settled own words allow; do not force plot. Read Sabra Optics I–III English translation (S5, Monoskop PDF of Warburg 1989): Book I preface basmala 'In the Name of God the Compassionate and Merciful'; 'From God we derive support in all things'; methodological 'seek the truth and not to be swayed by opinion' (D lead). No prophet/Throne/Creator-locus doctrine (contrast al-Khwarizmi Algebra preface). Copyist colophon praise of God/Muhammad is the scribe Ahmad ibn Muhammad ibn Ja'far, not the Optics author. Attribution dispute unsettled (P42): Britannica still 'plausibly argued' two Ibn al-Haythams (optics mathematician vs Muhammad who wrote the autobiography) (S1); Sabra rejects Rashed as 'unfortunate' (S6 Encyclopedia.com DSB); Hogendijk notes Sabra vs Rashed open (S7). Autobiography youth religion claim NOT scored as Optics author's voice. primary UNKNOWN → BELOW_THRESHOLD (ISLAM lead from Optics basmala + Fatimid/Cairo setting; not ISLAM @0.5). A stays UNKNOWN (basmala off-point for locus). B stays 3 @0.5 alt 4 (P35); support labelled corroborated (S1+S5, P48). mid UNKNOWN. Not plotted. P47 on S1–S7. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA1 audit fixes: era certainty 0.7 -> 0.5 (P39, c. life dates; WEAKEN). Span set from Smith's critical edition, 'Sometime between 1028 and 1038' (S3, added), under RQ-Z9-N1: start 1028 (P12), span 1028–1038, age 63 (1028 − c. 965); v8's call on the auditor's advice. Coder note corrected: the 1011–1021 date (Tbakhi and Amr 2007) is not used. Still not plotted (A UNKNOWN)."}
@@ -85,7 +86,7 @@ worldview:
     - {code: ISLAM, reason: "Lead: Optics basmala and God-support formula (S5); Fatimid/Cairo Muslim setting (S1, S2). Too thin for ISLAM @0.5 without prophet/creed profession."}
     - {code: AGNOS, reason: "Disputed lead only: autobiography youth rejection of sectarian religions (S2 paraphrase; Sabra intro paraphrase of seeking 'one truth' closer to God then turning to Aristotle). Not scored while attribution remains unsettled (P42)."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Searched Optics I–III (Sabra translation, S5): basmala and 'From God we derive support in all things' are pious framing, off-point for locus (where God stands relative to the world); no Creator/Throne/transcendence doctrine like al-Khwarizmi's 'Lord of the Sublime Throne'. Autobiography not used (P42). Checked and off-point → UNKNOWN (P19)."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Re-read on 2026-12-31 in Sabra's translation. Book I says the two eyes are because of the mercy of the Artificer, and that the eye shows the wisdom of the Artificer, great be His glory. The same sentences also credit the foresight of nature and the way nature has arranged the instruments of sight. A named Artificer is not a stated place. The earlier basmala remains off-point. Autobiography not used (P42).", cites: [{source: S5, locator: "wisdom of the Artificer"}], note: "The Artificer is named and not located."}
     B_cause:
       value: 3
       basis: inference_from_work
@@ -99,7 +100,7 @@ worldview:
     C_ledger: {value: UNKNOWN, how_known: "Nothing in Optics I–III on afterlife or judgement (S5 searched)."}
     D_authority: {value: UNKNOWN, how_known: "Lead only (not scored): Optics preface 'seek the truth and not to be swayed by opinion' / criticizing premises (S5 I.1 §6). Methodological; does not alone score revelation vs observation."}
     E_scope: {value: UNKNOWN, how_known: "Scientist under P30; working optics alone does not score E without a statement (P19)."}
-  mid_basin: {value: UNKNOWN, how_known: "A_locus is UNKNOWN, so the P4 test cannot be applied (P19)."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A_locus is BELOW_THRESHOLD, so the P4 test cannot be applied (P19)."}
   statements:
     - text: "In the Name of God the Compassionate and Merciful"
       cites: [{source: S5, locator: "Book I opening (basmala); Book II opening"}]
@@ -110,6 +111,15 @@ worldview:
       verified_against: "scholarly edition"
       verified_on: 2026-10-24
       note: "Conventional Islamic basmala. Lead for ISLAM / heritage only; not scored for A or primary (contrast al-Khwarizmi's fuller prophet preface)."
+    - text: "The characterization of the eye by this property is one of the things that show the wisdom of the Artificer, great be His glory, the skilfulness of His work, and the successful and skilful manner in which nature has arranged the instruments of sight"
+      cites: [{source: S5, locator: "Book I, the Artificer sentence"}]
+      date: "1030"
+      context: "Sabra translation of the Optics, Book I, on the arrangement of the eye."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "The Artificer is named. The same sentence also credits nature. The locus is not stated."
     - text: "our aim in all that we make subject to inspection and review being to employ justice, not to follow prejudice, and to take care in all that we judge and criticize that we seek the truth and not to be swayed by opinion. … From God we derive support in all things."
       cites: [{source: S5, locator: "Book I, ch. 1 (Preface), §6"}]
       date: "1030"
@@ -246,7 +256,7 @@ sources:
 
 ## Summary
 
-Ibn al-Haytham (c. 965–c. 1040), mathematician and physicist [S1]. Deepen D1: primary BELOW_THRESHOLD (ISLAM lead); A UNKNOWN; B 3 (0.5, corroborated). Not plotted.
+Ibn al-Haytham (c. 965–c. 1040), mathematician and physicist [S1]. primary BELOW_THRESHOLD (ISLAM lead). A is below the bar: the Optics names the Artificer and also credits nature, and it does not say where the Artificer is [S5]. B 3 (0.5, corroborated). Not plotted.
 
 ## Life and work
 
@@ -262,7 +272,7 @@ Not read in settled own words.
 
 ## Adult working worldview
 
-Optics: basmala and God-support formula only — not enough for ISLAM or A [S5]. Autobiography attribution disputed — not scored [S1, S6, S7].
+Optics: basmala and God-support formula only — not enough for ISLAM [S5]. Book I names the Artificer and also credits nature. A stays below the bar [S5]. Autobiography attribution disputed — not scored [S1, S6, S7].
 
 ## Heritage (context only)
 
@@ -283,6 +293,7 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 
 ## Research log
 
+- 2026-12-31: Re-read Sabra's Optics translation. The Artificer sentences were found in Book I. A moves to below the bar. He would not plot.
 - 2026-10-24: Deepen D1. Sabra Optics I–III translation (S5); Britannica archive attribution; Sabra DSB via Encyclopedia.com (S6); Hogendijk controversy note (S7). Primary UNKNOWN→BELOW; A stays UNKNOWN; B support corroborated. No fallacy_catalog. No figures/.
 - 2026-10-19: AA1 audit fixes: era certainty 0.7 -> 0.5 (P39, c. life dates; WEAKEN). Span set from Smith's critical edition, 'Sometime between 1028 and 1038' (S3, added), under RQ-Z9-N1: start 1028 (P12), span 1028–1038, age 63 (1028 − c. 965); v8's call on the auditor's advice. Coder note corrected: the 1011–1021 date (Tbakhi and Amr 2007) is not used. Still not plotted (A UNKNOWN).
 - 2026-10-19: Read Britannica (Lorch); MacTutor; Smith's edition (preface).

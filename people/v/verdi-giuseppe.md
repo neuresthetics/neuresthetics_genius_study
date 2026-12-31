@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Archivio Ricordi transcription of the 27 December 1869 letter to Giulio Ricordi. He says he is not speaking of the religious character of Rossini's masses, and that on that point he is a bit of an atheist, while he believes in their musical worth. The phrase is limited by 'in questo.' It does not say where God is, or that there is no God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica Kids and the 1911 Britannica. The 27 December 1869 letter to Giulio Ricordi says that, on the religious character of Rossini's masses, he is a bit of an atheist. The phrase is limited to that point. A stays below the bar. B stays unknown. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -244,3 +245,4 @@ A letter that places God or denies God.
 ## Research log
 
 - 2026-12-26: Read Britannica Kids, the 1911 Britannica, and the 1869 letter in the Copialettere. The atheist phrase did not settle A. A sentence often given as his 1874 letter was found to be attributed to Giuseppina Strepponi. The chart image was not redrawn.
+- 2026-12-31: Re-read the Ricordi archive transcription of the 1869 letter. The atheist phrase stays limited to the masses. A stays below the bar.

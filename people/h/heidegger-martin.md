@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch U)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Richardson translation of the 1966 Spiegel interview. He says only a god can save us, and that thinking can prepare a readiness for the appearance of a god or for the absence of a god. The interview is after the 1927–1964 span, and the sentence does not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Batch V audit note (gs_982cb8e_V run 1, UF8 follow-up): S1 now cites all Britannica contributors, Arne D. Naess, Richard Wolin and Britannica Editors. No value changes."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch U (gs_59bb9fc_U run 1): HE4, the later essays and lectures listed as one body-of-work contribution (1946–1964; SEP for lasting, IEP for dates), span and working_years 1927 -> 1927–1964; note, the dates of the break with Catholicism (Britannica 1916–17, IEP 9 January 1919) in changes_over_life. No scored value changes."}
@@ -319,3 +320,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 - 2026-10-19: Read Britannica (to the Being and Time section), SEP and IEP. Primary texts behind Cloudflare or access-restricted.
 - 2026-10-24: Deepen D1. Read Wegmarken GA 9 (S5 PDF OCR): Phänomenologie und Theologie; Brief über den Humanismus; Φύσις essay checked for P16. Wikipedia EN dual bio (S6). A BELOW; B UNKNOWN→BELOW; D 2 @0.7. Chart-moving NO.
+- 2026-12-31: Re-read the Spiegel interview translation. Only a god can save us. After the span. A stays below the bar.

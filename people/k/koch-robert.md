@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA9)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Deutsche Biographie confession line and a later article that quotes Brock: religion never entered his life. Brock's book was not opened. The sentence is another person's report. A stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #202/228, F 3, rank 215). Goals: firm B; seek any A; do not force plot. Read: Koch 1882 Die Aetiologie der Tuberkulose English (Pinner/Pinner via German History Intersections; S6) — own-words complete proof of parasitic nature / causal connection of tubercle bacilli; Encyclopedia.com DSB Dolman (S8) — parents Lutherans; Deutsche Biographie NDB Kümmel (S9) — Konfession lutherisch; Wikipedia EN Personal life (S7) citing Brock 1988 p. 296 'Religion never entered his life' (secondary biographer characterization, not Koch own-words). Nobel lecture (S10) is prophylaxis/control, not B/A. B stays 3 @ 0.5 inference_from_work; support labelled corroborated (S1+S6; P48); alt 4 named (P35 working-science cap — no own statement on law-and-exception / miracles). A stays UNKNOWN (P19): no first-person God/religion statement; Brock/Wikipedia irreligious is secondary only; Lutheran is heritage. primary_system UNKNOWN. mid UNKNOWN. Chart-moving NO. Childhood parents + Lutheran heritage filled. P47 source_quality on S1–S10. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-20, by: "Grok Bot", summary: "AA10 audit fix: postulates item year stays UNKNOWN, with 1884 as the candidate only (catalogue record, paper not read)."}
@@ -327,3 +328,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No geometri
 - 2026-10-20: AA9 audit fixes: postulates candidate year 1884 (S4), span alternative 1876–1884; death 27 May 1910 at 0.7 (NobelPrize.org, S5); region of work Eastern Europe (Wollstein), alternative Western Europe.
 - 2026-10-20: AA10 audit fix: postulates item year stays UNKNOWN, with 1884 as the candidate only (catalogue record, paper not read).
 - 2026-10-20: Read Britannica (Stevenson, scholars edition) and the students edition.
+- 2026-12-31: Read the confession line and the Brock quotation on later pages. Brock was not opened. A stays unknown. He would not plot.

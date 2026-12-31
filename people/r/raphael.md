@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch J)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Shearman's transcription of the 21 April 1508 letter to Simone Ciarla. Raphael asks that God have mercy on the dead duke's soul, and says one must agree with the will of God. Those are conventional formulas. They name God and do not place God. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch J, order P32: F 5, rank 66). Basics from Britannica (Britannica Editors, unsigned; body through the Perugia years) and the School of Athens date from Britannica's Plato article (Meinwald). No worldview statement read. primary_system UNKNOWN; A, B, C, D, E UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Audit fixes (fallacy_catalog audit of 81b9098, run 1). mid_basin BELOW_THRESHOLD -> UNKNOWN (P19)."}
@@ -91,7 +92,7 @@ worldview:
     - {code: CHRIST, reason: "Lead only: Catholic milieu, papal patronage, formulaic 'ringratione Dio', deathbed confession/last rites (S4). Not scored — no own-word redeeming/personal God statement of Michelangelo type."}
     - {code: PLATO, reason: "Rejected: 'Neoplatonic ideal' is art-historical description of form (S1/S4), not his philosophical profession."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Sources read say nothing on locus of the divine (P19). Checked off-point: S5 'ringratione Dio' (conventional thanks); S6 'divinità di quegli animi antichi' / 'simile a Dio' (excellence/flattery metaphors); S7 'arcana Dei' (Petrarchan love); Vasari last rites (S4) = practice report, not A statement. Named alternative if a personal God profession appears in full Shearman REMS: A 0."}
+    A_locus: {value: UNKNOWN, how_known: "Sources read say nothing on locus of the divine (P19). Checked off-point: S5 'ringratione Dio' (conventional thanks); S6 'divinità di quegli animi antichi' / 'simile a Dio' (excellence/flattery metaphors); S7 'arcana Dei' (Petrarchan love); Vasari last rites (S4) = practice report, not A statement. Named alternative if a personal God profession appears in full Shearman REMS: A 0. On 2026-12-31 the 21 April 1508 letter (S9) asks God to have mercy on the duke's soul and says one must agree with the will of God. Those formulas name God and do not place God.", cites: [{source: S9, locator: "Dio abi misiricordia; volontà de Dio"}]}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30/P33). No statement of his own on nature's causal order (P16). Leo X letter on ruins and 'corso naturale' is about Rome's historical fate, not physical law. Vitruvius margin notes unread this pass."}
     C_ledger: {value: UNKNOWN, how_known: "Deathbed confession (S4 Vasari/Wikipedia) is practice report, not his ledger statement; no poem or letter on sin/grace of Michelangelo type."}
     D_authority: {value: UNKNOWN, how_known: "Not read."}
@@ -271,6 +272,17 @@ sources:
     source_quality: "scholarly edition or monograph"
     reliability_note: "EN translation excerpt via Wikiquote pointing to Hart & Hicks; used only to note Castiglione co-attribution and confirm opening lines. Full book unread."
     used_for: [worldview, collaborators]
+  - id: S9
+    type: primary
+    kind: letter
+    author: "Raphael"
+    year: 1508
+    citation: "Raphael to Simone Ciarla, 21 April 1508. Transcription by John Shearman, Raphael in Early Modern Sources (2003), as posted by the Italian Renaissance Document Site. https://irds-project.org/doc/191/113/"
+    url: "https://irds-project.org/doc/191/113/"
+    accessed: 2026-12-31
+    reliability_note: "Scholarly transcription of the letter. The mercy and will-of-God clauses are conventional. Not used to score A."
+    source_quality: "primary / own words"
+    used_for: [worldview]
 ---
 
 # Raphael
@@ -320,3 +332,4 @@ Geometric form present in the paintings and architecture [S1, S4]. No H1 circle 
 
 - 2026-10-15: Read Britannica (Editors) body through Perugia, and the Plato article for the School of Athens date.
 - 2026-10-24 (D1): Wikipedia EN dual bio; IRDS Shearman Simone letter #2490 and sonnet #2029; Wikisource Visconti Leo X letter; Wikiquote/Hart & Hicks attribution note; Britannica live Cloudflare-blocked (Wayback Top Questions). No fallacy_catalog.
+- 2026-12-31: Read the 21 April 1508 letter (S9). Conventional God formulas. A stays unknown.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read John Worrall's Oxford DNB life. Worrall says Lakatos was a convinced atheist. That is the biographer's sentence, not his. ATHE stays a candidate and is not scored. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Stanford Encyclopedia and MacTutor. A UNKNOWN: neither page gives a sentence of his on God. B UNKNOWN: the lasting work is philosophy of science, and no statement on physical events was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -82,11 +83,11 @@ worldview:
   primary_system: {value: UNKNOWN, how_known: "Checked the Stanford Encyclopedia and MacTutor. Neither gives a sentence of his on God."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
-    - {code: ATHE, reason: "Not stated on the pages used."}
+    - {code: ATHE, reason: "Worrall says he was a convinced atheist. That is not Lakatos's sentence. Not scored."}
     - {code: JUDA, reason: "The family of birth. Not an adult confession."}
     - {code: EMPIR, reason: "The philosophy of science is not by itself a worldview code."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Stanford Encyclopedia and MacTutor. Neither says where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Stanford Encyclopedia and MacTutor. Neither says where God is, or that there is no God. Worrall's DNB life calls him a convinced atheist. That is reported speech, not his sentence.", cites: [{source: S4, locator: "convinced atheist"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the lasting work is philosophy of science, not a theory of a physical system. No statement on whether events have exceptions was read. The papers were not opened."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -179,6 +180,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: secondary
+    kind: encyclopedia
+    author: "John Worrall"
+    citation: "Worrall, John. 'Lakatos, Imre [formerly Imré Lipsitz] (1922–1974).' Oxford Dictionary of National Biography. PDF at https://mathshistory.st-andrews.ac.uk/DNB/lakatos.pdf"
+    url: "https://mathshistory.st-andrews.ac.uk/DNB/lakatos.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A signed national biography. The atheist sentence is Worrall's. Not used to score an axis."
+    source_quality: "reference entry"
+    used_for: [worldview]
 ---
 
 # Imre Lakatos
@@ -224,3 +235,4 @@ A sentence of his on God. The methodology paper.
 ## Research log
 
 - 2026-12-26: Read the Stanford Encyclopedia entry and the MacTutor biography. Neither page gives a sentence on God.
+- 2026-12-31: Read Worrall's DNB life. The atheist sentence is the biographer's. A stays UNKNOWN.

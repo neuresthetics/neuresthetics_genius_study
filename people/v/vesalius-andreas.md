@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z3; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages and archive.org OCR of Fabrica 1543"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Garrison's note on the title Fabrica. He says Vesalius cites both Nature and God, the supreme maker of things, and does not settle which designer he means. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #142): opened Fabrica 1543 preface (English web translation + Latin IA OCR) and Book VI ch. 15 soul passage (Garrison English on vesaliusfabrica.com, Latin verified on IA OCR p. 594). Own voice: 'infinite Creator of things'; immortal soul as body's lodging/instrument (microcosm); 'summus rerum opifex Deus' (Book I); 'nostrae religionis' / abstains from locating types and seats of the soul to avoid faith/immortality censors. Still no clear A locus score — Creator/immortal-soul language is thin and he explicitly refuses soul-location dispute (P19). primary stays UNKNOWN (lead CHRIST, now with own-voice Catholic framing). A stays UNKNOWN. B stays 3 @0.5 alt 4 (P35/P16: preface is dissection/observation narrative, not explicit cause-order talk); support single→corroborated (S1+S3/S4). mid UNKNOWN; still not plotted. P47 source_quality; P50 Wikipedia EN (birth 31 Dec 1514 agrees with CE; death month June Britannica vs 15 Oct Wikipedia — noted). No figures/; no fallacy_catalog."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch Z3, order P32: F 3, rank 147). Source: Britannica (Marcel Florkin, signed). No own words on religion read; Catholic setting (Leuven, imperial court) and a pilgrimage to the Holy Sepulchre in 1564 are leads. A scientist (P30: anatomy from his own dissections). Span 1543 (Fabrica). primary_system UNKNOWN (lead CHRIST); A UNKNOWN; B 3 (0.5, alt 4); C, D, E UNKNOWN; mid_basin UNKNOWN. Not plotted (no A). Draft, not reviewed."}
@@ -86,7 +87,7 @@ worldview:
   candidate_codes_considered:
     - {code: CHRIST, reason: "Lead: Catholic setting, pilgrimage, 'our … religion', Creator and immortal-soul language (S1; S3–S7). Not coded: he abstains from soul doctrine and gives no developed creed."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Own voice names an 'infinite Creator', an immortal soul lodged in the body, and God as 'summus rerum opifex', but also refuses to locate types/seats of the soul (S3; S4; S7). Thin Creator/soul language plus explicit abstention — no clear A score (P19). Keep UNKNOWN."}
+    A_locus: {value: UNKNOWN, how_known: "Own voice names an 'infinite Creator', an immortal soul lodged in the body, and God as 'summus rerum opifex', but also refuses to locate types/seats of the soul (S3; S4; S7). Thin Creator/soul language plus explicit abstention — no clear A score (P19). Keep UNKNOWN. Garrison's note on the title, read on 2026-12-31, says he cites both Nature and God and avoids a consistent claim about the designer (S8).", cites: [{source: S8, locator: "Nature"}]}
     B_cause:
       value: 3
       basis: scholarly_reconstruction
@@ -283,6 +284,16 @@ sources:
     source_quality: "unofficial web copy"
     reliability_note: "Garrison New Fabrica translator; English soul/religion passage verified against S3 Latin OCR p. 594."
     used_for: [worldview, timing]
+  - id: S8
+    type: secondary
+    kind: other
+    author: "Daniel H. Garrison"
+    citation: "Garrison, Daniel H. 'The Name Fabrica.' The Fabric of the Human Body site. He says Vesalius cites both Nature and 'God, the supreme maker of things,' and avoids a consistent claim about the designer. https://www.vesaliusfabrica.com/en/original-fabrica/inside-the-fabrica/the-name-fabrica.html"
+    url: "https://www.vesaliusfabrica.com/en/original-fabrica/inside-the-fabrica/the-name-fabrica.html"
+    accessed: 2026-12-31
+    reliability_note: "The translator's commentary. Used to record that the designer is left unsettled. Not a new locus score."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 # Andreas Vesalius
@@ -329,4 +340,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Microcosm a
 ## Research log
 
 - 2026-10-19: Read Britannica (Florkin).
+- 2026-12-31: Read Garrison's note on the title Fabrica. A stays unknown.
 - 2026-10-24: Deepen D1 — Fabrica 1543 IA OCR; preface English (UW web); Garrison VI.15; Wikipedia; Catholic Encyclopedia. Codes unchanged.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch D)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Sue Prideaux's review of Jackie Wullschläger's Monet biography. The review says Monet didn't believe in God, and it quotes no sentence of his. A scholar's label without his own denial does not score A. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch D, order P32: F 5, rank 19). Basics and works from Britannica (Seitz), first part of the article only. No statement of his on religion, God or nature's order was read. Not a scientist. primary_system UNKNOWN; all axes UNKNOWN; mid_basin UNKNOWN. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #19, F5 rank 19). P47 source_quality on every source. Dual-sourced birth/death/baptism (S1 Britannica prior read + S3 Wikipedia EN + S4 Wildenstein Tome I OCR). Adult religion: no Monet letter denying God found (ARTIC Wildenstein letter PDFs 403); Blanche Hoschedé posthumous notes via Wildenstein IV n.1327 (S5) — civil burial wish, non-practice, family free to follow their religion (reported speech); Levine 1994 p.66 and Butler 2008 p.202 call him atheist without quoting him (S6, S7 via Wikipedia footnote sentences). Clemenceau «pas de noir pour Monet» is Clemenceau's funeral act, not Monet's creed (S5). primary_system BELOW_THRESHOLD (lead ATHE); A_locus BELOW_THRESHOLD (no own locus/denial; P38 needs published disbelief); B_cause UNKNOWN (not a scientist; nothing on law/exception, P16); C/D/E UNKNOWN; mid_basin UNKNOWN (B UNKNOWN takes precedence, P19). Chart: still unplotted. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -91,7 +92,7 @@ worldview:
     - {code: CHRIST, reason: "Rejected for adult working years: Catholic baptism 1841 is heritage; adult civil funeral and non-practice (reported) contradict practicing CHRIST."}
     - {code: AGNOS, reason: "No suspension-of-judgment language from Monet read; scholars use 'atheist', not 'agnostic'."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, note: "Scholarly 'atheist' labels and reported non-practice / civil burial speak to disbelief without locating God (in / above / as Nature) and without Monet's own published denial. Named reading: 4 (ATHE locus) if a letter or interview with explicit disbelief is opened; Joyce precedent (church/practice rejection without God-view → BELOW).", how_known: "BELOW_THRESHOLD under P19 (weak/indirect; reported speech and scholarly reconstruction)."}
+    A_locus: {value: BELOW_THRESHOLD, note: "Scholarly 'atheist' labels and reported non-practice / civil burial speak to disbelief without locating God (in / above / as Nature) and without Monet's own published denial. Named reading: 4 (ATHE locus) if a letter or interview with explicit disbelief is opened; Joyce precedent (church/practice rejection without God-view → BELOW). Prideaux's 2023 review of Wullschläger (S8) says Monet didn't believe in God and quotes no sentence of his.", how_known: "BELOW_THRESHOLD under P19 (weak/indirect; reported speech and scholarly reconstruction).", cites: [{source: S8, locator: "Monet didn't believe in God"}]}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P16). Researched: Britannica, Wikipedia, Wildenstein I/IV OCR — no statement of his about nature's causal order (law vs exception). Impressionist light/atmosphere painting is method, not a B claim."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing scored on reward or afterlife in the sources read."}
     D_authority: {value: UNKNOWN, how_known: "Nothing on revelation vs observation as authority (P19)."}
@@ -257,6 +258,16 @@ sources:
     reliability_note: "Scholarly monograph. Page not opened this pass; 'atheist Claude Monet' sentence known as quoted in the Wikipedia EN footnote citing Butler p.202."
     source_quality: "scholarly edition or monograph"
     used_for: [worldview]
+  - id: S8
+    type: secondary
+    kind: other
+    author: "Sue Prideaux"
+    citation: "Prideaux, Sue. Review of Monet: The Restless Vision, by Jackie Wullschläger. Literary Review, October 2023. https://literaryreview.co.uk/the-road-to-giverny"
+    url: "https://literaryreview.co.uk/the-road-to-giverny"
+    accessed: 2026-12-31
+    reliability_note: "Review of a biography. The sentence 'Monet didn't believe in God' is the reviewer's, with no Monet quotation. Not used to score A."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 # Claude Monet
@@ -305,3 +316,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Unclear. Do
 
 - 2026-10-15: Read Britannica (Seitz) through 'Early work'. The Met essay fetch timed out.
 - 2026-10-24: Deepen D1. Wikipedia EN full bio; Wildenstein Tome I and IV IA OCR; Levine/Butler sentences via wiki footnotes; ARTIC letter PDFs 403; Britannica live 403; Met 429. No fallacy_catalog (Jason).
+- 2026-12-31: Read Prideaux's review of Wullschläger. The disbelief sentence is the reviewer's. A stays below the bar.

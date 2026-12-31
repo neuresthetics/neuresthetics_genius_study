@@ -7,8 +7,9 @@ record:
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Godlee's printing of the 24 January 1855 letter to his father. Lister says success depends on himself, under the blessing of Almighty God in Christ Jesus. That is one private letter. A stays below the bar. B stays 3 at 0.5. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Cartwright's Britannica Kids article and Godlee's Lord Lister. The published sentence denies an antagonism between the Religion of Jesus Christ and any fact scientifically established. A stays below the bar: the sentence does not place God. B 3 at 0.5 from the antiseptic work (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -94,7 +95,7 @@ worldview:
     - {code: CLASS_THEISM, reason: "Against: he does not argue to God from the world by reason in the sentence read."}
     - {code: DEISM, reason: "Against: nothing read rejects revelation."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The letter names the Religion of Jesus Christ and does not say where God is, or that God is a person outside the world. Cartwright's line that he believed himself directed by God is the biographer's, not his sentence.", note: "The antagonism sentence is the evidence, and it does not place God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1910 letter names the Religion of Jesus Christ and does not say where God is. The 24 January 1855 letter to his father says success depends on himself, under the blessing of Almighty God in Christ Jesus. That would lean toward a God whose blessing stands over the work. It is one private letter, printed by Godlee. A single private letter stays below the bar unless a second document agrees or a scholar backs the reading. Godlee's own estimate, and the house-surgeon's letter, are not Lister's words. Cartwright's line that he believed himself directed by God is the biographer's.", note: "The 1855 blessing sentence is quoted. It does not clear the private-letter bar.", alternatives: [{value: 1, note: "If the 1855 letter is enough, or if the 1910 letter is read as agreeing with it, A is 1. One private letter is not enough, and the 1910 letter does not place God.", cites: [{source: S2, locator: "Almighty God in Christ Jesus"}]}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "microorganisms"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30): the lasting contribution is a result about wound infection by microorganisms. No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the germ account is read as an exceptionless account of those infections, B is 4. The article does not say that, and the papers were not opened.", cites: [{source: S1, locator: "Pasteur"}]}], rationale: "Leans LIO, from the work alone: wound infection is treated as a natural process that an antiseptic barrier can interrupt. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing read in his own words on reward or punishment of persons. Godlee's report of faith in a personal immortality is the biographer's."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.5, cites: [{source: S3, locator: "scientifically established"}], how_known: "One short letter. A scientific fact is not to be set against the religion, and the religion is not said to overrule the fact. Neither is given the last word over the other.", alternatives: [{value: 3, note: "If the sentence means science decides every question of fact and religion keeps no domain, D is 3. He keeps the religion beside the fact.", cites: [{source: S3, locator: "Religion of Jesus Christ"}]}], rationale: "D 2: the religion and the established fact are both kept, and neither is said to cancel the other."}
@@ -110,6 +111,15 @@ worldview:
       verified_against: "archive scan (OCR only)"
       verified_on: 2026-12-26
       note: "Read in the Internet Archive OCR of Tabrum and in the OCR of Godlee. The page images were not viewed. The popular sentence 'I am a believer in the fundamental doctrines of Christianity' was not in either OCR and was not used."
+    - text: "It is true it must depend entirely on myself (under the blessing, if I may humbly say so, of Almighty God in Christ Jesus) whether I succeed or not"
+      cites: [{source: S2, locator: "Royal Infirmary, 24 January 1855"}]
+      date: "1855-01-24"
+      context: "Letter to his father, printed by Godlee. The heading dates it from the Royal Infirmary, 24 January 1855, in the Quaker form 1st month."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "archive scan (OCR only)"
+      verified_on: 2026-12-31
+      note: "Godlee's OCR. The page image was not viewed. One private letter. A stays below the bar."
   changes_over_life:
     - {value: "Raised a Quaker. He joined the Scottish Episcopal Church at his marriage in 1856.", year: 1856, certainty: 0.7, cites: [{source: S1, locator: "1856"}], how_known: "Cartwright. The marriage is before the 1867 papers. The working code follows the later membership only as affiliation. The letter is the sentence used."}
   coder_notes: "Coder's call: A stays below the bar. Naming the Religion of Jesus Christ is not a locus. Coder's call: CHRIST at 0.5, not higher, because the sentence is short. Coder's call: B 3 at 0.5 from the work, not from a sentence. He would not plot. P50 was lifted on 2026-12-06."
@@ -164,10 +174,11 @@ review:
   data_quality_flags:
     - "The letter was read in two Internet Archive OCRs. Page images were not viewed."
     - "The sentence 'I am a believer in the fundamental doctrines of Christianity' is widely repeated and was not found in Tabrum or Godlee. It was not used."
-    - "Godlee says he treasured letters of faith. Those letters were not opened."
+    - "Godlee prints the 1855 letter. It is one private letter, so A stays below the bar."
+    - "The Heavenly Father sentence quoted in a 1918 review was not found in the Godlee OCR and was not used."
     - "The Lancet papers of 1867 were not opened."
   open_questions:
-    - "Open the fuller letters Godlee mentions. A sentence that places God could score A."
+    - "A second letter that places God, agreeing with the 1855 blessing sentence, could score A."
     - "Open the 1867 Lancet papers for a sentence on how wound infection runs."
 
 sources:
@@ -237,7 +248,7 @@ Both parents were Quakers. His father taught him the microscope [S1]. He decided
 
 ## Adult working worldview
 
-The letter keeps the Religion of Jesus Christ and an established scientific fact from being antagonists [S3]. It does not say where God is. A stays below the bar. The antiseptic work supports B 3 at 0.5, not a statement. He would not plot.
+The letter keeps the Religion of Jesus Christ and an established scientific fact from being antagonists [S3]. It does not say where God is. In 1855 he tells his father that success depends on himself, under the blessing of Almighty God in Christ Jesus [S2]. That is one private letter. A stays below the bar. The antiseptic work supports B 3 at 0.5, not a statement. He would not plot.
 
 ## Heritage (context only)
 
@@ -258,3 +269,4 @@ The fuller letters Godlee mentions. The 1867 Lancet papers.
 ## Research log
 
 - 2026-12-26: Read Cartwright's Britannica Kids article, the Internet Archive OCR of Godlee's Lord Lister, and the OCR of Tabrum's Religious Beliefs of Scientists. The popular "fundamental doctrines" sentence was not in those pages and was not used. The Lancet papers were not opened.
+- 2026-12-31: Re-read the Godlee OCR. The 24 January 1855 letter says success depends on himself, under the blessing of Almighty God in Christ Jesus. One private letter. A stays below the bar. The Heavenly Father sentence in the 1918 review was not found in that OCR. The chart image was not redrawn.

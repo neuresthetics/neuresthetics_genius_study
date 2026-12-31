@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-14)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-14
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Azande chapter in the web PDF. 'I believe in natural causation' is a sentence he says a Zande would not say. He explains the granary by termites and by people sitting under it, and he says we have no explanation of why the two chains coincided. He does not adopt that European account as his own rule for events. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Theories of Primitive Religion was opened in a web PDF. The natural-law sentence is about what the word supernatural conveys to us, contrasted with primitive usage. The believer and atheist sentences say a social study can proceed either way. B stays below the bar. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Nuer Religion was opened in an archive text. The sentences that God is the final explanation, and that rain and death are instruments of God, are his report of Nuer belief. They are not his account of how events go. B stays below the bar. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "The 1937 Azande book was opened in a web PDF. He says witches, as the Azande conceive them, cannot exist, and he describes an ordered world conforming to natural laws as a notion of educated Europeans, contrasted with Azande thought. He does not say that this is his account of how events go. B stays below the bar. Would not plot."}
@@ -308,4 +309,5 @@ Open *New Blackfriars*, 1973, pages 35-37. *Nuer Religion* was opened: the God s
 - 2026-12-14: Britannica Kids and Encyclopedia.com were read for the life and the 1937 and 1940 books. Lee's introduction was read for the 1973 quotations. The journal pages were not opened. The mysticism lecture in the same file was read far enough to see that the cause-and-effect sentence is about monist mystics, not his own claim. The Azande book and *The Nuer* were not opened.
 - 2026-12-26: The Azande book was read in a web PDF [S5]. Witches cannot exist, and the natural-laws sentence is framed as the European contrast. B stays below the bar. *The Nuer* was not opened.
 - 2026-12-26: *Nuer Religion* was read in an archive text [S6]. God as the final explanation is the Nuer account he reports. B stays below the bar. The chart image was not redrawn.
+- 2026-12-31: Re-read the Azande chapter. The natural-causation sentence is what a Zande would not say. He does not adopt it as his own rule. B stays below the bar.
 - 2026-12-26: *Theories of Primitive Religion* was read in a web PDF [S7]. The natural-law sentence contrasts our usage with primitive usage. The theist and atheist sentences are about method. B stays below the bar. The chart image was not redrawn.

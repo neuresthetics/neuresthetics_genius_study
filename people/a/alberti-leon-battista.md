@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read a web text of I libri della famiglia. A speaker says a liar grows less afraid of God, and that children should be filled with reverence and fear of God. The book is a dialogue among family speakers. The sentence is not scored as his own voice (P42). A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article by Joan Kelly-Gadol. A UNKNOWN: holy orders are an office, and no sentence of his on God was opened. B UNKNOWN: perspective is a method, and no statement on whether events have exceptions was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -91,7 +92,7 @@ worldview:
     - {code: CLASS_THEISM, reason: "Not stated on the page used."}
     - {code: DEISM, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not give a sentence of his that says where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids article. It does not give a sentence of his that says where God is, or that there is no God. I libri della famiglia has a speaker who says children should fear God. That is dialogue speech, not scored as his own voice (P42).", cites: [{source: S3, locator: "timore di Dio"}]}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: perspective is a method of drawing. No statement on whether events have exceptions was read. The books were not opened."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -174,6 +175,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: primary
+    kind: "published work by the subject"
+    author: "Leon Battista Alberti"
+    citation: "Alberti, Leon Battista. I libri della famiglia. Web text. https://www.filosofico.net/albertifamiglia4libri.htm"
+    url: "https://www.filosofico.net/albertifamiglia4libri.htm"
+    accessed: 2026-12-31
+    reliability_note: "A web text of the dialogue. The scholarly edition was not opened. Dialogue speech is not scored as his own voice (P42)."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Leon Battista Alberti
@@ -219,3 +230,4 @@ A sentence of his on God. De re aedificatoria.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article by Joan Kelly-Gadol. The books were not opened.
+- 2026-12-31: Read a web text of I libri della famiglia. The fear-of-God sentence is dialogue speech. A stays UNKNOWN.

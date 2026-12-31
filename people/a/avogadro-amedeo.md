@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the RSC Education feature and the Society of Catholic Scientists page. Both repeat the obituary line that he was religious without intolerance. That remains reported speech. The Museo Galileo digital library of his manuscripts did not yield readable text in this pass. A stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article by Noel G. Coley and the Encyclopedia.com article. A UNKNOWN: the obituary line that he was religious is reported speech. B 3 at 0.5 from the molecular hypothesis (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -84,7 +85,7 @@ worldview:
     - {code: ATHE, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica article and Encyclopedia.com. Neither quotes a sentence of his that says where God is, or that there is no God. The obituary line is reported speech."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica article, Encyclopedia.com, the RSC Education feature, and the Society of Catholic Scientists page. None quotes a sentence of his that says where God is, or that there is no God. The obituary line is reported speech. The digital manuscripts were not readable in this pass."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "1811"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the molecular hypothesis is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the hypothesis is read as an exceptionless account of gases, B is 4. The article does not say that.", cites: [{source: S1, locator: "equal volumes"}]}], rationale: "Leans LIO, from the work alone: equal volumes of gases are given one molecular count. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -144,9 +145,10 @@ review:
   data_quality_flags:
     - "Life facts rest mainly on one Britannica scholars article by Noel G. Coley."
     - "The 1811 paper was not opened."
-    - "The obituary line was read only as Encyclopedia.com reports it."
+    - "The obituary line was read as Encyclopedia.com, RSC Education, and the Society of Catholic Scientists report it."
+    - "The Museo Galileo digital library of the manuscripts did not yield readable text in this pass."
   open_questions:
-    - "A sentence of his on God. That could score A."
+    - "A sentence of his on God, including the religious manuscripts if they can be read. That could score A."
     - "The Gazzetta Piemontese obituary, opened, if a fuller wording is needed."
 
 sources:
@@ -224,4 +226,5 @@ A sentence of his on God. The 1811 paper, opened.
 
 ## Research log
 
+- 2026-12-31: Read the RSC Education feature and the Society of Catholic Scientists page. Both repeat the obituary. The digital manuscripts were not readable. A stays unknown.
 - 2026-12-26: Read the Britannica Kids scholars article and the Encyclopedia.com article. The 1811 paper was not opened.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Otherworldly Conversations in a web PDF of the Reader. The sentence that God did not interfere, and that God became identified with the laws of nature, sits in her account of a nineteenth-century settlement. She does not say that this is her rule for events. B stays unknown. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Encyclopedia.com and the European Graduate School biography. A 4 at 0.7 from the 1999 interview: she says she is a committed atheist. B UNKNOWN: no sentence on whether physical events have exceptions was read. mid_basin false because A is 4. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Otherworldly Conversations opened in the 2004 Reader. The sentence that God did not interfere sits in a report of a nineteenth-century settlement and quotes Robert Young. B stays unknown. Would not plot."}
 
@@ -254,4 +255,5 @@ A sentence on physical events. The 1985 essay.
 ## Research log
 
 - 2026-12-26: Read Encyclopedia.com, the European Graduate School biography, and the 1999 interview in a web PDF. The cyborg essay was not opened.
+- 2026-12-31: Re-read Otherworldly Conversations. The laws-of-nature sentence reports a nineteenth-century settlement. B stays unknown.
 - 2026-12-26: Read Otherworldly Conversations in a web PDF of The Haraway Reader. The uniformity passage was not scored as her account of events. B stays unknown.

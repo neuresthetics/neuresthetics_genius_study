@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 6
+  record_version: 7
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch B)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read secondary pages that repeat the deathbed Pascal wager and the sentence that there probably has to be a God. Macrae was not opened. The lines remain other people's reports, and the deathbed turn is not the adult working locus. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (stage 3 batch B). Basics from MacTutor. Religion from a colleague's recollection, Seeger, 'Von Neumann, Jewish Catholic' (PSCF 40, 1988): nominal Catholic after his first marriage and Catholic instruction in his last illness. No statement of his own on religion was read, and no recorded interview of him on religion was found (the P8 interview route is unavailable). primary_system BELOW_THRESHOLD. B 4 (0.5) from working science; A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. All scores are drafts for v8's review. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit fix, stage 3 batch B (two blind runs at 3db6511). #352: full_name now follows MacTutor ('born János von Neumann'); the earlier 'born János Neumann' is kept only as a marked inference from the 1913 title. Not reviewed."}
@@ -312,6 +313,7 @@ Everything in this section is Lane B: labeled belief, not a finding. Form presen
 
 - 2026-10-02: Read MacTutor and Seeger (1988, via the fetch tool; direct download blocked). Searched for recorded interviews of von Neumann on religion: none found. The 'probably has to be a God' and wager quotes were seen only in secondary pages and not used.
 - 2026-10-02 (v8 method rulings): Reopened Seeger (fetch tool) for the 1947 quotation and the nature remark; MacTutor rechecked for any remark on natural law (none).
+- 2026-12-31: Read secondary repeats of the deathbed lines. Macrae was not opened. A stays below the bar. He would not plot.
 - 2026-10-02 (stage 3 rulings P14–P28): Reopened MacTutor (Lutheran Gymnasium, Fekete, marriage, ordinals) and Seeger (paragraphs 2–3: Fejér, marriage) for the P21 and P25 checks.
 - 2026-10-02 (lens run 1): Reopened MacTutor (Fekete, 1921–22) and Seeger (paragraph 2, Fejér) for the tutor note.
 - 2026-10-24 (deepen D1, queue #47): Read Britannica Poundstone (S4); Nicholas brother memoir §6.3–§6.4 via OCR (S5); *The Mathematician* 1947 full essay (S6; MacTutor Extras Parts 1–2 + PDF); Bochner NAS memoir 1958 (S7; Wayback/NAS PDF). Macrae and Heims remain lending/403 blockers. No fallacy audit.

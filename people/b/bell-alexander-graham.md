@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch C)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-08
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Brantford Expositor transcription of the 17 January 1876 letter. He still says he holds no theories or beliefs, that on death, immortality, and salvation he knows nothing, and that beliefs belong between a man and his Maker. Maker is named and not placed. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: religious_heritage_by_birth / baptism / catechism / family_religion TODO→UNKNOWN (no household denomination; Baptist minister was a family friend, not family religion). Chart-moving NO."}
     - {date: 2026-10-23, by: "Grok Bot", summary: "Deepen pass D1 (queue #7). P47 source_quality on every source. Primary upgrade: 17 January 1876 letter found as LOC magbell.03500103 (S4 retargeted); page images (service/mss/magbell/035/03500103/0001–0005.jpg) read and match the Brantford Expositor transcription (Maker; Immortality/Salvation suspension; practical religion). New S6 Discovery and Invention (Nat. Geographic June 1914 / LOC magbell.37500401 pamphlet) checked for B: observation method and specific physical regularities (sound in water), no statement of lawful order or exception → B stays UNKNOWN (P16, P33 inventor). A stays BELOW_THRESHOLD (P38/P20): Maker named, no place/deny of personal intervening God; 1901 Unitarian Agnostic + suspension. C/D statements verified_against primary facsimile. worldview_during_major_work certainty 0.5 → 0.7 after primary check. Chart: still unplotted (A BELOW, B UNKNOWN). No fallacy_catalog (Jason 2026-10-23). Draft, not reviewed."}
@@ -319,3 +320,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form absent
 
 - 2026-10-08: Read Britannica (Hochfelder), DCB (Surtees), the LOC TEI transcription of the 12 March 1901 letter, and the Brantford Expositor transcription of the 17 January 1876 letter. loc.gov viewer pages were blocked or timed out.
 - 2026-10-23: Deepen D1 (queue #7). Found 1876 letter as LOC magbell.03500103; read page images; closed P26. Read Discovery and Invention 1914 (S6) for B — negative. P47 labels. A stays BELOW (P38); B stays UNKNOWN. No fallacy_catalog (Jason 2026-10-23).
+- 2026-12-31: Re-read the Brantford Expositor transcription of the 1876 letter. The Maker sentence is still there. A stays below the bar.

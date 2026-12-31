@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z8; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Michael Kube's 2009 essay, which quotes the 29 October 1818 letter on local priests and a Lueg-Pass letter addressing Christ and the great God. The priest letter is about clergy. The Lueg-Pass sentence names a great God and does not say where God is. Both were read in Kube's quotation, not in the Deutsch edition. Walcher's 'Credo in unum Deum. Du nicht' is a friend's joke, reported speech. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #161, F3 rank 169). Hunt: Deutsch 1914 page images of no. 593 pp. 264–265 (Allmächtige / Frömmigkeit / Andacht confirmed; S2 verified_against page image); lost diary March 1824 nos. 469–472 (Glaube/Verstand epistemic; Fantasie vs Aufklärung; not locus, not P16 nature); Mein Traum 3 July 1822 no. 330 (allegory); Savile EN Letters 1928 (S4) cross-check; Wikipedia EN S5 baptism (P50 dual-bio with S1 parish/court chapel); Moon 2013 D.M. and Harnoncourt NPR skimmed as contested secondary — no clean §3 scholar backing to lift CHRIST/A from the one private letter. primary_system stays BELOW_THRESHOLD (lead CHRIST); A stays BELOW_THRESHOLD; B stays UNKNOWN (diary faith ≠ cause-order); mid BELOW; not plotted. Span still 1814; 1825 letter after span, counts under P31 (no changes_over_life). Mass 'Et unam sanctam' omission remains P16 work not profession. P47 source_quality on S1–S5. No fallacy_catalog; figures/ untouched. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z8 audit fixes (v8's calls on the auditor's advice). CHRIST 0.5 -> BELOW_THRESHOLD, lead CHRIST: one private letter, no backing scholar found (§3). S2 verified_against 'primary facsimile' -> 'scholarly edition' (Deutsch 1914 edited text). Symphony No. 9 (1828) had no in-life premiere or publication and no lasting source, so it moves to major_works (year UNKNOWN); span 1814–1828 -> 1814 (latest supported lasting work, Gretchen am Spinnrade). Age 17 unchanged. Not plotted."}
@@ -89,7 +90,7 @@ worldview:
     - {code: CHRIST, reason: "Lead: devotion in one private letter; Catholic heritage and masses; no clean §3 scholar backing after D1."}
     - {code: DEISM, reason: "Not supported: no statement against revelation read."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "'der Allmächtige sei gepriesen' (S2, page image) is a set phrase of thanks for health; Frömmigkeit/Andacht concerns composing a Marian hymn when involuntarily overcome — artistic devotion, no locus view stated (P20). Diary Glaube (1824) is epistemic, not where God is."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "'der Allmächtige sei gepriesen' (S2, page image) is a set phrase of thanks for health; Frömmigkeit/Andacht concerns composing a Marian hymn when involuntarily overcome — artistic devotion, no locus view stated (P20). Diary Glaube (1824) is epistemic, not where God is. The Lueg-Pass letter, read in Kube's quotation (S6), addresses Christ and names the great God. It does not say where God is. The Deutsch edition of that letter was not opened."}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30). Diary Glaube/Verstand and anti-Aufklärung Fantasie praise are about belief and imagination, not nature's causal order (P16). No cause-order statement read."}
     C_ledger: {value: UNKNOWN, how_known: "Not read."}
     D_authority: {value: UNKNOWN, how_known: "Not read."}
@@ -123,8 +124,17 @@ worldview:
       verified_against: "scholarly edition"
       verified_on: 2026-10-24
       note: "Not scored: allegory, not worldview code evidence."
+    - text: "Du herrlicher Christus, zu wie viel Schandthaten mußt du dein Bild herleihen. Du selbst das gräßlichste Denkmal der menschlichen Verworfenheit, da stellen sie dein Bild auf, als wollten sie sagen: Seht! die vollendetste Schöpfung des großen Gottes haben wir mit frechen Füßen zertreten"
+      cites: [{source: S6, locator: "Lueg-Pass"}]
+      date: "1825"
+      context: "Travel letter describing the Lueg Pass, quoted by Michael Kube. He is writing about a chapel and a cross set up after fighting in 1809."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "Read in Kube's essay. The Deutsch edition was not opened. Names a great God. Does not say where God is. Not used to score A."
   changes_over_life: []
-  coder_notes: "D1 done: Deutsch 1914 page image of no. 593; 1824 diary and Mein Traum read (S2/S4); Wikipedia baptism (S5). Mass 'Et unam sanctam' omission remains work not profession (P16). Contested secondary (Moon 2013; Harnoncourt NPR) does not lift CHRIST/A under §3. Do not force plot without B."
+  coder_notes: "D1 done: Deutsch 1914 page image of no. 593; 1824 diary and Mein Traum read (S2/S4); Wikipedia baptism (S5). 2026-12-31: Kube quotations of the 1818 priest letter and the Lueg-Pass letter. A stays below the bar. Mass 'Et unam sanctam' omission remains work not profession (P16). Contested secondary (Moon 2013; Harnoncourt NPR) does not lift CHRIST/A under §3. Do not force plot without B."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -227,6 +237,16 @@ sources:
     source_quality: "reference entry"
     reliability_note: "P50 dual-bio with Britannica (S1) for baptism / Catholic heritage only. Not used for worldview scores."
     used_for: [basics, childhood, heritage]
+  - id: S6
+    type: secondary
+    kind: other
+    author: "Michael Kube"
+    citation: "Kube, Michael. 'Schwieriger Glaube. Franz Schubert und die Kirchenmusik.' Magazin der Gesellschaft der Musikfreunde in Wien, April 2009. Quotations of the 29 October 1818 letter and the Lueg-Pass letter. https://docslib.org/doc/11643268/schwieriger-glaube"
+    url: "https://docslib.org/doc/11643268/schwieriger-glaube"
+    accessed: 2026-12-31
+    reliability_note: "A signed essay by an editor of the Neue Schubert-Ausgabe. The letters were read in his quotations. The Deutsch edition of those two letters was not opened. Not used to score an axis."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 ## Summary
@@ -269,3 +289,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 
 - 2026-10-19: Read Britannica (Brown); Deutsch 1914 no. 593 (OCR).
 - 2026-10-24 (D1): Deutsch 1914 page images of no. 593; diary nos. 469–472; Mein Traum no. 330; Savile 1928 EN; Wikipedia baptism; Moon 2013 / Harnoncourt NPR skimmed (not scored). Scores unchanged. Chart-moving NO.
+- 2026-12-31: Read Kube's quotations of the 1818 priest letter and the Lueg-Pass letter. A stays below the bar.

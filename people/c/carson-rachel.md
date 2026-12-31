@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA9; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Living on Earth transcript of the 1 February 1958 letter. The stream of life in whatever course God had appointed is still a broadcast reading, and the print edition was not opened. The 'denied formal religion' letter remains undated: Goodreads refused the page, and the book was not opened. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4 labels filled from the unmerged drafts. Shape fix only: source kinds and qualities mapped onto the allowlists; statements use allowed kind and verified_against; changes_over_life uses value; PROT is not a system so the lead stays on CHRIST; first_evidence is UNKNOWN because no axis is scored at 3 or 4 (P27). LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #200/228, F 3, rank 213). Goals: letters/essays own words on God/nature; leave B per RQ-AA9-1 unless new warrant; do not force plot. Nature writing alone does not force pantheism/A. Read: 1954 Theta Sigma Phi address 'The Real World Around Us' / Exceeding Beauty (AWPC full text + Lost Woods excerpt via Bron Taylor PDF) — natural beauty as spiritual development; 'part of the whole stream of life'; 'mysterious spark of life was added'; Jefferies lines as 'creed I have lived by'. Always, Rachel letter 1 Feb 1958 (LOE transcript) — 'stream of life' in 'whatever course that God had appointed'; genesis of Silent Spring. Silent Spring closing (1962) — 'control of nature' phrase 'conceived in arrogance'. Always, Rachel (Goodreads quote; day undated this pass) — 'denied formal religion too much' yet reaches for 'God help me'. Wikipedia EN (P50 dual bio). PCUSA Historical Society (heritage: United Presbyterian family; maternal grandfather minister; not known to attend church as adult — secondary). Honor RQ-AA9-1: B stays UNKNOWN (Silent Spring public synthesis; no new P16 warrant). primary_system UNKNOWN → BELOW_THRESHOLD (leads PROT/CHRIST, nature-spirituality; denied formal religion; nature writing ≠ PANT). A UNKNOWN → BELOW_THRESHOLD (A 0–1 spark/God-language vs A 4 stream-of-life/earth-origins; neither ≥0.5). mid UNKNOWN → BELOW. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-20, by: "Grok Bot", summary: "AA9 audit fixes: not a scientist for B under RQ-AA9-1 (B UNKNOWN, alternative B 3 at 0.5); National Book Award 1952 at 0.7 (National Book Foundation, S3)."}
@@ -111,7 +112,7 @@ worldview:
       kind: "private letter"
       verified_against: "secondary quotation"
       verified_on: 2026-10-24
-      note: "Broadcast reading of the published letters. The print edition of Always, Rachel was not checked."
+      note: "Broadcast reading of the published letters. Re-read 2026-12-31. The print edition of Always, Rachel was not checked."
     - text: "I'm not being cynical, dear. I only wish I could get the same comfort. I fear I have denied formal religion too much, for when the time has come when I feel the need for saying 'God help me, God give me strength, God help him, God help her,' the thought always comes 'You've been too independent too long to have the affrontery to expect God to listen now.' … And yet when I do read some expression of faith that might help, I want to snatch at it."
       cites: [{source: S7, locator: "Always, Rachel (quoted; day/month not verified this pass)"}]
       axes: [A_locus, D_authority]
@@ -319,5 +320,6 @@ Everything in this section is Lane B: labeled belief, not a finding. Geometric f
 ## Research log
 
 - 2026-10-24: Deepen D1 — 1954 address (AWPC); Always Rachel 1958 (LOE) + undated God-help quote (Goodreads); Silent Spring closing (Bron Taylor PDF); Wikipedia EN; PCUSA heritage. P47 on S1–S9. primary/A UNKNOWN → BELOW_THRESHOLD; B stays UNKNOWN (RQ-AA9-1). Chart-moving NO. No fallacy_catalog. No figures/.
+- 2026-12-31: Re-read the LOE transcript of the 1958 letter. The God-help letter is still undated. A stays below the bar.
 - 2026-10-20: AA9 audit fixes: not a scientist for B under RQ-AA9-1 (B UNKNOWN, alternative B 3 at 0.5); National Book Award 1952 at 0.7 (National Book Foundation, S3).
 - 2026-10-19: Read Britannica (scholars edition).

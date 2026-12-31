@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Thomas Howard's Cambridge chapter, which quotes a letter to Friedrich von Preen of 7 July 1878: he studied theology and then found he did not have the faith required for the pulpit, and transferred to history. The letter was not opened. Lack of pulpit faith is not a place for God and not a denial of God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. A BELOW_THRESHOLD: Britannica says he abandoned the explicit profession of Christian faith and avoided clarifying his religious position. That is the article's account, not a sentence of his. B UNKNOWN. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -88,13 +89,22 @@ worldview:
     - {code: PANT, reason: "The article's description. Not his sentence. Not scored."}
     - {code: ATHE, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Britannica says he abandoned the explicit profession of Christian faith and avoided clarifying his religious position. No sentence of his that places God, or that denies a God, was opened. The evidence stays below the bar.", note: "The article's pantheism line was the passage checked."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Britannica says he abandoned the explicit profession of Christian faith and avoided clarifying his religious position. Howard quotes a letter of 7 July 1878 in which he says he did not have the faith required for the pulpit (S3). That is not a place for God and not a denial of God. The letter was not opened. The evidence stays below the bar.", note: "The article's pantheism line, and Howard's quotation of the Preen letter, were the passages checked."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is a historian, not a scientist under P30. No sentence of his on whether events have exceptions was read. The Renaissance book was not opened."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7)."}
   mid_basin: {value: UNKNOWN, how_known: "B is UNKNOWN, so the test cannot be applied (P19).", note: "A stays below the bar. He would not plot."}
-  statements: []
+  statements:
+    - text: "Once upon a time I studied theology … with the greatest interest, and then found I did not have the faith required for the pulpit, and thereupon transferred over to history."
+      cites: [{source: S3, locator: "Letter to Friedrich von Preen, 7 July 1878"}]
+      date: "1878-07-07"
+      context: "Quoted by Thomas Howard as the letter to Friedrich von Preen. After the 1853-1860 span. No change of view inside the span is documented from this quotation. The letter edition was not opened."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "Secondary quotation. Lack of faith for the pulpit does not place God or deny God."
   changes_over_life:
     - {value: "Britannica says that after a prolonged crisis he abandoned divinity, together with the explicit profession of Christian faith.", certainty: 0.7, cites: [{source: S1, locator: "prolonged crisis"}], how_known: "The Britannica article. The crisis is placed before the Berlin years."}
   coder_notes: "Coder's call: A stays below the bar. The pantheism line is the article's. Coder's call: B stays unknown. He would not plot. P50 was lifted on 2026-12-06."
@@ -146,7 +156,7 @@ review:
   controversies: []
   data_quality_flags:
     - "Life facts rest on the Britannica Kids scholars article."
-    - "No sentence of his on religion was opened."
+    - "The Preen letter was seen only in Howard's quotation."
     - "The Renaissance book was not opened."
   open_questions:
     - "A letter of his on religion, opened. That could score A."
@@ -172,6 +182,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: secondary
+    kind: "book chapter"
+    author: "Thomas Albert Howard"
+    year: 1999
+    citation: "Howard, Thomas Albert. 'Basel, Burckhardt, and de Wette.' Religion and the Rise of Historicism. Cambridge University Press, 1999, pp. 110-136. Cambridge Core page quoting the letter to Friedrich von Preen, 7 July 1878. https://doi.org/10.1017/cbo9780511528866.005"
+    url: "https://doi.org/10.1017/cbo9780511528866.005"
+    accessed: 2026-12-31
+    reliability_note: "Cambridge chapter page. The opening quotation of the Preen letter was read. The letter edition was not opened. Used as a secondary quotation."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Jacob Burckhardt
@@ -196,7 +217,7 @@ A Protestant clerical family, Basel, and Berlin [S1].
 
 ## Adult working worldview
 
-No sentence of his on God was opened. A stays below the bar. B is unknown. He would not plot.
+Howard quotes a letter of 1878 in which he says he did not have the faith required for the pulpit [S3]. That does not place God. A stays below the bar. B is unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -217,3 +238,4 @@ A letter of his on religion.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article. The letters were not opened.
+- 2026-12-31: Read Howard's quotation of the 1878 letter to Preen. Pulpit faith is refused. A stays below the bar.

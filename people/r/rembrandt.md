@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch K)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Wheelock's Leiden Collection essay. It still says Rembrandt's own religious views are not known. The family Remonstrant lean is heritage. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch K, order P32: F 5, rank 67). Basics from Britannica (Ernst van de Wetering), signed body through 'Early years' only; Top Questions not cited. No worldview statement read. primary_system UNKNOWN; A, B, C, D, E UNKNOWN; mid_basin UNKNOWN (P19). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #66, F5 rank 67). Needs: A UNKNOWN; B UNKNOWN; 1 source. Dual bio Wikipedia EN (S3) + retained Britannica van de Wetering (S1; live Cloudflare-blocked; Wayback TOC/early body). Primary: only surviving letters — to Constantijn Huygens c.1636–39 (S4 Hofstede de Groot / Binstock EN; S5 Wikiquote Dutch of 12 Jan 1639) — conventional closings ('commend… to God', 'blessing of salvation') and art goal 'meeste ende… naetuereelste beweechgelickheijt' (greatest and most natural movement) = pictorial emotion/motion, not nature's causal order (P16). Wheelock Leiden Collection (S6): family Remonstrant lean; 'Rembrandt's own religious views are not known'. Mother Catholic / father Dutch Reformed (S3). Biblical history pieces ≠ avowed belief. A stays UNKNOWN (God closings off-point; P19); B stays UNKNOWN (P16). primary_system UNKNOWN (CHRIST/Reformed heritage lead only). mid_basin UNKNOWN. Working years 1632–1669 @0.7. P47 on S1–S6. Chart-moving NO. Thin-source caution — no overclaim. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -305,3 +306,4 @@ Pictorial form partly present (chiaroscuro, group composition) [S1, S3]. No H1 c
 
 - 2026-10-15: Read Britannica (van de Wetering) opening and 'Early years'.
 - 2026-10-24 (D1): Wikipedia EN dual bio; Huygens letters (Binstock/Hofstede de Groot PDF + Wikiquote Dutch); Wheelock Leiden Collection essay; Britannica live Cloudflare-blocked. No fallacy_catalog.
+- 2026-12-31: Re-read Wheelock's essay PDF. Religious views still not known. A stays unknown.

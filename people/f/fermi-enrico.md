@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 8
+  record_version: 9
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, second batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Umbrian farmer piece on Inters.org and DISF. DISF says the testimony is attributed to Fermi by M. Micheli in 1979. The farmer's line that some say God does not exist, and the sentence that the light of God descended in the farmer's heart, are not used as Fermi's own locus. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (second batch, RUNBOOK §1 order). Basics, contribution and childhood from Britannica (Badash), MacTutor and the Nobel biography. No writing by Fermi on religion was found; Laura Fermi's Atoms in the Family (p. 52, the usual source for 'agnostic') is lending-only on archive.org and was not read. primary_system BELOW_THRESHOLD (AGNOS candidate, stub). B_cause 4 at 0.5 from his working science (P6); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit, batch 2 (finding #32): region_of_work locator now paragraphs 2–5, since Florence is in Nobel paragraph 2. Value and certainty unchanged. Not reviewed."}
@@ -293,3 +294,4 @@ Everything in this section is Lane B: labeled belief, not a finding. A practical
 
 - 2026-10-02: Read Britannica (Badash), MacTutor and the Nobel biography. Searched for Fermi on religion; the agnostic claim traces (via Wikipedia's footnote) to Laura Fermi, Atoms in the Family, p. 52; archive.org copies are lending-only. Nothing quoted on religion.
 - 2026-10-24 (D1): Read Segrè DSB PDF (MacTutor mirror) and Fermi's 1938 Nobel lecture PDF. Segrè supplies baptism + "fundamentally an agnostic". Laura Fermi still lending-only (401 on IA OCR). P47 labels; B support corroborated; AGNOS @ 0.5; A BELOW_THRESHOLD (P20). No fallacy_catalog.
+- 2026-12-31: Read the Umbrian farmer text. DISF marks it as attributed by Micheli. A stays below the bar. He would not plot.
