@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch V)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Portale Machiavelli text of the 26 June 1513 letter to Giovanni Vernacci. He says God and his innocence saved his life, and that he is well by the grace of God. Those clauses name God and do not say where God is. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #121 / F4 rank 122). Goals: further in-span letters/discourses that settle A or B; else strengthen documentation and keep honest BELOW. Opened Discorsi I.11 (Numa nymph simulation; Savonarola 'Io non voglio giudicare s'egli era vero o no'); Discorsi II.2 ('la nostra religione' / 'abbi renduto il mondo debole' — political critique of Christian education, not a personal creed; also allows patria defence under virtù reading). Coder-read Esortazione / Discorso morale on Wikisource (S7): 'ogni cosa è creata per onore e per bene dell’uomo'; confraternity address 'per ubbidire a' miei maggiori'; undated — ruling V2 stands, lead only. Guicciardini letter Carpi 17 May 1521 (S8, after span): 'io non dico mai quello che io credo, né credo mai quel che io dico' — sincerity caveat, not scored. Wikipedia EN (S6, P50). primary / A / B / mid stay BELOW_THRESHOLD. Chart-moving NO. P47 source_quality on S1–S8. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Batch W audit note (gs_2584730_W run 1): the Esortazione alla penitenza details and quotation marked as coming from the batch V audit's reading, not the coder's. No value changes."}
@@ -373,3 +374,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 - 2026-10-19: Read Britannica, SEP, Il Principe chs. 25–26 and Discorsi I.12, I.56, II.5 on Wikisource.
 - 2026-10-24: Deepen D1 — Discorsi I.11, II.2; Esortazione (coder-read); Guicciardini 17 May 1521; Wikipedia EN. Scores unchanged BELOW. Chart-moving NO.
+- 2026-12-31: Read the 26 June 1513 letter to Vernacci. God is named. A stays below the bar.

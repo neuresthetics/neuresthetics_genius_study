@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch U)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Foucault Studies translation of the 1979 Sassine interview. He says his attitude about religion is not anyone's business, and that he has never spoken about it. That refusal places God nowhere and denies God nowhere. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #116 / F4 rank 117). Goals: find own texts on God/nature if any; keep honest BELOW/UNKNOWN; prefer interviews/essays in or near span. Read Caruso 1967 Qui êtes-vous / Conversation (Dits et écrits I §50/61; S5): species 'ne fonctionnaient pas … ni pour Dieu'; idea of God as functional myth parallel to humanism; 'you believe in the transcendental and I don't' = Kantian transcendental, not God-locus. Qu'est-ce qu'un philosophe? (1966; S6): death of God as Hegel/Feuerbach/Nietzsche diagnosis, not personal denial. Foucault Responds to Sartre (Foucault Live; S7): man as correlative image of god / death of subject not death of god. Dual bio Wikipedia EN (S8, P50) labels him atheist via secondary cites only. P47 on S1–S8. A stays BELOW (no own A1–A4; cultural God-talk and scholar absence-report do not settle locus; P20: absence ≠ ATHE without denial). B UNKNOWN→BELOW (philosopher, P16/P30: anti-teleology and episteme histories checked; no own-voice natural-law / exception claim). mid UNKNOWN→BELOW (A and B both BELOW). primary BELOW unchanged (ATHE lead only). Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch U (gs_59bb9fc_U run 1): FO5, The History of Sexuality item now the multivolume work, range 1976–1984 (vols. 2–3 in 1984, SEP); span and working_years 1975–1979 -> 1975–1984; note, SEP revision date (21 April 2026) added to S2. No scored value changes."}
@@ -327,3 +328,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 - 2026-10-19: Read Britannica, SEP and the Commonweal interview.
 - 2026-10-24: Deepen D1. Caruso 1967 (S5), Qu'est-ce qu'un philosophe 1966 (S6), Foucault Live / Responds to Sartre (S7), Wikipedia EN (S8). A stays BELOW; B UNKNOWN→BELOW; mid BELOW. Chart-moving NO.
+- 2026-12-31: Read the 1979 Sassine interview translation. He declines to state a religious position. A stays below the bar.

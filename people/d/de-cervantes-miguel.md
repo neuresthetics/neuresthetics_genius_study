@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch U)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 19 April 1616 Persiles dedication. He says he received extreme unction the day before, and he writes that the will of heaven be fulfilled and that God keep the dedicatee. Those are deathbed formulas. They name God and heaven and do not place God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: family_religion TODO→Catholic @0.7 synced from heritage/baptism (S1). Chart-moving NO."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #117 / F4 rank 118). Goals: hunt prologues/dedications/letters for A/B; keep honest BELOW if only fiction (P42). Read in-span: Don Quixote I Prólogo 1605 (S5) — 'orden de naturaleza' as literary generation analogy, closing 'Dios te dé salud' formula; Novelas ejemplares Prólogo and Dedicatoria 1613 (S6) — love scenes 'medidos con la razón y discurso cristiano'; 'mi edad no está ya para burlarse con la otra vida'; closing 'Dios te guarde'; Guarde nuestro Señor. Don Quixote II Prólogo and Dedicatoria 1615 (S7) — '¡Válame Dios!', 'tentaciones del demonio', 'Cristo con todos', Lemos's 'cristiandad', 'Deo volente' (P42 formula). Wikipedia EN (S8, P50): birth/death align; Third Order Franciscans ~1613 noted as membership. P47 on S1–S8. A stays BELOW (formulas + Christian literary measure ≠ A1–A4 locus). B stays BELOW (orden de naturaleza / milagro not P16 law-vs-exception; not scientist P30). C stays BELOW (otra vida hope, no deserts). primary BELOW, CHRIST lead strengthened by in-span Novelas but still short of a code under ruling U2. mid BELOW. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
@@ -365,3 +366,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 - 2026-10-19: Read Britannica (through 'Soldier and slave') and the Persiles dedication and prologue on Wikisource.
 - 2026-10-24: Deepen D1. DQ I Prólogo (S5), Novelas ejemplares Dedicatoria/Prólogo (S6), DQ II Prólogo/Dedicatoria (S7), Wikipedia EN (S8). A/B stay BELOW; CHRIST lead strengthened; chart-moving NO.
+- 2026-12-31: Re-read the Persiles dedication. Heaven and God are named in formulas. A stays below the bar.
