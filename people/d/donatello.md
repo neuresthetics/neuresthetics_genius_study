@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z6)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Treccani Dizionario Biografico entry. It says the only writings of Donatello that remain are tax declarations for the catasto, and that he probably kept no personal correspondence. No sentence of his on God was found. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z7 audit notes: 1453 kept (installation; RQ-Z7-N1 now codifies unveiling or installation as the P30 #1 event for artworks). S3 note corrected: the Gattamelata article text was read."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z6 audit fixes (blind audit at 85859f0, run 1; Z6-40 FAIL, not result-changing): Gattamelata's lasting status and the span end re-cited from the question box (P26) to Britannica's 'Gattamelata' topic article (S3): 'established a prototype for equestrian monuments in the West'. Year 1453 kept as the public installation (P30 #1), completion 1447–1450 noted. Span 1415–1453, age 29 unchanged."}
@@ -285,3 +286,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Geometric f
 - 2026-10-19: Read Britannica (Janson), opening and 'Early career'.
 - 2026-10-19: Z6 audit fixes: Gattamelata re-cited to Britannica's topic article.
 - 2026-10-24: Deepen D1 — Wikipedia EN dual bio; Vasari de Vere Life of Donato (Gutenberg #25759); Herzner Regesti 1979 PDF (catasto age; death-date dual). Met Heilbrunn 429 this pass. No fallacy_catalog. No figures/.
+- 2026-12-31: Read Treccani. Only catasto declarations survive. A stays UNKNOWN.
