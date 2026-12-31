@@ -7,8 +7,9 @@ record:
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Opened Reasons and Persons in a web PDF. The closing says belief in God prevented the free development of moral reasoning, and that disbelief in God, openly admitted by a majority, is a recent event. That is about the history of ethics, not a sentence that physical events have exceptions. B stays below the bar. A stays 4 at 0.5. Would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Duignan's Britannica Kids article. A 4 at 0.5 from his PhilPapers answer Accept: atheism. B stays below the bar: non-Humean laws of nature is a view about what a law is, not about whether events have exceptions. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -47,12 +48,12 @@ contribution:
   era_bucket: 20c_late
   fields: {value: ["ethics", "personal identity"], certainty: 0.7, cites: [{source: S1, locator: "1984"}, {source: S1, locator: "2011"}], how_known: "From Reasons and Persons in 1984 to On What Matters in 2011. Most of that span is before 2000, so the coarse band is 20c_late. The third volume of 2017 is after his death and was not used to extend the span."}
   lasting_original_contributions:
-    - {value: "Reasons and Persons", year: 1984, kind: work, lasting: "Duignan says the book created a sensation among English-speaking philosophers, on personal identity, rationality, and ethics.", certainty: 0.7, cites: [{source: S1, locator: "1984"}], how_known: "The article. The book was not opened for a God sentence."}
+    - {value: "Reasons and Persons", year: 1984, kind: work, lasting: "Duignan says the book created a sensation among English-speaking philosophers, on personal identity, rationality, and ethics.", certainty: 0.7, cites: [{source: S1, locator: "1984"}], how_known: "The article. The book was opened on 2026-12-31 for the God and laws passages."}
     - {value: "On What Matters, volumes one and two", year: 2011, kind: work, lasting: "The Triple Theory, that consequentialism, Kantianism, and contractualism can be brought together.", certainty: 0.7, cites: [{source: S1, locator: "2011"}], how_known: "The article. Not opened."}
   evidence_of_impact:
     - {value: "Rolf Schock Prize in logic and philosophy, 2014.", kind: "honours in lifetime", certainty: 0.7, cites: [{source: S1, locator: "2014"}], how_known: "The article."}
   major_works:
-    - {value: "Reasons and Persons", year: 1984, kind: book, certainty: 0.7, cites: [{source: S1, locator: "1984"}], how_known: "The article. Not opened."}
+    - {value: "Reasons and Persons", year: 1984, kind: book, certainty: 0.7, cites: [{source: S1, locator: "1984"}], how_known: "The article. Opened in a web PDF on 2026-12-31."}
     - {value: "On What Matters", year: 2011, kind: book, certainty: 0.7, cites: [{source: S1, locator: "2011"}], how_known: "The article. Not opened."}
   honours:
     - {value: "Rolf Schock Prize", year: 2014, certainty: 0.7, cites: [{source: S1, locator: "2014"}], how_known: "The article."}
@@ -89,7 +90,7 @@ worldview:
     - {code: CHRIST, reason: "Against: the adult answer is atheism. A childhood faith reported by a journalist is not the working code."}
   lio_axes:
     A_locus: {value: 4, basis: written_profession, certainty: 0.5, cites: [{source: S2, locator: "Accept: atheism"}], how_known: "P38: a published statement of disbelief can score A 4 at most 0.5, with BELOW_THRESHOLD as the alternative. The answer is a checkbox on his profile, not a sentence. No God is placed in the world.", alternatives: [{value: BELOW_THRESHOLD, note: "If the checkbox is not a statement that there is no God, A stays below the bar.", cites: [{source: S2, locator: "Accept: atheism"}]}], rationale: "At the pole of no God outside. The answer accepts atheism. He does not identify a God with the world."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). Accept: non-Humean, on the question Laws of nature: Humean or non-Humean?, is a view about what a law is. It does not say whether physical events have exceptions. The free-will answer is about desert, not about the course of nature.", note: "The laws-of-nature checkbox was the item checked."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). Accept: non-Humean, on the question Laws of nature: Humean or non-Humean?, is a view about what a law is. It does not say whether physical events have exceptions. The free-will answer is about desert, not about the course of nature. Reasons and Persons says an imagined case is deeply impossible if it contravenes the laws of nature. That defines a kind of impossibility for a thought experiment. It does not say that actual events have no exceptions. The closing says belief in God prevented the free development of moral reasoning. That is about ethics, not about the course of nature.", note: "The laws-of-nature checkbox and the Reasons and Persons pages on laws and on disbelief were the passages checked."}
     C_ledger: {value: 4, basis: written_profession, certainty: 0.5, cites: [{source: S2, locator: "no free will"}], how_known: "His comment says there is no conceivable form of freedom that could justify the view that we can deserve to suffer. That denies a desert ledger. Certainty 0.5 because it is one profile comment, and moral realism is accepted beside it.", alternatives: [{value: 3, note: "If denying desert still leaves impersonal moral consequence, C is 3. He denies the desert that a ledger of punishment would use.", cites: [{source: S2, locator: "deserve to suffer"}]}], rationale: "Leans to no ledger of deserved punishment. He denies the freedom that would justify saying we deserve to suffer. Moral truths, on his comment about arithmetic, need no further ontological ground. Not a divine reward."}
     D_authority: {value: UNKNOWN, how_known: "The profile ranks neither revelation nor observation. Revelation is not on the page."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7)."}
@@ -164,11 +165,11 @@ review:
   data_quality_flags:
     - "The first-lasting year is 1984 because that is the earliest book the article dates. It might be earlier."
     - "The PhilPapers page says answers can be updated and are not necessarily the 2009 survey. No date of the atheism answer was on the page."
-    - "Reasons and Persons and On What Matters were not opened."
+    - "Reasons and Persons was read in an unofficial web PDF. The printed Clarendon pages were not compared. On What Matters was not opened."
     - "The Oxford college is not named in the Britannica paragraph. The institution line says University of Oxford."
     - "The New Yorker childhood narrative was not used for A."
   open_questions:
-    - "Open Reasons and Persons, pages 453-454, for a sentence in his own prose on disbelief in God."
+    - "A sentence of his on whether physical events have exceptions. The Reasons and Persons closing is about ethics, not about that."
     - "Date the PhilPapers answer, if a submission record can be read."
 
 sources:
@@ -203,6 +204,17 @@ sources:
     reliability_note: "A journalist's profile. The childhood narrative is not his sentence and was not used for A. The profile's line 'Parfit is an atheist' is the writer's and was not used."
     source_quality: "newspaper interview"
     used_for: [childhood]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Derek Parfit"
+    year: 1984
+    citation: "Parfit, Derek. Reasons and Persons. Oxford: Clarendon Press, 1984. Web PDF: https://pdf.stafforini.com/parfit-1984-reasons-persons.pdf Closing: 'Belief in God, or in many gods, prevented the free development of moral reasoning. Disbelief in God, openly admitted by a majority, is a very recent event, not yet completed.' An imagined case is deeply impossible if it contravenes the laws of nature."
+    url: "https://pdf.stafforini.com/parfit-1984-reasons-persons.pdf"
+    accessed: 2026-12-31
+    reliability_note: "His book, read in an unofficial web PDF. The Clarendon printing was not compared."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
   - id: S4
     type: secondary
     kind: database
@@ -237,7 +249,7 @@ The parents were doctors. The family returned to England in 1943 [S1]. A journal
 
 ## Adult working worldview
 
-The profile accepts atheism [S2]. A is 4 at 0.5. The laws-of-nature answer is non-Humean, which is a view about what a law is. It does not say whether events have exceptions. B stays below the bar. He would not plot.
+The profile accepts atheism [S2]. A is 4 at 0.5. The laws-of-nature answer is non-Humean, which is a view about what a law is. Reasons and Persons uses the laws of nature to define a deeply impossible imagined case, and the closing treats disbelief in God as a recent public event [S5]. Neither sentence says whether actual events have exceptions. B stays below the bar. He would not plot.
 
 ## Heritage (context only)
 
@@ -253,8 +265,9 @@ The work is moral argument [S1]. The profile does not identify a God with the wo
 
 ## Open questions
 
-*Reasons and Persons*, pages 453-454. The date of the PhilPapers answer.
+A sentence on whether physical events have exceptions. The date of the PhilPapers answer.
 
 ## Research log
 
 - 2026-12-26: Read Duignan's Britannica Kids article and the PhilPapers profile. Did not open *Reasons and Persons* or *On What Matters*. The New Yorker profile was used only to note a childhood narrative that was not scored.
+- 2026-12-31: Read *Reasons and Persons* in a web PDF. The laws sentence defines a deeply impossible imagined case. The closing is about disbelief in God and the history of ethics. B stays below the bar. The chart image was not redrawn.
