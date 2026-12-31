@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z5)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Conjunctions interview with Bradford Morrow, from sessions on 19 August and 16 September 1991. He says he is still in a state of uncertainty, that we will never know, and he retells an Igbo creation story in which God speaks with humanity. The interview is after the 1958 span. Uncertainty without a locus does not score A, and the parable names God without placing God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch Z5, order P32: F 3, rank 156; Caroline Herschel at rank 155 already coded). Basics from the Paris Review interview (Jerome Brooks, Art of Fiction No. 139, Winter 1994) and Innes's Cambridge study (chapter 'Origins', via excerpt). Own words: memoir There Was a Country (2012) as excerpted in Guernica (15 October 2012): 'I often had periods of oscillating faith as I grew older, periods of doubt'; struggled with 'the certitude of Christianity'; Igbo proverbs 'far more valuable to me ... than the doctrinaire, self-righteous strain of the Christian faith I was taught'. After the span (P20). Not a scientist. Span 1958 at 0.5. primary_system BELOW_THRESHOLD (lead CHRIST); A BELOW_THRESHOLD; B UNKNOWN; C, D, E UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #150, F 3, rank 156). Opened Paris Review Art of Fiction No. 139 in full (parents CMS evangelists; Ibadan comparative West African religions — cultural/academic, not profession). PN Review interview with Brenda Lyons (pub. 2014 from earlier conversation): chi as spark from Supreme God; Chukwu appropriated by Christians; crossroads of Christianity and traditional religion — after-span lead only (P20). CBC Writers & Company 1994 (Eleanor Wachtel): writing as 'act of atonement' for father's generation abandoning ancestral faith — cultural/political, not a scored profession. Guernica 2012 memoir re-confirmed (oscillating faith / Igbo proverbs preferred). Wikipedia EN dual bio (S5; P50): death 21 March 2013 Boston; birth Albert Chinụalụmọgụ; parents Isaiah Okafo / Janet Anaenechi Iloegbunam; TFA lastingness corroboration. Named for Victoria (1973) still unread (IA print-disabled; no free full text). Britannica blocked. P42: Okonkwo/Ezeulu not coded as authorial. P47 source_quality on S1–S7. primary_system BELOW_THRESHOLD (lead CHRIST); A BELOW_THRESHOLD; B UNKNOWN (not a scientist, P30; no nature-order own-voice); mid UNKNOWN. Chart-moving NO. Draft, not reviewed."}
@@ -324,3 +325,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No geometri
 
 - 2026-10-19: Read Paris Review interview; Guernica memoir excerpt; Innes excerpt.
 - 2026-10-24: Deepen D1 — Paris Review re-opened; Guernica re-confirmed; Wikipedia S5; PN Review S6; CBC 1994 S7. Named for Victoria still unread. Scores unchanged; chart NO.
+- 2026-12-31: Read the 1991 Conjunctions interview. Uncertainty, and an Igbo creation parable that names God. After the span. A stays below the bar.
