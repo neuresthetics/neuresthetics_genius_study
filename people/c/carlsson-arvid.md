@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2017 ACI Stampa interview. He says he is a person without religion, that he would not know how to define himself, and that people are born with genes that foresee God. He says he lacks that feeling. The locus still does not settle. A stays below the bar. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel autobiographical note and the Society for Neuroscience autobiography. A BELOW_THRESHOLD: a 2017 Italian interview says he is a person without religion, and it also says people are born with genes that foresee God. The two do not settle a locus. B 3 at 0.5 from the dopamine work (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -248,4 +249,5 @@ A sentence that settles the locus.
 
 ## Research log
 
+- 2026-12-31: Re-read the ACI Stampa interview. A stays below the bar.
 - 2026-12-26: Read the Nobel note, the Society for Neuroscience autobiography, and the 2017 ACI interview. The 1958 paper was not opened.

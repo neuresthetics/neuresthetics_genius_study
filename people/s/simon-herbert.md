@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA1; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the CMU Models of My Life typescript. He says that when he was first listed in Who's Who he placed his religion as Unitarian in the public record. That is an adult affiliation. It does not say where God is, or that there is no God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #171/228, F 3, rank 181). Goals: adult ATHE/AGNOS own words; open A if warranted; do not force plot. Re-read CMU Models of My Life typescript OCR in full for religion (S3): schoolboy Christian Endeavor 'while insisting on his agnosticism'; grammar-school Milwaukee Journal letter 'in defense of atheism'; Congregational communion — remained seated at 'Will all Christians please rise?'; Chicago 'neither of us being swept up by the theologies we encountered'; lifelong 'logical positivism … (I would prefer to call it empiricism now)'. No adult first-person 'I am an atheist/agnostic' in the OCR. Read Velupillai & Venkatachalam 2018 Open Access PDF in full (S5): 'He described himself as an atheist' with general debt to Models (1996) but no page locator for that claim. Crowther-Heyck 2005 p.22 (S6): by high school 'certain' he was 'religiously an atheist' — wording from Wikipedia EN cite-book quote attribute; page images unread; 'a conviction that never wavered' is biographer framing outside Simon quotes. Primary stays BELOW_THRESHOLD (leads AGNOS, ATHE; schoolboy before span, P29; secondary ATHE paraphrase insufficient). A stays BELOW_THRESHOLD. B stays 3 @0.5 alt 4 (P35); support labelled corroborated (S1+S2, P48). mid_basin BELOW. Not plotted. P47 on S1–S6. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA1 audit fix (WEAKEN, P21): the Models of My Life statement was read only in OCR of the CMU archive scan, so verified_against 'primary facsimile' -> new value 'archive scan (OCR only)'. Unscored; no effect."}
@@ -87,7 +88,7 @@ worldview:
     - {code: AGNOS, reason: "Lead: schoolboy Christian Endeavor 'insisting on his agnosticism' (S3, before span); adult positivism/empiricism is only a D lead."}
     - {code: ATHE, reason: "Lead: schoolboy letter 'in defense of atheism' (S3); Crowther-Heyck schoolboy 'religiously an atheist' (S6); Velupillai secondary 'described himself as an atheist' (S5, no locator). No adult own-words locator verified."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "No adult locus view on God read (P19). Schoolboy AGNOS/ATHE evidence is before the span (P29). Logical positivism is a lead that God-talk is meaningless, not a stated view scoring A. Secondary ATHE claims (S5, S6) do not alone open A."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "No adult locus view on God read (P19). Schoolboy AGNOS/ATHE evidence is before the span (P29). Logical positivism is a lead that God-talk is meaningless, not a stated view scoring A. Secondary ATHE claims (S5, S6) do not alone open A. Re-read on 2026-12-31: the typescript says he listed his religion as Unitarian in Who's Who. That is an affiliation, not a locus.", cites: [{source: S3, locator: "religion (Unitarian)"}]}
     B_cause:
       value: 3
       basis: inference_from_work
@@ -121,6 +122,15 @@ worldview:
       verified_against: "archive scan (OCR only)"
       verified_on: 2026-10-24
       note: "Schoolboy ATHE lead only (P29). Not scored for primary/A."
+    - text: "When I was first listed in Who's Who, at about the time I came to Pittsburgh, I made sure that my political affiliation (Democratic) and my religion (Unitarian) were placed in the public record."
+      cites: [{source: S3, locator: "religion (Unitarian)"}]
+      date: "1990"
+      context: "Models of My Life typescript, chapter on the move into university administration. Adult recollection of a public listing."
+      axes: [A_locus]
+      kind: "autobiography"
+      verified_against: "archive scan (OCR only)"
+      verified_on: 2026-12-31
+      note: "Read in the CMU typescript text. Unitarian is the affiliation he says he listed. The sentence does not place or deny God."
     - text: "Then the minister would ask, \"Will all Christians please rise?\" Only the boy remained seated. It was very difficult, but he would have felt ashamed if he had falsified his beliefs publicly."
       cites: [{source: S3, locator: "ch. 1, Congregational communion"}]
       date: "1991"
@@ -168,9 +178,9 @@ lane_b:
 religion_conformity:
   lane: "A — public record only; not inner belief; does not feed Lane B"
   stated_affiliation:
-    label: none_stated
-    detail: "Models of My Life recalls a schoolboy letter for atheism and insisted agnosticism. No adult first-person affiliation is verified."
-    cites: [{source: S3, locator: "ch. 1, high-school clubs"}]
+    label: other_stated
+    detail: "In the Models of My Life typescript he says that, when first listed in Who's Who, he placed his religion as Unitarian in the public record."
+    cites: [{source: S3, locator: "religion (Unitarian)"}]
   conformity_pressure:
     level: unknown
     evidence: "No religious sanction (death, prison, exile, prosecution, censorship, excommunication, or loss of post) is recorded in the file."
@@ -295,6 +305,7 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 
 ## Research log
 
+- 2026-12-31: Re-read the CMU typescript. The Who's Who sentence lists Unitarian as his religion. A stays below the bar.
 - 2026-10-24: Deepen D1. Re-read Models typescript OCR (S3); Velupillai PDF full (S5); Crowther-Heyck p.22 via Wikipedia cite-book quote (S6). Primary/A stay BELOW; B support corroborated. No fallacy_catalog. No figures/.
 - 2026-10-19: AA1 audit fix (WEAKEN, P21): the Models of My Life statement was read only in OCR of the CMU archive scan, so verified_against 'primary facsimile' -> new value 'archive scan (OCR only)'. Unscored; no effect.
 - 2026-10-19: Read NobelPrize.org; Britannica (archived); Models of My Life typescript.

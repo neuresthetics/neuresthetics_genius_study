@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA4; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Delambre's notice. The culte sentence is still reserve about religious discussion, not a locus. The translators' preface was not reopened. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA4, order P32: F 3, rank 195). Source: Britannica, signed by Dirk Jan Struik (scholars edition, read in full). Lasting work: the equations that bear his name, first used in his prize essay on the libration of the Moon (1764, French Academy prize), and Mécanique analytique (1788), 'the basis for all later work in this field'; span 1764–1788 by the prize award and publication (P30 #1), age 28. His earlier calculus of variations (praised by Euler) is undated in the source; 0.5 on the first year, alternative earlier. Scientist (P30): analytic and celestial mechanics are results about physical systems; no statement of his own, so B 3 at 0.5, alt 4 (P35). No worldview source: primary_system UNKNOWN; A UNKNOWN; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #184 / 228, F 3 rank 195). Goals: add sources; firm B; leave A silence if none; do not force plot. Read Mécanique analytique 2nd ed. 1811 (IA OCR mcaniqueanalyt01lagr, S4) for own-voice least-action remark (p. 246); Delambre 1816 Notice (FR Wikisource, S5) for reported reserve about culte and deathbed body-rest remark; Wikipedia EN (S3, P50 dual bio) and HSM/Conifold quotation of Boissonnade & Vagliente translators' bio (S6) for heritage/leads. P47 source_quality on S1–S6. A stays UNKNOWN (P19): Kline 'agnostic', Marechal Dictionnaire des Athées, Napoleon-at-Mass, and Mass-regularly claims are secondary or reported; no first-person locus. primary_system UNKNOWN; AGNOS rejected as code (lead only). B 3 @0.5 inference_from_work → 3 @0.5 written_profession support corroborated (S4+S1): 'je regarde non comme un principe métaphysique, mais comme un résultat simple et général des lois de la Mécanique' (MA p. 246); alt 4 (P16/P35/P40: lawful remark, no no-exception). first_evidence_of_lio_type_views UNKNOWN→1788. mid_basin UNKNOWN. Chart-moving NO (A UNKNOWN). No fallacy_catalog. No figures/. Draft, not reviewed."}
@@ -313,4 +314,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Analytic (n
 ## Research log
 
 - 2026-10-19: Read Britannica (Struik).
+- 2026-12-31: Re-read Delambre's notice on Wikisource. The culte sentence still does not settle A.
 - 2026-10-24: Deepen D1 — MA 1811 IA OCR (S4); Delambre Notice Wikisource (S5); Wikipedia EN (S3); HSM/Conifold → Boissonnade & Vagliente (S6); MacTutor baptism (S7). No fallacy_catalog. No figures/.

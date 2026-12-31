@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2014 Marchant interview on the BBC Future page. She says she is rooted in the physical world, and that the Buddhist scholars' approach was not 'God told me this.' Neither sentence places or denies God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from her Nobel biographical note and the Nobel facts page. In a 2014 interview she says she is rooted in the physical world. That is not a locus. A stays below the bar. B 3 at 0.5 from the telomere and telomerase work. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -88,7 +89,7 @@ worldview:
     - {code: AGNOS, reason: "Not stated."}
     - {code: BUDDH, reason: "She studied meditation and met Buddhist scholars. She says she is not tempted to embrace that spiritual approach."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The 2014 sentence does not place a God and does not deny one. P20: an unsettled locus stays below the bar.", note: "The physical-world sentence was the passage checked."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The 2014 sentence does not place a God and does not deny one. P20: an unsettled locus stays below the bar. Re-read on 2026-12-31 on the BBC Future page: she is rooted in the physical world, and she says the scholars' approach was not 'God told me this.' That is a remark about their method.", note: "The physical-world sentence was the passage checked.", cites: [{source: S3, locator: "rooted in the physical world"}, {source: S5, locator: "God told me this"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, support: corroborated, cites: [{source: S1, locator: "telomerase"}, {source: S2, locator: "telomeres"}], how_known: "Scored on the account of nature (P6). She is a scientist (P30): the telomere and telomerase work is a result about a natural process. No sentence of hers was read that says the order of nature has no exceptions. P35: the work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the telomere work is read as an exceptionless account, B is 4. The Nobel pages do not say that.", cites: [{source: S2, locator: "1984"}]}], rationale: "Leans LIO, from the work alone: telomeres and telomerase are results about chromosome ends. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "The pages read do not rank revelation against observation."}
@@ -200,6 +201,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: secondary
+    kind: other
+    author: "Jo Marchant"
+    year: 2014
+    citation: "Marchant, Jo. 'Can meditation help prevent the effects of ageing?' BBC Future, 1 July 2014. Blackburn: 'I'm rooted in the physical world.' Also: 'It wasn't \"God told me this\".' https://www.bbc.com/future/article/20140701-can-meditation-delay-ageing"
+    url: "https://www.bbc.com/future/article/20140701-can-meditation-delay-ageing"
+    accessed: 2026-12-31
+    reliability_note: "The BBC Future page of the Marchant interview. Same reporting as S3. Used to record the re-read. Not a second independent score."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Elizabeth Blackburn
@@ -244,4 +256,5 @@ A sentence that denies God, or that says events have no exceptions.
 
 ## Research log
 
+- 2026-12-31: Re-read the Marchant interview on BBC Future. A stays below the bar.
 - 2026-12-26: Read the Nobel biographical note, the facts page, and the 2014 Marchant interview. A stays below the bar. B is 3 at 0.5. The chart image was not redrawn.

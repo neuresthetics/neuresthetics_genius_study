@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read a 2012 memorial that reprints the Economist obituary: he explained that he was not atheist but agnostic. That matches the autobiography and still does not deny a deity. Death date 30 May 2012 from the same memorial. A stays below the bar. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life and the agnostic sentence from the Society for Neuroscience autobiography. AGNOS at 0.7. A BELOW_THRESHOLD: explicit suspension, with no stated disbelief (P38). B 3 at 0.5 from the 1952 papers (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -32,7 +33,7 @@ basics:
     date: {value: "1917-11-22", certainty: 0.7, cites: [{source: S1, locator: "November 22, 1917"}], how_known: "The autobiography. One source."}
     place: {value: "Hampstead, London", modern_name: "London, United Kingdom", polity_then: "United Kingdom", certainty: 0.7, cites: [{source: S1, locator: "Hampstead, London"}], how_known: "The autobiography. One source."}
   death:
-    date: {value: UNKNOWN, how_known: "The autobiography pages read do not give a death date."}
+    date: {value: "2012-05-30", certainty: 0.7, cites: [{source: S3, locator: "May 30th 2012"}], how_known: "The 2012 memorial. One source."}
     place: {value: UNKNOWN, how_known: "Not stated on the pages read."}
   first_lasting_contribution_year: {value: 1952, certainty: 0.7, cites: [{source: S1, locator: "published in 1952"}], how_known: "The autobiography. One source."}
   era_bucket: {value: "1950 on", certainty: 0.7, cites: [{source: S1, locator: "1952"}], how_known: "1952 is in this bucket (P2)."}
@@ -88,7 +89,7 @@ worldview:
     - {code: ATHE, reason: "Against: he says the position he follows is explicitly not atheism."}
     - {code: CHRIST, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "P38: explicit suspension with no stated disbelief stays BELOW_THRESHOLD. He says there is no way of getting reliable knowledge of the existence or the nature of any deity. He does not say that there is no deity.", note: "The agnostic sentence is the evidence."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "P38: explicit suspension with no stated disbelief stays BELOW_THRESHOLD. He says there is no way of getting reliable knowledge of the existence or the nature of any deity. He does not say that there is no deity. A 2012 memorial reprints the Economist line that he explained he was not atheist but agnostic. That is the same suspension.", note: "The agnostic sentence is the evidence.", cites: [{source: S1, locator: "so have I"}, {source: S3, locator: "not atheist but agnostic"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "1952"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the 1952 nerve work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the 1952 equations are read as an exceptionless account of that axon, B is 4. The autobiography does not say that.", cites: [{source: S1, locator: "action potentials"}]}], rationale: "Leans LIO, from the work alone: the recorded action potentials are matched by the computed ones. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -153,11 +154,10 @@ review:
   controversies: []
   data_quality_flags:
     - "Life facts rest on the Society for Neuroscience autobiography."
-    - "The death date was not on the pages read."
+    - "The death date rests on one 2012 memorial."
     - "The 1952 papers were not opened."
     - "The sliding-filament year was not on the pages used."
   open_questions:
-    - "A death date from a source opened for this file."
     - "Whether a later sentence denies a deity. That could move A under P38."
 
 sources:
@@ -181,6 +181,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: secondary
+    kind: "journal article"
+    author: "Al Ameen Journal of Medical Sciences"
+    year: 2012
+    citation: "Al Ameen Journal of Medical Sciences. 'Sir Andrew Fielding Huxley (1917-2012).' 2012; 5(4): 337-338. Death 30 May 2012. The editorial reprints The Economist, 16 June 2012: he was 'not atheist but agnostic.' https://ajms.alameenmedical.org/ArticlePDFs/AJMS%20V5.N4.2012%20p%20337-338.pdf"
+    url: "https://ajms.alameenmedical.org/ArticlePDFs/AJMS%20V5.N4.2012%20p%20337-338.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A memorial editorial. The Economist page itself was paywalled in this pass. Used for the death date and for the reprinted agnostic line."
+    source_quality: "other"
+    used_for: [basics, worldview]
 ---
 
 # Andrew Huxley
@@ -225,4 +236,5 @@ A death date. Whether a later sentence denies a deity.
 
 ## Research log
 
+- 2026-12-31: Read the 2012 memorial that reprints the Economist agnostic line. A stays below the bar. Death date filled from that memorial.
 - 2026-12-26: Read the Society for Neuroscience autobiography. The 1952 papers were not opened.

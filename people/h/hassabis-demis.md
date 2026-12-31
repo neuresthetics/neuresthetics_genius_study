@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z6; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Checked later transcripts of the Mallaby park passage: 'You can call this God's design or you can say it's just nature. I'm open-minded.' Those pages are still second-hand reports of the biography. The book was not opened. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (skip catch-up 7/13; F3 rank 159). Needs: firm A/B if first-hand allow; prefer interviews over Mallaby; P33 AlphaFold method → not scientist; P16 for B; do not force plot. Opened Economist YouTube interview (S6, ~Apr 2026; Clipto transcript) and Lex Fridman Podcast #475 transcript (S7, published 2025-07-23); Wikipedia EN dual bio (S8, P50). primary_system UNKNOWN → BELOW_THRESHOLD (leads AGNOS from Economist open-minded dual Baptist/atheist inputs; PANT/DEISM remain Mallaby second-hand leads only — V3 / Jobs pattern until Infinity Machine is read). A_locus UNKNOWN → BELOW_THRESHOLD (open-minded; scientist-first; dislikes 'building God'; no place or deny of personal intervening God — P20). B_cause UNKNOWN → 3 @0.5 alt 4 (interview, P16 Hilbert path / Tao precedent): Lex own-voice 'nature's not random'; 'natural systems have structure'; 'how the universe is structured'; universe as 'informational system' — lawful-order remarks without exceptionless claim (P40); not scientist (P33 / Z6-11 HOLD). Support single. After span 2020 (P20). mid_basin UNKNOWN → BELOW_THRESHOLD (A BELOW; B only 0.5). Chart-moving NO. Childhood/heritage filled from S6/S8. P47 source_quality on S1–S8. Mallaby park quote stays lead-only (S2/S4/S5). No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z6 audit fixes (blind audit at 85859f0, run 1; Z6-10, Z6-11 HOLD with notes): says where 'my religion, kind of' was seen (Kirkus review S4; Media and the Machine transcript S5; not on Keen On S2); B how_known now gives the auditor's answer on scientist status (AlphaFold2 listed as a method, P33; Knuth, Tao) instead of 'pending a ruling'. No value changed; still not plotted."}
@@ -350,4 +351,5 @@ Everything in this section is Lane B: labeled belief, not a finding. B faded at 
 
 - 2026-10-19: Read NobelPrize.org facts; Mallaby coverage.
 - 2026-10-19: Z6 audit fixes: where the wording was seen; scientist status answered.
+- 2026-12-31: Checked later second-hand transcripts of the Mallaby park passage. The book was not opened. A stays below the bar.
 - 2026-10-24: Deepen D1. Economist YouTube + Clipto; Lex #475 transcript; Wikipedia dual bio. Wrote drafts/deepen_hassabis-demis.md (untracked). No figures refresh. No fallacy_catalog.

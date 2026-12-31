@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 7
+  record_version: 8
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, fourth batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-checked NNDB, which still lists Religion: Agnostic with no citation. A Pacifica catalog entry records a 1967 talk at Emerson Unitarian Church. The venue is not a creed, and no transcript was opened. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (fourth batch, RUNBOOK §1 order). Included by owner decision, borderline on the stage-2 date window (radiocarbon dating 1947–49; Jason, 2026-10-02). Basics from Britannica (Kauffman), the Nobel biography and Leona Marshall Libby's GSA memorial. No writing of his on religion was found. primary_system BELOW_THRESHOLD (no candidate supported). B 4 at 0.5 from his working science (P6); A, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. No interview used. Not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Lens audit, batch 4 (two blind runs at b21655b). #148 (run 1) / decisions P12, P13: first_lasting_contribution_year 1947 → 1941, the start year of the earliest listed contribution (the gaseous-diffusion barrier, Manhattan Project 1941–1945; Britannica, and S3 p. 1 for its lasting use); age 38 → 32; era unchanged. The how_known no longer says the 1930s work is lasting per S3 (S3 does not say so); that work is not listed and does not set the year. Not reviewed."}
@@ -104,7 +105,7 @@ worldview:
     - {code: DEISM, reason: "Rejected: no creator-by-reason profession read."}
     - {code: SECHUM, reason: "Rejected: widow's 'education is our only hope' (S3) is her summary, not his Humanist affiliation or statement."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "No statement placing or denying God was read (P19). NNDB agnostic label alone does not fix a locus (and is not used for coding)."}
+    A_locus: {value: UNKNOWN, how_known: "No statement placing or denying God was read (P19). NNDB agnostic label alone does not fix a locus (and is not used for coding). Re-checked on 2026-12-31. A 1967 talk at Emerson Unitarian Church is a venue in a radio catalog, not a statement of his.", cites: [{source: S7, locator: "Religion: Agnostic"}, {source: S8, locator: "Emerson Unitarian Church"}]}
     B_cause:
       value: 3
       basis: inference_from_work
@@ -275,6 +276,16 @@ sources:
     source_quality: "other"
     reliability_note: "Unsupported tertiary religion label with no citation; checked and rejected for coding (not Segrè-grade scholarly reconstruction). Logged only to document the AGNOS lead that was considered."
     used_for: [worldview]
+  - id: S8
+    type: secondary
+    kind: other
+    author: "Pacifica Radio Archives"
+    citation: "Pacifica Radio Archives. 'Man's place in the universe / Dr. Willard Libby.' BB4664. Recorded at the Emerson Unitarian Church, Los Angeles. Broadcast KPFK, 24 February 1967. https://pacificaradioarchives.org/recording/bb4664/"
+    url: "https://pacificaradioarchives.org/recording/bb4664/"
+    accessed: 2026-12-31
+    reliability_note: "A catalog entry. The recording was not heard. The venue is not used as a creed."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 # Willard Libby
@@ -319,5 +330,6 @@ Everything in this section is Lane B: labeled belief, not a finding. Form partly
 
 ## Research log
 
+- 2026-12-31: Re-checked NNDB and the Pacifica catalog entry for the 1967 Unitarian church talk. No transcript was opened. A stays unknown.
 - 2026-10-24: Deepen D1. Nobel lecture PDF (S5); Wikipedia dual-bio (S6); NNDB Agnostic checked/rejected (S7); encyclopedia.com DSB-style Kauffman (cremated; no religion); AIP oral-history pages not opened (blocked/tiny response); Emerson Unitarian 1967 talk venue-only. B corroborated; A/primary UNKNOWN.
 - 2026-10-02: Read Britannica (Kauffman), the Nobel biography and the GSA memorial (Leona Marshall Libby). Nothing on religion.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2017 Berkeley News interview. He says the improbability of our being here makes one wonder whether we were destined to be here. That sentence does not name God. The father's Supreme Being sentence is not his. A stays unknown. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article and Physics Today. A UNKNOWN: the pages used do not say where God is. B 3 at 0.5 from the impact hypothesis (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -89,7 +90,7 @@ worldview:
     - {code: AGNOS, reason: "Not stated. The father's agnosticism is not his."}
     - {code: CHRIST, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica article, Physics Today, the Berkeley News interview, and the Aeon excerpt. None says where God is, or that there is no God.", cites: [{source: S3, locator: "the interview"}, {source: S4, locator: "the essay"}]}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica article, Physics Today, the Berkeley News interview, and the Aeon excerpt. None says where God is, or that there is no God. Re-read on 2026-12-31: the interview ends with his sentence that the improbability makes one wonder whether we were destined to be here. The sentence does not name God.", cites: [{source: S3, locator: "destined to be here"}, {source: S4, locator: "the essay"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "iridium"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30): the impact hypothesis is a result about a physical event and a mass extinction. No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the impact work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the impact hypothesis is read as an exceptionless account of that extinction, B is 4. Britannica does not say that.", cites: [{source: S1, locator: "mass extinction"}]}], rationale: "Leans LIO, from the work alone: an impact deposits the clay and the climatic effects cause the extinction. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -250,4 +251,5 @@ A sentence of his on God. The dated impact paper.
 
 ## Research log
 
+- 2026-12-31: Re-read the Berkeley News interview. The destiny sentence does not name God. A stays unknown.
 - 2026-12-26: Read the Britannica Kids scholars article, the Physics Today note, the Berkeley News interview, and the Aeon excerpt. No sentence of his on God was found.
