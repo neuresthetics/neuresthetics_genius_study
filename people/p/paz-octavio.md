@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Huellas archive text of the 1985 Castillo Peraza interview. He says he is not a believer, declines the word atheist, says he is a skeptic, and at the close says he is still searching. Of the One he says nothing can be said. He does not place God and he does not deny God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Encyclopedia.com entry. primary_system AGNOS at 0.7 from the 1985 Huellas interview: he says he is not a believer, and when asked if he is an atheist he says he is a skeptic and still searching. A stays below the bar: not a believer is not a locus, and he does not deny God. B stays below the bar: the Einstein sentence is a quotation, and chance obeying an unknown logic is not a law of events. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -103,7 +104,7 @@ worldview:
       axes: [A_locus]
       kind: "recorded interview"
       verified_against: "unofficial web copy"
-      verified_on: 2026-12-26
+      verified_on: 2026-12-31
       note: "Read on the Huellas archive page. The Nexo printing was not compared. Not used to score A."
     - text: "¿Es usted ateo? R.- Hay palabras muy gastadas. [...] Soy escéptico."
       cites: [{source: S2, locator: "Soy escéptico"}]
@@ -268,3 +269,4 @@ A sentence in the essays on God. The Nexo printing of the interview.
 ## Research log
 
 - 2026-12-26: Read the Encyclopedia.com entry and the Huellas archive text of the 1985 interview. The books were not opened. The Nexo printing was not compared.
+- 2026-12-31: Re-read the Huellas interview. Not a believer, skeptic, still searching. Of the One, nothing can be said. A stays below the bar.

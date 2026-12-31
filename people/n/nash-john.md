@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA4)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Repubblica PDF of the 13 March 2007 Odifreddi interview. Asked whether he is religious, Nash says he changed his mind several times while mentally disturbed, that thinking too much about religion risks going mad, and that the religions are logically incompatible so they cannot all be true. The interview is post-span. It does not deny God. Working-years A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #181, F 3, rank 192). Hunt: in-span first-person God/nature statements; keep silence if none; mental-health/delusion material not worldview unless clear lasting endorsement in public record during working span. Checked: Nobel autobiography re-read (Zarathustra/cosmos = rationality vs madness, not belief; post-span 1995); PBS American Experience interview (delusional 'divine revelation' / messenger of Allah recounted as past madness — not lasting belief; illness from 1959, after span 1950–1952); Wikipedia EN dual bio (baptized Episcopal; Nasar paraphrase 'announced that he was an atheist' / balked at Catholic wedding — reported speech, not own published profession; not scored); MacTutor bio. No first-person in-span God or nature-order line found (P19 silence). primary_system / A / B stay UNKNOWN; mid UNKNOWN; not plotted. Dual bio P50; P47 source_quality; schooling stages; early_mathematics + reading from S2. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "AA4 audit fix (v8's call on the auditor's advice): Real Algebraic Manifolds (1952, 'seminal', S1) added as lasting; span 1950–1952; the January 1950 PNAS note mentioned (start year unchanged)."}
@@ -88,21 +89,30 @@ worldview:
   working_years: {value: "1950–1952", certainty: 0.7, cites: [{source: S1, locator: "para. 3"}], how_known: "Equals timing.major_work_period."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "Checked Nobel auto (S2), PBS interview (S5), Wikipedia religion notes (S4): no scored science–religion relation statement for the working years."}
-  primary_system: {value: UNKNOWN, how_known: "P19 silence for working years. Checked: (1) Nobel autobiography (1995, post-span) — Zarathustra/cosmos passage is about rationality vs madness, not a belief profession; (2) PBS American Experience interview — divine-revelation/messenger content is recounted delusional thinking from illness (from 1959), not lasting endorsed belief (standing rule); (3) Nasar via Wikipedia/Celebrity Atheist List — 'announced that he was an atheist' / balked at Catholic ceremony = biographer reported speech, not his own published first-person text; not scored. No in-span own-voice profession found."}
+  primary_system: {value: UNKNOWN, how_known: "P19 silence for working years. Checked: (1) Nobel autobiography (1995, post-span) — Zarathustra/cosmos passage is about rationality vs madness, not a belief profession; (2) PBS American Experience interview — divine-revelation/messenger content is recounted delusional thinking from illness (from 1959), not lasting endorsed belief (standing rule); (3) Nasar via Wikipedia/Celebrity Atheist List — 'announced that he was an atheist' / balked at Catholic ceremony = biographer reported speech, not his own published first-person text; not scored; (4) 2007 Odifreddi interview, post-span — he says he changed his mind while ill, and that the religions cannot all be true. That is not a working-years profession and not a denial of God. No in-span own-voice profession found."}
   secondary_system: {value: UNKNOWN, how_known: "None."}
   candidate_codes_considered:
-    - {code: ATHE, reason: "Lead only: Nasar reports he announced atheism in MIT circle and balked at Catholic wedding (1957, after span). Reported speech — not coded."}
+    - {code: ATHE, reason: "Lead only: Nasar reports he announced atheism in MIT circle and balked at Catholic wedding (1957, after span). Reported speech — not coded. The 2007 interview does not say he is an atheist."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Nothing first-hand on God scored for 1950–1952 (P19). Delusional 'divine revelation' material (S5) is illness narrative, not lasting public belief. Nasar atheist paraphrase not own words."}
+    A_locus: {value: UNKNOWN, how_known: "Nothing first-hand on God scored for 1950–1952 (P19). Delusional 'divine revelation' material (S5) is illness narrative, not lasting public belief. Nasar atheist paraphrase not own words. The 2007 interview says the religions cannot all be true. It does not say where God is, or that there is no God, and it is after the span."}
     B_cause: {value: UNKNOWN, how_known: "Mathematician: game theory and pure geometry/PDE methods make no testable claims about natural systems as listed lasting works (P30); no own-voice P16 nature-order statement found. Embedding work touches general relativity interest (S2) but is not a scored nature-order profession."}
     C_ledger: {value: UNKNOWN, how_known: "Not read / nothing on point."}
     D_authority: {value: UNKNOWN, how_known: "Not read / nothing on point."}
     E_scope: {value: UNKNOWN, how_known: "Not a scientist for E from working science (P19); no statement."}
   mid_basin: {value: UNKNOWN, how_known: "A_locus is UNKNOWN, so the P4 test cannot be applied (P19)."}
-  statements: []
+  statements:
+    - text: "Ho cambiato varie volte idea, quand'ero mentalmente disturbato. Si rischia di uscire di testa pensando troppo alla religione, soprattutto se si fa scienza e si cerca di tenere fede e ragione in compartimenti separati. Un'osservazione elementare, però, è che le varie religioni sono logicamente incompatibili fra loro: non possono dunque essere tutte vere."
+      cites: [{source: S7, locator: "Lei è religioso"}]
+      date: "2007-03-13"
+      context: "Interview with Piergiorgio Odifreddi, printed in la Repubblica, 14 March 2007, answering whether he is religious."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "(interview) Read in a PDF reprint of the Repubblica page. The newspaper was not in hand. Post-span. Not used to score A for 1950-1952."
   changes_over_life:
     - {value: "From 1959: psychiatric illness with delusional content that sometimes used religious imagery (messenger / divine revelation via numbers); later consciously rejected delusional hypotheses (S2, S5). Not coded as worldview shift for working years.", certainty: 0.5, cites: [{source: S2, locator: "mental disturbances 1959 onward"}, {source: S5, locator: "Delusional Thinking"}], how_known: "Own later accounts; standing rule: delusion ≠ lasting worldview unless endorsed as lasting belief in-span."}
-  coder_notes: "D1 2026-10-24: silence on A/B/primary. Nasar atheist = lead only (reported speech). Chart-moving NO. No fallacy_catalog; figures/ untouched."
+  coder_notes: "D1 2026-10-24: silence on A/B/primary. Nasar atheist = lead only (reported speech). 2026-12-31: the 2007 interview is post-span and does not deny God. Working-years A stays UNKNOWN. Chart-moving NO. No fallacy_catalog; figures/ untouched."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -158,6 +168,7 @@ review:
   open_questions:
     - "Any dated own published sentence 'I am an atheist' (or equivalent) that could be scored under P20/P38 — none found this pass."
     - "Nasar full chapters for any quoted letter in his own hand on religion during 1950–1952 (unlikely to change without first-person text)."
+    - "An in-span sentence of his on God. The 2007 interview is after the working years."
 
 sources:
   - id: S1
@@ -220,11 +231,22 @@ sources:
     reliability_note: "Signed MacTutor bio; Episcopal baptism; childhood detail (via Nasar)."
     source_quality: "reference entry"
     used_for: [childhood, heritage]
+  - id: S7
+    type: primary
+    kind: other
+    author: "John Nash"
+    year: 2007
+    citation: "Nash, John. Interview with Piergiorgio Odifreddi. 'Nash, l'Odissea tra i numeri di una mente meravigliosa.' la Repubblica, 14 March 2007. PDF reprint. http://web2.mat.uniroma3.it/scuola_orientamento/echi_stampa/archivio/2007/marzo07/repubblica-14-3-07.pdf"
+    url: "http://web2.mat.uniroma3.it/scuola_orientamento/echi_stampa/archivio/2007/marzo07/repubblica-14-3-07.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A printed interview, read in a PDF reprint. The newspaper was not in hand. Post-span. Used as a check. Not used to score the working years."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 ## Summary
 
-John Nash (1928–2015), mathematician [S1, S4]. Deepen D1: primary / A / B UNKNOWN (P19 silence). Not plotted.
+John Nash (1928–2015), mathematician [S1, S4]. Deepen D1: primary / A / B UNKNOWN (P19 silence). The 2007 Odifreddi interview is post-span and does not deny God [S7]. Not plotted.
 
 ## Life and work
 
@@ -240,7 +262,7 @@ Episcopal baptism (heritage) [S4, S6]. Bell / Fermat / Bluefield College math [S
 
 ## Adult working worldview
 
-No scored in-span first-person God or nature-order statement [S2, S4, S5]. Nasar atheist = reported speech, lead only. Delusional religious imagery not coded.
+No scored in-span first-person God or nature-order statement [S2, S4, S5]. Nasar atheist = reported speech, lead only. Delusional religious imagery not coded. The 2007 interview says the religions cannot all be true [S7]. That is after the span, and it does not deny God.
 
 ## Heritage (context only)
 
@@ -261,6 +283,7 @@ Everything in this section is Lane B: labeled belief, not a finding. No A/B from
 
 ## Research log
 
+- 2026-12-31: Read the Repubblica PDF of the 2007 Odifreddi interview. Post-span. Religions cannot all be true. A stays UNKNOWN for 1950-1952.
 - 2026-10-24 (D1): Re-read Nobel auto (S2); Wikipedia (S4); PBS interview (S5); MacTutor (S6). Silence. Chart-moving NO. No fallacy_catalog; no figures/.
 - 2026-10-19: AA4 audit fix: Real Algebraic Manifolds 1952 lasting; span 1950–1952.
 - 2026-10-19: Read Britannica; Nobel autobiography.
