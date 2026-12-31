@@ -84,7 +84,7 @@ worldview:
   working_years: {value: "1878–1911", certainty: 0.5, cites: [{source: S1, locator: "body"}], how_known: "Equals timing.major_work_period."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "No own-voice statement found (P19)."}
-  primary_system: {value: UNKNOWN, how_known: "No own words scoring a belief system (P19). Lead CHRIST (Calvinist) remains heritage only (S3/S5); not a worldview code. 1907 Oltramare review (S7) is scholarly theosophy, not a creed. Joseph's interpretive 'Calvinist linguistics' is historiography, not his profession."}
+  primary_system: {value: UNKNOWN, how_known: "No own words scoring a belief system (P19). Lead CHRIST (Calvinist) remains heritage only (S3/S5); not a worldview code. 1907 Oltramare review (S7) is scholarly theosophy, not a creed. Joseph's interpretive 'Calvinist linguistics' is historiography, not his profession. Joseph also says the Calvinist upbringing is not something Saussure wrote about (S8).", cites: [{source: S8, locator: "not something he wrote about"}]}
   secondary_system: {value: UNKNOWN, how_known: "None."}
   candidate_codes_considered:
     - {code: CHRIST, reason: "Lead only: Calvinist Genevan family (S3/S5); heritage context, not opened as primary_system."}

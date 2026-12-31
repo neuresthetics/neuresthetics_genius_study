@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z10)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Checked a circulating page that places sentences about mathematical laws and the nature of God beside notes on Perelman. The page itself asks whether those sentences are Grothendieck's. They are not treated as Perelman's words. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (skip catch-up 10/13): New Yorker Manifold Destiny 2006 (S3) — only substantial own-voice interview; ethics/prize quotes, no creed or P16 nature-order. Wikipedia EN dual bio (S4, P50). Rejected Zabrovsky/KP 2011 interview as likely fake (Wikipedia + Gessen/Snob). Gessen Perfect Rigor never interviewed him; reviewer 'talking with God' framing is not his words. primary/A/B stay UNKNOWN (silence; heritage ≠ worldview; topology not physical science under P30). mid UNKNOWN. Chart-moving NO. P47 source_quality on all sources."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch Z10, order P32: F 3, rank 175). Source: MacTutor (O'Connor and Robertson). No own-voice statement on religion or nature read; Jewish parents (heritage only). Not a scientist (topology; P30). primary_system UNKNOWN; A, B, C, D, E UNKNOWN; mid_basin UNKNOWN. Span 2002–2003 (the three arXiv postings, publication; MacTutor's 'April 2002' return before the July instalment is read as 2003 from context), age 36. Not plotted. Draft, not reviewed."}
@@ -93,7 +94,7 @@ worldview:
     - {code: ATHE, reason: "Rejected: no own-voice denial of God. Silence and reclusion are not ATHE."}
     - {code: AGNOS, reason: "Rejected: no own-voice suspension of judgment on God's existence (Hilbert/Gates AGNOS pattern)."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Nothing first-hand that places or denies a personal intervening God (P19). New Yorker own-voice is ethics/prizes/opera/childhood (S3). Zabrovsky/KP 2011 rejected as likely fake. Gessen never interviewed him."}
+    A_locus: {value: UNKNOWN, how_known: "Nothing first-hand that places or denies a personal intervening God (P19). New Yorker own-voice is ethics/prizes/opera/childhood (S3). Zabrovsky/KP 2011 rejected as likely fake. Gessen never interviewed him. A 2006 page that circulates beside notes on him carries sentences about mathematical laws and the nature of God; the page asks whether those sentences are Grothendieck's, and they are not used as his words."}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30): listed lasting contribution is topology / Ricci-flow proof of Poincaré — pure mathematics, not a theory or result about physical or natural systems (Tao RQ-Y3 / create note). Needs an explicit nature remark (P16). New Yorker and MacTutor yield none about lawful order of nature; journalists' cosmology framing of Poincaré is not his P16 statement. Do not force B from silence or from math Platonism."}
     C_ledger: {value: UNKNOWN, how_known: "Not read."}
     D_authority: {value: UNKNOWN, how_known: "Not read."}
@@ -256,3 +257,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Geometric a
 
 - 2026-10-19: Read MacTutor.
 - 2026-10-24: Deepen D1. Read New Yorker Manifold Destiny (S3, PDF); Wikipedia EN dual bio (S4). Searched for God/religion/atheist/P16 own-voice — none reliable. Rejected Zabrovsky/KP 2011. Noted Gessen never interviewed him. Wrote drafts/deepen_perelman-grigori.md (untracked). Local commit person file only. No figures/. No fallacy_catalog.
+- 2026-12-31: Checked a circulating page that mixes notes on Perelman with sentences about mathematical laws and God. Those sentences are not used as his words. A stays UNKNOWN.

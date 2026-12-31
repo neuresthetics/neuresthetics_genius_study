@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z10; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Jewish Journal report of Alexandra Dean's account. Dean found a letter in which Lamarr asks her mother to convert, because she does not want to be identified as a Jew in Hollywood. That is concealment of identity, not a statement about God. The letter itself was not imaged. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #167, F 3, rank 177). Goals: any own-voice religion/locus/nature; keep silence if none; do not force plot. Hunt: Jewish birth family (father Emil Kiesler Galician-Jewish; mother Gertrud Lichtwitz Hungarian-Jewish, Shearer/Wiki: mother converted to Catholicism and raised Hedy Christian though unbaptized); NDB Konfession jüdisch, seit 1933 römisch-katholisch + Mandl veranlasste Konversion; JWA Barton: converted to Christianity to marry Mandl 1933, remained silent about Jewish identity; Dean/Bombshell letter (via Oregon Jewish Life / JWeekly): mother 1938 Catholic papers, Hedy 'I don’t want to be identified as a Jew in Hollywood' — concealment/identity, not creed; EBSCO Lewis secondary: did not renounce Judaism but did not practice. Ecstasy and Me destiny/afterlife quote left lead only (disowned ≤0.5 P29). No first-hand religion/locus/nature scored. primary/A/B/mid stay UNKNOWN. Heritage + nominal_affiliations + changes_over_life filled (heritage ≠ worldview; membership ≠ ideology). Chart-moving NO. P47 source_quality; P48; P50 Wikipedia. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z10 audit fixes (FAIL, P13; v8's calls on the auditor's advice): 'achieved recognition as a noted inventor' is not a lasting claim about the device, and its later use is only in the Top Questions box (P26), so no lasting work is supported; the patent moves to major_works, dated by its 10 June 1941 filing (formal submission, P30 #1). Span 1942 -> UNKNOWN; age and era UNKNOWN. Not plotted."}
@@ -93,7 +94,7 @@ worldview:
     - {code: JUDA, reason: "Weighed and rejected as ideology code. Jewish birth and communal heritage are clear (S4–S6) but JUDA.md / CODING_GUIDE: heritage is never a code. EBSCO (S7) says she did not practice; she concealed Jewish identity in Hollywood and told children she was not Jewish. No own-voice Jewish theology read.", cites: [{source: S7, locator: "Early Life"}, {source: S6, locator: "silent about her Jewish identity"}]}
     - {code: CHRIST, reason: "Weighed and rejected. Childhood Christian rearing (unbaptized) and 1933 Mandl-arranged Catholic conversion are public practice/affiliation (membership ≠ ideology, CHRIST.md). No written_profession of Christian doctrine found; conversion was marriage-arranged per NDB/JWA. Not scored."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Nothing first-hand on God/locus read (P19). Destiny/afterlife lines attributed to disowned Ecstasy and Me left unscored (P29 ≤0.5; no plot force)."}
+    A_locus: {value: UNKNOWN, how_known: "Nothing first-hand on God/locus read (P19). Destiny/afterlife lines attributed to disowned Ecstasy and Me left unscored (P29 ≤0.5; no plot force). The Hollywood letter, as Dean reports it, is about not being identified as a Jew. It does not place or deny God."}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P33: the device is an invention); no statement on law-or-exception nature read."}
     C_ledger: {value: UNKNOWN, how_known: "Not read."}
     D_authority: {value: UNKNOWN, how_known: "Not read."}
@@ -287,3 +288,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 
 - 2026-10-19: Read Britannica; patent record.
 - 2026-10-24 (D1): Wikipedia EN (Shearer via Early life); NDB-online PDF; JWA Barton; EBSCO Lewis; Oregon Jewish Life / JWeekly Dean letter report; Ecstasy and Me destiny quotes left unscored; no figures/.
+- 2026-12-31: Read the Jewish Journal report of Dean's account. The letter is about identity. A stays UNKNOWN.

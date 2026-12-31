@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA7)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Clay 2008 interview and the AMS Notices memorial. The interview is about mathematics, family, and reading. The graduate-school friends say they never truly knew her most personal or private thoughts. No sentence of hers places or denies God. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (skip catch-up 13/13 LAST; F3 rank 206). Goals: any firm A/B; do not force plot. Opened Clay CMI 2008 interview PDF (S5, own voice); Quanta Klarreich 2014 (S6, own-voice quotes); Guardian 2014 republication of Clay Q&A (S7); Wikipedia EN dual bio (S8, P50); AMS Notices 2018 memorial excerpt (S9, friends: religious beliefs unknown). No own-voice place/deny of God; no nature-order remark for P16 B. primary_system / A / B stay UNKNOWN. Rejected: Iranian birth or reported Muslim marriage ceremony (PBS documentary, secondary) as ISLAM — heritage ≠ worldview. Pure-math Platonism / 'connections with theoretical physics' (Clay) do not score B (P16; Tao/Hilbert path needs explicit lawful-nature remark). Birth date → 1977-05-12; death place Stanford Hospital; native مریم میرزاخانی. Childhood/schooling enriched. P47 source_quality on S1–S9. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-20, by: "Grok Bot", summary: "AA8 audit fix: ICM 2022 survey locator §2.2."}
@@ -99,7 +100,7 @@ worldview:
   candidate_codes_considered:
     - {code: ISLAM, reason: "Rejected: Iranian upbringing and secondary report of a Muslim marriage ceremony are not own-voice doctrine (heritage ≠ worldview)."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Nothing first-hand that places or denies a personal intervening God (P19). Own-voice interviews (S5–S7) are silent on God/religion. S9: close friends did not know her religious beliefs."}
+    A_locus: {value: UNKNOWN, how_known: "Nothing first-hand that places or denies a personal intervening God (P19). Own-voice interviews (S5–S7) are silent on God/religion. Re-read 2026-12-31: the Clay interview is silent on God, and the graduate-school friends say they never truly knew her most personal or private thoughts (S9)."}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30: pure mathematics; moduli / dynamics of surfaces, not a theory of physical systems). Clay remark that moduli spaces have 'connections with theoretical physics' is bibliographic adjacency, not a P16 lawful-order-of-nature statement (contrast Tao Lex path). Math beauty / patience remarks (S5) are practice, not nature-order."}
     C_ledger: {value: UNKNOWN, how_known: "Not read."}
     D_authority: {value: UNKNOWN, how_known: "Not read."}
@@ -314,5 +315,6 @@ Everything in this section is Lane B: labeled belief, not a finding. Geometric r
 ## Research log
 
 - 2026-10-24: Deepen D1 (LAST catch-up 13/13). Clay PDF, Quanta, Guardian, Wikipedia, AMS Notices. A/B/primary stay UNKNOWN. Chart NO. No fallacy_catalog; no figures/.
+- 2026-12-31: Re-read the Clay interview and the Notices memorial. A stays UNKNOWN.
 - 2026-10-20: AA8 audit fix: ICM 2022 survey locator §2.2.
 - 2026-10-19: Read IMU Fields statement; Simons obituary.
