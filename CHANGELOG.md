@@ -1,6 +1,11 @@
 # Changelog
 
 
+## 2026-12-31 — Faded-point review, fourth pass (Grok Bot)
+
+- Checked, no score change: Nikola Tesla (My Inventions was re-read; "every individual clings to faith in a supreme power of some kind" is about people in general, and A stays on the interview), Freeman Dyson (Infinite in All Directions was opened; God "may be" a world-soul, and the Templeton speech still says the view may not be true), Jane Goodall (the later purpose essay repeats the extra-cosmic creator already scored, and it does not say nature has no exceptions), Carl Friedrich Gauss (the sentence that the laws of nature are the mathematical thoughts of God was not found in a letter that was opened), Daniel Kahneman (Thinking, Fast and Slow treats religious belief as a psychological topic, and A stays on the interview).
+- Counts if the charts were refreshed, without redrawing them: 149 plotted (75 dark, 74 faded) and 305 not scorable. README counts were not changed. The face strip and the brain-mountain image were left as they were.
+
 ## 2026-12-31 — Faded-point review, third pass (Grok Bot)
 
 - William Harvey: B stays 3 at 0.5. The basis moves from the circulation work to De Generatione: nature operates in conformity with determinate laws like fate or special commandments. He would plot faded and hollow.
