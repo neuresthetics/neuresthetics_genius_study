@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA6)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Mike Grimshaw's quotation of the 1964 conversation. Mies says he asked what the truth is until he stopped at Thomas Aquinas, and that he found the answer there. That is a claim about truth. It does not say where God is. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #189/228, F 3, rank 201): hunted first-person God/nature statements. Own words via Neumeyer (The Artless Word) as quoted in Colombo 2017: building art as 'spatial execution of spiritual decisions' (1926); unlocked from a 'spiritual centre' / 'life process' (1928); architecture may 'reach up through all degrees of value to the highest realm of spiritual existence' (1938 Armour inaugural). Reported (Farnsworth memoir via Schulze/Windhorst, via Colombo): after Schrödinger What is Life?, 'I want to know what I have to expect after death' — secondhand, not scored. Architectural / spirit-of-epoch / spiritual-centre metaphors do not score pantheism or B (standing rule; Corbusier/Wright P16 path). 'God is in the details' remains architectural axiom (Wikiquote: NY Herald Tribune 28 Jun 1959). Misattributed Wright line 'I believe in God, only I spell it Nature' rejected (not Mies). Heritage: Catholic (Deutsche Biographie 'katholisch'; Domschule Aachen; Michigan Modern Catholic school / Augustine–Aquinas). A UNKNOWN; B UNKNOWN; primary UNKNOWN (CHRIST heritage only — no adult profession). Mid UNKNOWN. Dual bio P50 (Britannica + Wikipedia EN); Deutsche Biographie + Michigan Modern + Colombo/Neumeyer added; P47 on all. Not plotted. Fallacy audit none; figures not refreshed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA6, order P32: F 3, rank 201). Source: Britannica, signed by Wolf Von Eckardt (scholars edition, read in full). Lasting work: the unbuilt Friedrichstrasse Office Building (S1 dates it 1919; MoMA, holder of the drawings, dates it 1921, S3) and Glass Skyscraper (1921) projects, which established 'skin and bones construction'; 'Few unbuilt buildings surpassed them ... in their influence on the development of the architecture of the time' (S1); and the Barcelona chair (1929), 'an instant classic of 20th-century furniture design' (S1). AA6 audit: the Friedrichstrasse project was an entry to the Turmhaus competition (brief November 1921, entries due January 1922), so its public statement (P30) is dated 1921 at 0.5, alternatives 1919 (S1) and 1922 (submission deadline). Span 1921–1929 at 0.5 (weakest lasting item), age 35. S1 also calls him 'the only modern architect who formulated a genuinely contemporary and universally applicable architectural canon' (body of work, undated; not used to extend the span). 'God is in the details' is an attributed axiom on architecture, not a profession of belief; not used. Worldview: no own words read. primary_system UNKNOWN; A UNKNOWN; not a scientist; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
@@ -328,3 +329,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No scored L
 
 - 2026-10-24: Deepen D1. Britannica/Wikipedia P50; Deutsche Biographie; Michigan Modern; Colombo/Neumeyer package; Wikiquote axiom. Rejected Wright Nature/God misattribution. Wrote drafts/deepen_mies-van-der-rohe-ludwig.md (untracked). Person-file-only commit. No figures/.
 - 2026-10-19: Read Britannica (Von Eckardt, scholars edition).
+- 2026-12-31: Read the quoted 1964 Aquinas sentence. Truth, not a locus. A stays UNKNOWN.

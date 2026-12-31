@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Gertrude Bell's translation of a Divan poem on Project Gutenberg. The speaker says the eyes shall see God the Creator mirrored in the face, and God's image in the glass. That is a poem's speaker. Iranica still warns against reading the ghazal persona as the historical poet. The line was not scored. A stays UNKNOWN. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Encyclopaedia Iranica, Hafez ii, by Baha al-Din Khorramshahi, and the overview by Ehsan Yarshater. A UNKNOWN: Iranica warns against reading the ghazal persona as the historical poet, and no prose confession was opened. B UNKNOWN: he is a poet, and no statement of his on whether events have exceptions was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -223,3 +224,4 @@ A prose sentence of his on God, or a ghazal line that scholarship treats as his 
 ## Research log
 
 - 2026-12-26: Read Encyclopaedia Iranica, Hafez i and Hafez ii. No ghazal was opened for a score.
+- 2026-12-31: Read Bell's Gutenberg translation. God the Creator is named in the poem. Not scored. A stays UNKNOWN.
