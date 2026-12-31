@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B stays 3. Certainty moves from 0.5 to 0.7. The 4 August 1820 letter to William Short says reports of things against the course of nature are rejected as fables. That agrees with the 1823 letter's lawful course. The comet renovation stays the named exception. A stays 0 at 0.5: the 1787 letter to Peter Carr says 'He who made us' and also tells him to question whether a god exists. He would plot faded. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Life from SEP (rev. 28 Mar 2025). Creed and nature from the 11 April 1823 letter to Adams in the Jefferson Papers (Founders Online), a file copy in his hand that may never have been sent. primary_system BELOW_THRESHOLD. A 0 at 0.5 (alt 1). B 3 at 0.5 (alt 2). D 2 at 0.5 (alt 3). C BELOW_THRESHOLD. E 4 at 0.5 (alt 3). mid_basin BELOW_THRESHOLD. Would plot, faded and hollow. One private letter. Draft, not reviewed."}
 
 identity:
@@ -92,11 +93,11 @@ worldview:
     - {code: ATHE, reason: "Against: 'he was indeed an Atheist, which I can never be,' said of Calvin. He adores a Creator."}
   lio_axes:
     A_locus: {value: 0, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S2, locator: "11 April 1823"}], how_known: "One private file copy, possibly unsent. Explicit, so 0.5 rather than below the bar. Not 0.7: one document. The Papers edition is scholarly, so this is not a web-copy cap.", alternatives: [{value: 1, note: "A governor who preserves and regenerates forms can be read as more involved in the world than a maker outside it. He still calls God a fabricator of things from matter and motion.", cites: [{source: S2, locator: "fabricator"}]}], rationale: "Interventionist pole: 'the Creator and benevolent governor of the world,' a fabricator, not the self-existent universe he rejects."}
-    B_cause: {value: 3, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S2, locator: "11 April 1823"}], how_known: "Scored on his account of nature (P6). One letter, so 0.5. He is not a scientist under P30: the lasting works read in SEP are political, not a theory of a natural system.", alternatives: [{value: 2, note: "A superintending power and renovation under other laws can be read as recurring intervention, not one limited exception.", cites: [{source: S2, locator: "superintending power; other laws"}]}], rationale: "He describes the heavenly bodies held by centrifugal and centripetal forces, and a fabricator who is preserver and regulator while things keep their present forms. The stated limited exception is that comets may run foul of suns and planets and require renovation under other laws. Lawful course, with that catastrophe named. Not B 4."}
+    B_cause: {value: 3, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S2, locator: "11 April 1823"}, {source: S4, locator: "course of nature"}], how_known: "Scored on his account of nature (P6). Two private letters. The 1823 letter describes the heavenly bodies held by forces, and a fabricator who preserves and regulates them. The 1820 letter says reports of calves speaking, statues sweating blood, and other things against the course of nature are rejected as fables. He is not a scientist under P30. Not 1.0: private letters, and a named alternative. Alternative 2 if renovation under other laws is recurring intervention. Alternative 4 if rejecting reports against the course of nature is read as a claim that nature has no exceptions. The 1787 Carr letter was read and not used for B: it tells Carr to weigh a change of the laws of nature against the evidence, and it does not state his own account.", alternatives: [{value: 2, note: "A superintending power and renovation under other laws can be read as recurring intervention, not one limited exception.", cites: [{source: S2, locator: "superintending power; other laws"}]}, {value: 4, note: "If the 1820 rejection of things against the course of nature is a claim that events have no exceptions, B is 4. The letter is a rule for reading historians.", cites: [{source: S4, locator: "against the course of nature"}]}], rationale: "He describes the heavenly bodies held by centrifugal and centripetal forces, and a fabricator who is preserver and regulator while things keep their present forms. The stated limited exception is that comets may run foul of suns and planets and require renovation under other laws. The 1820 letter treats the course of nature as the order against which a report is judged. Lawful course, with that catastrophe named. Not B 4."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "The close hopes for the seal 'Well done, good and faithful servants.' That is a biblical courtesy in the last lines, not a scored ledger. Not used."}
     D_authority: {value: 2, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S2, locator: "without appeal to revelation; John 1"}], how_known: "One letter. Two domains: the design proof is without revelation; he still treats John 1 as Jesus's cosmogony.", alternatives: [{value: 3, note: "If John 1 is only an illustration and revelation has no domain of its own, D is 3.", cites: [{source: S2, locator: "John"}]}], rationale: "D 2: observation and reason decide the existence of God and the order of the universe, without appeal to revelation. He still uses a gospel text for how the world was created. Neither side overrules the other in the letter."}
     E_scope: {value: 4, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S2, locator: "every atom; insects"}], how_known: "Scored on the world's order (P7). One letter. The moral equality in the Declaration was not read as his words here and is not on E.", alternatives: [{value: 3, note: "Renovation under other laws after a collision could be read as a hidden exception. The sentence is about a new order after a catastrophe, not favour for an in-group.", cites: [{source: S2, locator: "other laws"}]}], rationale: "Design and cause and effect in every atom: heavenly bodies, earth, insects, minerals. Same composition. No in-group exemption in events is stated."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 and B is 3, the shape of the true branch, but both are at 0.5. The test needs 0.7 (P4)."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 at 0.5 and B is 3 at 0.7. The true branch needs both at 0.7 (P4). A is under that bar."}
   statements:
     - text: "the God whom you and I acknolege and adore, the Creator and benevolent governor of the world"
       cites: [{source: S2, locator: "11 April 1823"}]
@@ -138,8 +139,17 @@ worldview:
       kind: "private letter"
       verified_against: "scholarly edition"
       verified_on: 2026-12-07
+    - text: "when they tell us of calves speaking, of statues sweating blood, and other things against the course of nature, we reject these as fables, not belonging to history."
+      cites: [{source: S4, locator: "4 August 1820"}]
+      date: "1820-08-04"
+      context: "Letter to William Short, Monticello. He is saying how he reads historians, including the biographers of Jesus."
+      axes: [B_cause]
+      kind: "private letter"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "Founders Online text of the Retirement Series. The sentence is a rule for historical reports. It is used with the 1823 letter, not alone."
   changes_over_life: []
-  coder_notes: "Coder's call: one explicit letter is scored at 0.5, not left below the bar, because the sentences state the creed and the order of the heavens. It is not raised to 0.7. Founders says the copy may never have been sent. It is still in his hand. Notes on the State of Virginia was not read. The Carr letter of 1787 was not used for the scores."
+  coder_notes: "Coder's call: A stays 0 at 0.5 on the 1823 letter. The Carr letter of 1787 says 'He who made us' and also tells Carr to question the existence of a god, so it does not raise A. B rises to 0.7 because the 1820 Short letter agrees that the course of nature is the order of events. Founders says the Adams copy may never have been sent. It is still in his hand. Notes on the State of Virginia was not read."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -195,7 +205,7 @@ review:
     - "Wythe's teaching is after 1762, so it is under collaborators, not childhood."
   open_questions:
     - "Notes on the State of Virginia was not read. It may move B or D."
-    - "A second letter in his hand that states the same creator would raise A and B to 0.7."
+    - "A second letter in his hand that states the same creator would raise A to 0.7. The Carr letter does not."
 
 sources:
   - id: S1
@@ -228,6 +238,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: letter
+    author: "Thomas Jefferson"
+    citation: "Jefferson, Thomas. To William Short, Monticello, 4 August 1820. Founders Online, The Papers of Thomas Jefferson, Retirement Series, vol. 16. https://founders.archives.gov/documents/Jefferson/03-16-02-0132"
+    url: "https://founders.archives.gov/documents/Jefferson/03-16-02-0132"
+    accessed: 2026-12-31
+    reliability_note: "Scholarly edition of a letter he sent. Used for the course-of-nature sentence. The 10 August 1787 letter to Peter Carr was read at https://founders.archives.gov/documents/Jefferson/01-12-02-0021 and was not used to raise A."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Thomas Jefferson
@@ -236,7 +256,7 @@ sources:
 
 ## Summary
 
-Thomas Jefferson (1743–1826) drafted the Declaration of Independence, approved on 4 July 1776 [S1]. On 11 April 1823 he wrote John Adams that he adores the Creator and benevolent governor of the world, and that design in the universe is evident without appeal to revelation [S2]. primary_system is below the bar. A 0 at 0.5 (alternative 1). B 3 at 0.5 (alternative 2). He would plot, faded and hollow. The chart image was not redrawn.
+Thomas Jefferson (1743–1826) drafted the Declaration of Independence, approved on 4 July 1776 [S1]. On 11 April 1823 he wrote John Adams that he adores the Creator and benevolent governor of the world, and that design in the universe is evident without appeal to revelation [S2]. On 4 August 1820 he wrote William Short that reports of things against the course of nature are rejected as fables [S4]. primary_system is below the bar. A 0 at 0.5 (alternative 1). B 3 at 0.7 (alternatives 2 and 4). He would plot, faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -252,7 +272,7 @@ Peter Jefferson and Jane Randolph are the parents SEP names [S1]. Douglas and Ma
 
 ## Adult working worldview
 
-The 1823 letter refuses Calvin's god and names the Creator he and Adams adore [S2]. He holds, without appeal to revelation, that the universe shows design, cause and effect, and a fabricator [S2]. Comets may require renovation under other laws [S2]. He does not reject revelation. He uses John 1 and says the virgin birth will one day be classed as a fable [S2]. No system code reaches 0.5. The copy may never have been sent. It is in his hand [S2].
+The 1823 letter refuses Calvin's god and names the Creator he and Adams adore [S2]. He holds, without appeal to revelation, that the universe shows design, cause and effect, and a fabricator [S2]. Comets may require renovation under other laws [S2]. In 1820 he says reports against the course of nature are fables [S4]. He does not reject revelation. He uses John 1 and says the virgin birth will one day be classed as a fable [S2]. No system code reaches 0.5. The copy may never have been sent. It is in his hand [S2].
 
 ## Heritage (context only)
 
@@ -260,7 +280,7 @@ Virginia birth and family, as SEP gives them [S1]. Not the code.
 
 ## Timing
 
-The span is 1776–1825. He was 33 in 1776 [S1]. The scored sentences are from 1823, inside that span. Earlier works were not read for the axes [S2].
+The span is 1776–1825. He was 33 in 1776 [S1]. The scored sentences are from 1820 and 1823, inside that span [S4, S2]. The 1787 Carr letter is inside the span and was not used to raise A.
 
 ## Lane B notes (labeled belief model)
 
@@ -268,9 +288,10 @@ He argues for a fabricator against a self-existent universe [S2]. That is not th
 
 ## Open questions
 
-Notes on the State of Virginia. A second letter in his hand with the same creator would raise the certainty.
+Notes on the State of Virginia. A second letter that states the same creator would raise A.
 
 ## Research log
 
 - 2026-12-07: Read SEP 'Thomas Jefferson' (rev. 28 March 2025) and the Founders Online text of the 11 April 1823 letter to Adams. Did not read Notes on the State of Virginia or the 10 August 1787 letter to Peter Carr for the scores.
+- 2026-12-31: Read the Founders Online texts of the 10 August 1787 letter to Peter Carr and the 4 August 1820 letter to William Short. B certainty moves from 0.5 to 0.7. A stays 0.5. He would plot faded. The chart image was not redrawn.
 ---
