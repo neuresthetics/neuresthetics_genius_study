@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch K)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Harry Ransom Center transcript of the 19 April 1958 Mike Wallace interview. Dalí says he is not sufficiently convinced of his faith, and that he embraces Roman Catholicism more with his mind than with his heart. The interview is after the 1929–1937 span. Under P31 it does not score the working-years locus. A stays unknown. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch K, order P32: F 5, rank 71). Basics from Britannica (Britannica Editors, unsigned); Top Questions not cited. No worldview statement read; the 1950–70 religious-themed paintings are subjects, not avowed belief. primary_system UNKNOWN; A, B, C, D, E UNKNOWN; mid_basin UNKNOWN (P19). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #70, F5 rank 71). Needs: A UNKNOWN; B UNKNOWN; 1 source. Dual bio: Britannica Editors via Wayback 2015 body (S1; live Cloudflare-blocked) + Wikipedia EN (S3). Primary: The Secret Life of Salvador Dalí 1942 Dial/Chevalier (S4 IA OCR) — end: 'At this moment I do not yet have faith, and I fear I shall die without heaven'; science 'windows open to heaven'; L'Age d'Or collaboration framed as fanatical sacrilege / 'excess of Catholic fanaticism' not naive anticlericalism. Mystical Manifesto 1951 (S8 OCR) — nuclear-mysticism program (post-span). Secondary: NGV Liquid Desire religion + education PDF (S5) — young Dalí shared father's aversion; 1950 'Catholic without faith'; Ateneu lecture title. Living Church Lima 2021 (S6) and Word on Fire (S7) quote Secret Life and the 1950/1970s 'I believe in God but I have no faith' line. P31: lasting contributions = Surrealist 1929–1937 (Britannica best-known window; Soft Construction 1936; Metamorphosis of Narcissus 1937); later Catholic-without-faith / nuclear mysticism in changes_over_life only — do not score axes on post-span phase. A stays UNKNOWN (anti-clerical art and secondary 'atheist' labels under threshold; own film words complicate ATHE; Picasso thin-source pattern). B stays UNKNOWN (not a scientist; Manifesto spirituality-of-substance ≠ P16 nature-order). primary_system UNKNOWN; mid_basin UNKNOWN. P47 on S1–S8. Chart-moving NO. Thin-source caution — no overclaim. No fallacy_catalog (Jason). Draft, not reviewed."}
@@ -94,7 +95,7 @@ worldview:
     - {code: CHRIST, reason: "Rejected as working code for 1929–1937. Baptism/first communion = heritage (S3). Post-span 'Catholic without faith' (S5) and nuclear mysticism (S7, S8) belong in changes_over_life, not the Surrealist axes."}
     - {code: AGNOS, reason: "Wikipedia later-years 'Catholic and an agnostic' (S3) and the 1950/1970s 'believe in God but I have no faith' paradox (S5, S6, S7) are post-span; not used to score the Surrealist unit."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "No during-span own-word locus of the divine at ≥0.5 (P19). Checked off-point: (1) Un Chien andalou / L'Age d'Or and 1929 Sacred Heart drawing — anti-clerical/blasphemous art and provocation, not a profession of disbelief (S5; Picasso pattern); Secret Life even frames the film as fanatical sacrilege rather than naive anticlericalism (S4). (2) Secondary 'identified as an atheist' (S7) / shared father's aversion (S5) — scholarly reconstruction under 0.5; aversion is to Catholic education/clergy. (3) Secret Life 1942 'I do not yet have faith' and 1950 'I believe in God but I have no faith' (S4, S5, S6, S7) are after the Surrealist peak (P31) — recorded in statements/changes_over_life, not scored on the working-years axis. Named alternative if a Surrealist-period own-word denial of God appears: A 4."}
+    A_locus: {value: UNKNOWN, how_known: "No during-span own-word locus of the divine at ≥0.5 (P19). Checked off-point: (1) Un Chien andalou / L'Age d'Or and 1929 Sacred Heart drawing — anti-clerical/blasphemous art and provocation, not a profession of disbelief (S5; Picasso pattern); Secret Life even frames the film as fanatical sacrilege rather than naive anticlericalism (S4). (2) Secondary 'identified as an atheist' (S7) / shared father's aversion (S5) — scholarly reconstruction under 0.5; aversion is to Catholic education/clergy. (3) Secret Life 1942 'I do not yet have faith' and 1950 'I believe in God but I have no faith' (S4, S5, S6, S7) are after the Surrealist peak (P31) — recorded in statements/changes_over_life, not scored on the working-years axis. Named alternative if a Surrealist-period own-word denial of God appears: A 4. The 19 April 1958 Wallace interview (S9) is also after the span: he says he is not sufficiently convinced of his faith.", cites: [{source: S9, locator: "not sufficiently convinced of your faith"}]}
     B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30/P33). No statement of his own on nature's causal order during 1929–1937 (P16). Soft watches / paranoiac-critical method are art process. Post-span Mystical Manifesto 'spirituality of all substance' / quantum dematerialization (S8) and Anti-Matter 'My father today is Dr. Heisenberg' are about mysticism/physics-as-inspiration, not exceptionless natural law — and fall after the lasting-contribution span."}
     C_ledger: {value: UNKNOWN, how_known: "Not read for the working span."}
     D_authority: {value: UNKNOWN, how_known: "Not read."}
@@ -292,6 +293,16 @@ sources:
     reliability_note: "Primary 1951 manifesto; this pass via OCR of a 4-page anthology PDF (tesseract), not the 1951 Godet printing. Post-span nuclear-mysticism program."
     source_quality: "primary / own words"
     used_for: [worldview, review]
+  - id: S9
+    type: primary
+    kind: other
+    author: "Salvador Dalí, interviewed by Mike Wallace"
+    citation: "Wallace, Mike. Interview with Salvador Dalí, 19 April 1958. Transcript. Harry Ransom Center, University of Texas at Austin. https://hrc.contentdm.oclc.org/digital/collection/p15878coll90/id/58/"
+    url: "https://hrc.contentdm.oclc.org/digital/collection/p15878coll90/id/58/"
+    accessed: 2026-12-31
+    reliability_note: "Institutional transcript of the broadcast. After the 1929–1937 span (P31). He says he is not sufficiently convinced of his faith. That is not scored on the working-years axis."
+    source_quality: "primary / own words"
+    used_for: [worldview]
 ---
 
 # Salvador Dalí
@@ -342,3 +353,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No H1 circl
 
 - 2026-10-15: Read Britannica (Editors) full body.
 - 2026-10-24: Deepen D1. Wayback Britannica Surrealism body; Wikipedia dual bio; Secret Life IA OCR; NGV religion page + PDF; Living Church; Word on Fire Nuclear Mystic; Mystical Manifesto OCR. No fallacy_catalog (Jason).
+- 2026-12-31: Read the 1958 Wallace transcript (S9). Post-span. A stays unknown.
