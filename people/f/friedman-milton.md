@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch V)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read John Lofton's page quoting a handwritten reply. Friedman is quoted as saying he is an agnostic, that he does not believe in God, and that he is not an atheist because the statement that there is a god cannot be confirmed or rejected. The letter image was not opened. Suspension without a place keeps A below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #119 / F4 rank 120). Goals: corroborate AGNOS; hunt locus (A) or P16 (B); keep honest BELOW/UNKNOWN if not found. Re-read LA Times 1986 (S3). Opened Hammond 2021 full PDF (S4, bibliotekanauki / gilsonsociety) — still secondary paraphrase of Two Lucky People ('completely agnostic'; Rose 'fanatically antireligious'); memoir itself unread (IA twoluckypeopleme00frie access-restricted, download 401; Google Books API 429). New primary: Fox News Your World transcript, David Asman interview 15 May 2004 (S6) — 'I would describe myself as an agnostic'; 'Not an atheist. The proposition that there is a God is not capable of being proved either false or true'; faith in people/freedom, not theological. Corroborates S3 AGNOS and rejects ATHE in own voice; after span (P1 cap 0.5). Lofton handwritten-note exchange remains a lead (Daily Hatch / American View; no archival letter). Wikipedia EN (S7, P50) dual bio; Religious views cites Commentary/Ebenstein + Fox. No own-voice locus (P20 → A stays BELOW_THRESHOLD). No P16 nature-order (B stays UNKNOWN; not a scientist P30; Methodology of Positive Economics / Hume causality discussion in Hammond is economics-method, not worldview lawfulness). P47 on S1–S7. Chart-moving NO. No fallacy_catalog. No figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Batch W audit note (gs_2584730_W run 1): 'not reconciled' replaced by the auditor's explanation of the Hammond pages (1183–1217; '1107-1140' is the PDF's file label, where Michaud's article starts). No value changes."}
@@ -108,7 +109,7 @@ worldview:
     - {code: ATHE, reason: "Rejected in own voice (S6: 'Not an atheist'); Rose's 'fanatically antireligious' is reported speech (S4), not his code."}
     - {code: JUDA, reason: "Rejected: childhood religion and heritage only (S3, S4); wedding 'pure form, not substance'."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) Deepen D1: S3 and S6 name AGNOS and (S6) the epistemic status of 'There is a God' (not proveable true or false). That is the AGNOS definition, not a locus claim about where God is / acts (P20). No immanence, transcendence, or pantheism statement read → A stays BELOW_THRESHOLD."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) Deepen D1: S3 and S6 name AGNOS and (S6) the epistemic status of 'There is a God' (not proveable true or false). That is the AGNOS definition, not a locus claim about where God is / acts (P20). No immanence, transcendence, or pantheism statement read → A stays BELOW_THRESHOLD. On 2026-12-31 Lofton's page (S8) quotes a handwritten reply to the same effect. The letter image was not opened.", cites: [{source: S6, locator: "agnostic"}, {source: S8, locator: "I am an agnostic"}]}
     B_cause: {value: UNKNOWN, how_known: "Deepen D1: not a scientist (P30; economics like Keynes). For a non-scientist B needs an explicit own-voice remark on the order of nature (P16). Checked and off-point (P19): (1) S6 — faith in people/freedom, values; nothing on natural law vs miracle; (2) Hammond (S4) on Methodology of Positive Economics and Hume on causality — economics-method / philosophy-of-science discussion, not a worldview profession that nature is lawful; (3) Lofton lead on evolutionary origin of values — morals/customs, not P16 physical order. Coder's call: UNKNOWN, not BELOW (nothing scored that bears on B)."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing on reward and punishment of persons read (P19)."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "(interview) Lead only: left religion when he 'decided there wasn't any sense to it' (S3); Hammond: faith 'unreasonable' (S4 paraphrase of memoir). S6 contrasts scientific statements (contradictable by experience) with 'There is a God' as a statement of faith — methodological demarcation, not a scored view that revelation is false against observation. Stays BELOW."}
@@ -268,6 +269,16 @@ sources:
     reliability_note: "Crowdsourced; dual bio (P50) against Britannica. Religious views cites Commentary/Ebenstein and the Fox interview (S6); Christmas-tree anecdote from Two Lucky People p.129 (practice, not scored)."
     source_quality: "reference entry"
     used_for: [basics, heritage, review]
+  - id: S8
+    type: secondary
+    kind: other
+    author: "John Lofton"
+    citation: "Lofton, John. \"An Exchange: My Correspondence With Milton Friedman About God, Economics, Evolution And Values.\" jesus-is-savior.com. https://www.jesus-is-savior.com/Wolves/milton_friedman.htm"
+    url: "https://www.jesus-is-savior.com/Wolves/milton_friedman.htm"
+    accessed: 2026-12-31
+    reliability_note: "The correspondent's own page. Quotes a handwritten reply: agnostic, does not believe in God, not an atheist because the claim cannot be confirmed or rejected. The letter image was not opened. Secondary quotation. Consistent with the Fox interview (S6). Not used alone to score A."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 
 ---
 
@@ -315,3 +326,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 - 2026-10-19: Read Britannica, the Nobel autobiography, the LA Times profile and Hammond's article (search extract).
 - 2026-10-24: Deepen D1. Hammond full PDF [S4]; Fox Your World 2004 transcript [S6]; Wikipedia EN [S7]. IA Two Lucky People 401. AGNOS @0.5 kept; A BELOW; B UNKNOWN. Chart-moving NO.
+- 2026-12-31: Read Lofton's page quoting the handwritten agnostic reply (S8). A stays below the bar.
