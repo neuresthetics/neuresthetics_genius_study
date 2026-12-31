@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch M; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-17
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Sketch passage in a published excerpt of Moments of Being. She says there is no God, and that behind the cotton wool is a pattern. The pattern sentence is about a hidden order of meaning, not about whether events have exceptions. B stays unknown. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Record created (stage 3 batch M, order P32: F 5, rank 79). Basics from Britannica (Panthea Reid, signed; body only). Worldview from 'A Sketch of the Past' (memoir, 1940–41, published 1976) quoted by Ryan (2012, Glasgow PhD) and the 1928 letter to Vanessa Bell quoted by Tóibín (LRB, 2014): secondary quotations, primary check pending. primary_system ATHE (0.5, alt AGNOS); A 4 (0.7); B UNKNOWN (P16); mid_basin false (0.7, A ≥ 3 branch). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Batch M audit fixes (/workspace/genius_study_audit/gs_159d60d_M/run1/, run 1: 16 hold, 3 weaken): memoir dated 1939–40 (date field 1939), MB p. 85 noted as the Pimlico page (Harcourt pp. 71–72); SECHUM named as the better alternative to AGNOS. Values unchanged."}
@@ -343,4 +344,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No circle [
 ## Research log
 
 - 2026-10-17: Britannica (Reid); Ryan thesis; Tóibín LRB.
+- 2026-12-31: Re-read the Sketch passage in a published excerpt. The pattern behind the cotton wool is not a statement about exceptions. B stays unknown.
 - 2026-10-24: Deepen D1. Ryan re-check; LRB re-check; Wayback UAH Sketch quotations [S5]; LitHub Bellot [S6]; Wikipedia [S7]; Humanists UK [S8]. IA Moments of Being borrow gated. B stays UNKNOWN.

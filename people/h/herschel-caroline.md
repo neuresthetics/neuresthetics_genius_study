@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 9
+  record_version: 10
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, third batch: physical science 1600–1950)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-02
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Gutenberg memoir. The 1835 letter puts the niece's letters by with thanksgiving to the Almighty and a prayer for future protection. That is petition in her own life, not an account of why the heavens move. A later popular book on the Herschels speaks of eternal laws, and it is not her sentence. B stays below the bar. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #149, F 3, rank 155). Re-searched full 1876 Memoir (IA OCR + Gutenberg #52923 clean text); Hoskin Autobiographies excerpt (German History Intersections, S6); Phil. Trans. comet letters (IA, S7 — observational only); Wikipedia EN dual bio (S5; P50). Extra conventional God-bless / thank-God closings found; no Creator / nature-cause / why-heavens-move own-voice. Aubert 1786 'Being who has ordered all these things to move' is TO her, not hers. CHRIST stays 0.5; A 0 stays 0.5 (named alt 1 formula); B stays BELOW_THRESHOLD (P6; not reconstructed from comet-sweeping); C/D/E BELOW; mid BELOW. support single on A (P48; only S3). P47 source_quality S1–S7. Chart-moving NO (not plotted). No figures/; no fallacy_catalog. Draft, not reviewed."}
     - {date: 2026-10-02, by: "Grok Bot", summary: "Record created (third batch, RUNBOOK §1 order). Basics from Britannica and MacTutor; her own words from Memoir and Correspondence of Caroline Herschel (John Murray, 1876), page images checked for pp. 17–18, 235–236, 275, 347 and 351. Primary CHRIST at 0.5 (consistent_private_letters, below the ceiling because the evidence is brief devotional phrases: a Nunc dimittis citation, thanksgiving and prayer to 'the Almighty', 'as long as God pleases'); A 0 at 0.5; B, C, D, E BELOW_THRESHOLD; mid_basin BELOW_THRESHOLD. Not reviewed."}
@@ -333,4 +334,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No geometri
 ## Research log
 
 - 2026-10-02: Read Britannica and MacTutor; searched the full text of the 1876 Memoir (Internet Archive) and checked the cited pages on the page images.
+- 2026-12-31: Re-read the Gutenberg memoir. The thanksgiving and protection sentences are about her life. B stays below the bar.
 - 2026-10-24: Deepen D1 — Memoir re-search (IA + Gutenberg #52923); Hoskin excerpt S6; Phil. Trans. S7; Wikipedia S5. Scores unchanged; chart NO.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z9; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Looking Back on the Spanish War. He says the laws of nature are not suspended for a red army any more than for a white one, and that a bullet and a bomb do the same work on either side. That is a remark about war, not a general account of whether events have exceptions. The 1944 indifference-to-miracles sentence remains about flying saints. B moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #164, F 3, rank 173). Goals: first-person atheism/humanism for primary/A; open B only with real cause-order talk; do not force plot. In-span: Lear, Tolstoy and the Fool (Polemic, March 1947; orwell.ru web of CEJL reprint) — 'humanist attitude' vs Christian/next-world; 'one must choose between this world and the next'. Reflections on Gandhi (Partisan Review, Jan 1949; Orwell Foundation estate-permission text) — Man the measure / only earth we have; God-exists assumption incompatible; radicals 'have in effect chosen Man'. Before-span first person: As I Please, Tribune, 3 March 1944 (Tribune magazine archive reprint + telelib/orwell.ru) — 'I do not want the belief in life after death to return'; looks at Christian religion 'from the outside'. Such, Such Were the Joys (~1947 composition; web) — 'Till the age of about fourteen I believed in God'. Letter to Eleanor Jaques / Brenda Salkeld 1932 via Davison/Crick secondary — 'when one doesn't believe'. Notes on the Way 1940 re-checked (collective). P47 source_quality on S1–S8. P50 Wikipedia EN dual bio. CEJL/Davison Complete Works print volumes still unread (IA borrow-gated). B left UNKNOWN (P16: 'indifference to miracles' is about saints, not nature's causal order). primary_system BELOW→ATHE @0.5 (alt SECHUM); A BELOW→4 @0.5 support corroborated; C UNKNOWN→4 @0.5 support corroborated; mid stays BELOW (A only at 0.5, under P10 0.7 bar). Chart-moving NO (B UNKNOWN; still unplottable). No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z10 audit fix (WEAKEN, P21; v8's call on the auditor's advice): statement label 'primary transcription' (reserved for keyed transcriptions such as TCP) -> 'unofficial web copy' (new verified_against value)."}
@@ -115,7 +116,7 @@ worldview:
       rationale: "No transcendent personal God as locus (A 4, P38): adult essays refuse the God-exists / next-world side and place value in Man and this earth only. Named alternative BELOW_THRESHOLD: if 'chosen Man' is read as ethical priority without metaphysical denial."
       alternatives:
         - {value: BELOW_THRESHOLD, note: "If humanist this-world preference is only ethics, not a deny of God's existence.", cites: [{source: S6, locator: "chosen Man"}]}
-    B_cause: {value: UNKNOWN, how_known: "Not a scientist (P30/P33). For a non-scientist, B needs an explicit remark on nature's causal order — laws, miracles in nature, chance vs necessity (P16). Checked and left unscored: As I Please 'indifference to miracles' (S8) concerns flying saints / Catholic wonder-claims, not a profession about the order of nature. Deliberately not scored (do not force plot)."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Not a scientist (P30/P33). Looking Back on the Spanish War says the laws of nature are not suspended for a red army any more than for a white one (S11). The next sentence is that a louse is a louse and a bomb is a bomb. That is a remark about war, not a general account of whether events have exceptions. As I Please 'indifference to miracles' (S8) concerns flying saints. B stays below the bar."}
     C_ledger:
       value: 4
       basis: written_profession
@@ -126,7 +127,7 @@ worldview:
       rationale: "No personal afterlife ledger (C 4): he does not want belief in individual survival after death to return, and the humanist attitude takes death as the price of life rather than a gateway to reward/punishment."
     D_authority: {value: UNKNOWN, how_known: "Hostility to Catholic intellectual 'handy-pandy' with creeds (S8) is a lead for observation over revelation, not scored as a clear D profession this pass."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on same laws everywhere (P7)."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A_locus 4 is scored only at 0.5, under the 0.7 bar for the A ≥ 3 branch (P10). B UNKNOWN. If A reached 0.7 the result would be false."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A_locus 4 is scored only at 0.5, under the 0.7 bar for the A ≥ 3 branch (P10). B is below the bar. If A reached 0.7 the result would be false."}
   statements:
     - text: "But one should, I think, realize that Gandhi's teachings cannot be squared with the belief that Man is the measure of all things, and that our job is to make life worth living on this earth, which is the only earth we have. They make sense only on the assumption that God exists and that the world of solid objects is an illusion to be escaped from."
       cites: [{source: S6, locator: "body; Partisan Review, January 1949"}]
@@ -340,11 +341,22 @@ sources:
     source_quality: "study roster"
     reliability_note: "Study's own roster."
     used_for: [review]
+  - id: S11
+    type: primary
+    kind: "published work by the subject"
+    author: "George Orwell"
+    year: 1943
+    citation: "Orwell, George. 'Looking Back on the Spanish War.' 1943. Web text: the laws of nature are not suspended for a red army any more than for a white one. https://orwell.ru/library/essays/Spanish_War/english/esw_1"
+    url: "https://orwell.ru/library/essays/Spanish_War/english/esw_1"
+    accessed: 2026-12-31
+    reliability_note: "An unofficial web copy of the essay. The printed Collected Essays were not compared."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 ## Summary
 
-George Orwell (Eric Arthur Blair, 1903–1950), novelist and essayist [S1; S4]. Deepen D1: primary_system ATHE @0.5 (alt SECHUM); A 4 @0.5 corroborated; B UNKNOWN; C 4 @0.5 corroborated; mid_basin BELOW_THRESHOLD. Not plotted. Chart-moving NO.
+George Orwell (Eric Arthur Blair, 1903–1950), novelist and essayist [S1; S4]. primary_system ATHE @0.5 (alt SECHUM); A 4 @0.5 corroborated; B BELOW_THRESHOLD; C 4 @0.5 corroborated; mid_basin BELOW_THRESHOLD. Not plotted.
 
 ## Life and work
 
@@ -360,7 +372,7 @@ St Cyprian's; Eton [S1; S4]. Anglican heritage; believed in God till about fourt
 
 ## Adult working worldview
 
-Chooses Man / this world over God-assumption and next-world Christianity [S5; S6]. Does not want belief in life after death to return [S8]. B not scored (no nature-order profession) [coder_notes].
+Chooses Man / this world over God-assumption and next-world Christianity [S5; S6]. Does not want belief in life after death to return [S8]. The Spanish War essay says the laws of nature are not suspended for either army [S11]. B stays below the bar.
 
 ## Heritage (context only)
 
@@ -382,4 +394,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No geometri
 ## Research log
 
 - 2026-10-19: Read Britannica (Woodcock); Notes on the Way.
+- 2026-12-31: Read Looking Back on the Spanish War. The laws-of-nature sentence is about war. B moves from unknown to below the bar. He would not plot.
 - 2026-10-24 (D1): Orwell Foundation Gandhi (estate); Lear (orwell.ru); As I Please (Tribune archive + telelib); Joys (orwell.ru); Davison religion essay; Wikipedia Religion/Early years; Humanists UK. B left UNKNOWN. No figures/.
