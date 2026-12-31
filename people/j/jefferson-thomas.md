@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-07)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-07
   last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "A stays 0. Certainty moves from 0.5 to 0.7. Notes on the State of Virginia, Query VI, says the Creator separated the natures of the mammoth and the elephant, and that every race of animals received from their Maker certain laws of extension. That agrees with the 1823 letter's Creator. B stays 3 at 0.7. mid_basin stays below the bar, because B alternative 2 is not at least 3. He would plot dark. Draft, not reviewed."}
     - {date: 2026-12-31, by: "Grok Bot", summary: "B stays 3. Certainty moves from 0.5 to 0.7. The 4 August 1820 letter to William Short says reports of things against the course of nature are rejected as fables. That agrees with the 1823 letter's lawful course. The comet renovation stays the named exception. A stays 0 at 0.5: the 1787 letter to Peter Carr says 'He who made us' and also tells him to question whether a god exists. He would plot faded. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Record created. Life from SEP (rev. 28 Mar 2025). Creed and nature from the 11 April 1823 letter to Adams in the Jefferson Papers (Founders Online), a file copy in his hand that may never have been sent. primary_system BELOW_THRESHOLD. A 0 at 0.5 (alt 1). B 3 at 0.5 (alt 2). D 2 at 0.5 (alt 3). C BELOW_THRESHOLD. E 4 at 0.5 (alt 3). mid_basin BELOW_THRESHOLD. Would plot, faded and hollow. One private letter. Draft, not reviewed."}
 
@@ -92,12 +93,12 @@ worldview:
     - {code: CLTHEI, reason: "Against for now: 'renovation under other laws' is what comets might require, not a claim that God breaks the ordinary course by miracle."}
     - {code: ATHE, reason: "Against: 'he was indeed an Atheist, which I can never be,' said of Calvin. He adores a Creator."}
   lio_axes:
-    A_locus: {value: 0, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S2, locator: "11 April 1823"}], how_known: "One private file copy, possibly unsent. Explicit, so 0.5 rather than below the bar. Not 0.7: one document. The Papers edition is scholarly, so this is not a web-copy cap.", alternatives: [{value: 1, note: "A governor who preserves and regenerates forms can be read as more involved in the world than a maker outside it. He still calls God a fabricator of things from matter and motion.", cites: [{source: S2, locator: "fabricator"}]}], rationale: "Interventionist pole: 'the Creator and benevolent governor of the world,' a fabricator, not the self-existent universe he rejects."}
+    A_locus: {value: 0, basis: written_profession, certainty: 0.7, cites: [{source: S5, locator: "the Creator"}, {source: S5, locator: "their Maker"}, {source: S2, locator: "11 April 1823"}], how_known: "Notes on the State of Virginia, Query VI, is his published book. He says the Creator separated the natures of the mammoth and the elephant, and that every race of animals received from their Maker certain laws of extension at the time of their formation. The 1823 letter agrees: the Creator and benevolent governor of the world. Certainty 0.7 because a named alternative keeps it off 1.0, and because the Monticello transcription was not compared with the 1787 printing. Alternative 1 if a Maker who assigns natures is more involved in the world than a maker outside it.", alternatives: [{value: 1, note: "A governor who preserves and regenerates forms, or a Maker who assigns the laws of animal growth, can be read as more involved in the world than a maker outside it. He still calls God a fabricator, and the Notes call him the Creator and the Maker.", cites: [{source: S2, locator: "fabricator"}, {source: S5, locator: "their Maker"}]}], rationale: "Interventionist pole: the Creator separated the natures of the animals, and the Maker gave each race its laws of extension. The 1823 letter names the same Creator and benevolent governor. Not the self-existent universe he rejects."}
     B_cause: {value: 3, basis: consistent_private_letters, certainty: 0.7, cites: [{source: S2, locator: "11 April 1823"}, {source: S4, locator: "course of nature"}], how_known: "Scored on his account of nature (P6). Two private letters. The 1823 letter describes the heavenly bodies held by forces, and a fabricator who preserves and regulates them. The 1820 letter says reports of calves speaking, statues sweating blood, and other things against the course of nature are rejected as fables. He is not a scientist under P30. Not 1.0: private letters, and a named alternative. Alternative 2 if renovation under other laws is recurring intervention. Alternative 4 if rejecting reports against the course of nature is read as a claim that nature has no exceptions. The 1787 Carr letter was read and not used for B: it tells Carr to weigh a change of the laws of nature against the evidence, and it does not state his own account.", alternatives: [{value: 2, note: "A superintending power and renovation under other laws can be read as recurring intervention, not one limited exception.", cites: [{source: S2, locator: "superintending power; other laws"}]}, {value: 4, note: "If the 1820 rejection of things against the course of nature is a claim that events have no exceptions, B is 4. The letter is a rule for reading historians.", cites: [{source: S4, locator: "against the course of nature"}]}], rationale: "He describes the heavenly bodies held by centrifugal and centripetal forces, and a fabricator who is preserver and regulator while things keep their present forms. The stated limited exception is that comets may run foul of suns and planets and require renovation under other laws. The 1820 letter treats the course of nature as the order against which a report is judged. Lawful course, with that catastrophe named. Not B 4."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "The close hopes for the seal 'Well done, good and faithful servants.' That is a biblical courtesy in the last lines, not a scored ledger. Not used."}
     D_authority: {value: 2, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S2, locator: "without appeal to revelation; John 1"}], how_known: "One letter. Two domains: the design proof is without revelation; he still treats John 1 as Jesus's cosmogony.", alternatives: [{value: 3, note: "If John 1 is only an illustration and revelation has no domain of its own, D is 3.", cites: [{source: S2, locator: "John"}]}], rationale: "D 2: observation and reason decide the existence of God and the order of the universe, without appeal to revelation. He still uses a gospel text for how the world was created. Neither side overrules the other in the letter."}
     E_scope: {value: 4, basis: consistent_private_letters, certainty: 0.5, cites: [{source: S2, locator: "every atom; insects"}], how_known: "Scored on the world's order (P7). One letter. The moral equality in the Declaration was not read as his words here and is not on E.", alternatives: [{value: 3, note: "Renovation under other laws after a collision could be read as a hidden exception. The sentence is about a new order after a catastrophe, not favour for an in-group.", cites: [{source: S2, locator: "other laws"}]}], rationale: "Design and cause and effect in every atom: heavenly bodies, earth, insects, minerals. Same composition. No in-group exemption in events is stated."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 at 0.5 and B is 3 at 0.7. The true branch needs both at 0.7 (P4). A is under that bar."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 0 at 0.7, and the alternative 1 is also at most 1. B is 3 at 0.7, but the named alternative 2 is not at least 3. The true branch needs B at least 3 with that condition secure (P4, P30). It is not taken.", note: "The B alternative 2 would leave A at most 1 and B at 2, and that case has no branch."}
   statements:
     - text: "the God whom you and I acknolege and adore, the Creator and benevolent governor of the world"
       cites: [{source: S2, locator: "11 April 1823"}]
@@ -148,8 +149,26 @@ worldview:
       verified_against: "scholarly edition"
       verified_on: 2026-12-31
       note: "Founders Online text of the Retirement Series. The sentence is a rule for historical reports. It is used with the 1823 letter, not alone."
+    - text: "When the Creator has therefore separated their nature as far as the extent of the scale of animal life allowed to this planet would permit, it seems perverse to declare it the same, from a partial resemblance of their tusks and bones."
+      cites: [{source: S5, locator: "the Creator"}]
+      date: "1787"
+      context: "Notes on the State of Virginia, Query VI, after he argues that the mammoth and the elephant are different animals."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Read on the Monticello transcription of the Notes. The 1787 printing was not compared."
+    - text: "Every race of animals seems to have received from their Maker certain laws of extension at the time of their formation."
+      cites: [{source: S5, locator: "their Maker"}]
+      date: "1787"
+      context: "The same Query, after he says a mouse and a mammoth derive their dimensions from the same nutritive juices."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Same transcription. 'Seems' hedges the sentence. Used with the Creator sentence for A. Not used to rescore B."
   changes_over_life: []
-  coder_notes: "Coder's call: A stays 0 at 0.5 on the 1823 letter. The Carr letter of 1787 says 'He who made us' and also tells Carr to question the existence of a god, so it does not raise A. B rises to 0.7 because the 1820 Short letter agrees that the course of nature is the order of events. Founders says the Adams copy may never have been sent. It is still in his hand. Notes on the State of Virginia was not read."
+  coder_notes: "Coder's call: A rises to 0.7 because Query VI of the Notes names the Creator and the Maker, and the 1823 letter agrees. The Carr letter still does not raise A by itself. B stays 3 at 0.7. mid_basin stays below the bar because B alternative 2 is not at least 3. He would plot dark. The Monticello transcription was not compared with the 1787 printing."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -204,8 +223,8 @@ review:
     - "The presidency end year 1809 is two terms counted from SEP's 1801, not a sentence that says 1809."
     - "Wythe's teaching is after 1762, so it is under collaborators, not childhood."
   open_questions:
-    - "Notes on the State of Virginia was not read. It may move B or D."
-    - "A second letter in his hand that states the same creator would raise A to 0.7. The Carr letter does not."
+    - "The 1787 printing of the Notes, compared with the Monticello transcription."
+    - "Whether Query XIX adds a sentence on revelation that would move D. That query was not scored."
 
 sources:
   - id: S1
@@ -248,6 +267,17 @@ sources:
     reliability_note: "Scholarly edition of a letter he sent. Used for the course-of-nature sentence. The 10 August 1787 letter to Peter Carr was read at https://founders.archives.gov/documents/Jefferson/01-12-02-0021 and was not used to raise A."
     source_quality: "scholarly edition or monograph"
     used_for: [worldview]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Thomas Jefferson"
+    year: 1787
+    citation: "Jefferson, Thomas. Notes on the State of Virginia. Query VI. 'When the Creator has therefore separated their nature'; 'Every race of animals seems to have received from their Maker certain laws of extension.' Monticello transcription. https://www.monticello.org/notes-on-the-state-of-virginia/query-vi"
+    url: "https://www.monticello.org/notes-on-the-state-of-virginia/query-vi"
+    accessed: 2026-12-31
+    reliability_note: "His published book, read in the Monticello transcription. The 1787 printing was not compared. Used for A."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Thomas Jefferson
@@ -256,11 +286,11 @@ sources:
 
 ## Summary
 
-Thomas Jefferson (1743–1826) drafted the Declaration of Independence, approved on 4 July 1776 [S1]. On 11 April 1823 he wrote John Adams that he adores the Creator and benevolent governor of the world, and that design in the universe is evident without appeal to revelation [S2]. On 4 August 1820 he wrote William Short that reports of things against the course of nature are rejected as fables [S4]. primary_system is below the bar. A 0 at 0.5 (alternative 1). B 3 at 0.7 (alternatives 2 and 4). He would plot, faded. The chart image was not redrawn.
+Thomas Jefferson (1743–1826) drafted the Declaration of Independence, approved on 4 July 1776 [S1]. On 11 April 1823 he wrote John Adams that he adores the Creator and benevolent governor of the world, and that design in the universe is evident without appeal to revelation [S2]. On 4 August 1820 he wrote William Short that reports of things against the course of nature are rejected as fables [S4]. In Query VI of the Notes he says the Creator separated the natures of the mammoth and the elephant, and that every race received from their Maker certain laws of extension [S5]. primary_system is below the bar. A 0 at 0.7 (alternative 1). B 3 at 0.7 (alternatives 2 and 4). mid_basin stays below the bar. He would plot, dark. The chart image was not redrawn.
 
 ## Life and work
 
-SEP says he was born at Shadwell on 13 April 1743 and died on 4 July 1826 [S1]. He practiced law, sat in Congress, governed Virginia, served in France and in Washington's cabinet, and was president from 1801 [S1]. The English Notes on the State of Virginia is 1787. It was not read for the scores [S1].
+SEP says he was born at Shadwell on 13 April 1743 and died on 4 July 1826 [S1]. He practiced law, sat in Congress, governed Virginia, served in France and in Washington's cabinet, and was president from 1801 [S1]. The English Notes on the State of Virginia is 1787 [S1]. Query VI was read for A [S5].
 
 ## Contribution and impact
 
