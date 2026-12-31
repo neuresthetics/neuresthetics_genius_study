@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch O)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-17
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 1927 Foundations address in the Marxists reprint. He says mathematics is presuppositionless and that to found it he does not need God, as Kronecker does. That is a claim about founding mathematics. It does not place or deny God in nature. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Record created (stage 3 batch O, order P32: F 4, rank 91). Basics from Britannica (Irving Kaplansky, signed; body only) and MacTutor (O'Connor and Robertson). Worldview from his Königsberg address 'Naturerkennen und Logik' (1930; Die Naturwissenschaften, pp. 959–963), read in a web transcription. Mathematician, not counted a scientist (P30). primary_system UNKNOWN; A UNKNOWN; B 3 (0.5, alt 4) from an explicit remark on nature ('überall die Einheit der Naturgesetze'); mid_basin UNKNOWN (P19). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Batch O audit fix (#23): S2 relabelled an unofficial web copy (cap 0.7; verified_against 'secondary quotation'), print check pending. v8's ruling on RQ O2 (on the auditor's advice): B 3 at 0.5, alternative 4, is allowed under P16 (recorded in OPEN_DECISIONS). Values unchanged."}
@@ -315,3 +316,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Axiomatic s
 
 - 2026-10-17: Read Britannica (Kaplansky; Wayback 20260131000341), MacTutor and a transcription of 'Naturerkennen und Logik' directly; the psiquadrat.de scan timed out from the box.
 - 2026-10-24: Deepen D1. Print-checked 1930 address (Wayback PDF). Wikipedia dual bio; Shaposhnikov 2016; 1927 Foundations reprint. Reid IA borrow 401. Wrote drafts/deepen_hilbert-david.md (untracked). No figures refresh. No fallacy_catalog.
+- 2026-12-31: Re-read the 1927 closing sentence. A stays below the bar. He would not plot.
