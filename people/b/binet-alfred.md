@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Opened La Suggestibilité (1900) on Project Gutenberg. The word Dieu does not occur. Religious reflections appear as the later content of a medium's messages, not as his own creed. A stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article. A UNKNOWN: The Mind and the Brain rejects spiritualism as a doctrine of a soul separate from matter, and it does not deny God. B 3 at 0.5 from the intelligence scales (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -77,14 +78,14 @@ worldview:
   working_years: {value: "1903-1911", certainty: 0.7, cites: [{source: S1, locator: "1903"}, {source: S1, locator: "1911"}], how_known: "From the 1903 study to his death in 1911, while he was revising the scales."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The chapter read does not say how science stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Britannica article and Book III, Chapter II of The Mind and the Brain. The chapter rejects spiritualism as a doctrine that the soul is a substance independent of the body. It does not deny God, and it does not confess a religion."}
+  primary_system: {value: UNKNOWN, how_known: "Checked the Britannica article, Book III, Chapter II of The Mind and the Brain, and La Suggestibilité (1900). The chapter rejects spiritualism as a doctrine that the soul is a substance independent of the body. La Suggestibilité does not use the word Dieu. Neither confesses a religion."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: ATHE, reason: "Against: rejecting a separate soul is not a denial of God in the chapter read."}
     - {code: CHRIST, reason: "Not stated on the pages used."}
     - {code: IDEAL, reason: "Against: the same chapter rejects idealism's claim that the mind creates the world."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica article and the chapter on spiritualism and idealism. The chapter does not say where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica article, the chapter on spiritualism and idealism, and La Suggestibilité (1900). None says where God is, or that there is no God. The religious reflections in La Suggestibilité are a medium's later messages, not his creed.", cites: [{source: S4, locator: "réflexions religieuses et morales"}]}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "1905"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30; P35 addendum). No sentence of his was read that says the order of nature has no exceptions or names one exception. The determinism sentence in the chapter describes spiritualism's contrast, and he says those objections are not from his point of view. P35: the scales are B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the scales are read as an exceptionless account of children's abilities, B is 4. The article does not say that.", cites: [{source: S1, locator: "1905"}]}], rationale: "Leans LIO, from the work alone: the scales treat children's reasoning as measurable by age-graded tasks. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "The chapter mentions a horror of death and a spiritualist hope of immortality. That is his description of spiritualism, not a ledger of his own."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -149,6 +150,7 @@ review:
   data_quality_flags:
     - "Life facts rest on one Britannica article."
     - "The Mind and the Brain was read in an English Wikisource chapter. The French text was not opened."
+    - "La Suggestibilité was searched in the Project Gutenberg French text. The word Dieu does not occur."
     - "The polity of Nice at his birth was not settled from the life source used."
   open_questions:
     - "A sentence of his on God. That could score A."
@@ -175,6 +177,16 @@ sources:
     reliability_note: "An English translation on Wikisource. Used for what the chapter says about spiritualism, and for what it does not say about God."
     source_quality: "unofficial web copy"
     used_for: [worldview, contribution]
+  - id: S4
+    type: primary
+    kind: "published work by the subject"
+    author: "Alfred Binet"
+    citation: "Binet, Alfred. La Suggestibilité. Paris, 1900. Project Gutenberg eBook 11453. https://www.gutenberg.org/files/11453/11453-h/11453-h.htm"
+    url: "https://www.gutenberg.org/files/11453/11453-h/11453-h.htm"
+    accessed: 2026-12-31
+    reliability_note: "His own book, French text on Project Gutenberg. Searched for Dieu and religion. Used for what the book does not say about God."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
   - id: S3
     type: secondary
     kind: database
@@ -229,4 +241,5 @@ A sentence of his on God. A sentence that states determinism as his own view.
 
 ## Research log
 
+- 2026-12-31: Opened La Suggestibilité (1900) on Project Gutenberg. The word Dieu does not occur. A stays unknown.
 - 2026-12-26: Read the Britannica Kids scholars article and Wikisource, The Mind and the Brain, Book III, Chapter II. The determinism paragraph was not scored as his view, because he says those objections are not from his point of view.

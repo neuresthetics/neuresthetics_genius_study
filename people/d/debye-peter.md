@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Mansel Davies's Royal Society memoir opening and a family interview printed by Gijs van Ginkel. Davies says the parents and grandparents were Roman Catholics. His daughter Mia says he stayed a Roman Catholic, with a period around 1930 when he gave it up, and that in 1938 he insisted the children go to church. Those are family and biographer reports, not a sentence of his that places God. A moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note, the Nobel facts page, and the Britannica Kids scholars article. A UNKNOWN: no sentence of his on God was read. B 3 at 0.5 from the dipole and diffraction work (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -79,27 +80,35 @@ worldview:
   working_years: {value: "1912-1923", certainty: 0.7, cites: [{source: S2, locator: "1912"}, {source: S3, locator: "1923"}], how_known: "From the 1912 dipole method to the 1923 work named by Britannica."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The pages used do not say how science stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Nobel note, the Nobel facts page, and the Britannica article. None gives a sentence of his on God or a religion."}
+  primary_system: {value: BELOW_THRESHOLD, how_known: "Davies says the family were Roman Catholics. Mia says he stayed a Roman Catholic. Those are reports about him. No sentence of his was read that confesses the faith. CHRIST is the candidate and is not coded from these reports alone."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
-    - {code: CHRIST, reason: "Not stated on the pages used."}
+    - {code: CHRIST, reason: "Family and biographer reports of Roman Catholic practice. No sentence of his. Not coded."}
     - {code: ATHE, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Nobel note, the Nobel facts page, and the Britannica article. None says where God is, or that there is no God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Davies says the parents and grandparents were Roman Catholics. Mia says he stayed a Roman Catholic, that he gave it up around 1930, and that in 1938 he insisted the children go to church. Those reports describe affiliation and practice. They do not say where God is, or that there is no God.", note: "The family report is the evidence, and it is not his sentence."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S2, locator: "1912"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the dipole and diffraction work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the dipole method is read as an exceptionless account of those molecules, B is 4. The pages do not say that.", cites: [{source: S2, locator: "dipole moments"}]}], rationale: "Leans LIO, from the work alone: molecular charge distribution and crystal structure are measured by stated methods. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The dipole work is one physical system. He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
-  statements: []
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
+  statements:
+    - text: "He stayed a Roman Catholic. That was very peculiar, since normally great scientists give up everything. There was a period that he gave it all up. But later he came back to it."
+      cites: [{source: S5, locator: "He stayed a Roman Catholic"}]
+      context: "Mia Debye, interviewed with the family, as printed by Gijs van Ginkel, 2006. She is describing her father."
+      axes: [A_locus]
+      kind: "reported speech"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "A daughter's report. It cannot score A on its own."
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay unknown. Coder's call: B 3 at 0.5 from the dipole and diffraction work. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A moves from unknown to below the bar. The Catholic reports are not his sentence. B is 3 at 0.5 from the dipole and diffraction work. He would not plot."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
   ethnic_or_communal_heritage: {value: "Britannica calls him a Dutch-born physical chemist. He took American citizenship in 1946, according to the Nobel note.", certainty: 0.7, cites: [{source: S3, locator: "Netherlands"}, {source: S1, locator: "1946"}], how_known: "Britannica and the Nobel note. Context only."}
-  religious_heritage_by_birth: {value: UNKNOWN, how_known: "Not stated."}
+  religious_heritage_by_birth: {value: "Davies says the parents and grandparents were Roman Catholics.", certainty: 0.7, cites: [{source: S6, locator: "They were all also Roman Catholics"}], how_known: "The Royal Society memoir. Context only."}
   baptism_or_initiation: {value: UNKNOWN, how_known: "Not stated."}
   childhood_catechism: {value: UNKNOWN, how_known: "Not stated."}
 
@@ -145,7 +154,7 @@ review:
     - "The papers were not opened."
     - "The main place of work is mixed, so the region is held at 0.5."
   open_questions:
-    - "A sentence of his on God. That could score A."
+    - "A sentence of his on God. The family reports do not score A."
 
 sources:
   - id: S1
@@ -188,6 +197,26 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: secondary
+    kind: other
+    author: "Gijs van Ginkel"
+    citation: "van Ginkel, Gijs. Historical sources Debye 1935-1945. 2006. Family interview: Mia says he stayed a Roman Catholic. https://www.theochem.ru.nl/~pwormer/Historical%20sources%20Debye%201935-1945.pdf"
+    url: "https://www.theochem.ru.nl/~pwormer/Historical%20sources%20Debye%201935-1945.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A printed family interview. Mia's Catholic line is her report. Not used to score A."
+    source_quality: "other"
+    used_for: [worldview]
+  - id: S6
+    type: secondary
+    kind: "journal article"
+    author: "Mansel Davies"
+    citation: "Davies, Mansel. 'Peter Joseph Wilhelm Debye, 1884-1966.' Biographical Memoirs of Fellows of the Royal Society 16 (1970): 175-232. 'They were all also Roman Catholics.' https://royalsocietypublishing.org/rsbm/article/doi/10.1098/rsbm.1970.0007/88097/Peter-Joseph-Wilhelm-Debye-1884-1966"
+    url: "https://royalsocietypublishing.org/rsbm/article/doi/10.1098/rsbm.1970.0007/88097/Peter-Joseph-Wilhelm-Debye-1884-1966"
+    accessed: 2026-12-31
+    reliability_note: "The Royal Society memoir. The opening was read. The Catholic line is about the family. Context only."
+    source_quality: "scholarly edition or monograph"
+    used_for: [heritage, worldview]
 ---
 
 # Peter Debye
@@ -196,7 +225,7 @@ sources:
 
 ## Summary
 
-Peter Debye was born on 24 March 1884 in Maastricht and died on 2 November 1966 in Ithaca [S1] [S2]. In 1912 he developed a method for the distribution of charge in a molecule [S2]. No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the dipole and diffraction work. He would not plot. The chart image was not redrawn.
+Peter Debye was born on 24 March 1884 in Maastricht and died on 2 November 1966 in Ithaca [S1] [S2]. In 1912 he developed a method for the distribution of charge in a molecule [S2]. Family reports say he stayed a Roman Catholic [S5]. That is not his sentence. A stays below the bar. B is 3 at 0.5 from the dipole and diffraction work. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -208,11 +237,11 @@ The span used runs from 1912 to 1923. The coarse band is 20c_early.
 
 ## Childhood and education
 
-Maastricht schools, Aachen, and Munich [S1]. The household religion was not stated.
+Maastricht schools, Aachen, and Munich [S1]. Davies says the family were Roman Catholics [S6].
 
 ## Adult working worldview
 
-No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the dipole and diffraction work. He would not plot.
+Family reports describe Catholic practice [S5]. No sentence of his places or denies God. A stays below the bar. B is 3 at 0.5 from the dipole and diffraction work. He would not plot.
 
 ## Heritage (context only)
 
@@ -228,8 +257,9 @@ The work maps molecular structure [S2]. No circle was scored. Belief, not a find
 
 ## Open questions
 
-A sentence of his on God.
+A sentence of his on God. The family reports do not score A.
 
 ## Research log
 
+- 2026-12-31: Read Davies's memoir opening and the family interview printed by van Ginkel. The Catholic reports are not his sentence. A moves to below the bar.
 - 2026-12-26: Read the Nobel biographical note, the Nobel facts page, and the Britannica Kids scholars article. The papers were not opened.

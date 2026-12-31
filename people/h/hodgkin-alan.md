@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Society for Neuroscience autobiography. He comes from a long line of Quakers, his father was a Quaker and pacifist, and his mother was buoyed by some inner faith. Those are family lines. No adult sentence of his on God was found. A stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel biographical note and the Society for Neuroscience autobiography. A UNKNOWN: the Quaker line is family background, and no adult sentence of his on God was read. B 3 at 0.5 from the 1952 nerve papers (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -89,7 +90,7 @@ worldview:
     - {code: ATHE, reason: "Not stated."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Nobel biographical note and the autobiography. He describes a Quaker family and his mother's inner faith. He does not say where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Re-read the Society for Neuroscience autobiography on 2026-12-31. He describes a Quaker family and his mother's inner faith. He does not say where God is, or that there is no God."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S2, locator: "1952"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the 1952 nerve work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the membrane equations are read as an exceptionless account of that axon, B is 4. The autobiography does not say that.", cites: [{source: S2, locator: "Hodgkin-Huxley"}]}], rationale: "Leans LIO, from the work alone: the action potential is given an ionic mechanism. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -172,7 +173,7 @@ sources:
     citation: "Hodgkin, Alan L. Autobiography. The History of Neuroscience in Autobiography, volume 1. Society for Neuroscience. Quaker family. 1952 papers with Huxley. https://www.sfn.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c8.pdf"
     url: "https://www.sfn.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c8.pdf"
     accessed: 2026-12-26
-    reliability_note: "His own autobiography. Used for the family religion, the work, and the 1952 dates. No adult sentence on God was found in the pages read."
+    reliability_note: "His own autobiography. Used for the family religion, the work, and the 1952 dates. Re-read on 2026-12-31. No adult sentence on God was found."
     source_quality: "primary / own words"
     used_for: [contribution, childhood, worldview, heritage, collaborators]
   - id: S3
@@ -229,4 +230,5 @@ An adult sentence of his on God. A dated last lasting contribution.
 
 ## Research log
 
+- 2026-12-31: Re-read the Society for Neuroscience autobiography. The Quaker line and the mother's inner faith are family background. A stays unknown.
 - 2026-12-26: Read the Nobel biographical note and the Society for Neuroscience autobiography. The 1952 papers were not opened.

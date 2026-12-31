@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Nobel autobiographical note, the Nobel interview transcript, the memoir chapter on the kibbutz, and the BBC Magazine note of 13 December 2013. The BBC says he answered 'Unfortunately I do not' to life after death. That is about death. It does not say where God is, or that there is no God. A moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel autobiographical note. A UNKNOWN: no sentence of his on God was read. B 3 at 0.5 from the QM/MM work (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -77,22 +78,30 @@ worldview:
   working_years: {value: "1976-1983", certainty: 0.5, cites: [{source: S1, locator: "1976"}, {source: S1, locator: "1983"}], how_known: "From the QM/MM year used here to the 1983 empirical valence bond. The start year is held at 0.5."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The Nobel note does not say how science stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note. It does not give a sentence of his on God or a religion."}
+  primary_system: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note, the Nobel interview transcript, the memoir chapter, and the BBC note. None gives a sentence of his on God or a religion. The afterlife answer is not a system profession."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: JUDA, reason: "Not stated on the page used."}
     - {code: ATHE, reason: "Not stated."}
     - {code: SECHUM, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note. It does not say where God is, or that there is no God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The BBC Magazine note of 13 December 2013 says he answered 'Unfortunately I do not' when asked whether he believes in life after death. A remark about what happens after death does not say where God is, or that there is no God. The Nobel note, the interview transcript, and the memoir chapter do not place or deny God.", note: "The afterlife answer is the evidence, and it is not a locus."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "QM/MM"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the QM/MM work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the QM/MM model is read as an exceptionless account of those reactions, B is 4. The Nobel note does not say that.", cites: [{source: S1, locator: "lysozyme"}]}], rationale: "Leans LIO, from the work alone: enzyme reactions are modeled by coupled quantum and classical parts. Not a statement, so not B 4."}
-    C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
+    C_ledger: {value: BELOW_THRESHOLD, how_known: "The BBC note reports that he does not believe in life after death. That is one reported answer, and it does not state a ledger of reward or punishment. C stays below the bar."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The enzyme work is one class of reactions. He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
-  statements: []
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
+  statements:
+    - text: "Unfortunately I do not"
+      cites: [{source: S3, locator: "Unfortunately I do not"}]
+      context: "BBC Magazine, The Loop, 13 December 2013. The magazine says this was his answer to whether he believes in life after death."
+      axes: [A_locus, C_ledger]
+      kind: "reported speech"
+      verified_against: "secondary quotation"
+      verified_on: 2026-12-31
+      note: "A magazine report of a short answer. It is about afterlife, not a locus."
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay unknown. Coder's call: B 3 at 0.5 from the QM/MM work. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A moves from unknown to below the bar. The afterlife answer is not a locus. B is 3 at 0.5 from the QM/MM work. He would not plot."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -146,7 +155,7 @@ review:
     - "The QM/MM year is held at 0.5 because the note does not date the first publication."
     - "The papers were not opened."
   open_questions:
-    - "A sentence of his on God. That could score A."
+    - "A sentence of his on God. The afterlife answer does not score A."
     - "A dated first publication of the QM/MM work."
 
 sources:
@@ -170,6 +179,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: secondary
+    kind: other
+    author: "BBC Magazine"
+    citation: "BBC Magazine. 'The Loop: Nobel grilling.' 13 December 2013. Warshel 'said \"Unfortunately I do not\" to the matter of life after death.' https://www.bbc.com/news/blogs-magazine-monitor-25371547"
+    url: "https://www.bbc.com/news/blogs-magazine-monitor-25371547"
+    accessed: 2026-12-31
+    reliability_note: "A magazine report of a short answer. Used for the afterlife line. Not used to score A."
+    source_quality: "other"
+    used_for: [worldview]
 ---
 
 # Arieh Warshel
@@ -178,7 +197,7 @@ sources:
 
 ## Summary
 
-Arieh Warshel was born on 20 November 1940 at Kibbutz Sde Nahum [S1]. He developed the QM/MM approach to enzymatic reactions [S1]. No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the QM/MM work. He would not plot. The chart image was not redrawn.
+Arieh Warshel was born on 20 November 1940 at Kibbutz Sde Nahum [S1]. He developed the QM/MM approach to enzymatic reactions [S1]. A BBC note reports that he does not believe in life after death [S3]. That is not a locus. A stays below the bar. B is 3 at 0.5 from the QM/MM work. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -194,7 +213,7 @@ The kibbutz kids house, the Technion, and the Weizmann doctorate [S1]. The house
 
 ## Adult working worldview
 
-No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the QM/MM work. He would not plot.
+The afterlife answer does not place or deny God [S3]. A stays below the bar. B is 3 at 0.5 from the QM/MM work. He would not plot.
 
 ## Heritage (context only)
 
@@ -214,4 +233,5 @@ A sentence of his on God. A dated first publication of the QM/MM work.
 
 ## Research log
 
+- 2026-12-31: Read the Nobel note, the Nobel interview transcript, the kibbutz memoir chapter, and the BBC note. The afterlife answer does not settle A. A moves to below the bar.
 - 2026-12-26: Read the Nobel autobiographical note. The papers were not opened.
