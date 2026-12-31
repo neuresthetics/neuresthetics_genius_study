@@ -240,7 +240,7 @@ sources:
 
 ## Summary
 
-Clifford James Geertz was born in San Francisco on 23 August 1926 and died in Philadelphia on 30 October 2006 [S1] [S2]. The Religion of Java is 1960 [S1]. In a 2000 interview he discusses other people's religion and does not state his own belief [S4]. A and B are unknown. He would not plot. The chart image was not redrawn.
+Clifford James Geertz was born in San Francisco on 23 August 1926 and died in Philadelphia on 30 October 2006 [S1] [S2]. The Religion of Java is 1960 [S1]. In a 2000 interview he discusses other people's religion [S4]. The Frazer lecture says he has no particular religious commitment [S6]. A stays below the bar. B is unknown. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
