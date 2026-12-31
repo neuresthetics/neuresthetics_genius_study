@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Nobel autobiographical note. He is disenchanted with what the formal religions tell us about the nature of man. That still does not say where God is, or that there is no God. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel autobiographical note. A BELOW_THRESHOLD: he says he has become disenchanted with what the formal religions tell us about the nature of man, and he does not say where God is. B 3 at 0.5 from the CT papers (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -221,4 +222,5 @@ A sentence of his on God.
 
 ## Research log
 
+- 2026-12-31: Re-read the Nobel autobiographical note. A stays below the bar.
 - 2026-12-26: Read the Nobel autobiographical note. The 1963 and 1964 papers were not opened.

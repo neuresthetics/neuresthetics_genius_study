@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2014 Horgan interview. Asked whether he is religious, he says scientific explanations are more interesting and illuminating. That still does not place or deny God. A German Wikipedia sentence about the truth-content of religious traditions was not found in an opened English transcript. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from MacTutor and his IAS vita. In the 2014 Horgan interview he says scientific explanations are more interesting and illuminating. That is not a locus. A stays below the bar. B 3 at 0.5 from the positive-energy proof and the string-theory work. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -254,4 +255,5 @@ A sentence that denies God, or that says the laws have no exceptions.
 
 ## Research log
 
+- 2026-12-31: Re-read the 2014 Horgan interview. A stays below the bar. The Newton Medal interview video was not transcribed in this pass.
 - 2026-12-26: Read MacTutor, the IAS vita, and the 2014 Horgan interview. A stays below the bar. B is 3 at 0.5. The chart image was not redrawn.
