@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read a web text of the Religion chapter of Speculum Mentis. He reports that theologians call God the ultimate reality, transcending all sense and yet immanent in his church, and he says that language is well enough in theology and far from natural to religion. The sentence is an account of what theologians say. It is not his confession of a place for God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Stanford Encyclopedia. A stays below the bar: Religion and Philosophy discusses what God means and says the word might name something that exists only in imagination. It does not confess a God or deny one. B stays below the bar: the miracle chapter rejects miracle as a break in a mechanical order, and it also says that order is nonexistent. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -90,7 +91,7 @@ worldview:
     - {code: ATHE, reason: "Against: he says the doctrine does not rule out atheism. He does not adopt it."}
     - {code: IDEAL, reason: "The Stanford page says he rejected the idealist label when it was applied to him. Not used as the code."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The book asks what God means and whether God exists, and it says the word might name something that exists only in imagination. It does not say where God is, or that there is no God. The Essay on Metaphysics treats 'God exists' as a presupposition of Christian thought. That chapter was not the scored text.", note: "An argument about the word God, not a locus."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "The book asks what God means and whether God exists, and it says the word might name something that exists only in imagination. It does not say where God is, or that there is no God. Speculum Mentis reports that theologians call God transcending all sense and yet immanent in his church, and it says that language is far from natural to religion (S4). That is an account of theology, not his confession of a place. The Essay on Metaphysics treats 'God exists' as a presupposition of Christian thought. That chapter was not the scored text.", note: "An argument about the word God, not a locus."}
     B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The miracle chapter says the common conception of miracle, as a break in a mechanical order, is untenable. The same chapter says the mechanically controlled order of nature is nonexistent, and it redefines uniformity as resemblances among events. That is a rejection of one definition of miracle. It is not a statement that physical events run by law, and it is not a statement that they have exceptions.", note: "Miracle as a separate category is abandoned. The order of nature is also denied in the mechanical sense."}
     C_ledger: {value: UNKNOWN, how_known: "No ledger of reward or punishment was scored from the pages read."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "The book says theology must give a reasoned statement, and it criticizes accepting results from unquestioned dogmatism. It does not rank revelation against observation of nature in a sentence used here.", note: "The dogmatism sentence is about method."}
@@ -213,6 +214,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S4
+    type: primary
+    kind: "published work by the subject"
+    author: "R. G. Collingwood"
+    year: 1924
+    citation: "Collingwood, R. G. Speculum Mentis, chapter IV, 'Religion.' Web text based on an Internet Archive copy, posted on Polytropy. https://polytropy.com/religion-from-collingwoods-speculum-mentis/"
+    url: "https://polytropy.com/religion-from-collingwoods-speculum-mentis/"
+    accessed: 2026-12-31
+    reliability_note: "Web text of his chapter. The Clarendon printing was not compared. The theologians' sentence is introduced as what theologians say. Not used to score A."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # R.G. Collingwood
@@ -237,7 +249,7 @@ Home teaching, Rugby, and University College, Oxford [S1]. The childhood church 
 
 ## Adult working worldview
 
-The 1916 book argues about God and miracle [S2]. It does not confess a locus, and it does not state a law of events. He would not plot.
+The 1916 book argues about God and miracle [S2]. Speculum Mentis reports the theologians' language of a God who transcends sense and is immanent in the church, and it does not adopt that language as his confession [S4]. It does not confess a locus, and it does not state a law of events. He would not plot.
 
 ## Heritage (context only)
 
@@ -258,3 +270,4 @@ A confession of his own. A law of events.
 ## Research log
 
 - 2026-12-26: Read the Stanford Encyclopedia entry and a web PDF of Religion and Philosophy, the chapters on proving God and on miracle. The Macmillan printing was not compared. The later books were not opened.
+- 2026-12-31: Read a web text of Speculum Mentis, the Religion chapter. The theologians' locus sentence is reported, not confessed. A stays below the bar.

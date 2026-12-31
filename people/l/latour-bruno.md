@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 2021 Relations interview and read the Spanish transcript of the 29 April 2021 conversation. Asked whether he believes in God, he answers 'Dieu merci, non,' and he says the belief question is the wrong frame. In the Spanish transcript he says God is not a character that interests him much, and that Christian religion interests him, but not because there is a God inside. He does not deny God and does not place God. A stays below the bar (P38). Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Royal Anthropological Institute obituary. Interviews say he is Catholic, goes to church, and calls himself agnostic, and that belief in God is the wrong category. A BELOW_THRESHOLD: explicit suspension, with no stated disbelief (P38). B UNKNOWN: he is not a scientist under P30, and no sentence on whether events have exceptions was read. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -92,7 +93,7 @@ worldview:
     - {code: AGNOS, reason: "He uses the word agnostic. He also says he is Catholic. Not scored."}
     - {code: ATHE, reason: "Against: he says he is not an unbeliever."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) He refuses the question whether he believes in God, and he says belief is the wrong category. He prefers presence, and religious beings, and he says those beings bring one back to the Earth. He does not say there is no God, and he does not place a God outside the world or identify a God with the world. Explicit suspension, with no stated disbelief, stays below the bar (P38).", note: "The 2018, 2021, and 2022 interviews were the passages checked."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) He refuses the question whether he believes in God, and he says belief is the wrong category. Re-read on 2026-12-31: the Relations answer is 'Dieu merci, non,' and the next sentences say belief is the wrong frame (S3). In the April 2021 conversation he says God is not a character that interests him much, and that Christian religion interests him, but not because there is a God inside (S6). He prefers presence, and religious beings, and he says those beings bring one back to the Earth. He does not say there is no God, and he does not place a God outside the world or identify a God with the world. Explicit suspension, with no stated disbelief, stays below the bar (P38).", note: "The 2018, 2021, and 2022 interviews were the passages checked."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist under P30: the listed lasting contributions are studies of science and of the moderns, not a theory or result about physical or natural systems. The Gaia interview describes Lovelock's chemistry of the Earth's surface. It does not say whether events have exceptions. No sentence of his own on law and exception was read."}
     C_ledger: {value: UNKNOWN, how_known: "The 2022 interview speaks of salvation as being eternal in the time one is in. A judgment of persons was not scored from that answer."}
     D_authority: {value: UNKNOWN, how_known: "He ranks modes of existence beside each other. He does not rank revelation against observation on a question of fact in the pages used."}
@@ -125,7 +126,7 @@ worldview:
       kind: "recorded interview"
       verified_against: "newspaper interview"
       verified_on: 2026-12-26
-      note: "(interview) The French page. The next sentences say the question of belief is the wrong frame. Not scored as a denial of God."
+      note: "(interview) The French page, re-read on 2026-12-31. The next sentences say the question of belief is the wrong frame. Not scored as a denial of God."
     - text: "Não sou descrente, sou agnóstico!"
       cites: [{source: S4, locator: "sou agnóstico"}]
       date: "2022"
@@ -135,6 +136,15 @@ worldview:
       verified_against: "secondary quotation"
       verified_on: 2026-12-26
       note: "(interview) The French original was not opened. The translation is used only as a check on the agnostic label."
+    - text: "Por cierto, Dios no es un personaje que me interese demasiado. La religión cristiana sí me interesa, pero no porque haya un Dios dentro."
+      cites: [{source: S6, locator: "Dios no es un personaje"}]
+      date: "2021-04-29"
+      context: "Spanish transcript of the virtual conversation. He has been asked what the idea of God and the sacred is for him."
+      axes: [A_locus]
+      kind: "recorded interview"
+      verified_against: "newspaper interview"
+      verified_on: 2026-12-31
+      note: "(interview) Lack of interest in God as a character is not a denial of God and not a place for God."
   changes_over_life: []
   coder_notes: "Coder's call: A stays below the bar. The 'Dieu merci, non' answer refuses the belief question, and the 2022 answer says he is not an unbeliever (P38). Coder's call: B stays unknown. He would not plot. P50 was lifted on 2026-12-06."
 
@@ -245,6 +255,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S6
+    type: primary
+    kind: other
+    author: "Bruno Latour, speaker; Rolando Silla, Néstor Borri, and Santiago Barassi, interviewers"
+    year: 2021
+    citation: "Silla, Rolando. 'Bruno Latour sobre Francisco, la ecología y la encíclica Laudato si’.' DIVERSA, 21 March 2023. Transcript of the conversation of 29 April 2021. https://www.diversidadreligiosa.com.ar/blog/latour-sobre-francisco-y-laudato-si"
+    url: "https://www.diversidadreligiosa.com.ar/blog/latour-sobre-francisco-y-laudato-si"
+    accessed: 2026-12-31
+    reliability_note: "Spanish transcript of a virtual conversation. Used for the sentence that God is not a character that interests him much, and that Christian religion interests him, but not because there is a God inside. Not a denial of God and not a locus."
+    source_quality: "newspaper interview"
+    used_for: [worldview]
 ---
 
 # Bruno Latour
@@ -269,7 +290,7 @@ A Burgundy wine family, and the agrégation in 1972 [S1].
 
 ## Adult working worldview
 
-He says he is Catholic, and he refuses the belief question [S2] [S3]. A stays below the bar. B is unknown. He would not plot.
+He says he is Catholic, and he refuses the belief question [S2] [S3]. In 2021 he says God is not a character that interests him much [S6]. A stays below the bar. B is unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -290,3 +311,4 @@ The French text of the 2022 La Vie interview. A sentence of his on whether event
 ## Research log
 
 - 2026-12-26: Read the Royal Anthropological Institute obituary, the 2018 Los Angeles Review of Books interview, the 2021 Relations interview, and the Portuguese translation of the 2022 La Vie interview. The French original of the 2022 interview was not opened.
+- 2026-12-31: Re-read the Relations interview and read the Spanish transcript of the April 2021 conversation. No denial and no locus. A stays below the bar.
