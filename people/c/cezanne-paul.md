@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA7; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 15 April 1904 letter to Bernard in a published English excerpt. Nature is the spectacle the Almighty spreads before our eyes. That places God. It does not say whether events have exceptions. Gasquet's reported talk of the iridescence of laws was not used. B stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA7, order P32: F 3, rank 208). Source: Britannica, signed by René Huyghe (scholars edition, read in full). Lasting work: the last Bathers (1900–05), 'groundbreaking'; identified as Bathers (Les Grandes Baigneuses), National Gallery, London, NG6359, which the Gallery says 'was finished in 1905' and calls 'hugely influential on early twentieth-century modern art, particularly Cubism' (S3; the Barnes and Philadelphia versions run to 1906), which clearly inspired Picasso's Les Demoiselles d'Avignon (1907); his approach 'laid the foundation for Picasso and other artists' subsequent explorations with Cubism' (S1). Not exhibited in his life (the 1907 retrospective was posthumous), so dated by the last documented act, completion 1905 (posthumous rule), at 0.5; alternatives 1906 (death) and 1907 (first showing). Span 1905, age 66. 'Most significant precursor of 20th-century formal abstraction' is body-of-work praise, undated, not used to extend the span. Worldview: no own words on belief read. primary_system UNKNOWN; A UNKNOWN; not a scientist; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #195/228, F3 rank 208). Goals: letters own words if any (Gasquet careful — contested); keep silence if none; do not force plot. Dual bio Wikipedia EN (S4, P50) + Britannica create-pass (S1): baptism Église de la Madeleine 1839; 1891 turn to Catholicism; Saint-Pierre burial. Own words: Courtauld MS letter to Émile Bernard, 15 Apr 1904 (S5; Danchev Letters no. 233 / Rewald stream) — 'Spectacle que le Pater omnipotens [oeterne Deus] étale devant nos yeux' (Mass/Credo language, in-span). Artforum Reff 1977 (S6) notes regular worship at Aix cathedral in last years and that the phrase may be liturgical habit / deference to devout Bernard. Merleau-Ponty 'Cézanne's Doubt' (S7) and Telegraph Sacred Mysteries (S8) report Alexis fear-of-hell speech ('roasting in aeternum') — reported speech only, not scored alone. Gasquet Cézanne 1921 conversations contested (Doran Conversations preface: imperious editing / unscholarly) — aesthetic 'one with my picture' / pantheist leads unused (P42; standing: painting/nature ≠ PANT or B). primary UNKNOWN→CHRIST @0.5 Roman Catholic (letter + late practice; alt BELOW). A UNKNOWN→0 @0.5 (Pater Omnipotens spreads spectacle = transcendent personal; alt BELOW deference/naming-without-locus Bach parallel). B UNKNOWN (not scientist; P16/P30). C/D/E UNKNOWN. mid UNKNOWN (B UNKNOWN, P19). Chart-moving NO. P47 S1–S8. No fallacy_catalog; no figures/. Draft, not reviewed."}
@@ -115,7 +116,7 @@ worldview:
       how_known: "Own letter S5; not Gasquet."
     B_cause:
       value: UNKNOWN
-      how_known: "Not a scientist (P30). Cylinder/sphere/cone and nature-observation lines are painting method, not a P16 account of nature's causal order. Standing rule: painting/nature subject alone does not score B. Gasquet unused."
+      how_known: "Not a scientist (P30). The 15 April 1904 letter calls nature the spectacle the Almighty spreads before our eyes (S5). That is a locus sentence, already used for A. It does not say whether events have exceptions. Cylinder/sphere/cone is painting method. Gasquet's reported 'iridescence of laws' was not used (P42). B stays unknown."
     C_ledger: {value: UNKNOWN, how_known: "Alexis 'roasting in aeternum' / afterlife fear is reported speech via Merleau-Ponty and Telegraph (S7; S8) — cannot score an axis alone (statement kind reported speech)."}
     D_authority: {value: UNKNOWN, how_known: "Church attendance reported; no own writing ranking revelation vs reason."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on exemptions from natural order (P7)."}
@@ -325,4 +326,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Cylinder / 
 ## Research log
 
 - 2026-10-19: Read Britannica (Huyghe).
+- 2026-12-31: Re-read the Bernard letter in a published excerpt. The Almighty sentence places God and does not score B. Gasquet unused. He would not plot.
 - 2026-10-24 (D1): Wikipedia dual; Courtauld Bernard letter; Reff Artforum; Merleau-Ponty Doubt; Telegraph Sacred Mysteries. Gasquet unused. primary CHRIST @0.5; A 0 @0.5; B UNKNOWN. Chart-moving NO. No fallacy_catalog; no figures/.

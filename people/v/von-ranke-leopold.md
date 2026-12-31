@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 1854 lecture excerpts. The laws he names are still laws of historical development. A sentence that the historian should not unveil the relation of mankind to God and nature was seen only as a catalog description of the 1880 preface, not in a text opened here, so it was not scored. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Deutsche Biographie entries. A 1 at 0.7 from the 1854 lecture: every epoch is immediate to God, and God is not the evolving World-Spirit. B stays below the bar: the laws he names are laws of historical development, unknown to us, not a statement about physical events. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -262,4 +263,5 @@ The German of the 1854 lecture. A sentence on physical events.
 
 ## Research log
 
+- 2026-12-31: Re-read the 1854 lecture excerpts. The historical-laws sentence is still not a statement about physical events. B stays below the bar.
 - 2026-12-26: Read the Deutsche Biographie page and the German History in Documents English of the 1854 lecture. The 1824 book and the German critical edition were not opened. The 1820 letter to Heinrich Ranke was not used.

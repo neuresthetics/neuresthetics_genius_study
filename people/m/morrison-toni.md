@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Y)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the 1998 Vibe interview. She says she has had visions, that the universe cooperates, and that she chooses not to become a total rationalist. She does not say whether events have exceptions. B stays below the bar. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #133, F4 rank 136). Opened primary self-labels: Nation Institute abridged transcript (The Nation, 6 May 2004) — 'Now, you know, I'm a Catholic, right' (S5); VIBE May 1998 (S6) — 'I'm a Catholic' / 'ended up nowhere' / 'deeply religious person'; Antonio Monda Do You Believe? (2007, S7) — 'intelligence interested in what exists' / order-and-harmony (quotes checked via Ron Slate 2008 and SF Bay Guardian 2007 excerpts). Y2 path met: primary_system BELOW_THRESHOLD → CHRIST @0.5 (interview; after span P1/P20; alt BELOW — U2 membership concern, VIBE 'ended up nowhere', Monda religions-reduce-God). A_locus BELOW → 1 @0.5 (Monda transcendent intelligence; support single). B stays BELOW (order/harmony leans 3 but P16 no exception). C/E UNKNOWN; D BELOW; mid BELOW. Still not plotted. P47 on S1–S8; P50 Wikipedia EN (S8) dual bio; parents Ramah/George named. Prefer Nation/VIBE/Monda over Ripatrazone. No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Ruling Y2 (v8's call on the auditor's advice, batch Y audit gs_7b46f24_Y run 1): primary_system stays BELOW_THRESHOLD, CHRIST the lead (recorded under P43, beside V3). No score changes."}
@@ -117,7 +118,7 @@ worldview:
       rationale: "Monda (2007, S7): 'I believe in an intelligence interested in what exists and respectful of what is created'; when she thinks of 'the infiniteness of time' she senses 'the order and harmony that suggest an intelligence'. Transcendent intelligence distinct from the world (A toward 0), not clearly a personal intervenor — leans 1. Named alternative BELOW_THRESHOLD if the intelligence language is read as too thin for a locus score. After span → 0.5 (P1/P20)."
       cites: [{source: S7, locator: "Monda interview: intelligence / order and harmony (via Ron Slate 2008 and SF Bay Guardian 28 Nov 2007 excerpts of Do You Believe?)"}]
       how_known: "(interview) Primary interview book words, excerpt-checked; single source id → support single (P48). Ripatrazone (S3) secondary only."
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Not a scientist. Monda 'order and harmony that suggest an intelligence' (S7) leans to a lawful order (reading 3) but names no exception or its absence (P16). Stay BELOW; do not overclaim B 3."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Not a scientist. Monda 'order and harmony that suggest an intelligence' (S7) leans to a lawful order (reading 3) but names no exception or its absence (P16). The 1998 Vibe interview says she has had visions and that the universe cooperates (S6). Visions are not a statement that events have exceptions. B stays below the bar."}
     C_ledger: {value: UNKNOWN, how_known: "Nothing read on reward and punishment of persons in her own view (P19); her novels' ghosts and preachers are characters (P42)."}
     D_authority: {value: BELOW_THRESHOLD, how_known: "Lead from her own words (2015, after the span): she approaches the Bible 'as a scholar' because 'it's gone through so many hands, so many translations. Even the people who were writing it ... the scribes, were changing things' (S2): scripture as a human-transmitted text, a reading toward 3. But she calls it 'necessarily inspirational' in the same breath, and says nothing on revelation against observation. Monda (S7) calls the Bible 'marvelous' yet 'small and reductive' — still not a scored D."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read (P7, P19)."}
@@ -363,4 +364,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 ## Research log
 
 - 2026-10-19: Read Britannica, the 2015 Fresh Air transcript and Ripatrazone's Lit Hub essay.
+- 2026-12-31: Re-read the 1998 Vibe interview. Visions and an enchanted world are not a statement about exceptions. B stays below the bar.
 - 2026-10-24 (D1): Nation 2004 transcript (S5); VIBE 1998 (S6); Monda 2007 via Ron Slate + SF Bay Guardian excerpts (S7); Wikipedia EN dual bio (S8). Y2 path met → CHRIST @0.5; A 1 @0.5; B stays BELOW. Chart-moving NO. No fallacy_catalog; no figures/.

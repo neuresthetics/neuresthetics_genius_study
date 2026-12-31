@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch H)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the diary extracts in Beethoven: the Man and the Artist. The sentence that God is immaterial and omnipresent is marked as copied from Indian literature. The nature-school sentences are marked as copied from Sturm. Neither is his own account of whether events have exceptions. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch H, order P32: F 5, rank 53). Basics from Britannica (Budden), signed body only (work years given only in the Top Questions box are not used). Worldview from letters in Nohl's collection, Lady Wallace's translation, Gutenberg #13065 (web copy, 0.7 cap): Heiligenstadt document 1802, letter to Zmeskall 1813. Not a scientist (P30). primary_system BELOW_THRESHOLD (candidates CHRIST, CLTHEI, DEISM); A 0 at 0.7 (alt 1); B BELOW_THRESHOLD (Providence statements are about his life, not nature, P16); C, D, E UNKNOWN; mid_basin BELOW_THRESHOLD. Not plotted. No datable lasting contribution in the signed body read (P39). Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Batch H audit (cae9cb2, run 1: hold; note on timing): signed Britannica sections re-checked; no dated lasting work is citable, so the timing fields stay UNKNOWN. No value changes."}
@@ -104,7 +105,7 @@ worldview:
       cites: [{source: S2, locator: "No. 26 (Heiligenstadt, 6 Oct. 1802); No. 109 (to Zmeskall, 26 Apr. 1813)"}, {source: S4, locator: "Gottheit du siehst herab…; o Vorsehung…; o Wann o Gottheit"}, {source: S5, locator: "Divine One thou lookest…; O Providence…; temple of nature"}, {source: S6, locator: "No. 300 (18 July 1821)"}]
       how_known: "Consistent private documents 1802–1821. German Wikisource (S4) plus two independent English web translations (Wallace S2; Wikisource S5) and a further Wallace letter (S6) → corroborated (P48). Private writing / unofficial web copies, 0.7 ceiling; alternative named."
       rationale: "A personal Gottheit who looks into the inner self (1802 German) and Providence/Almighty who acts in a life (1813, 1821): a God apart from the world. Named alternative: 1 ('Tempel der Natur und der Menschen', 1802 addendum) — nature as place of joy, not pantheist identity."
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Not a scientist (P16, P30). Providence / Almighty statements (Heiligenstadt; Zmeskall 1813; Rudolph 1821) concern rescue and duties in his own life, not nature's causal order (P16; same as Mozart). 'Tempel der Natur' is a place of joy, not law vs exception. Forest 'Holy! Holy!' and Sturm Betrachtungen markings (reported via secondary sites) unread this pass as own-words law statements. Named reading: still BELOW if those remain aesthetic/devotional nature-talk (Debussy parallel).", note: "Gap: Solomon Tagebuch edition; Beethoven's annotated Sturm; Anderson Letters for any law-of-nature wording."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Not a scientist (P16, P30). Providence / Almighty statements (Heiligenstadt; Zmeskall 1813; Rudolph 1821) concern rescue and duties in his own life, not nature's causal order (P16; same as Mozart). 'Tempel der Natur' is a place of joy, not law vs exception. The diary extracts mark 'God is immaterial... omnipresent' as copied from Indian literature, and the nature-school sentences as copied from Sturm (S8). Copied passages are not his account (P42). Forest 'Holy! Holy!' is devotion. B stays below the bar.", note: "The copied diary passages were the lines checked. Solomon's edition was not opened."}
     C_ledger: {value: UNKNOWN, how_known: "Not read."}
     D_authority: {value: UNKNOWN, how_known: "Not read."}
     E_scope: {value: UNKNOWN, how_known: "Not read (P7)."}
@@ -280,6 +281,16 @@ sources:
     reliability_note: "Dual-source biography and dated works (Op. 1 1795; First Symphony 1800; Ninth / Missa solemnis 1824; Catholic baptism at St Remigius). Not used alone for axis scores."
     source_quality: "other"
     used_for: [identity, basics, contribution, childhood, heritage, timing]
+  - id: S8
+    type: primary
+    kind: "diary or notebook"
+    author: "Ludwig van Beethoven, compiled by Friedrich Kerst"
+    citation: "Beethoven, Ludwig van. Beethoven: the Man and the Artist, as Revealed in his own Words. Compiled by Friedrich Kerst, translated by Henry Edward Krehbiel. Project Gutenberg eBook 3528. Diary extracts: 'God is immaterial' marked as copied from Indian literature; nature-school sentences marked as copied from Sturm. https://www.gutenberg.org/ebooks/3528"
+    url: "https://www.gutenberg.org/files/3528/3528-h/3528-h.htm"
+    accessed: 2026-12-31
+    reliability_note: "A web copy of a compilation of his diary and letters. The notes on the page say which sentences were copied. Solomon's edition was not opened."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Ludwig van Beethoven
@@ -304,7 +315,7 @@ Musicians' family; left school by 11; taught by Neefe [S1].
 
 ## Adult working worldview
 
-German Heiligenstadt: 'Gottheit du siehst herab auf mein inneres' and 'o Vorsehung… Tempel der Natur' (1802) [S4; S5; S2]. 'The Almighty will no doubt prevent my being utterly ruined' (1813) [S2]. 'Providence, who searches my inmost heart… humanity, God, and Nature' (1821) [S6]. A 0 at 0.7, support corroborated; B BELOW_THRESHOLD (P16).
+German Heiligenstadt: 'Gottheit du siehst herab auf mein inneres' and 'o Vorsehung… Tempel der Natur' (1802) [S4; S5; S2]. 'The Almighty will no doubt prevent my being utterly ruined' (1813) [S2]. 'Providence, who searches my inmost heart… humanity, God, and Nature' (1821) [S6]. The diary lines on an immaterial God and on nature as a school are marked as copied [S8]. A 0 at 0.7, support corroborated; B BELOW_THRESHOLD (P16).
 
 ## Heritage (context only)
 
@@ -321,10 +332,11 @@ Everything in this section is Lane B: labeled belief, not a finding. No circle [
 ## Open questions
 
 - Anderson Letters / BGA for scholarly-edition wording.
-- Solomon Tagebuch; annotated Sturm for any B nature-order own words.
+- Solomon Tagebuch, if a copied passage is later shown to be his own sentence.
 - Conversation books.
 
 ## Research log
 
 - 2026-10-15: Read Britannica (Budden, opening and 'The early years') and letters Nos. 25, 26, 109 (Gutenberg #13065).
+- 2026-12-31: Read the diary extracts in Gutenberg 3528. The immaterial-God sentence is copied from Indian literature, and the nature-school sentences are copied from Sturm. B stays below the bar. He would not plot.
 - 2026-10-24 (deepen D1, queue #53): German Wikisource Heiligenstädter Testament (S4); EN Wikisource translation (S5); Gutenberg vol. 2 letter 300 (S6); Wikipedia EN dual-source bio and Op. 1 / Ninth dates (S7). Re-checked Wallace Heiligenstadt and Zmeskall. Britannica re-access 403. P47 on S1–S7; A support corroborated; B stays BELOW (P16). Chart-moving NO. No fallacy_catalog (Jason).

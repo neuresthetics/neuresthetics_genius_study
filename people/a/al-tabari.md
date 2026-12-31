@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 2
+  record_version: 3
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-12)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-12
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Rosenthal volume 1 chapter on the sun and the moon in a web PDF. He says God gave them constant movement. The prostration under the Throne is a report he transmits from the Prophet. Constant movement does not say whether events have exceptions. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "The Rosenthal preface was re-read in a web PDF. The sun and the moon run constantly, and time is measured by their running. He does not say whether events have exceptions. B stays below the bar. Would not plot."}
     - {date: 2026-12-12, by: "Grok Bot", summary: "Record created. Life from Waines's Britannica article body. A 0 at 0.7 from the History preface in Rosenthal's English: he confesses one God, creator, with no partner, whom circumstances do not change. B stays below the bar. Would not plot. Draft, not reviewed."}
 
@@ -88,7 +89,7 @@ worldview:
     - {code: PANT, reason: "Against: creation is from no model, and circumstances do not change Him. God is not the world."}
   lio_axes:
     A_locus: {value: 0, basis: written_profession, certainty: 0.7, cites: [{source: S2, locator: "I confess"}], how_known: "The Arabic was not opened, and the text is an OCR layer, so not 1.0. He confesses one God, and the praise says the creator is not changed by circumstances and was not made from a model.", alternatives: [{value: 1, note: "If 'He reaches the eyes' is presence in the world and the confession is only oneness, A is 1. The same lines say the eyes do not reach Him and circumstances do not change Him.", cites: [{source: S2, locator: "reaches them"}]}], rationale: "A transcendent person. One God, no partner, creator from no original, not changed by circumstances, not reached by the eyes. Not the world, and not a God only inside it."}
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The preface says the sun and the moon run constantly, and that God created without needing to. It does not say whether the course of events has exceptions. The annals were not scored. Reports he transmits are not his account.", note: "The constant sun and moon were the lines checked."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The preface says the sun and the moon run constantly. In the chapter on their creation he says God gave them constant movement (S2). The reports that the sun prostrates under the Throne are transmitted reports, not his account (P42). Constant movement does not say whether the course of events has exceptions.", note: "The constant-movement sentence was the line checked."}
     C_ledger: {value: UNKNOWN, how_known: "He says God tests by worship and bestows favors. That is the creation account in the preface. It was not separated from the confession far enough to score a ledger on its own."}
     D_authority: {value: UNKNOWN, how_known: "Relying on transmitters for the history of men is a method for events he did not see. It does not rank revelation against observation for the world's order."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read on whether one order covers every kind of being (P7). Jinn and men are in a Quran verse he quotes."}
@@ -220,7 +221,7 @@ The article does not describe a childhood church. The studies away from Amol are
 
 ## Adult working worldview
 
-The preface confesses one God with no partner, and a creator whom circumstances do not change [S2]. A is 0. The alternative is 1. The sun and the moon run constantly in the same preface. That is not a statement that events have exceptions, or that they have none. B stays below the bar. mid_basin stays below the bar because B is unset.
+The preface confesses one God with no partner, and a creator whom circumstances do not change [S2]. A is 0. The alternative is 1. He says God gave the sun and the moon constant movement [S2]. That is not a statement that events have exceptions, or that they have none. B stays below the bar. mid_basin stays below the bar because B is unset.
 
 The article says that for him the ultimate explanation lay beyond history and was known to God alone [S1]. That sentence is the article's summary. It was not scored.
 
@@ -243,4 +244,5 @@ The Arabic preface, if the English departs from it. A sentence on whether the co
 ## Research log
 
 - 2026-12-12: Read Waines's Britannica article body, skipping the AI Top Questions, and the text layer of Rosenthal's English preface. The Arabic was not opened. Page images were not viewed.
+- 2026-12-31: Read the sun-and-moon chapter in a web PDF of Rosenthal volume 1. He says God gave them constant movement. The Throne reports are transmitted. B stays below the bar.
 - 2026-12-26: Re-read the Rosenthal preface in a web PDF of volume 1. The sun and the moon run constantly. Time is measured by their running. Neither sentence says whether events have exceptions. B stays below the bar. The chart image was not redrawn.

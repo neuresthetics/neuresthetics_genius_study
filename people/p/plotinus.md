@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA8; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read MacKenna V.2.1 and the sentence that the Universe is not a Principle and Source. The One is all things and no one of them, and the Universe springs from a source that cannot be the All. The overflow and the source-not-the-All still pull opposite ways. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #198/228, F 3, rank 211): firm A if a clear reading ≥0.5; corroborate B; leave B reconstruction-labeled (RQ-AA8-1); do not force plot. Re-read SEP Kalligas (S1); Wikipedia EN dual bio (S3); IEP Moore (S4); MacKenna MIT Enneads V.2.1 and III.1.10 (S5). A stays BELOW_THRESHOLD: primary V.2.1 'The One is all things and no one of them' + overflow emanation (A 2–4 lead) against SEP/IEP 'beyond being' / not a being / not strict pantheist (A 1 lead); IEP: no creatio ex nihilo; PLATO system file Neoplatonic One toward 2–3. No reading reaches 0.5 over the other (Gandhi/Plotinus pattern). B stays 3 @0.5 scholarly_reconstruction (RQ-AA8-1 leave reconstruction-labeled); support single→corroborated (S1 §2 + S4 + S5 III.1.10 two-kinds causation / exogenous proviso). primary PLATO @0.5 scholarly_reconstruction unchanged. Mid BELOW. Dual bio P50 (SEP + Wikipedia EN; Britannica Cloudflare-blocked). P47 source_quality on all. Not plotted. Fallacy audit none; figures not refreshed."}
     - {date: 2026-10-21, by: "Grok Bot", summary: "RQ-AA8-1 resolved yes by Jason (2026-10-21, P49): B 3 at 0.5 from SEP's reconstruction (basis scholarly_reconstruction), alternative 2. Still not plotted (A BELOW_THRESHOLD)."}
@@ -100,7 +101,7 @@ worldview:
     - {code: PANT, reason: "Lead only, rejected: IEP 'not a strict pantheist'; V.2.1 'all things and no one of them' / source is not all things; standing rule blocks a pantheism code on the mixed A."}
     - {code: CLASS_THEISM, reason: "Lead only (emanationist First Cause pattern as in al-Farabi); rejected for Plotinus because the One is beyond being/personhood and V.2.1 affirms both poles; not a creatio-ex-nihilo theism (IEP)."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "Deepen D1: primary MacKenna V.2.1 (S5) — 'The One is all things and no one of them; the source of all things is not all things'; 'has overflowed, and its exuberance has produced the new' (emanation / overflow). SEP (S1): One 'beyond being', radically different from what proceeds; emanation of Intellect and Soul. IEP (S4): One transcends beings, 'not itself a being'; 'not a strict pantheist' yet 'does not permit creatio ex nihilo'; all existence emanates. A 1 lead (transcendent source beyond being, not identical with the world) against A 2–4 lead (overflow, all-pervasive unity, 'all things'). PLATO system file: Neoplatonic One toward 2–3. No reading reaches 0.5 over the other (Gandhi/Plotinus pattern; deepen standing rule). Do not invent certainty; do not force plot.", note: "Own-words MacKenna is an unofficial web copy of a published translation (P21 unofficial-web cap); the mix itself, not the edition status, blocks the score."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "Re-read 2026-12-31 in the MacKenna text (S5). V.2.1: 'The One is all things and no one of them; the source of all things is not all things'; 'has overflowed, and its exuberance has produced the new.' The same text says the Universe is not a Principle and Source: it springs from a source, and that source cannot be the All. SEP (S1): One 'beyond being'. IEP (S4): not a strict pantheist, yet no creatio ex nihilo. A 1 lead (source not the All) against A 2–4 lead (all things, overflow). No reading reaches 0.5 over the other. A stays below the bar.", note: "Own-words MacKenna is an unofficial web copy of a published translation (P21 unofficial-web cap); the mix itself, not the edition status, blocks the score."}
     B_cause:
       value: 3
       basis: scholarly_reconstruction
@@ -281,6 +282,7 @@ Everything in this section is Lane B: labeled belief, not a finding. No geometri
 
 ## Research log
 
+- 2026-12-31: Re-read MacKenna V.2.1 and the sentence that the Universe is not a Principle and Source. A stays below the bar. He would not plot.
 - 2026-10-24: Deepen D1. Re-read SEP Kalligas; Wikipedia EN dual bio; IEP Moore; MacKenna MIT V.2.1 and III.1.10. A stays BELOW (primary mix). B support corroborated; basis left scholarly_reconstruction (RQ-AA8-1). Britannica Cloudflare-blocked. No fallacy_catalog; figures not refreshed. Person-file-only commit.
 - 2026-10-21: RQ-AA8-1 resolved yes by Jason (2026-10-21, P49): B 3 at 0.5 from SEP's reconstruction (basis scholarly_reconstruction), alternative 2. Still not plotted (A BELOW_THRESHOLD).
 - 2026-10-20: AA8 audit fixes: B reason corrected (SEP §2 does set out a view of nature); B stays UNKNOWN pending RQ-AA8-1; SEP summary dropped as a statement (not a scholarly edition); 'mature age of fifty' cited.

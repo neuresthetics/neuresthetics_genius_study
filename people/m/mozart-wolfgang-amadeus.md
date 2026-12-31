@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch M; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-17
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the 9 July 1778 letter on his mother's death, and Leopold's 1768 letter calling Wolfgang a miracle. The son's sentences are providence in one life. The miracle sentence is Leopold's, not Wolfgang's. B stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Record created (stage 3 batch M, order P32: F 5, rank 82). Basics from Britannica (Sadie, signed; body text only, Q&A boxes not cited). Worldview from letters 69 (1777), 107, 108 and 110 (1778) in Lady Wallace's translation, Gutenberg #5307. primary_system CHRIST (0.7); A 0 (0.7); B BELOW_THRESHOLD (Providence about events in his life, not nature, P16); C 0 (0.5, alt 1); mid_basin BELOW_THRESHOLD. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Batch M audit fixes (/workspace/genius_study_audit/gs_159d60d_M/run1/, run 1: 16 hold, 3 weaken): A 0 and CHRIST lowered from 0.7 to 0.5 (letters predate the working years, P20; Franklin precedent). Values and mid_basin unchanged."}
@@ -110,7 +111,7 @@ worldview:
       how_known: "Within-span private letter 4 April 1787 (S4 German primary transcription; S8 EN exhibition) plus consistent 1777 private letters (S2 Wallace; S5 DME EN of same BD 0355). Independent source ids → corroborated (P48). Private writing / unofficial or web scholarly copies, 0.7 ceiling. Freemasonry join (1784) is documented but does not change locus — still personal Gott/Schöpfer in 1787 (P31)."
       rationale: "A personal God apart from the world who rules over persons: 'I have God constantly before my eyes… recognise his omnipotence… fear his wrath… love… mercy towards his creatures' (1777, BD 0355); 'ich danke meinem gott' and daily thanks to 'meinem Schöpfer' for learning death as the key to true blessedness (1787, BD 1044). Named alternative: 1 (Masonic impersonal 'friend of mankind' death imagery sits beside personal Gott/Schöpfer, not instead of it)."
       alternatives: [{value: 1, cites: [{source: S1, locator: "'From Figaro to Don Giovanni' (Masonic teaching on death)"}, {source: S4, locator: "BD 1044 death as best friend of man"}], note: "1787 death-as-best-friend teaching that Britannica ties to Masonic instruction; still thanks Gott/Schöpfer in the same letter. Alt cites subset of value cites (P48)."}]
-    B_cause: {value: BELOW_THRESHOLD, how_known: "Providence statements are about events in his own life (mother's death: 'manifest will of God', Wallace/BD 0462–adjacent; 'only God' gives or takes life, BD 0458; plans; death as key to blessedness, BD 1044), not about the order of nature (P16), as for Beethoven. 'Nature speaks in me' (Vienna, 15 Dec. 1781, BD 0648) is sexual appetite / marriage rationale, not nature's laws — context only, not scored. No Naturgesetze / law-vs-exception statement read."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Providence statements are about events in his own life. The 9 July 1778 letter says his mother fell asleep in God and asks his father to surrender to God's will and unsearchable providence. That is one death, not the order of nature (P16), as for Beethoven. Leopold's 1768 letter calling Wolfgang a miracle that God allowed to see the light is Leopold's sentence, not Wolfgang's (P42). 'Nature speaks in me' (BD 0648) is not nature's laws. B stays below the bar."}
     C_ledger:
       value: 0
       basis: consistent_private_letters
@@ -353,4 +354,5 @@ Everything in this section is Lane B: labeled belief, not a finding. Form/circle
 ## Research log
 
 - 2026-10-17: Read Britannica (Sadie) live and in Wayback section snapshots; read Gutenberg #5307 (Wallace vol. 1) and searched it for God, Providence, will of God, Catholic; volume 2 not on Gutenberg.
+- 2026-12-31: Read the 9 July 1778 letter and Leopold's 1768 miracle letter. The son's providence is about one death. The miracle sentence is Leopold's. B stays below the bar.
 - 2026-10-24 (deepen D1, queue #81): DME German+English BD 1044 (1787); DME English BD 0355, 0458, 0462; Morgan exhibition EN of 1044; Wikipedia EN dual-bio (baptism, practicing Catholic, Freemason 14 Dec. 1784). Re-opened Wallace Gutenberg and Britannica Wayback. P47 on S1–S8; A support single→corroborated and cert 0.5→0.7; B stays BELOW (P16). Chart-moving NO. No fallacy_catalog (Jason).

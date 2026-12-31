@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA4)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-08
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read the Autobiography chapter on religion and the General Result of Theism in an archive text of the 1874 essays. The rational attitude is scepticism, distinguished from belief and from atheism. The evidence points only to a lower degree of probability, and to a Mind whose power over the materials was not absolute. That is still a suspension, not a placed God and not a denial. The boyhood avowal of disbelief is childhood and stays off the adult score. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-08, by: "Grok Bot", summary: "System of Logic, Book III, on the law of universal causation, read on Wikisource. B moves from UNKNOWN to 3 at 0.7, alternative 4. Every fact in nature has an invariable antecedent, unless a new volition of a power capable of controlling the universe supervenes. A stays below the bar. He still would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #182, F 3, rank 193). Hunt: firm AGNOS/A from Autobiography + Three Essays on Religion with composition timing (Helen Taylor: Nature and Utility of Religion composed 1850–1858, in span; Theism 1868–1870, after span; all published posthumously 1874). New primary: Nature (S5) and Utility of Religion (S6) via UT Austin Classical Utilitarianism transcription of 1874 Longmans text; Helen Taylor Introductory Notice (S7) for dating; Wikipedia EN Mill + Three Essays (S8, S9) dual bio / composition corroboration (P50). primary_system AGNOS 0.5→0.7 written_profession (in-span Nature/Utility + Autobiography corroboration); named alt SECHUM (Religion of Humanity). A stays BELOW_THRESHOLD (P20/P38: suspension, no 'I do not believe in God'; Nature's limited-power design phrase + Theism limited-creator reading are leads only — do not force A up). B stays UNKNOWN (philosopher not scientist P30; Logic Book III unread; do not force B from method-of-science or Nature's moral critique of imitating nature). mid BELOW_THRESHOLD; not plotted. Chart-moving NO. Dual bio P50; P47 source_quality on S1–S9; death day Britannica 8 May vs Wikipedia 7 May → 0.5 contested (P25). No fallacy_catalog. No figures/. Draft, not reviewed."}
@@ -99,7 +100,7 @@ worldview:
     - {code: SECHUM, reason: "Named alternative: Religion of Humanity in Utility (S6); not chosen as primary (metaphysics is suspension, not movement identity)."}
     - {code: ATHE, reason: "Rejected: no in-span 'I do not believe in God'; Utility leaves imaginative God-hypotheses open (S6); P38 would cap A 4 at 0.5 even if such a line existed alongside AGNOS."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "P20: agnostic / suspension with no stated locus. Autobiography: 'Who made me?' 'cannot be answered' (S2). Utility: supernatural evidences insufficient; theistic hypotheses planted as imagination-possibilities 'which cannot be known to be false' — not a locus claim (S6). Nature: if there is beneficent design, power is limited (S5) — lead toward A 1 / limited creator, not scored. Theism (1868–1870, after span) limited-creator reading likewise lead only. No 'I do not believe in God' → do not apply P38 A 4. A stays BELOW_THRESHOLD."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "P20: agnostic / suspension with no stated locus. Autobiography: 'Who made me?' 'cannot be answered' (S2). The same chapter's 'I avowed my disbelief' is a boyhood occasion, and childhood stays off the adult score (P29). Utility: supernatural evidences insufficient; theistic hypotheses planted as imagination-possibilities 'which cannot be known to be false' — not a locus claim (S6). Nature: if there is beneficent design, power is limited (S5) — lead toward A 1 / limited creator, not scored. Theism, read in an archive text of the 1874 essays (S11): the rational attitude is scepticism, distinguished from belief and from atheism; the evidence amounts only to a lower degree of probability; what it points to is a Mind whose power over the materials was not absolute. That remains a probability under a suspension. It does not place a God and does not deny one. No 'I do not believe in God' → do not apply P38 A 4. A stays BELOW_THRESHOLD."}
     B_cause: {value: 3, basis: written_profession, certainty: 0.7, cites: [{source: S10, locator: "Book III, Of the Law of Universal Causation"}], how_known: "Scored on his account of nature (P6). He is not a scientist (P30). This is his statement in the Logic, which is inside the 1843 span, not an inference from method alone. Wikisource, so not 1.0. Alternative 4 if the supervening volition is only a caveat and not a live exception.", alternatives: [{value: 4, note: "The invariable succession is said of every fact in nature. If 'unless some new volition of a power capable of controlling the universe should supervene' is not a live exception, B is 4.", cites: [{source: S10, locator: "supervene"}]}], rationale: "Leans LIO: invariability of succession obtains between every fact in nature and some earlier fact, and every fact which has a beginning has a cause. Limited exception: the history of the universe could be predicted from its present state unless a new volition of a power capable of controlling the universe should supervene. Not B 4. Not B 2: the law is stated for the whole field of successive phenomena, not only a part."}
     C_ledger: {value: UNKNOWN, how_known: "Not scored this pass; Utility discusses posthumous rewards/punishments as weak inducements — lead only."}
     D_authority: {value: UNKNOWN, how_known: "Lead: duty of collecting and weighing evidence for himself (S1); not scored."}
@@ -329,6 +330,17 @@ sources:
     reliability_note: "His Logic, read on Wikisource. The page is headed Chapter V of the causation discussion. Not checked against the 1843 Parker printing."
     source_quality: "unofficial web copy"
     used_for: [worldview]
+  - id: S11
+    type: primary
+    kind: "published work by the subject"
+    author: "John Stuart Mill"
+    year: 1874
+    citation: "Mill, John Stuart. Three Essays on Religion. London, 1874. Archive text of the essay Theism, General Result: the rational attitude is scepticism, distinguished from belief and from atheism. https://archive.org/details/threeessaysonrel00mil"
+    url: "https://archive.org/stream/threeessaysonrel00mil/threeessaysonrel00mil_djvu.txt"
+    accessed: 2026-12-31
+    reliability_note: "Archive OCR of the 1874 text. The printed page was not compared. Used for the General Result of Theism."
+    source_quality: "archive scan (OCR only)"
+    used_for: [worldview]
 ---
 
 ## Summary
@@ -349,7 +361,7 @@ At home, by his father; without religious belief [S1, S2].
 
 ## Adult working worldview
 
-AGNOS at 0.7 from Nature and Utility of Religion plus the Autobiography [S5, S6, S2, S7]. A is below the bar. B 3 at 0.7: the Logic says every fact in nature has an invariable antecedent, unless a power capable of controlling the universe supervenes [S10]. He would not plot. Theism after the span is a lead only.
+AGNOS at 0.7 from Nature and Utility of Religion plus the Autobiography [S5, S6, S2, S7]. A is below the bar. Theism ends in scepticism, distinguished from belief and from atheism, and treats a limited Mind as a low probability [S11]. B 3 at 0.7: the Logic says every fact in nature has an invariable antecedent, unless a power capable of controlling the universe supervenes [S10]. He would not plot.
 
 ## Heritage (context only)
 
@@ -365,11 +377,12 @@ Everything in this section is Lane B: labeled belief, not a finding. No B from L
 
 ## Open questions
 
-- Full Theism primary; Logic Book III causation; Anschutz later sections / SEP.
+- Logic Book III causation; Anschutz later sections / SEP. Theism General Result was read on 2026-12-31.
 
 ## Research log
 
 - 2026-10-24 (D1): Read Nature + Utility (UT Austin 1874 text); Helen Taylor intro; Wikipedia Mill + Three Essays. Firm AGNOS 0.5→0.7; A stays BELOW_THRESHOLD; B UNKNOWN. Chart-moving NO. No fallacy_catalog; no figures/.
+- 2026-12-31: Re-read Autobiography chapter 2 and the General Result of Theism in an archive text. Scepticism is distinguished from belief and from atheism. A stays below the bar. He would not plot.
 - 2026-12-08: Read System of Logic, Book III, on the law of universal causation (Wikisource). B is 3 at 0.7. A stays below the bar. He would not plot. The 1843 printing was not opened.
 - 2026-10-19: AA4 audit fix (v8's call on the auditor's advice): span certainty lowered to 0.5 (On Liberty lasting only at 0.5), alternative 1843 alone; the 1858 end of his India House post is now cited to the Autobiography (ch. III, ch. VII) and the 'Company's dissolution' wording is dropped.
 - 2026-10-19: Read Britannica (Anschutz, partly; students); Autobiography ch. 2.
