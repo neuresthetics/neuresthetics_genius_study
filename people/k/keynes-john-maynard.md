@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch T; deepen D1)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the web text of My Early Beliefs. 'Our Ideal was a merciful God' is still a figure for Moore's ethic, and he says that religion is still his under the surface. Neither sentence places God or denies God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch T, order P32: F 4, rank 111). Basics from Britannica (Britannica Editors, unsigned; body only). Worldview from 'My Early Beliefs' (read to the Memoir Club 9 September 1938; published 1949; Collected Writings vol. 10, pp. 433–450), read in an excerpt web copy with CW page numbers. Not a scientist (P30). primary_system BELOW_THRESHOLD; A BELOW_THRESHOLD; B UNKNOWN (P16, P19); C, E UNKNOWN; D BELOW_THRESHOLD; mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit notes for batch T (blind audit of 754bb24, run 1): S2 kind 'published work by the subject' -> other (read to a private club in 1938, published only in 1949), matching the statements' kind 'unpublished manuscript'; verified_against 'scholarly edition' -> 'primary transcription' (an unofficial excerpt web copy, not the printed volume). No value changes."}
@@ -308,3 +309,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Moorean eth
 
 - 2026-10-19: Read Britannica (live) and the excerpt of 'My Early Beliefs' (CW 10).
 - 2026-10-24 deepen D1: Reopened S2 full excerpt; Wikipedia (S5); Economic Possibilities (S6); Treatise Uniformity via djmarsay (S7). IA Two Memoirs print-disabled; Gutenberg Treatise fetch blocked. A BELOW / B UNKNOWN kept. No figures/. No fallacy_catalog.
+- 2026-12-31: Re-read My Early Beliefs. The merciful-God sentence is still a figure of speech. A stays below the bar.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch R; deepen D1 2026-10-24)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages; Ellmann 1982 PDF; Letters I IA OCR"
   collected_on: 2026-10-18
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the RICORSO extract of the 29 August 1904 letter to Nora. He rejects Christianity and says he left the Catholic Church. He does not say where God is, or that there is no God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-18, by: "Grok Bot", summary: "Record created (stage 3 batch R, order P32: F 4, rank 104). Basics from Britannica (James Stephen Atherton, signed; body pages opening, 'Ulysses' and 'Finnegans Wake', read live). Worldview from his letters to Nora Barnacle (29 August 1904) and to Stanislaus Joyce (March 1907), quoted from Ellmann's editions on the RICORSO site, the 1904 passage also in Britannica's body; private letters, secondary quotations, both before the working years (P20 cap 0.5). Not a scientist (P30). primary_system and A BELOW_THRESHOLD (rejection of Christianity and the Church; no statement on God); B UNKNOWN (P16); mid_basin UNKNOWN. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-18, by: "Grok Bot", summary: "Batch R audit fixes (gs_0454445_R run 1). The pre-span letters now cite P31 (no documented change of view between them and the span; source ceiling 0.7), not P20's post-span cap, with 0.5 kept as the coder's call for indirectness (JO4). The in-span letters on the RICORSO page (to Harriet Shaw Weaver, February 1920, 9 October 1923, January 1925, 21 May 1926) were read and are cited; none states a view of God. No value changed."}
@@ -314,3 +315,4 @@ Everything in this section is Lane B: labeled belief, not a finding. No clear Go
 
 - 2026-10-18: Read Britannica (live, three pages) and RICORSO's letters page directly.
 - 2026-10-24 (D1): Wikipedia dual bio; Ellmann 1982 PDF (Ernst; Zurich anecdote; 1904 letter); Letters I Viking 1957 IA OCR for Weaver 1920–1926; RICORSO re-read. Axes unchanged.
+- 2026-12-31: Re-read the RICORSO extract of the 1904 letter. Church rejection, no locus. A stays below the bar.
