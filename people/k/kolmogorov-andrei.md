@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the English PDF and a fuller Russian transcript of the 1983 interview. The Russian says faith in immortality is not necessary for a positive human philosophy. The English says faith in the eternal. Neither sentence denies God or places God. A stays below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from MacTutor. A stays below the bar: the 1983 interview says faith in the eternal is not necessary for a positive human philosophy, and it does not deny God. B 3 at 0.5 from the turbulence papers and the planetary work (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -88,7 +89,7 @@ worldview:
     - {code: SECHUM, reason: "The conversation is about non-religious humanism. He does not name a humanist movement as his identity. Not scored."}
     - {code: CHRIST, reason: "Against: the interview argues against the archbishop's claim. The old churches he visited are described as a journey, not a confession."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) The 1983 interview says faith in the eternal is not necessary for a positive human philosophy. It does not say where God is, or that there is no God. One interview, and the sentence is about necessity.", note: "The necessity sentence is the evidence, and it is not a denial."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) The 1983 interview, re-read in the English PDF and in a fuller Russian transcript, says faith in immortality, or in the eternal, is not necessary for a positive human philosophy. It does not say where God is, or that there is no God. One interview, and the sentence is about necessity.", note: "The necessity sentence is the evidence, and it is not a denial."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "1941"}], how_known: "Scored on his account of nature (P6). He is a scientist (P30): the turbulence papers and the planetary work are theories of physical systems. No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: that work is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the turbulence papers are read as an exceptionless account of that flow, B is 4. MacTutor does not say that, and the papers were not opened.", cites: [{source: S1, locator: "1941"}]}], rationale: "Leans LIO, from the work alone: turbulence and planetary motion are accounts of how physical systems move. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "The interview says truth is sacred and should be defended. A ledger of reward or punishment is not stated."}
     D_authority: {value: UNKNOWN, how_known: "The interview does not rank revelation against observation."}
@@ -236,4 +237,5 @@ A sentence that denies or places God. The turbulence papers.
 
 ## Research log
 
+- 2026-12-31: Re-read the English PDF and the Vivos Voco Russian transcript of the 1983 interview. The Russian says faith in immortality is not necessary. A stays below the bar.
 - 2026-12-26: Read MacTutor and the English PDF of the 1983 interview. A Russian web transcript of the same interview was seen and agrees on the necessity sentence. The papers were not opened.

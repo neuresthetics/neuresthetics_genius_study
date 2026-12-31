@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the Nobel autobiographical note. It still has no sentence on God. A 21 January 2005 email to Gennady Gorelik says thank God he is not a historian of physics, and that people are trying to make a god out of Einstein. Those are an idiom and a complaint about fame. They do not place or deny God. A stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Nobel autobiographical note. A UNKNOWN: no sentence of his on God was read. B 3 at 0.5 from the vortex lattice (P35). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -78,22 +79,40 @@ worldview:
   working_years: {value: "1957-1998", certainty: 0.7, cites: [{source: S1, locator: "1957"}, {source: S1, locator: "1998"}], how_known: "From the 1957 paper to the 1998 magnetoresistance work."}
   nominal_affiliations: []
   self_described_science_religion_relation: {value: UNKNOWN, how_known: "The Nobel note does not say how science stands to religion."}
-  primary_system: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note. It does not give a sentence of his on God or a religion."}
+  primary_system: {value: UNKNOWN, how_known: "Re-read the Nobel autobiographical note. It does not give a sentence of his on God or a religion. A 2005 email uses thank God as an idiom and objects to making a god out of Einstein. Neither is a confession."}
   secondary_system: {value: UNKNOWN, how_known: "No second system."}
   candidate_codes_considered:
     - {code: JUDA, reason: "Not stated on the page used."}
     - {code: ATHE, reason: "Not stated."}
     - {code: CHRIST, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Nobel autobiographical note. It does not say where God is, or that there is no God."}
+    A_locus: {value: UNKNOWN, how_known: "Re-read the Nobel autobiographical note. It does not say where God is, or that there is no God. The 2005 email says thank God he is not a historian of physics, and that people are trying to make a god out of Einstein. The first is an idiom. The second is about fame. Neither places or denies God."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, cites: [{source: S1, locator: "1957"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). No sentence of his was read that says the order of nature has no exceptions or names one exception. P35: the vortex lattice is B 3 at 0.5, with 4 as the alternative, never 4.", alternatives: [{value: 4, note: "If the vortex lattice is read as an exceptionless account of that superconductor, B is 4. The Nobel note does not say that.", cites: [{source: S1, locator: "vortex lattice"}]}], rationale: "Leans LIO, from the work alone: magnetic flux enters the superconductor in a regular array of vortices. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The vortex lattice is one physical system. He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
   mid_basin: {value: UNKNOWN, how_known: "A is UNKNOWN, so the test cannot be applied (P19).", note: "He would not plot."}
-  statements: []
+  statements:
+    - text: "Slava bogu, chto ya ne \"istorik fiziki\", tak chto mne ne nado etogo delat'."
+      cites: [{source: S3, locator: "21 Jan 2005"}]
+      date: "2005-01-21"
+      context: "Email to Gennady Gorelik, printed in transliteration. He has said he is an enemy of jubilees and of absolute truths."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Thank God is an idiom here. It does not place God."
+    - text: "Sejchas v \"god fiziki\" lyudi stremyatsya sdelat' boga iz Einsteina. Mne eto ochen' ne nravitsya"
+      cites: [{source: S3, locator: "21 Jan 2005"}]
+      date: "2005-01-21"
+      context: "The same email, on the World Year of Physics."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "A complaint about fame. It does not deny God."
   changes_over_life: []
-  coder_notes: "Coder's call: A and the code stay unknown. Coder's call: B 3 at 0.5 from the vortex lattice. He would not plot. P50 was lifted on 2026-12-06."
+  coder_notes: "Coder's call: A and the code stay unknown. The 2005 email does not place or deny God. Coder's call: B 3 at 0.5 from the vortex lattice. He would not plot. P50 was lifted on 2026-12-06."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -146,7 +165,7 @@ review:
     - "The 1957 paper was not opened."
     - "The death place was not on the page."
   open_questions:
-    - "A sentence of his on God. That could score A."
+    - "A sentence of his that places God, or that denies God. The 2005 email does neither."
 
 sources:
   - id: S1
@@ -159,6 +178,17 @@ sources:
     reliability_note: "His Nobel autobiographical note, with a later death line. Used for the life and the work. Not used for a worldview score on A."
     source_quality: "primary / own words"
     used_for: [identity, basics, contribution, childhood, worldview, timing, institutions, collaborators]
+  - id: S3
+    type: primary
+    kind: letter
+    author: "Alexei Abrikosov"
+    year: 2005
+    citation: "Abrikosov, Alexei, email to Gennady Gorelik, 21 January 2005, printed in transliteration. Gorelik, Gennady. 'Alexei Abrikosov — svoimi slovami.' Sem Iskusstv, no. 8 (169), August 2024. https://7i.7iskusstv.com/y2024/nomer8/ggorelik/"
+    url: "https://7i.7iskusstv.com/y2024/nomer8/ggorelik/"
+    accessed: 2026-12-31
+    reliability_note: "His email, printed by the correspondent on a web page. Used only to check the God wording. Not used to score A."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
   - id: S2
     type: secondary
     kind: database
@@ -177,7 +207,7 @@ sources:
 
 ## Summary
 
-Alexei Abrikosov was born on 25 June 1928 in Moscow and died on 29 March 2017 [S1]. In 1957 he published the vortex-lattice account of type II superconductors [S1]. No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the vortex lattice. He would not plot. The chart image was not redrawn.
+Alexei Abrikosov was born on 25 June 1928 in Moscow and died on 29 March 2017 [S1]. In 1957 he published the vortex-lattice account of type II superconductors [S1]. The Nobel note has no sentence on God [S1]. A 2005 email uses thank God as an idiom and objects to making a god out of Einstein [S3]. A stays unknown. B is 3 at 0.5 from the vortex lattice. He would not plot. The chart image was not redrawn.
 
 ## Life and work
 
@@ -193,7 +223,7 @@ Moscow State University [S1]. The household religion was not stated.
 
 ## Adult working worldview
 
-No sentence of his on God was read. A is unknown. B is 3 at 0.5 from the vortex lattice. He would not plot.
+The Nobel note has no sentence on God [S1]. The 2005 email does not place or deny God [S3]. A is unknown. B is 3 at 0.5 from the vortex lattice. He would not plot.
 
 ## Heritage (context only)
 
@@ -213,4 +243,5 @@ A sentence of his on God.
 
 ## Research log
 
+- 2026-12-31: Re-read the Nobel autobiographical note. Read the 21 January 2005 email in Gorelik's 2024 printing. A stays unknown.
 - 2026-12-26: Read the Nobel autobiographical note. The 1957 paper was not opened.
