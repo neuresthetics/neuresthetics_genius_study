@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch AA6)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the autobiography PDF. The Introduction still says he wants to see God face to face. A later chapter says the meeting with the Champaran peasants was face to face with God, Ahimsa, and Truth. The personal and the pervasive registers are both still present. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen D1 (queue #190/228, F 3, rank 202): firm A if a clear reading reaches ≥0.5 over the mixed lines; leave BELOW if still mixed; do not force B or plot. Re-read Autobiography Introduction (S2); Truth Is God anthology / Mind of Mahatma Gandhi God chapters (S4, S6); Hind Swaraj ch. 8/10 near-span God/Maker lines (S7); Young India 5 Mar 1925 personal-and-impersonal both; YI 11 Oct 1928 pervading Power / 'He alone is'; YI 31 Dec 1931 'Truth is God'. A stays BELOW_THRESHOLD: acosmic/Truth/He-alone-is-real (A 4 lead) against face-to-face / personal God for those who need presence / prayer language (A 0–2 lead); Gandhi himself affirms both registers in one paragraph (YI 5-3-1925). No reading reaches 0.5 over the other (Plotinus pattern). B stays UNKNOWN (not a scientist, P30; no nature-law profession). primary HINDU 0.5 written_profession unchanged — Sanatani Hindu self-identification dated Young India 6 Oct 1921 (CPS secondary corroborates anthology date; P20 post-span cap). Mid BELOW. Dual bio P50 (Britannica + Wikipedia EN); P47 on all. Not plotted. Fallacy audit none; figures not refreshed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Record created (stage 3 batch AA6, order P32: F 3, rank 202). Sources: Britannica, signed by B.R. Nanda (scholars edition, read in full), and the Introduction to Gandhi's Autobiography (1927–29, tr. Mahadev Desai), read in full on mkgandhi.org (unofficial web copy). Lasting work: satyagraha, 'born' at the Johannesburg mass meeting of September 1906 (S1); Nanda calls him the 'catalyst' of 'three of the major revolutions of the 20th century'. Span 1906, age 37. Own words: 'to see God face to face, to attain Moksha' and 'He alone is real and all else is unreal' (S2, Introduction signed 26 November 1925); 'I call myself a Sanatani Hindu' (Young India, dated 6 October 1921 in the Truth Is God anthology, S4; date not verified in CWMG); Young India 1924, 'to attain moksha in this very existence' (quoted in S1). All after the span: P20 cap 0.5. primary_system HINDU 0.5 (written_profession, on the explicit 'Sanatani Hindu' self-identification, RQ-AA6-1), alternative BELOW_THRESHOLD (he held all religions 'true' yet 'imperfect', S1). A BELOW_THRESHOLD: 'God as Truth', 'He alone is real' (acosmic, A 4 lead) against 'see God face to face' (personal, A 2 or lower lead); not a scientist, B UNKNOWN; mid_basin BELOW_THRESHOLD. region_of_work Sub-Saharan Africa for the span (South Africa), South Asia afterwards. Not plotted. Draft, not reviewed."}
@@ -350,4 +351,5 @@ Everything in this section is Lane B: labeled belief, not a finding. B_cause UNK
 ## Research log
 
 - 2026-10-19: Read Britannica (Nanda, scholars edition); autobiography Introduction; Truth Is God ch. 22.
+- 2026-12-31: Re-read the autobiography PDF. The face-to-face sentences remain. A stays below the bar.
 - 2026-10-24: Deepen D1. Re-read S2; added Wikipedia (S5), Mind of Mahatma Gandhi God chapter (S6), Hind Swaraj (S7), CPS date corroboration (S8). A stays BELOW; B UNKNOWN; primary HINDU 0.5. Wrote drafts/deepen_gandhi-mahatma.md (untracked). Person-file-only commit. No figures/.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch X)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-checked the equation sentence. Wikiquote and later articles still trace it to Ranganathan's 1967 recollection, not to a letter. The 1913 letter to Hardy, as quoted, is mathematical and does not mention God. Reported speech does not score A. Scores unchanged. Would not plot."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #130, F 4, rank 131). Hunt own-voice: Berndt & Rankin, Ramanujan: Letters and Commentary (AMS 1995; S6, IA OCR) — letters to Hardy/friends are mathematics, travel logistics, food/illness; no own-voice God/goddess/religion profession or P16 nature-order claim. Equation quote traced to S. R. Ranganathan reminiscence of a 1913 conversation (S7 p. ~88; still reported speech §7), not a letter or notebook. Kanigel notes confirm Ranganathan as source. Hardy vs Seshu Aiyar/Rao conflict unchanged. Keep primary/A/B/mid BELOW (Ruling X4; RQ-X4); not scientist (P30 pure math); pure math ≠ P16 for B. P47 source_quality on S1–S8; P50 Wikipedia EN (S8) dual bio — birth 1887-12-22 Erode and death 1920-04-26 agree with Britannica/MacTutor; Wikipedia infobox death_place Madras vs Kumbakonam in Britannica/MacTutor/Wikipedia body (conflict noted). No fallacy_catalog; no figures/. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Audit fixes for batch X (gs_a1ff932_X run 1): (RA2) the partition formula dated by its first printed notice, the Comptes rendus note of 2 January 1917 (new S5; P30 #1, the Gauss example): first lasting year 1918 -> 1917, span 1918–1920 -> 1917–1920 (still 0.5), age 31 -> 30 (P30 rule 5, event year − birth year; the audit's 29 is the age in completed years). Ruling X4 (v8's call on the auditor's advice): kept as coded (recorded under P42). No scored worldview value changes."}
@@ -330,5 +331,6 @@ Everything in this section is Lane B: labeled belief, not a finding. Not assesse
 
 ## Research log
 
+- 2026-12-31: Re-checked the equation sentence. It remains Ranganathan's recollection. Scores unchanged.
 - 2026-10-24: Deepen D1. Berndt & Rankin Letters (S6) — no own-voice creed; Ranganathan (S7) for equation quote source; Wikipedia EN (S8, P50); P47; keep A/B/primary/mid BELOW. No fallacy_catalog; no figures/.
 - 2026-10-19: Read Britannica, MacTutor and Hardy's Ramanujan (1940), lecture I.
