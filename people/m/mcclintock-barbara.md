@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch D)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Martienssen's oral-history remark and a Humanist profile. Both are other people's accounts. A Bible-stories quotation on a quote site was not traced to an interview. A stays unknown. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-25, by: "Grok Bot", summary: "Perpetual deepen: native_name TODO→Barbara McClintock @1.0 (matches full_name). Chart-moving NO."}
     - {date: 2026-10-23, by: "Grok Bot", summary: "Deepen pass D1 (queue #10). P47 source_quality on every source. Primary: The Origin and Behavior of Mutable Loci in Maize (PNAS 1950; S4 full text now read) and Nobel lecture The Significance of Responses of the Genome to Challenge (8 Dec 1983; new S6) — own words on chromosome mechanisms, precise control of transposition, genome sensing/programmed responses. B_cause stays 3 @ 0.5 (P16 Hilbert / P35: lawful physical regularities, no no-exception claim) but basis inference_from_work → written_profession; support single → corroborated (S4+S6). A_locus stays UNKNOWN after Nobel biographical note, Nobel lecture, 1950 PNAS, Keller 1983 (S7 interview biography; Tibetan Buddhism / oneness quotes are epistemology, not God), Martienssen oral history and Humanist profile (both secondary paraphrase, unused for A under P19). Creighton & McClintock 1931 (S3) still bibliographic only (PMC/PNAS PDF blocked). Chart: still unplotted (A UNKNOWN; B faded @ 0.5). No fallacy_catalog (Jason 2026-10-23). Draft, not reviewed."}
@@ -315,3 +316,4 @@ Everything in this section is Lane B: labeled belief, not a finding. Form and ci
 
 - 2026-10-15: Read the Nobel note, NLM overview and Europe PMC records. Britannica blocked.
 - 2026-10-23: Deepen D1 (queue #10). S4 full text (unofficial PNAS-page PDF); S6 Nobel lecture (official PDF); S7 Keller 1983. B support single → corroborated; basis → written_profession; A stays UNKNOWN. P47 labels. No fallacy_catalog (Jason 2026-10-23).
+- 2026-12-31: Read Martienssen and the Humanist profile. A stays unknown. She would not plot.

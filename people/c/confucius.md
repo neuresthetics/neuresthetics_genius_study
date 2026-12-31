@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 4
+  record_version: 5
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch O)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-17
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read Analects 17.19 in Legge, on Wikisource and Gutenberg. The seasons pursue their courses and all things are produced, and Heaven does not speak. That is a remark about the regular course of the seasons. It is disciples' reported speech, and it does not say whether events have exceptions. B moves from unknown to below the bar. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Record created (stage 3 batch O, order P32: F 4, rank 90). Basics from Britannica (Annping Chin, signed; body only) and SEP 'Confucius' (Csikszentmihalyi, 2024). He wrote nothing that survives as his; the Analects was compiled by first- and second-generation disciples (SEP), so its sayings are reported speech (P42, §7) and cannot score alone. primary_system BELOW_THRESHOLD (CONFUC leading candidate); A BELOW_THRESHOLD (Heaven sayings, reported); B UNKNOWN; mid_basin UNKNOWN (P19). Not plotted. Draft, not reviewed."}
     - {date: 2026-10-17, by: "Grok Bot", summary: "Batch O audit fix (#20): statement dated to the span 498–484 BCE in its context, noted as undated; the placeholder -492 removed and the date field left out (the schema's date field takes one year, not a span). v8's ruling on RQ O1 (on the auditor's advice): the Analects stays reported speech under P42 (recorded in OPEN_DECISIONS). Values unchanged."}
@@ -92,11 +93,11 @@ worldview:
       cites: [{source: S2, locator: "Mandate of Heaven / Heaven passages (7.23, 9.5, 11.9, 17.19)"}, {source: S4, locator: "§3 Theodicy"}, {source: S1, locator: "Huan Tui and Kuang paragraph (Analects 7:23, 9:5)"}]
       how_known: "P49: scholars' reconstructions score at most 0.5. He wrote nothing; Analects wording is disciples' reported speech (P42 RQ O1) and cannot score alone. Two independent scholarly reconstructions (SEP Csikszentmihalyi; IEP Richey) attribute to the Confucius of the Analects a Tian / Heaven that is deity-like or anthropomorphized cosmic power, drawn from Zhou Mandate of Heaven, that backs, forsakes, or protects persons. Chin (S1) quotes the same Heaven sayings as the life tradition; scores rest on S2+S4."
       rationale: "Interventionist pole (A 0): Heaven as agent that gives virtue and protects him from Huan Tui (7.23), has not yet abandoned Zhou culture (9.5), and can forsake him at Yan Hui's death (11.9) (S1, S2); IEP reconstructs inherited theistic Tian and, via Graham, personal divine backing vs despair, with a threefold assumption (moral alignment; need for human agents; variable mortal associations) (S4). Named alternative: 1 (leans interventionist) — Eno naturalization and IEP's note that Tian also functions as fate and nature (17.19 'what need does Heaven have to speak?') treat Heaven more as moral-cosmic warrant than as a personal god, still not atheism or A ≥ 3. Certainty stays 0.5 (scholarly_reconstruction ceiling + disciples'-record gap)."
-    B_cause: {value: UNKNOWN, how_known: "Nothing read that is a P16 statement about nature or the physical world's law and exception. Standing rule: Heaven-as-agent for persons ≠ nature order unless the text says so. Analects 7.21 ('The Master does not speak of prodigies, force, disorder, or spirits') is silence on spirits/prodigies (S4), not a lawful-nature claim. Analects 17.2 on human nature (xing) concerns people, not physical law (S2). No scholarly consensus reconstruction of a P16 exceptionless natural-order account for historical Confucius was stretched (P49 not stretched to B)."}
+    B_cause: {value: BELOW_THRESHOLD, how_known: "Re-read Analects 17.19 in Legge. The seasons pursue their courses, and all things are continually being produced, while Heaven does not speak. That bears on the regular course of the seasons. It is disciples' reported speech (P42) and does not say whether events have exceptions, so it cannot score B. Analects 7.21 is silence on prodigies. B stays below the bar.", note: "The seasons sentence was the passage checked. A scholarly reconstruction of a nature-order rule was not used."}
     C_ledger: {value: UNKNOWN, how_known: "Lead only: SEP notes early discussions stressed benefits of ritual 'beyond the propitiation of spirits, rewards from the ancestors' (S2); not scored this pass."}
     D_authority: {value: UNKNOWN, how_known: "Nothing scored this pass."}
     E_scope: {value: UNKNOWN, how_known: "Nothing read (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "A 0 at 0.5 would lean A ≤ 1, but B_cause is UNKNOWN, which takes precedence (P19)."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "B is below the bar, and A is at 0.5. The test stays below the bar.", note: "He would not plot."}
   statements:
     - text: "Heaven has given me this power—this virtue. What can Huan Tui do to me!"
       cites: [{source: S1, locator: "Huan Tui and Kuang paragraph (Analects 7:23)"}, {source: S2, locator: "Heaven passages (7.23)"}]
@@ -153,7 +154,7 @@ lane_b:
   geometric_form_present: {value: "no", rationale: "Wrote nothing; teaching is ethical/ritual/political, not geometric demonstration (S1, S2).", certainty: 0.5, cites: [{source: S1, locator: "opening"}, {source: S2, locator: "opening"}], how_known: "Coder's reading."}
   form_acquired: {value: "unclear", certainty: 0.5, cites: [{source: S1, locator: "opening"}], how_known: "Not known."}
   circle_present: {value: "yes", rationale: "Reconstructed Tian as moral/cosmic agent that backs or forsakes persons (S2, S4).", certainty: 0.5, cites: [{source: S2, locator: "Heaven passages"}, {source: S4, locator: "§3"}], how_known: "Lane B reading of P49 reconstructions; not a finding."}
-  reading: "Reconstructed Analects Tian piety: intervening Heaven; A 0 @0.5; B UNKNOWN; primary BELOW (CONFUC lead); unplotted."
+  reading: "Reconstructed Analects Tian piety: intervening Heaven; A 0 @0.5; B below the bar; primary BELOW (CONFUC lead); unplotted."
   notes: "Lane B only. Chart-moving NO."
 
 religion_conformity:
@@ -187,7 +188,7 @@ review:
     - "Settled (RQ O1 / P42): Analects stays disciples' reported speech; does not score alone. P49 path used for A this pass (Socrates D1 precedent)."
     - "Optional: Robert Eno The Confucian Creation of Heaven (1990) monograph pages for a tighter naturalization alt."
     - "Optional: Annping Chin book-length Confucius biography pages beyond the Britannica article."
-    - "B remains blocked unless a P16 nature-order reconstruction for historical Confucius appears (unlikely; Heaven-as-agent ≠ nature order)."
+    - "A scholarly reconstruction that treats 17.19 as his account of whether events have exceptions. The Analects line alone does not score B."
 
 sources:
   - id: S1
@@ -248,7 +249,7 @@ sources:
 
 ## Summary
 
-Confucius (trad. 551–479 BCE), Chinese teacher and political theorist [S1; S2; S5]. Deepen D1: primary_system BELOW_THRESHOLD (CONFUC lead; P42 disciples' record); A 0 @0.5 scholarly_reconstruction (alt 1; SEP+IEP P49); B UNKNOWN; mid_basin UNKNOWN. Not plotted. Chart-moving NO.
+Confucius (trad. 551–479 BCE), Chinese teacher and political theorist [S1; S2; S5]. primary_system BELOW_THRESHOLD (CONFUC lead; P42 disciples' record); A 0 @0.5 scholarly_reconstruction (alt 1; SEP+IEP P49); B below the bar; mid_basin below the bar. Not plotted.
 
 ## Life and work
 
@@ -264,7 +265,7 @@ Father Shu-liang He died soon after his birth [S1]. Late Zhou Tian / ritual reli
 
 ## Adult working worldview
 
-Analects Heaven sayings are reported speech (P42) and do not score alone [S2]. SEP and IEP reconstruct Tian as intervening moral-cosmic power → A 0 @0.5 (P49); named alt 1 naturalized Tian [S2; S4]. B UNKNOWN (no P16 nature-order reconstruction). primary_system BELOW_THRESHOLD with CONFUC lead.
+Analects Heaven sayings are reported speech (P42) and do not score alone [S2]. SEP and IEP reconstruct Tian as intervening moral-cosmic power → A 0 @0.5 (P49); named alt 1 naturalized Tian [S2; S4]. B is below the bar: Analects 17.19 says the seasons pursue their courses, and it is reported speech that does not settle exceptions. primary_system BELOW_THRESHOLD with CONFUC lead.
 
 ## Heritage (context only)
 
@@ -276,15 +277,16 @@ Undated (P39).
 
 ## Lane B notes (labeled belief model)
 
-Everything in this section is Lane B: labeled belief, not a finding. Reconstructed Tian piety; A 0 @0.5; B UNKNOWN; unplotted [S2; S4].
+Everything in this section is Lane B: labeled belief, not a finding. Reconstructed Tian piety; A 0 @0.5; B below the bar; unplotted [S2; S4].
 
 ## Open questions
 
 - P42 Analects settled (RQ O1); P49 used for A.
 - Optional Eno 1990 / Chin book pages.
-- B blocked without P16 nature-order reconstruction.
+- A scholarly reading of 17.19 as a rule for exceptions.
 
 ## Research log
 
 - 2026-10-17: Read Britannica (Chin, Wayback 20260919161320) and SEP (Csikszentmihalyi) directly.
 - 2026-10-24: Deepen D1. Re-read SEP Heaven / Mandate; IEP Richey Theodicy; Wikipedia dual bio. Wrote drafts/deepen_confucius.md (untracked). No figures refresh. No fallacy_catalog.
+- 2026-12-31: Re-read Analects 17.19 in Legge. The seasons sentence is reported speech and does not settle exceptions. B moves from unknown to below the bar. He would not plot.
