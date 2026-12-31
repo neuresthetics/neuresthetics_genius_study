@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Nayana Sharma's authorship essay. Caraka is the redactor of Agnivesha's tantra, and Dridhabala later supplied lost chapters. The essay does not isolate a sentence of his on God. A stays UNKNOWN. B stays below the bar (P42). Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article on the Charaka Samhita, the Encyclopedia.com entry, and Encyclopaedia Iranica on Caraka. A UNKNOWN: no sentence of his on God was opened. B BELOW_THRESHOLD: the Samhita is a revision of an earlier text, and the text was not opened (P42). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -83,7 +84,7 @@ worldview:
     - {code: BUDDH, reason: "Iranica notes a Chinese Buddhist text that names Kanishka's physician Caraka. That is not scored."}
     - {code: ATHE, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the three reference pages. None quotes a sentence of his that says where God is, or that there is no God. The Samhita was not opened."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the three reference pages. None quotes a sentence of his that says where God is, or that there is no God. The Samhita was not opened. Sharma's authorship essay treats him as the redactor of a layered text (P42).", cites: [{source: S5, locator: "pratisaṃskarta"}]}
     B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). Britannica describes diagnosis, the three humors, and fetal development in the Samhita. The text is a revision of Agnivesha's compendium, and it was not opened. A text handed down under the name scores nothing unless a source attributes that specific text to him (P42). The evidence is present and stays below the bar.", note: "If a scholarly source attributes a specific medical layer to him, and that layer is opened, B could be scored under P35."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was read."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -188,6 +189,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: secondary
+    kind: other
+    author: "Nayana Sharma"
+    citation: "Sharma, Nayana. 'The Question of Authorship.' Charaka Samhita and Sushruta Samhita, 2015. https://www.wisdomlib.org/hinduism/essay/charaka-samhita-and-sushruta-samhita/d/doc1146961.html"
+    url: "https://www.wisdomlib.org/hinduism/essay/charaka-samhita-and-sushruta-samhita/d/doc1146961.html"
+    accessed: 2026-12-31
+    reliability_note: "A scholarly essay on layered authorship. Not used to score an axis (P42)."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
 ---
 
 # Charaka
@@ -233,3 +244,4 @@ A scholarly attribution of a specific layer of the Samhita, and that layer opene
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article, the Encyclopedia.com entry, and Encyclopaedia Iranica on Caraka. The Samhita was not opened.
+- 2026-12-31: Read Sharma's authorship essay. Layered text. A stays UNKNOWN.

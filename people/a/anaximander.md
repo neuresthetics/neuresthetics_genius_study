@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read a teaching page of the fragments. Simplicius reports the apeiron and quotes the penalty sentence. Aristotle says the boundless surrounds and guides all things, and that this is the divine. Those are later reports (P42). A stays UNKNOWN. B stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the Britannica Kids scholars article by James Evans. A UNKNOWN: the apeiron is not a locus of God in a sentence of his that was opened. B BELOW_THRESHOLD: the cosmology is known from later summaries, and the one fragment was not opened in Greek (P42). Would not plot. Draft, not reviewed."}
 
 identity:
@@ -83,7 +84,7 @@ worldview:
     - {code: PANT, reason: "Against: the apeiron is not identified with God in a sentence of his that was opened."}
     - {code: ATHE, reason: "The article says Thales had dispensed with divine explanations. That is the article's comparison, not a denial of his."}
   lio_axes:
-    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids scholars article. It does not quote a sentence of his that says where God is, or that there is no God. The apeiron is described as the originating stuff. That is not a locus score."}
+    A_locus: {value: UNKNOWN, how_known: "Checked the Britannica Kids scholars article. It does not quote a sentence of his that says where God is, or that there is no God. The apeiron is described as the originating stuff. Aristotle's sentence that the boundless is the divine is a later report (P42). That is not a locus score.", cites: [{source: S3, locator: "this is the divine"}]}
     B_cause: {value: BELOW_THRESHOLD, how_known: "Scored on the account of nature (P6). The article reconstructs natural causes for wind, rain, lightning, eclipses, and the origin of living things, and it quotes a figurative line about penalty and the disposition of time. Those reconstructions rest on later summaries, which are reported speech (P42). The fragment was not opened in Greek. The evidence is present and stays below the bar.", note: "A reading of the opened fragment, if scholars agree it is his, could score B."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "The article quotes a line about penalty and retribution according to the disposition of time. The article calls the wording figurative. The fragment was not opened. Not scored."}
     D_authority: {value: UNKNOWN, how_known: "No sentence ranking revelation against observation was read."}
@@ -175,6 +176,16 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S3
+    type: secondary
+    kind: other
+    author: "Keith Dickson, teaching page"
+    citation: "Dickson, Keith. 'Anaximander.' Teaching page with fragments from Simplicius, Aristotle, Hippolytus, and Aetius. https://web.ics.purdue.edu/~kdickson/anaximander.html"
+    url: "https://web.ics.purdue.edu/~kdickson/anaximander.html"
+    accessed: 2026-12-31
+    reliability_note: "A teaching translation of later reports. Not his surviving book. Not used to score an axis (P42)."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Anaximander
@@ -220,3 +231,4 @@ The fragment, opened in a scholarly edition. A sentence of his on the gods.
 ## Research log
 
 - 2026-12-26: Read the Britannica Kids scholars article by James Evans. The Greek fragment was not opened.
+- 2026-12-31: Read a teaching page of the fragments. Later reports. A stays UNKNOWN. B stays below the bar.
