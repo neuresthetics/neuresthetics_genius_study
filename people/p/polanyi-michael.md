@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "A moves from below the bar to 2 at 0.5. The closing of Science, Faith and Society (1946) says he will not conjecture how near the source of society's purposes is to God, and that knowledge of reality will reveal to us God in man and society. That places God in man and society, and it does not say God is only the world. B stays 3 at 0.7. mid_basin has no branch because A is 2, and A is only at 0.5. He would plot faded. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Encyclopedia.com and the Polanyi Society. In the 1947 talk What to Believe he says he accepts the truth of natural causation, and that magic is denied by modern Europeans. B 3 at 0.7. The same talk describes belief in God without a sentence that says he holds it. A stays below the bar. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -87,12 +88,12 @@ worldview:
     - {code: CLASS_THEISM, reason: "No argument from the world to God was scored."}
     - {code: AGNOS, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1947 talk speaks of God as the perfect and everlasting Being with whom finite men have communion. That is a description of the belief religion holds. He does not say that this is where he places God. Personal Knowledge says God cannot be observed and exists in the sense that He is to be worshipped. That sentence analyses the words. It does not say where he places God. A stays below the bar.", note: "The communion sentence and the worship sentence were the passages checked."}
+    A_locus: {value: 2, basis: written_profession, certainty: 0.5, support: single, cites: [{source: S5, locator: "God in man and society"}], how_known: "The closing of Science, Faith and Society. He says he will not conjecture how near the source of society's purposes is to God, and that knowledge of reality and the acceptance of obligations will reveal to us God in man and society. That is a God found in man and society, and a God he does not identify with the world. Certainty 0.5 because the text was read in an unofficial web PDF, the printed page was not compared, and because the sentence can be read as immanent. Alternative 3 if God in man and society is the immanent pole. Alternative 1 if the God he will not locate is a person distinct from man and society. Alternative BELOW_THRESHOLD if the sentence is only a hope about modern man.", alternatives: [{value: 3, note: "If 'God in man and society' identifies God with human life, A is 3. He does not say God is man or society.", cites: [{source: S5, locator: "God in man and society"}]}, {value: 1, note: "If the God he refuses to locate is a person outside man and society, A is 1. The sentence places the revealed God in man and society.", cites: [{source: S5, locator: "return to God"}]}, {value: BELOW_THRESHOLD, note: "If the sentence only predicts that modern man will return to God, and does not place God, A stays below the bar. He says the knowledge will reveal God in man and society.", cites: [{source: S5, locator: "I would express my belief"}]}], rationale: "Mixed. He expects God to be revealed in man and society, and he will not say how near that source is to God. Not A 0: he does not place God outside. Not A 4: he does not deny God."}
     B_cause: {value: 3, basis: written_profession, certainty: 0.7, support: single, cites: [{source: S3, locator: "natural causation"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30). In the 1947 talk he says he is prepared to accept as true that an enlightened community knows the truth of natural causation, and that modern Europeans deny magic. He does not say events have no exceptions, so not 4. Certainty 0.7 because a named alternative keeps it off 1.0, and because the printed text is the Society's transcription of the typescript. Alternative 4 if denying magic is a ban on every exception. Alternative BELOW_THRESHOLD if he is only describing the modern outlook and not stating his own account.", alternatives: [{value: 4, note: "If the denial of magic means no event has an exception, B is 4. He does not say that.", cites: [{source: S3, locator: "deny its existence"}]}, {value: BELOW_THRESHOLD, note: "If 'I for one' only accepts a description of how modern Europeans were brought up, B stays below the bar. He says he is prepared to accept the truth of natural causation.", cites: [{source: S3, locator: "I for one"}]}], rationale: "Leans LIO, on nature: he accepts natural causation and treats magic as an error of upbringing. Not B 4, because he does not rule exceptions out."}
     C_ledger: {value: UNKNOWN, how_known: "The talk discusses moral motives. It does not state a ledger of divine reward or punishment."}
     D_authority: {value: 2, basis: written_profession, certainty: 0.7, cites: [{source: S3, locator: "side by side"}], how_known: "Two domains. He says science and religion stand on equal footing, side by side, and that a comprehensive test restores religion beside natural science. Neither is given the right to overrule the other in the talk. Alternative 3 if religion's say is only one limited point. He gives religion its own confessional domain.", alternatives: [{value: 3, note: "If standing side by side means religion keeps only a limited exception, D is 3. He gives religion a domain of its own.", cites: [{source: S3, locator: "equal footing"}]}], rationale: "Mixed: natural science explains events by natural causes, and religion keeps the confessional domain. Neither cancels the other in this talk."}
     E_scope: {value: UNKNOWN, how_known: "The natural-causation sentence does not say whether one order covers every kind of being (P7)."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 2 at 0.5 and B is 3 at 0.7. A at 2 has no branch, and A is only at 0.5 (P4, P6).", note: "He would plot faded. The test has no branch for A 2. That was not decided."}
   statements:
     - text: "I for one at any rate am prepared to accept this as true, and I would expect that most modern men would accept it also, if they were called upon to explain their position in this matter."
       cites: [{source: S3, locator: "I for one"}]
@@ -111,9 +112,18 @@ worldview:
       kind: "written profession (public)"
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
-      note: "A description of the belief, not a sentence that says he holds it. A stays below the bar."
+      note: "A description of the belief, not a sentence that says he holds it. The 1946 closing is the sentence used for A."
+    - text: "How near that source is to God I shall not try to conjecture. But I would express my belief that modern man will eventually return to God through the clarification of his cultural and social purposes. Knowledge of reality and the acceptance of obligations which guide our consciences, once firmly realized, will reveal to us God in man and society."
+      cites: [{source: S5, locator: "God in man and society"}]
+      date: "1946"
+      context: "Science, Faith and Society, the Riddell Memorial Lectures, the closing paragraph."
+      axes: [A_locus]
+      kind: "written profession (public)"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Read in a web PDF of the 1946 lectures. The printed page was not compared. Certainty stays 0.5."
   changes_over_life: []
-  coder_notes: "Coder's call: A stays below the bar. The 1947 talk describes belief in God and does not confess it. B is 3 at 0.7 from the natural-causation sentence. D is 2. He would not plot. Torrance's report that he was a Christian was not used as his confession."
+  coder_notes: "Coder's call: A 2 at 0.5 from the 1946 closing. God in man and society is neither only outside nor only the world. B stays 3 at 0.7. He would plot faded. mid_basin has no branch and was not decided. Torrance's report that he was a Christian was not used as his confession."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -199,6 +209,17 @@ sources:
     reliability_note: "The Society's printing of the typescript. The manuscript was not compared."
     source_quality: "primary / own words"
     used_for: [worldview, timing]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Michael Polanyi"
+    year: 1946
+    citation: "Polanyi, Michael. Science, Faith and Society. Riddell Memorial Lectures, 1946. London: Oxford University Press. Closing: 'will reveal to us God in man and society.' Web PDF. https://raw.githubusercontent.com/peatysharing/bibliography/main/Michael%20Polanyi/1946%20-%20Michael%20Polanyi%20-%20Science%2C%20Faith%20And%20Society.pdf"
+    url: "https://raw.githubusercontent.com/peatysharing/bibliography/main/Michael%20Polanyi/1946%20-%20Michael%20Polanyi%20-%20Science%2C%20Faith%20And%20Society.pdf"
+    accessed: 2026-12-31
+    reliability_note: "An unofficial web PDF of the 1946 lectures. The printed page was not compared."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
   - id: S4
     type: secondary
     kind: database
@@ -217,7 +238,7 @@ sources:
 
 ## Summary
 
-Michael Polanyi was born on 11 March 1891 in Budapest and died on 22 February 1976 [S1]. The adsorption doctorate is dated 1917, and Personal Knowledge appeared in 1958 [S1] [S2]. In 1947 he said he accepted the truth of natural causation [S3]. The same talk describes belief in God and does not say that he holds it. A stays below the bar. B is 3 at 0.7. He would not plot. The chart image was not redrawn.
+Michael Polanyi was born on 11 March 1891 in Budapest and died on 22 February 1976 [S1]. The adsorption doctorate is dated 1917, and Personal Knowledge appeared in 1958 [S1] [S2]. In 1947 he said he accepted the truth of natural causation [S3]. In 1946 he wrote that knowledge of reality will reveal God in man and society [S5]. A is 2 at 0.5. B is 3 at 0.7. He would plot faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -233,7 +254,7 @@ Budapest, medicine, and the adsorption doctorate [S1].
 
 ## Adult working worldview
 
-The 1947 talk accepts natural causation [S3]. A stays below the bar. B is 3 at 0.7. He would not plot.
+The 1947 talk accepts natural causation [S3]. The 1946 lectures place the revealed God in man and society [S5]. A is 2 at 0.5. B is 3 at 0.7. He would plot faded.
 
 ## Heritage (context only)
 
@@ -249,8 +270,9 @@ The early work is chemistry [S1]. No circle was scored. Belief, not a finding.
 
 ## Open questions
 
-A sentence of his that confesses or denies God.
+A printed-page check of the 1946 closing. The mid_basin branch for A 2 is Jason's.
 
 ## Research log
 
+- 2026-12-31: Read the closing of Science, Faith and Society in a web PDF. A moves to 2 at 0.5. He would plot faded. The chart image was not redrawn.
 - 2026-12-26: Read Encyclopedia.com, the Polanyi Society biography, and What to Believe. Personal Knowledge was searched for a confession and not used as one. A stays below the bar. B is 3 at 0.7. The chart image was not redrawn.

@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "B moves from unknown to 2 at 0.7. In A Dialogue Concerning Heresies, Book I chapter 8, the speaker marked 'quoth I' says God in working of miracles does nothing against nature, but some special benefit above nature, and that God may do what he will. The chapter heading calls that speaker the author. A stays 1 at 0.5. mid_basin stays below the bar: A is 0.5, and B 2 has no branch. He would plot faded. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from the signed Britannica article and the 1911 Britannica. The last prayer, printed from the Yale text, addresses the Holy Trinity and asks to rejoice in the Blessed Body in the Sacrament. CHRIST at 0.5. A 1 at 0.5. B stays unknown: the prayer is about the soul, not the order of events. Utopia was not scored. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -91,11 +92,11 @@ worldview:
     - {code: CLASS_THEISM, reason: "Against: the prayer is Christian devotion, not an argument from the world."}
   lio_axes:
     A_locus: {value: 1, basis: written_profession, certainty: 0.5, support: corroborated, cites: [{source: S3, locator: "one Almighty God"}, {source: S1, locator: "beautiful prayer"}], how_known: "The prayer addresses one Almighty God, the Holy Trinity, and asks to be with Christ. He does not say God is outside the world, and he does not identify God with the world. Certainty 0.5 because this is one document he did not publish, and the Yale text was not compared. Alternative 0 if an Almighty God addressed as Lord is the full transcendent pole. Alternative BELOW_THRESHOLD if the prayer is not his confession.", alternatives: [{value: 0, note: "If the Almighty God of the prayer is a person outside the world, A is 0. The prayer does not say outside.", cites: [{source: S3, locator: "Almighty God"}]}, {value: BELOW_THRESHOLD, note: "If the prayer is a set form, A stays below the bar.", cites: [{source: S1, locator: "beautiful prayer"}]}], rationale: "Leans to a transcendent person. He prays to one Almighty God and to Christ. Not A 0: he does not say outside. Not A 3 or 4: he does not identify God with the world."}
-    B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The prayer asks for grace, patience, and a longing to be with God. Purgatory, hell, and heaven are the soul's end, not an account of how events in nature run. Utopia was not scored (P42)."}
+    B_cause: {value: 2, basis: written_profession, certainty: 0.7, support: single, cites: [{source: S5, locator: "Book I, chapter 8"}], how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The Dialogue was published in his lifetime. The chapter heading says the author declares that God in working miracles does nothing against nature. The reply marked 'quoth I' says God in working of miracles doth nothing against nature, but some special benefit above nature, and that God may do what he will, being almighty. That is a course of nature with miracles as a live exception, not a limited one-time exception. Certainty 0.7 because the text is a modernized CTMS e-text keyed to Yale volume 6, and the Yale printing was not compared, and because a named alternative keeps it off 1.0. Alternative BELOW_THRESHOLD if 'quoth I' is only a character and the chapter heading is the editor's (P42). Alternative 1 if pilgrimage miracles are read as the ordinary course.", alternatives: [{value: BELOW_THRESHOLD, note: "If the reply is a character's speech and the heading does not adopt it, B stays below the bar. The heading says the author declares the contrary.", cites: [{source: S5, locator: "the author declareth the contrary"}]}, {value: 1, note: "If the later chapters on pilgrimage miracles make intervention the ordinary course, B is 1. Chapter 8 still treats miracles as a special benefit above the course of nature.", cites: [{source: S5, locator: "special benefit above nature"}]}], rationale: "Mixed. Nature has a course, and God works miracles as a special benefit above that course. Not B 3: the exception is not stated as rare or past only. Not B 4: miracles are affirmed."}
     C_ledger: {value: BELOW_THRESHOLD, how_known: "The prayer names the pains of purgatory and of hell, and the joys of heaven, and then says he wants the longing for God even apart from those. That bears on a ledger. One unpublished document does not clear the bar.", note: "The ledger sentence is in the prayer. It was not scored."}
     D_authority: {value: UNKNOWN, how_known: "The prayer does not rank revelation against observation."}
     E_scope: {value: UNKNOWN, how_known: "The prayer does not say whether one order covers every kind of being (P7)."}
-  mid_basin: {value: UNKNOWN, how_known: "B is unknown. UNKNOWN takes precedence (P19).", note: "He would not plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1 at 0.5 and B is 2 at 0.7. The true branch needs A at most 1 and B at least 3, both at 0.7. B is 2, so the test has no branch, and A is only at 0.5 (P4, P6).", note: "He would plot faded. The test has no branch for B 2. That was not decided."}
   statements:
     - text: "O Holy Trinity: the Father, the Son, and the Holy Ghost – three equal and coeternal Persons, and one Almighty God – have mercy on me"
       cites: [{source: S3, locator: "Holy Trinity"}]
@@ -115,8 +116,17 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "Used with the Trinity sentence for the CHRIST code."
+    - text: "God in working of miracles doth nothing against nature, but some special benefit above nature."
+      cites: [{source: S5, locator: "Book I, chapter 8"}]
+      date: "1529"
+      context: "A Dialogue Concerning Heresies. The messenger has said God will never work against the course of nature. The reply is marked 'quoth I'. The chapter heading says the author declares the contrary."
+      axes: [B_cause]
+      kind: "written profession (public)"
+      verified_against: "scholarly edition"
+      verified_on: 2026-12-31
+      note: "CTMS modernized e-text, page and line keyed to Yale Complete Works volume 6. The Yale printing was not compared. The 1529 first edition year is the usual dating; this e-text's title page is the 1530 overseeing."
   changes_over_life: []
-  coder_notes: "Coder's call: CHRIST and A 1, both at 0.5, from the last prayer. B stays unknown. Utopia and the Dialogue were not scored. He would not plot. The scaffold sentence reported by Britannica was not used as his words."
+  coder_notes: "Coder's call: B 2 at 0.7 from the Dialogue. The chapter heading attributes the reply to the author, so P42 does not leave it as a bare character speech. Utopia was still not scored. A stays 1 at 0.5. He would plot faded. mid_basin has no branch and was not decided."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -168,9 +178,10 @@ review:
   data_quality_flags:
     - "The death day is on Britannica scholars. The 1911 heading gives 1535."
     - "The last prayer was read in a modernized printing that cites the Yale Complete Works. The Yale pages were not compared."
-    - "Utopia and the Dialogue were not scored (P42)."
+    - "Utopia was not scored (P42). The Dialogue of Comfort was not scored."
   open_questions:
-    - "A sentence of his, outside the prayer, on whether events in nature have exceptions. That would move B."
+    - "A Yale-page check of Dialogue Book I chapter 8."
+    - "Whether B 2 with A 1 should stay undecided under P4. That is Jason's."
     - "The Yale text of the prayer, compared with this printing."
 
 sources:
@@ -205,6 +216,17 @@ sources:
     reliability_note: "A modernized printing that cites the Yale edition. The Yale pages were not compared. He did not publish the prayer."
     source_quality: "unofficial web copy"
     used_for: [worldview, religion_conformity, timing]
+  - id: S5
+    type: primary
+    kind: "published work by the subject"
+    author: "Thomas More"
+    year: 1529
+    citation: "More, Thomas. A Dialogue Concerning Heresies. CTMS modernized e-text, Mary Gottschalk, 2015, keyed to The Complete Works of St. Thomas More, Yale University Press, volume 6. Book I, chapter 8: 'God in working of miracles doth nothing against nature, but some special benefit above nature.' https://thomasmorestudies.org/wp-content/uploads/2023/03/DialogueConcerningHeresies2015-etext.pdf"
+    url: "https://thomasmorestudies.org/wp-content/uploads/2023/03/DialogueConcerningHeresies2015-etext.pdf"
+    accessed: 2026-12-31
+    reliability_note: "A modernized scholarly e-text keyed to the Yale edition. The Yale printing was not compared. Used for the miracle sentence and the chapter heading."
+    source_quality: "scholarly edition or monograph"
+    used_for: [worldview]
   - id: S4
     type: secondary
     kind: database
@@ -223,7 +245,7 @@ sources:
 
 ## Summary
 
-Thomas More was born on 7 February 1478 in London and died there on 6 July 1535 [S1] [S2]. Utopia was published in 1516 [S1] [S2]. The last prayer addresses one Almighty God and Christ in the Sacrament [S3]. CHRIST and A are scored at 0.5. B stays unknown. He would not plot. The chart image was not redrawn.
+Thomas More was born on 7 February 1478 in London and died there on 6 July 1535 [S1] [S2]. Utopia was published in 1516 [S1] [S2]. The last prayer addresses one Almighty God and Christ in the Sacrament [S3]. In the Dialogue Concerning Heresies the author says miracles are a special benefit above nature [S5]. CHRIST and A are scored at 0.5. B is 2 at 0.7. He would plot faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -239,7 +261,7 @@ St. Anthony's, Morton's household, Oxford, and Lincoln's Inn [S1] [S2].
 
 ## Adult working worldview
 
-The prayer confesses the Trinity and Christ [S3]. B stays unknown. He would not plot.
+The prayer confesses the Trinity and Christ [S3]. The Dialogue says God works miracles as a special benefit above nature [S5]. B is 2 at 0.7. He would plot faded.
 
 ## Heritage (context only)
 
@@ -255,8 +277,9 @@ Utopia is a dialogue [S1]. No circle was scored. Belief, not a finding.
 
 ## Open questions
 
-A sentence on whether events have exceptions.
+A Yale-page check of the Dialogue sentence. The mid_basin branch for A 1 and B 2 is Jason's.
 
 ## Research log
 
+- 2026-12-31: Read the CTMS e-text of A Dialogue Concerning Heresies, Book I chapter 8. B moves to 2 at 0.7. He would plot faded. The chart image was not redrawn.
 - 2026-12-26: Read Britannica scholars, the 1911 Britannica, and the last prayer. Utopia was not scored. CHRIST and A are 0.5. B stays unknown. The chart image was not redrawn.

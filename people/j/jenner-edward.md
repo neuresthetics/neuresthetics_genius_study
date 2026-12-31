@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "A moves from below the bar to 1 at 0.7. A second private letter, to Baron on 12 January 1821, says he will not be ungrateful to the Almighty God who bestowed his mercies. It agrees with the 1810 Hicks letter. He does not say God is outside the world. B stays 3 at 0.5 from the vaccination work. mid_basin stays below the bar because B is only at 0.5. He would plot faded. Draft, not reviewed."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Britannica scholars and the BBC history page. A 1810 letter printed by Baron says God's will be done and asks how mysterious the ways of Providence are. That is one private letter. A stays below the bar. B 3 at 0.5 from the vaccination work. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -88,12 +89,12 @@ worldview:
     - {code: CHRIST, reason: "The Providence letter, and the clerical family. Against as a code: one private letter, and the family faith is childhood."}
     - {code: CLTHEI, reason: "Not stated."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "The 1810 letter says God's will be done, and that the ways of Providence are mysterious and unsearchable. That would lean toward a God whose will stands over a death. It is one private letter, known here through Baron's 1838 printing. A single private letter stays below the bar unless a second document agrees. A stays below the bar.", note: "The Hicks letter is quoted. It does not clear the bar."}
+    A_locus: {value: 1, basis: consistent_private_letters, certainty: 0.7, support: single, cites: [{source: S3, locator: "God's will be done"}, {source: S3, locator: "Almighty God who bestowed them"}], how_known: "Two private letters printed by Baron. The 1810 letter to Hicks says God's will be done and that the ways of Providence are mysterious. The 12 January 1821 letter to Baron says he will not be ungrateful to the Almighty God who bestowed his mercies. He does not say God is outside the world, and he does not identify God with the world. Certainty 0.7 is the ceiling for private letters, and the letters were read in an OCR of Baron. Support is single because both letters are known through the same printing (P48). Alternative 0 if an Almighty God is the full transcendent pole. Alternative BELOW_THRESHOLD if gratitude to God is not a locus.", alternatives: [{value: 0, note: "If the Almighty God of the 1821 letter is a person outside the world, A is 0. The letter does not say outside.", cites: [{source: S3, locator: "Almighty God"}]}, {value: BELOW_THRESHOLD, note: "If thanks to God for mercies does not place God, A stays below the bar. The 1810 letter also says God's will be done.", cites: [{source: S3, locator: "God's will be done"}]}], rationale: "Leans to a God whose will and gifts stand over his life. Not A 0: he does not say outside. Not A 3 or 4: he does not identify God with the world, and he does not deny God."}
     B_cause: {value: 3, basis: inference_from_work, certainty: 0.5, support: corroborated, cites: [{source: S1, locator: "cowpox"}, {source: S2, locator: "immune"}], how_known: "Scored on the account of nature (P6). He is a scientist (P30): the vaccination work is a result about infection and protection. No sentence of his was scored that says events have no exceptions. P35: the work is B 3 at 0.5, with 4 as the alternative, never 4. The Providence sentence is about a death in his family, not a law of events.", alternatives: [{value: 4, note: "If the cowpox protection is read as an exceptionless account, B is 4. The life pages do not say that.", cites: [{source: S1, locator: "protection was complete"}]}], rationale: "Leans LIO, from the work alone: cowpox protects against smallpox, and the protection can be given on purpose. Not a statement, so not B 4."}
     C_ledger: {value: UNKNOWN, how_known: "The letter says his sorrowing will be profitable to him. That is one grief. It was not scored as a ledger."}
     D_authority: {value: UNKNOWN, how_known: "The pages read do not rank revelation against observation."}
     E_scope: {value: BELOW_THRESHOLD, how_known: "Not scored from working science alone (P19). The vaccination result is one disease. He does not state that the same rules cover every kind of being. Scored on the world's order (P7)."}
-  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is below the bar. The test needs A (P4).", note: "He would not plot."}
+  mid_basin: {value: BELOW_THRESHOLD, how_known: "A is 1 at 0.7 and B is 3 at 0.5. The true branch needs both axes at 0.7 or higher (P4).", note: "He would plot faded."}
   statements:
     - text: "I had no conception till it happened that the gash would have been so deep; but God's will be done! In the midst of my wretchedness a ray of comfort sometimes breaks in upon me and tells me my sorrowing will be profitable to me. How mysterious and unsearchable are the ways of Providence!"
       cites: [{source: S3, locator: "God's will be done"}]
@@ -103,9 +104,18 @@ worldview:
       kind: "private letter"
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
-      note: "Read in the Internet Archive text of Baron, volume 2. One private letter. A stays below the bar. The OCR has slips in the place name."
+      note: "Read in the Internet Archive text of Baron, volume 2. The OCR has slips in the place name."
+    - text: "But, my dear Baron, I will not repine, I have enough and enough of mercies to be thankful for; and trust you never will find me ungrateful to the Almighty God who bestowed them."
+      cites: [{source: S3, locator: "Almighty God who bestowed them"}]
+      date: "1821-01-12"
+      context: "Letter to Dr. Baron, Berkeley, Monday, 12 January 1821, printed in Baron, volume 2. The OCR reads the year as 182 J."
+      axes: [A_locus]
+      kind: "private letter"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "Second private letter. With the 1810 letter it clears the private-letter bar. A is 1 at 0.7."
   changes_over_life: []
-  coder_notes: "Coder's call: A stays below the bar. The 1810 letter is one private letter. B is 3 at 0.5 from the vaccination work. He would not plot."
+  coder_notes: "Coder's call: A 1 at 0.7 from two private letters. B stays 3 at 0.5 from the vaccination work. He would plot faded. The Providence sentence is about a death, not a law of events, so B was not moved."
 
 heritage:
   use: "context only — never an outcome and never a worldview code"
@@ -182,7 +192,7 @@ sources:
     kind: letter
     author: "Edward Jenner"
     year: 1810
-    citation: "Jenner, Edward. Letter to Mr. Hicks, 10 February 1810. Printed in John Baron, The Life of Edward Jenner, vol. 2. Internet Archive text. 'God's will be done!' 'How mysterious and unsearchable are the ways of Providence!' https://archive.org/stream/lifeofedwardjenn02barouoft/lifeofedwardjenn02barouoft_djvu.txt"
+    citation: "Jenner, Edward. Letter to Mr. Hicks, 10 February 1810, and letter to Dr. Baron, 12 January 1821. Printed in John Baron, The Life of Edward Jenner, vol. 2. Internet Archive text. 'God's will be done!' 'ungrateful to the Almighty God who bestowed them.' https://archive.org/stream/lifeofedwardjenn02barouoft/lifeofedwardjenn02barouoft_djvu.txt"
     url: "https://archive.org/stream/lifeofedwardjenn02barouoft/lifeofedwardjenn02barouoft_djvu.txt"
     accessed: 2026-12-26
     reliability_note: "An OCR text of Baron's printing of the letter. The manuscript was not seen."
@@ -206,7 +216,7 @@ sources:
 
 ## Summary
 
-Edward Jenner was born on 17 May 1749 in Berkeley and died there on 26 January 1823 [S1] [S2]. In 1796 he inoculated James Phipps with cowpox, and the later smallpox challenge produced no disease [S1] [S2]. A 1810 letter says God's will be done [S3]. That is one private letter. A stays below the bar. B is 3 at 0.5 from the vaccination work. He would not plot. The chart image was not redrawn.
+Edward Jenner was born on 17 May 1749 in Berkeley and died there on 26 January 1823 [S1] [S2]. In 1796 he inoculated James Phipps with cowpox, and the later smallpox challenge produced no disease [S1] [S2]. A 1810 letter says God's will be done, and a 1821 letter thanks the Almighty God who bestowed his mercies [S3]. A is 1 at 0.7. B is 3 at 0.5 from the vaccination work. He would plot faded. The chart image was not redrawn.
 
 ## Life and work
 
@@ -222,7 +232,7 @@ Son of a clergyman [S1] [S2]. Grammar school, apprenticeship, and Hunter [S1].
 
 ## Adult working worldview
 
-The 1810 letter names God's will and Providence [S3]. A stays below the bar. B is 3 at 0.5. He would not plot.
+The 1810 letter names God's will and Providence, and the 1821 letter thanks the Almighty God [S3]. A is 1 at 0.7. B is 3 at 0.5. He would plot faded.
 
 ## Heritage (context only)
 
@@ -238,8 +248,9 @@ The work is an experiment [S1]. No circle was scored. Belief, not a finding.
 
 ## Open questions
 
-A second letter that places God.
+A manuscript check of the two letters. A sentence of his on whether events have exceptions.
 
 ## Research log
 
+- 2026-12-31: Read Baron's printing of the 12 January 1821 letter to Baron. With the 1810 letter, A moves to 1 at 0.7. He would plot faded. The chart image was not redrawn.
 - 2026-12-26: Read Britannica scholars, the BBC page, and Baron's printing of the 1810 letter. The letter did not clear the private-letter bar. A stays below the bar. B is 3 at 0.5. The chart image was not redrawn.
