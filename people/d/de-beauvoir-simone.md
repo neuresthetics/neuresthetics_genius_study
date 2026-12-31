@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch K)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-15
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read The Ethics of Ambiguity, Part I, in the web copy. The world is not the work of a strange power, and natural law is discussed as the contrast with moral law. Neither sentence says whether physical events have exceptions. B stays unknown. She would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Record created (stage 3 batch K, order P32: F 5, rank 72). Basics from Britannica (Britannica Editors, unsigned; Top Questions not cited) and SEP (Bergoffen and Burke, rev. 2023). Worldview from The Ethics of Ambiguity (1947; Frechtman translation 1948, marxists.org web copy), Part I. Not a scientist (P30). primary_system EXIST (0.5, alt ATHE); A 4 (0.5, alt BELOW_THRESHOLD); B UNKNOWN (P16); mid_basin BELOW_THRESHOLD. Not plotted. Draft, not reviewed."}
     - {date: 2026-10-15, by: "Grok Bot", summary: "Audit fixes (fallacy_catalog audit of 2d75649, run 1). mid_basin how_known explains BELOW_THRESHOLD: the A ≥ 3 branch reads A only (P10). SEP's 'at age fourteen' line cited explicitly for A 4. EXIST kept (0.5, alternative ATHE), with a note that the EXIST system file does not separate atheist from theist existentialism."}
@@ -340,4 +341,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No circle [
 
 - 2026-10-15: Read Britannica (Editors), SEP (Bergoffen and Burke) and The Ethics of Ambiguity Part I.
 - 2026-10-24: Deepen D1. Re-read Ethics Parts I–III (marxists.org). SEP and Wikipedia dual bio. Memoirs quotation via Haine 2014 (IA 401). Paris Review 1965. All Said and Done p. 478 via Wikipedia/Goodreads. A 4 → 0.7; mid_basin → false; B stays UNKNOWN. Chart-moving NO.
+- 2026-12-31: Re-read Ethics of Ambiguity, Part I. Natural law is the contrast with moral law. B stays unknown.
 - 2026-12-26: The Second Sex biology chapter was read at marxists.org. Sexual differentiation is said not to occur universally in nature. That is not a statement about exceptions in physical events. B stays unknown.

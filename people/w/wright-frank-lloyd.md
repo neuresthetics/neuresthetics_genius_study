@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 3
+  record_version: 4
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, stage 3 batch Z8)"
   model_used: "Grok Bot executor agent; web search plus direct reads of the cited pages"
   collected_on: 2026-10-19
-  last_updated: 2026-12-07
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Re-read the autobiography in an archive text. Nature as the very nature of God is still there. The laws-of-nature sentence is about an architect grasping those laws against the building code. It is not a statement about whether events have exceptions. B stays unknown. He would not plot. Draft, not reviewed."}
     - {date: 2026-12-07, by: "Grok Bot", summary: "Schema 1.4: contribution.primary_domain, contribution.era_bucket, and religion_conformity filled from the unmerged drafts (#6, #7, #8). Lane A labels only. LIO scores unchanged."}
     - {date: 2026-10-24, by: "Grok Bot", summary: "Deepen pass D1 (queue #160, F3 rank 168). Hunt: An Autobiography read in Faber & Faber London 1945 OCR (S5; archive scan OCR only; Book Two Fellowship: Wasn't nature in this sense the very nature of God?); US 1932 Longmans not separately collated — sentence sits in the four-book Fellowship narrative shared with the 1932 structure; no changes_over_life documented (P31). Wallace 1957 (S2) kept as corroboration. Taliesin Fellowship talk 1956 body of God (secondary via Hierotopy thesis) named as PANENT lead only, not scored. Grasping the laws of nature / Her equilibrium ... is probably God / book of creation in S5 are organic-architecture / Code talk, not P16 cause-order — B stays UNKNOWN. primary_system PANT 0.5→0.7 (written_profession; alt PANENT); A 4 0.5→0.7 support corroborated (S5+S2; alt 3 only, BELOW dropped); mid_basin BELOW_THRESHOLD→false @0.7 (A≥3 branch, P10). Still not plotted (no B). P47 source_quality on S1–S6; Wikipedia EN S6 (P50 dual-bio). No fallacy_catalog; figures/ untouched. Draft, not reviewed."}
     - {date: 2026-10-19, by: "Grok Bot", summary: "Z10 audit fix (WEAKEN; v8's call on the auditor's advice): Fallingwater how_known no longer says 'P12 start 1935'; dated by completion, 1937. Span unchanged."}
@@ -293,4 +294,5 @@ Everything in this section is Lane B: labeled belief, not a finding. No data.
 ## Research log
 
 - 2026-10-19: Read Britannica (Kaufmann), Britannica 'Fallingwater', Wallace interview transcription; 2026-10-19 (Z8 fixes): checked against the HRC CONTENTdm transcript.
+- 2026-12-31: Re-read the autobiography archive text. Nature as the nature of God is a locus sentence already used. The laws-of-nature sentence is about building. B stays unknown.
 - 2026-10-24 (D1): Faber 1945 Autobio OCR (S5); Wikipedia EN rev 1379912762 (S6, P50); Hierotopy thesis secondary for Taliesin 1956 (not scored).
