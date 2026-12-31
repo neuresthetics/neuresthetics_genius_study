@@ -2,13 +2,14 @@
 record:
   record_type: person
   schema_version: "1.4"
-  record_version: 1
+  record_version: 2
   review_status: "draft — unreviewed"
   collected_by: "Grok Bot (agent run for Jason, 2026-12-26)"
   model_used: "Grok 4.7; direct reads of the cited pages"
   collected_on: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-31
   change_log:
+    - {date: 2026-12-31, by: "Grok Bot", summary: "Read Kitty Hunter Blair's English of the diaries, Time Within Time, as a web PDF. One entry says God cannot but exist, and that for man the unknowable is God. A 10 February 1979 entry prays to the Lord and says he wants to see the Lord's world as the Lord made it. The two entries do not agree on a place for God. A stays below the bar. Scores unchanged. Would not plot."}
     - {date: 2026-12-26, by: "Grok Bot", summary: "Record created. Life from Encyclopedia.com and the Treccani cinema encyclopedia. A stays below the bar: in the interview on The Sacrifice he says he cannot imagine an unbeliever making that film, and he declines to say which confession he holds. B UNKNOWN. Would not plot. Draft, not reviewed."}
 
 identity:
@@ -87,7 +88,7 @@ worldview:
     - {code: ATHE, reason: "Against: he sets himself apart from an unbeliever."}
     - {code: AGNOS, reason: "He does not say he suspends judgment. Not scored."}
   lio_axes:
-    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) He says he cannot imagine an unbeliever making The Sacrifice, and he declines to say which beliefs he holds. He does not say where God is. The father's answer, that God exists for the believer and not for the unbeliever, is the father's sentence, reported by him.", note: "The unbeliever sentence is the evidence, and it does not place God."}
+    A_locus: {value: BELOW_THRESHOLD, how_known: "(interview) He says he cannot imagine an unbeliever making The Sacrifice, and he declines to say which beliefs he holds. He does not say where God is. The diary says God cannot but exist, and that the unknowable is God, and a later prayer asks to see the Lord's world as the Lord made it (S5). Those lines do not agree on a place for God. The father's answer, that God exists for the believer and not for the unbeliever, is the father's sentence, reported by him.", note: "The diary and the interview were checked. Neither settles a locus."}
     B_cause: {value: UNKNOWN, how_known: "Scored on the account of nature (P6). He is not a scientist (P30). The interview and the life pages do not say whether physical events have exceptions. Sculpting in Time speaks of the laws of this world as what art grasps. That sentence was not used: it is about art, and the printed book was not opened."}
     C_ledger: {value: UNKNOWN, how_known: "No sentence on reward or punishment was scored."}
     D_authority: {value: UNKNOWN, how_known: "The interview does not rank revelation against observation."}
@@ -110,6 +111,23 @@ worldview:
       verified_against: "unofficial web copy"
       verified_on: 2026-12-26
       note: "Same reprint. The refusal is why the code stays below the bar."
+    - text: "By virtue of the infinite laws, or the laws of infinity that lie beyond what we can reach, God cannot but exist. For man, who is unable to grasp the essence of what lies beyond, the unknown—the unknowable—is GOD. And in a moral sense, God is love."
+      cites: [{source: S5, locator: "God cannot but exist"}]
+      context: "Diary entry in Time Within Time. The web PDF places the entry among the early diary pages. The year heading was not pinned on this pass."
+      axes: [A_locus]
+      kind: "notebook or diary"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "English translation, read as a web PDF. The unknowable is not a stated place outside the world or in it."
+    - text: "Lord! I feel You drawing near, I can feel Your hand upon the back of my head. Because I want to see Your world as You made it, and Your people as You would have them be. I love You, Lord, and want nothing else from You."
+      cites: [{source: S5, locator: "10 February"}]
+      date: "1979-02-10"
+      context: "Diary entry dated 10 February, under the 1979 heading in the same PDF. Inside the 1962-1986 span."
+      axes: [A_locus]
+      kind: "notebook or diary"
+      verified_against: "unofficial web copy"
+      verified_on: 2026-12-31
+      note: "A prayer that the world is the Lord's making. It does not say whether God is outside the world or in it. Read with the unknowable entry, the diary does not settle A."
   changes_over_life: []
   coder_notes: "Coder's call: A and the code stay below the bar. He declines to name a confession, and the unbeliever sentence does not place God. B is unknown. He would not plot. P50 was lifted on 2026-12-06."
 
@@ -205,6 +223,17 @@ sources:
     reliability_note: "The study roster."
     source_quality: "study roster"
     used_for: [review]
+  - id: S5
+    type: primary
+    kind: "diary or notebook"
+    author: "Andrei Tarkovsky; Kitty Hunter Blair, translator"
+    year: 1994
+    citation: "Tarkovsky, Andrei. Time Within Time: The Diaries 1970-1986. Translated by Kitty Hunter Blair. London: Faber and Faber, 1994. Web PDF. https://monoskop.org/images/d/dd/Tarkovsky_Andrey_Time_Within_Time_The_Diaries_1970-1986.pdf"
+    url: "https://monoskop.org/images/d/dd/Tarkovsky_Andrey_Time_Within_Time_The_Diaries_1970-1986.pdf"
+    accessed: 2026-12-31
+    reliability_note: "English translation of the diaries, read as a web PDF. The Russian manuscript was not opened. Used for the God-cannot-but-exist entry and the 10 February 1979 prayer."
+    source_quality: "unofficial web copy"
+    used_for: [worldview]
 ---
 
 # Andrei Tarkovsky
@@ -229,7 +258,7 @@ The father left when he was four, on the Encyclopedia.com account [S1]. The hous
 
 ## Adult working worldview
 
-The interview refuses to name a confession and says an unbeliever could not have made the film [S3]. A stays below the bar. B is unknown. He would not plot.
+The interview refuses to name a confession and says an unbeliever could not have made the film [S3]. The diary says God cannot but exist, and that the unknowable is God, and a 1979 prayer speaks of the Lord's world as the Lord made it [S5]. A stays below the bar. B is unknown. He would not plot.
 
 ## Heritage (context only)
 
@@ -250,3 +279,4 @@ A sentence that places God. The printed Sculpting in Time.
 ## Research log
 
 - 2026-12-26: Read Encyclopedia.com, Treccani, and a Russian reprint of the interview on The Sacrifice. Sculpting in Time was seen in an archive text and was not used to score an axis.
+- 2026-12-31: Read the English diary PDF. Two God entries do not agree on a locus. A stays below the bar.
